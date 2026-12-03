@@ -50,6 +50,9 @@ Use this list when adding a language or a text. Items marked **enforced** make
       the curriculum's own text.
 - [ ] **Input**: tiles by default (`default_mode = "tiles"`), an in-app keyboard
       (`[input.keyboard]`), and normalisation folds for answers. **Enforced** (keyboard).
+      Where learners may want to write the native script and answers are romanised, add
+      `[input.script_keyboard]` with a `to_roman` table (Sanskrit: Devanāgarī → IAST);
+      the app converts before grading.
 - [ ] **Script or pronunciation lessons** (`[[script]]`): letters with their sounds, in
       groups, interleaved early in the path (the first before lesson 1). For scripts,
       drills go both ways (glyph↔romanisation); for romanised languages, sound→letter.

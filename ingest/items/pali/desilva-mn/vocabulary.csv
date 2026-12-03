@@ -1,0 +1,31 @@
+﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,noun,samaṇa 1,dpd:59177,a masc,ascetic,306.5,548
+1,noun,sāvaka,dpd:62632,a masc,disciple,301.0,236
+1,noun,brāhmaṇa 1,dpd:49033,a masc,Brahman,253.7,950
+1,noun,puggala 1,dpd:46448,a masc,person,175.0,290
+1,noun,kāma 3,dpd:20959,a masc,sense desire,155.0,259
+1,verb,viharati 1,dpd:69661,ati pr,lives,563.8,1228
+1,verb,bhavati 2,dpd:49535,ati pr,exists,184.8,555
+1,verb,maññati 1,dpd:50807,ati pr,thinks,122.0,410
+1,verb,pucchati,dpd:46484,ati pr,asks,111.2,109
+1,verb,pajahati,dpd:39683,ati pr,gives up,109.8,109
+2,noun,loka 1,dpd:55972,a masc,world,151.8,502
+2,noun,paribbājaka,dpd:43744,a masc,homeless spiritual seeker,151.0,144
+2,noun,upakkilesa 1,dpd:15373,a masc,impurity,143.8,101
+2,noun,māra,dpd:52373,a masc,death,122.0,109
+2,noun,purisa 1,dpd:47031,a masc,man,121.6,555
+2,verb,ākaṅkhati,dpd:10988,ati pr,wishes,107.7,103
+2,verb,gacchati 1,dpd:24043,ati pr,goes,106.1,334
+2,verb,vadati 1,dpd:66122,ati pr,says,90.7,547
+2,verb,upapajjati 2,dpd:15856,ati pr,appears,89.8,245
+2,verb,passati 1,dpd:44738,ati pr,sees,84.7,349
+3,noun,pabbajita 1,dpd:42476,a masc,monk,112.4,204
+3,noun,nirodha,dpd:38097,a masc,ending,108.0,98
+3,noun,nigaṇṭha 1,dpd:36844,a masc,Jain,104.0,184
+3,noun,manussa,dpd:51177,a masc,human being,96.0,91
+3,noun,parikkhaya,dpd:43231,a masc,exhaustion,95.9,74
+3,verb,vijjati 1,dpd:67615,ati pr,exists,108.3,206
+3,verb,paṭisañcikkhati,dpd:40815,ati pr,reflects,108.0,108
+3,verb,abhivaḍḍhati,dpd:8292,ati pr,increases more and more,107.0,102
+3,verb,saṃvattati 1,dpd:61869,ati pr,leads,97.5,126
+3,verb,upādiyati,dpd:16365,ati pr,grasps,81.9,74

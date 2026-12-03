@@ -1,18 +1,33 @@
 # Ingestion engine
 
-Turns source texts and dictionaries into candidate lesson items, checks each one with the morphological verifier, and loads the survivors into Colophon's database for review. Runs at build time only. This is the only place AI is used, and only to propose sentences and English renderings.
+Turns a target text and a lexicon into verified lesson items for Colophon. Build time only; no AI.
 
-## Current milestone: Pāli lessons 1–3
+```
+scripts/fetch-pali.sh            # sources into data/ (never committed), pinned versions
+cargo run --release -p colophon-ingest -- pali \
+  --curriculum curricula/pali-desilva-mn.toml \
+  --suttacentral data/bilara-data --dpd data/dpd-db \
+  --out items/pali/desilva-mn
+```
 
-1. **Frequencies:** count lemmas in the Majjhima Nikāya (SuttaCentral text, lemmatised with DPD).
-2. **Templates:** sentence templates unlocked by lessons 1–3, with verb case frames mined from the corpus.
-3. **Verifier:** reject any form DPD's paradigms can't parse.
-4. **Review:** export candidate items to a spreadsheet until the studio UI exists.
+Outputs (committed, CC BY-NC-SA 4.0 for Pāli): `items.jsonl` (one item per line), `review.csv`
+(spreadsheet review with decision columns), `vocabulary.csv`, `lemma_frequency.csv`,
+`unknown_tokens.csv`, `report.md` (sources, versions, coverage, per-lesson counts).
 
-DPD ships as SQLite (read with `rusqlite`). Upstream data is downloaded into `data/` and never committed.
+Assumptions about inputs and what the engine guarantees: [docs/ingestion-contract.md](docs/ingestion-contract.md).
+
+## Layout
+
+- `src/model.rs`, `text.rs`, `morph.rs`: language-neutral model, corpus/orthography and morphology traits.
+- `src/freq.rs`: lemmatisation, frequency (EM over ambiguous tokens), noun–verb co-occurrence.
+- `src/vocab.rs`: per-lesson vocabulary by frequency, limited to taught classes.
+- `src/generate.rs`: template filling, verification, items in both directions.
+- `src/english.rs`: minimal English inflection for glosses.
+- `src/lang/<lang>.rs`: one adapter per language (sources, orthography, lexicon).
+- `curricula/`: one TOML per course.
 
 ## Rules
 
-- Never copy textbook text, vocabulary lists or exercises. Lesson order follows de Silva's *Pali Primer*, with credit.
-- SuttaCentral text is used for counting only, and kept out of AI prompts unless SuttaCentral agrees.
-- Every item records the sources it came from.
+- Never copy textbook text, vocabulary lists or exercises. Lesson order may follow a textbook, with credit.
+- SuttaCentral text is used for counting only, and never sent to an AI.
+- Every item records its sources and licence.

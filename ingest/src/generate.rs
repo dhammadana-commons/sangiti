@@ -1,0 +1,509 @@
+//! Fill each lesson's sentence templates from its vocabulary, verify every form, and
+//! build exercise items in both directions.
+
+use crate::curriculum::{bind, Curriculum, Lesson, Template, VARIABLE_VALUES};
+use crate::english::{capitalise, plural_noun, plural_verb};
+use crate::freq::{CorpusStats, ROLE_FEATURE};
+use crate::model::{Features, Pos};
+use crate::morph::{features_match, Morphology};
+use crate::vocab::{meta_matches, LessonVocab};
+use serde::Serialize;
+use std::collections::{BTreeMap, HashMap, HashSet};
+
+#[derive(Debug, Clone, Serialize)]
+pub struct FilledSlot {
+    pub slot: String,
+    pub lemma_id: String,
+    pub headword: String,
+    pub features: Features,
+    /// Canonical form (the variant most frequent in the target text).
+    pub form: String,
+    /// Every form the grader accepts for this slot.
+    pub accepted_forms: Vec<String>,
+    pub english: String,
+    pub new_in_lesson: bool,
+}
+
+#[derive(Debug, Clone, Serialize)]
+pub struct Verification {
+    pub status: String, // pass | flag | reject
+    pub checks: Vec<Check>,
+}
+
+#[derive(Debug, Clone, Serialize)]
+pub struct Check {
+    pub name: String,
+    pub ok: bool,
+    pub detail: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+pub struct Item {
+    pub id: String,
+    pub curriculum: String,
+    pub lesson: u32,
+    pub direction: String, // en->pli | pli->en
+    pub template: String,
+    pub prompt: String,
+    pub answer: String,
+    /// en->pli: grading is by the set of slot forms (any order); pli->en: these strings.
+    pub accepted_answers: Vec<String>,
+    /// pli->en only: word tiles (answer words plus distractors), sorted.
+    pub tiles: Vec<String>,
+    pub slots: Vec<FilledSlot>,
+    pub verification: Verification,
+    pub sources: Vec<String>,
+    pub licence: String,
+}
+
+struct Sentence {
+    template: Template,
+    from_current_lesson: bool,
+    slots: Vec<FilledSlot>,
+    target: String,
+    english: String,
+    english_variants: Vec<String>,
+    checks: Vec<Check>,
+    attested_pairs: bool,
+    score: f64,
+    lemmas: Vec<usize>,
+}
+
+fn fnv(s: &str) -> u64 {
+    let mut h: u64 = 0xcbf29ce484222325;
+    for b in s.bytes() {
+        h ^= b as u64;
+        h = h.wrapping_mul(0x100000001b3);
+    }
+    h
+}
+
+fn variables(t: &Template) -> Vec<String> {
+    let mut v: Vec<String> = t
+        .slots
+        .iter()
+        .flat_map(|s| s.features.values())
+        .filter_map(|v| v.strip_prefix('$').map(str::to_string))
+        .collect();
+    v.sort();
+    v.dedup();
+    v
+}
+
+fn bindings(vars: &[String]) -> Vec<BTreeMap<String, String>> {
+    let mut out = vec![BTreeMap::new()];
+    for v in vars {
+        out = out
+            .into_iter()
+            .flat_map(|b| {
+                VARIABLE_VALUES.iter().map(move |val| {
+                    let mut b = b.clone();
+                    b.insert(v.clone(), val.to_string());
+                    b
+                })
+            })
+            .collect();
+    }
+    out
+}
+
+pub struct Generator<'a> {
+    pub curriculum: &'a Curriculum,
+    pub morph: &'a dyn Morphology,
+    pub stats: &'a CorpusStats,
+    pub sources: Vec<String>,
+    pub licence: String,
+    pub target_lang: String,
+    pub ending_cache: std::cell::RefCell<HashMap<(String, String), Vec<u64>>>,
+}
+
+impl<'a> Generator<'a> {
+    fn find_literal(&self, headword: &str) -> Option<usize> {
+        let lemmas = self.morph.lemmas();
+        let mut c: Vec<usize> = (0..lemmas.len())
+            .filter(|&i| lemmas[i].pos == Pos::Particle && (lemmas[i].citation == headword || lemmas[i].headword == headword))
+            .collect();
+        c.sort_by(|&a, &b| self.stats.lemma_count[b].total_cmp(&self.stats.lemma_count[a]));
+        c.first().copied()
+    }
+
+    /// Pick the canonical form among alternative endings: the ending most used across the
+    /// whole class in the target text, discounted by the form's number of readings in its
+    /// own paradigm (sāvakena over sāvakā for instr sg; sāvakā over archaic sāvakāse for nom pl).
+    fn canonical(&self, lemma: usize, want: &Features, forms: &[String]) -> String {
+        let paradigm = self.morph.paradigm(lemma);
+        let readings = |f: &String| paradigm.iter().filter(|(x, _)| x == f).count();
+        let class_score = self.class_ending_scores(lemma, want, forms.len());
+        // Ending usage across the class, discounted by how many readings the form has
+        // (an ending that is also the nom pl gets little credit as the instr sg).
+        let key = |k: usize| {
+            let usage = class_score[k] as f64 / readings(&forms[k]).max(1) as f64;
+            (usage, self.stats.form_count.get(&forms[k]).copied().unwrap_or(0))
+        };
+        let mut best = 0;
+        for i in 1..forms.len() {
+            if key(i).0 > key(best).0 || (key(i).0 == key(best).0 && key(i).1 > key(best).1) {
+                best = i;
+            }
+        }
+        forms.get(best).cloned().unwrap_or_default()
+    }
+
+    /// For each alternative ending (by position), how often it occurs across every lemma of
+    /// the same class in the target text. Cached per (class, features).
+    fn class_ending_scores(&self, lemma: usize, want: &Features, n: usize) -> Vec<u64> {
+        let lemmas = self.morph.lemmas();
+        let key = (lemmas[lemma].class.clone(), crate::model::features_label(want));
+        if let Some(v) = self.ending_cache.borrow().get(&key) {
+            return v.clone();
+        }
+        let mut score = vec![0u64; n];
+        for (i, l) in lemmas.iter().enumerate() {
+            if l.class != lemmas[lemma].class || self.stats.lemma_count[i] < 1.0 {
+                continue;
+            }
+            let forms = self.morph.generate(i, want);
+            if forms.len() != n {
+                continue;
+            }
+            for (k, f) in forms.iter().enumerate() {
+                score[k] += self.stats.form_count.get(f).copied().unwrap_or(0) as u64;
+            }
+        }
+        self.ending_cache.borrow_mut().insert(key, score.clone());
+        score
+    }
+
+    /// Independent re-analysis of each generated form: the form must parse back to the
+    /// intended lemma and features. Also reports other readings and corpus attestation.
+    fn verify_slot(&self, lemma: usize, want: &Features, form: &str, checks: &mut Vec<Check>) -> bool {
+        let lemmas = self.morph.lemmas();
+        let analyses = self.morph.analyse(form);
+        let intended = analyses.iter().any(|a| {
+            a.lemma == lemma && a.features.as_ref().map(|f| features_match(f, want, &lemmas[lemma].inherent)).unwrap_or(false)
+        });
+        checks.push(Check {
+            name: "parses".into(),
+            ok: intended,
+            detail: format!("{form} -> {} {}", lemmas[lemma].headword, crate::model::features_label(want)),
+        });
+        let others: Vec<String> = analyses
+            .iter()
+            .filter(|a| !(a.lemma == lemma && a.features.as_ref().map(|f| features_match(f, want, &lemmas[lemma].inherent)).unwrap_or(false)))
+            .map(|a| {
+                let f = a.features.as_ref().map(|f| {
+                    f.iter().filter(|(k, _)| !lemmas[a.lemma].inherent.contains_key(*k)).map(|(_, v)| v.as_str()).collect::<Vec<_>>().join(" ")
+                });
+                format!("{} {}", lemmas[a.lemma].headword, f.unwrap_or_default()).trim().to_string()
+            })
+            .collect();
+        if !others.is_empty() {
+            checks.push(Check { name: "other readings".into(), ok: true, detail: format!("{form}: also {}", others.join("; ")) });
+        }
+        // Readings from other lemmas with a different first gloss change the translation.
+        let gloss = lemmas[lemma].glosses.first();
+        let mut lexical: Vec<String> = analyses
+            .iter()
+            .filter(|a| a.lemma != lemma && lemmas[a.lemma].glosses.first() != gloss && !lemmas[a.lemma].meta.contains_key("not_a_word"))
+            .map(|a| format!("{} ({})", lemmas[a.lemma].headword, lemmas[a.lemma].glosses.first().cloned().unwrap_or_default()))
+            .collect();
+        lexical.sort();
+        lexical.dedup();
+        if !lexical.is_empty() {
+            checks.push(Check { name: "lexical ambiguity".into(), ok: true, detail: format!("{form} can also be {}", lexical.join(", ")) });
+        }
+        let n = self.stats.form_count.get(form).copied().unwrap_or(0);
+        checks.push(Check { name: "form attested".into(), ok: n > 0, detail: format!("{form}: {n}× in target text") });
+        intended
+    }
+
+    fn build_sentence(
+        &self,
+        t: &Template,
+        from_current_lesson: bool,
+        vars: &BTreeMap<String, String>,
+        choice: &[Option<usize>],
+        new: &HashSet<usize>,
+    ) -> Option<Sentence> {
+        let lemmas = self.morph.lemmas();
+        let mut slots = Vec::new();
+        let mut checks = Vec::new();
+        let mut ok = true;
+        let mut english: HashMap<String, (String, String, bool)> = HashMap::new(); // slot -> (text, sg|pl, is_noun)
+        let mut accusatives: Vec<String> = Vec::new();
+        for (slot, &lemma) in t.slots.iter().zip(choice) {
+            let lemma = match (&slot.literal, lemma) {
+                (Some(lit), _) => {
+                    let Some(i) = self.find_literal(&lit.headword) else {
+                        checks.push(Check { name: "literal in lexicon".into(), ok: false, detail: lit.headword.clone() });
+                        return None;
+                    };
+                    let mut accepted = vec![lit.headword.clone()];
+                    accepted.extend(lit.accept.iter().cloned());
+                    let n = self.stats.form_count.get(&lit.headword).copied().unwrap_or(0);
+                    checks.push(Check { name: "form attested".into(), ok: n > 0, detail: format!("{}: {n}× in target text", lit.headword) });
+                    english.insert(slot.name.clone(), (lit.english.clone(), lit.english.clone(), false));
+                    slots.push(FilledSlot {
+                        slot: slot.name.clone(),
+                        lemma_id: lemmas[i].id.clone(),
+                        headword: lemmas[i].headword.clone(),
+                        features: Features::new(),
+                        form: lit.headword.clone(),
+                        accepted_forms: accepted,
+                        english: lit.english.clone(),
+                        new_in_lesson: false,
+                    });
+                    continue;
+                }
+                (None, Some(l)) => l,
+                (None, None) => return None,
+            };
+            let want = bind(&slot.features, vars);
+            let forms = self.morph.generate(lemma, &want);
+            if forms.is_empty() {
+                return None;
+            }
+            let form = self.canonical(lemma, &want, &forms);
+            ok &= self.verify_slot(lemma, &want, &form, &mut checks);
+            let gloss = lemmas[lemma].glosses[0].clone();
+            let plural = want.get("number").map(|n| n == "pl").unwrap_or(false);
+            let is_noun = lemmas[lemma].pos == Pos::Noun;
+            let rendered = match (is_noun, plural) {
+                (true, false) => gloss.clone(),
+                (true, true) => plural_noun(&gloss),
+                (false, false) => gloss.clone(),
+                (false, true) => plural_verb(&gloss),
+            };
+            english.insert(slot.name.clone(), (rendered.clone(), String::from(if plural { "pl" } else { "sg" }), is_noun));
+            if want.get(ROLE_FEATURE).map(|c| c == "acc").unwrap_or(false) {
+                accusatives.push(slot.name.clone());
+            }
+            slots.push(FilledSlot {
+                slot: slot.name.clone(),
+                lemma_id: lemmas[lemma].id.clone(),
+                headword: lemmas[lemma].headword.clone(),
+                features: want,
+                form,
+                accepted_forms: forms,
+                english: rendered,
+                new_in_lesson: new.contains(&lemma),
+            });
+        }
+        // English needs a preposition before some verbs' objects (gacchati + acc: "goes to").
+        let verb_gloss = slots.iter().zip(&t.slots).find(|(_, s)| s.pos == Some(Pos::Verb)).map(|(f, _)| f.english.clone());
+        let preposition = verb_gloss.as_deref().and_then(crate::english::object_preposition);
+        if let Some(p) = preposition {
+            if !accusatives.is_empty() {
+                checks.push(Check { name: "english preposition".into(), ok: true, detail: format!("object rendered with \"{p}\"") });
+            }
+        }
+        // Target-language sentence in canonical order.
+        let words: Vec<String> = t.target_order.iter().map(|n| slots.iter().find(|s| &s.slot == n).unwrap().form.clone()).collect();
+        let target = format!("{}.", capitalise(&words.join(" ")));
+        // English: nouns take "the"; variants allow "a" (sg) or no article (pl).
+        let mut variants: Vec<String> = vec![t.english.clone()];
+        let mut canonical = t.english.clone();
+        for (name, (text, number, is_noun)) in &english {
+            let ph = format!("{{{name}}}");
+            if *is_noun {
+                let prep = match preposition {
+                    Some(p) if accusatives.contains(name) => format!("{p} "),
+                    _ => String::new(),
+                };
+                canonical = canonical.replace(&ph, &format!("{prep}the {text}"));
+                let alts: Vec<String> = if number == "sg" {
+                    vec![format!("{prep}the {text}"), format!("{prep}a {text}")]
+                } else {
+                    vec![format!("{prep}the {text}"), format!("{prep}{text}")]
+                };
+                variants = variants.iter().flat_map(|v| alts.iter().map(|a| v.replace(&ph, a))).collect();
+            } else {
+                canonical = canonical.replace(&ph, text);
+                variants = variants.into_iter().map(|v| v.replace(&ph, text)).collect();
+            }
+        }
+        let canonical = capitalise(&canonical);
+        let mut english_variants: Vec<String> = variants.iter().map(|v| capitalise(v)).collect();
+        english_variants.sort();
+        english_variants.dedup();
+        // Corpus-attested pairings: each noun slot with the verb slot, by role.
+        let verb = t.slots.iter().zip(choice).find(|(s, _)| s.pos == Some(Pos::Verb)).and_then(|(_, l)| *l);
+        let mut attested = true;
+        let mut score = 0.0;
+        if let Some(v) = verb {
+            for (slot, l) in t.slots.iter().zip(choice) {
+                let (Some(Pos::Noun), Some(l)) = (slot.pos, l) else { continue };
+                let role = slot.features.get(ROLE_FEATURE).cloned().unwrap_or_default();
+                let c = self.stats.cooc.get(&(*l, role.clone(), v)).copied().unwrap_or(0);
+                attested &= c > 0;
+                score += (1.0 + c as f64).ln();
+                checks.push(Check {
+                    name: "pairing attested".into(),
+                    ok: c > 0,
+                    detail: format!("{} ({role}) with {}: {c} segments", lemmas[*l].headword, lemmas[v].headword),
+                });
+            }
+        }
+        if !ok {
+            return None; // a form that doesn't parse back is rejected outright
+        }
+        Some(Sentence {
+            template: t.clone(),
+            from_current_lesson,
+            slots,
+            target,
+            english: canonical,
+            english_variants,
+            checks,
+            attested_pairs: attested,
+            score,
+            lemmas: choice.iter().flatten().copied().collect(),
+        })
+    }
+
+    fn candidates(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab) -> Vec<Sentence> {
+        let lemmas = self.morph.lemmas();
+        let new: HashSet<usize> = v.new.iter().copied().collect();
+        let mut out = Vec::new();
+        let templates = lesson.template.iter().map(|t| (t, true)).chain(earlier.iter().flat_map(|l| l.template.iter().map(|t| (t, false))));
+        for (t, current) in templates {
+            let pools: Vec<Vec<Option<usize>>> = t
+                .slots
+                .iter()
+                .map(|s| {
+                    if s.literal.is_some() {
+                        vec![None]
+                    } else {
+                        v.cumulative
+                            .iter()
+                            .copied()
+                            .filter(|&i| Some(lemmas[i].pos) == s.pos && meta_matches(&lemmas[i], &s.require_meta))
+                            .map(Some)
+                            .collect()
+                    }
+                })
+                .collect();
+            if pools.iter().any(|p| p.is_empty()) {
+                continue;
+            }
+            let mut combos: Vec<Vec<Option<usize>>> = vec![vec![]];
+            for p in &pools {
+                combos = combos.into_iter().flat_map(|c| p.iter().map(move |x| { let mut c = c.clone(); c.push(*x); c })).collect();
+            }
+            for combo in combos {
+                let ls: Vec<usize> = combo.iter().flatten().copied().collect();
+                let distinct: HashSet<usize> = ls.iter().copied().collect();
+                if distinct.len() != ls.len() || !ls.iter().any(|l| new.contains(l)) {
+                    continue;
+                }
+                for b in bindings(&variables(t)) {
+                    if let Some(s) = self.build_sentence(t, current, &b, &combo, &new) {
+                        out.push(s);
+                    }
+                }
+            }
+        }
+        out
+    }
+
+    pub fn lesson_items(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab, per_direction: usize) -> (Vec<Item>, usize) {
+        let mut pool = self.candidates(lesson, earlier, v);
+        let available = pool.len();
+        let need = per_direction * 2;
+        let mut uses: HashMap<usize, u32> = HashMap::new();
+        let mut picked: Vec<Sentence> = Vec::new();
+        while picked.len() < need && !pool.is_empty() {
+            let best = (0..pool.len())
+                .max_by(|&a, &b| {
+                    let key = |s: &Sentence| {
+                        let penalty: f64 = s.lemmas.iter().map(|l| *uses.get(l).unwrap_or(&0) as f64).sum();
+                        // Attested pairings always come first; then current-lesson templates; then variety.
+                        let bonus = if s.from_current_lesson { 2.0 } else { 0.0 } + if s.attested_pairs { 1000.0 } else { 0.0 };
+                        s.score + bonus - 1.5 * penalty
+                    };
+                    key(&pool[a]).total_cmp(&key(&pool[b])).then_with(|| fnv(&pool[b].target).cmp(&fnv(&pool[a].target)))
+                })
+                .unwrap();
+            let s = pool.swap_remove(best);
+            for l in &s.lemmas {
+                *uses.entry(*l).or_default() += 1;
+            }
+            picked.push(s);
+        }
+        // Alternate directions; if there are too few distinct sentences, reuse them in the other direction.
+        let n = picked.len();
+        let mut en = Vec::new();
+        let mut pi = Vec::new();
+        for (k, s) in picked.iter().enumerate() {
+            if n >= need {
+                if k % 2 == 0 { en.push(self.item(lesson.number, s, true, v)) } else { pi.push(self.item(lesson.number, s, false, v)) }
+            } else {
+                en.push(self.item(lesson.number, s, true, v));
+                pi.push(self.item(lesson.number, s, false, v));
+            }
+        }
+        en.truncate(per_direction);
+        pi.truncate(per_direction);
+        en.extend(pi);
+        (en, available)
+    }
+
+    fn item(&self, lesson: u32, s: &Sentence, en_to_target: bool, v: &LessonVocab) -> Item {
+        let lemmas = self.morph.lemmas();
+        let direction = if en_to_target { format!("en->{}", self.target_lang) } else { format!("{}->en", self.target_lang) };
+        let mut checks = s.checks.clone();
+        let mut flags = Vec::new();
+        if !s.attested_pairs {
+            flags.push("pairing not attested in target text");
+        }
+        if checks.iter().any(|c| c.name == "form attested" && !c.ok) {
+            flags.push("form not attested in target text");
+        }
+        if !en_to_target && checks.iter().any(|c| c.name == "lexical ambiguity") {
+            flags.push("a form also belongs to a word with a different meaning: check the English answer");
+        }
+        checks.push(Check { name: "flags".into(), ok: flags.is_empty(), detail: flags.join("; ") });
+        let status = if flags.is_empty() { "pass" } else { "flag" };
+        let (prompt, answer, accepted, tiles) = if en_to_target {
+            (s.english.clone(), s.target.clone(), vec![s.target.clone()], vec![])
+        } else {
+            let answer_words: Vec<String> = s.english.trim_end_matches('.').split_whitespace().map(|w| w.to_lowercase()).collect();
+            let mut tiles: Vec<String> = answer_words.clone();
+            tiles.push("a".into());
+            // Distractors: glosses of other words from this lesson's vocabulary.
+            let used: HashSet<String> = s.slots.iter().map(|x| x.lemma_id.clone()).collect();
+            let mut extra: Vec<&usize> = v.cumulative.iter().filter(|&&i| !used.contains(&lemmas[i].id)).collect();
+            extra.sort_by_key(|&&i| fnv(&format!("{}{}", s.target, lemmas[i].id)));
+            for &&i in extra.iter().take(3) {
+                if let Some(w) = lemmas[i].glosses.first().and_then(|g| g.split_whitespace().next()) {
+                    tiles.push(w.to_lowercase());
+                }
+            }
+            tiles.sort();
+            tiles.dedup();
+            (s.target.clone(), s.english.clone(), s.english_variants.clone(), tiles)
+        };
+        let id = format!(
+            "{}-l{}-{}-{:012x}",
+            self.curriculum.id,
+            lesson,
+            if en_to_target { "en2t" } else { "t2en" },
+            fnv(&format!("{}|{}", s.template.id, s.target)) & 0xffff_ffff_ffff
+        );
+        Item {
+            id,
+            curriculum: self.curriculum.id.clone(),
+            lesson,
+            direction,
+            template: s.template.id.clone(),
+            prompt,
+            answer,
+            accepted_answers: accepted,
+            tiles,
+            slots: s.slots.clone(),
+            verification: Verification { status: status.into(), checks },
+            sources: self.sources.clone(),
+            licence: self.licence.clone(),
+        }
+    }
+}

@@ -1,6 +1,7 @@
 # Upstream data, fetched at build time
 data/
 ingest/data/
+*.pdf
 
 # Rust
 target/

@@ -1,0 +1,128 @@
+//! Curriculum files: a lesson sequence plus, for encoded lessons, what vocabulary each
+//! lesson introduces and which sentence templates it unlocks. Language-neutral: all
+//! language knowledge is in the TOML (class names, feature values, word order).
+
+use crate::model::{Features, Pos};
+use anyhow::{bail, Context, Result};
+use serde::Deserialize;
+use std::collections::BTreeMap;
+use std::path::Path;
+
+#[derive(Debug, Deserialize)]
+pub struct Curriculum {
+    pub id: String,
+    pub language: String,
+    pub title: String,
+    /// Credit for the lesson sequence (order only; never text, vocabulary or exercises).
+    pub sequence_credit: String,
+    pub target_text: String,
+    #[serde(default)]
+    pub items_per_direction: usize,
+    pub lesson: Vec<Lesson>,
+    /// Remaining lessons in sequence: topics only, not yet encoded.
+    #[serde(default)]
+    pub outline: Vec<OutlineEntry>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct OutlineEntry {
+    pub number: u32,
+    pub topic: String,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct Lesson {
+    pub number: u32,
+    pub topic: String,
+    /// New lemmas introduced, per part of speech.
+    pub vocab: Vec<VocabRule>,
+    pub template: Vec<Template>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct VocabRule {
+    pub pos: Pos,
+    pub count: usize,
+    /// Allowed inflection classes (cumulative classes are the union over lessons).
+    pub classes: Vec<String>,
+    /// Lemma metadata that must match, e.g. { trans = "trans" }.
+    #[serde(default)]
+    pub require_meta: BTreeMap<String, String>,
+    /// Compounds are excluded unless allowed (the brief: compounds are never generated).
+    #[serde(default)]
+    pub allow_compounds: bool,
+}
+
+#[derive(Debug, Deserialize, Clone)]
+pub struct Template {
+    pub id: String,
+    pub slots: Vec<Slot>,
+    /// Canonical target-language order of slot names.
+    pub target_order: Vec<String>,
+    /// English pattern with {Slot} placeholders. Nouns render with "the".
+    pub english: String,
+}
+
+#[derive(Debug, Deserialize, Clone)]
+pub struct Slot {
+    pub name: String,
+    #[serde(default)]
+    pub pos: Option<Pos>,
+    /// Required features. A value starting with `$` is a variable shared across slots
+    /// (agreement); variables range over `values` below.
+    #[serde(default)]
+    pub features: BTreeMap<String, String>,
+    #[serde(default)]
+    pub require_meta: BTreeMap<String, String>,
+    /// Fixed word (e.g. a postposition), looked up by headword and verified like any form.
+    #[serde(default)]
+    pub literal: Option<Literal>,
+}
+
+#[derive(Debug, Deserialize, Clone)]
+pub struct Literal {
+    pub headword: String,
+    /// Other words the grader accepts in its place (e.g. saha for saddhiṃ).
+    #[serde(default)]
+    pub accept: Vec<String>,
+    pub english: String,
+}
+
+/// Values a `$variable` can take.
+pub const VARIABLE_VALUES: &[&str] = &["sg", "pl"];
+
+impl Curriculum {
+    pub fn load(path: &Path) -> Result<Self> {
+        let text = std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
+        let c: Curriculum = toml::from_str(&text).with_context(|| format!("parsing {}", path.display()))?;
+        for l in &c.lesson {
+            for t in &l.template {
+                for name in &t.target_order {
+                    if !t.slots.iter().any(|s| &s.name == name) {
+                        bail!("lesson {} template {}: target_order names unknown slot {name}", l.number, t.id);
+                    }
+                }
+                for s in &t.slots {
+                    if s.literal.is_none() && s.pos.is_none() {
+                        bail!("lesson {} template {} slot {}: needs pos or literal", l.number, t.id, s.name);
+                    }
+                    if !t.english.contains(&format!("{{{}}}", s.name)) {
+                        bail!("lesson {} template {}: english pattern lacks {{{}}}", l.number, t.id, s.name);
+                    }
+                }
+            }
+        }
+        Ok(c)
+    }
+}
+
+/// Resolve `$var` placeholders in a slot's features.
+pub fn bind(features: &BTreeMap<String, String>, vars: &BTreeMap<String, String>) -> Features {
+    features
+        .iter()
+        .map(|(k, v)| {
+            let v = v.strip_prefix('$').and_then(|name| vars.get(name)).cloned().unwrap_or_else(|| v.clone());
+            (k.clone(), v)
+        })
+        .collect()
+}

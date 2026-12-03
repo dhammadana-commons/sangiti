@@ -46,6 +46,16 @@ Use this list when adding a language or a text. Items marked **enforced** make
       **Warned** below 20 in either direction.
 - [ ] **Attested forms only**: every word form in an exercise occurs in the target
       text. **Enforced** (a "form attested" check that fails stops `seed-sql`).
+- [ ] **Cumulative vocabulary**: from lesson 2 on, every sentence exercise uses at
+      least one new word and at least one word from an earlier lesson, so all vocabulary
+      learnt keeps being practised (new-word-only sentences fill in only when the text
+      supports fewer than 8 mixed ones).
+- [ ] **Pure grammar drills**: each lesson adds "produce the form" (`grammar:produce`,
+      headword + description → form) and "parse the form" (`grammar:parse`, form → choose
+      the description) items for attested forms the lesson uses, new words first.
+      Descriptions list features in the order person, case, number, gender, tense, mood,
+      voice (e.g. "3rd person plural present", "nominative singular"); the studio uses
+      the same order.
 - [ ] **Distractor tiles** are near misses: other forms of the same word that differ
       in one or two features (case, number, person), never random words.
 

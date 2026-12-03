@@ -473,6 +473,18 @@ impl<'a> Generator<'a> {
             pool.sort_by(|a, b| b.score.total_cmp(&a.score));
             pool.retain(|s| s.attested_forms || { let k = keep_unattested > 0; keep_unattested = keep_unattested.saturating_sub(1); k });
         }
+        // Every exercise mixes this lesson's new words with words from earlier lessons, so
+        // the whole vocabulary keeps being practised (lesson 1 has no earlier words). If the
+        // text supports too few such sentences, new-word-only ones fill the gap.
+        let new: HashSet<usize> = v.new.iter().copied().collect();
+        if v.cumulative.len() > v.new.len() {
+            let mixed = |s: &Sentence| s.lemmas.iter().any(|l| new.contains(l)) && s.lemmas.iter().any(|l| !new.contains(l));
+            let n_mixed = pool.iter().filter(|s| mixed(s)).count();
+            if n_mixed >= MIN_SENTENCES {
+                pool.retain(|s| mixed(s));
+            }
+            eprintln!("lesson {}: {n_mixed} of {} sentences mix new and earlier words", lesson.number, pool.len().max(n_mixed));
+        }
         let need = per_direction * 2;
         let mut uses: HashMap<usize, u32> = HashMap::new();
         let mut picked: Vec<Sentence> = Vec::new();
@@ -498,6 +510,7 @@ impl<'a> Generator<'a> {
             }
             picked.push(s);
         }
+        let drills = self.grammar_drills(lesson.number, &picked, v, per_direction / 3);
         // Alternate directions; if there are too few distinct sentences, reuse them in the other direction.
         let n = picked.len();
         let mut en = Vec::new();
@@ -513,7 +526,89 @@ impl<'a> Generator<'a> {
         en.truncate(per_direction);
         pi.truncate(per_direction);
         en.extend(pi);
+        en.extend(drills);
         (en, available)
+    }
+
+    /// Pure grammar drills from the forms this lesson's sentences use (all attested):
+    /// "produce the form" (headword + description -> form) and "parse the form" (form ->
+    /// description). New words first, then earlier ones, one drill pair per distinct form.
+    fn grammar_drills(&self, lesson: u32, picked: &[Sentence], v: &LessonVocab, n: usize) -> Vec<Item> {
+        let lemmas = self.morph.lemmas();
+        let new: HashSet<&str> = v.new.iter().map(|&i| lemmas[i].id.as_str()).collect();
+        let mut slots: Vec<&FilledSlot> = Vec::new();
+        for s in picked {
+            for sl in &s.slots {
+                if !slots.iter().any(|x| x.form == sl.form && x.lemma_id == sl.lemma_id) {
+                    slots.push(sl);
+                }
+            }
+        }
+        slots.sort_by_key(|sl| (!new.contains(sl.lemma_id.as_str()), fnv(&sl.form)));
+        let mut produce = Vec::new();
+        let mut parse = Vec::new();
+        for sl in slots {
+            if produce.len() >= n { break; }
+            let Some(i) = lemmas.iter().position(|l| l.id == sl.lemma_id) else { continue };
+            let inherent = &lemmas[i].inherent;
+            let desc = |f: &Features| describe(f, inherent);
+            let answer = desc(&sl.features);
+            if answer.is_empty() { continue; }
+            let paradigm = self.morph.paradigm(i);
+            // Every reading of this form (syncretism: neuter nom = acc) is a right answer.
+            let mut readings: Vec<String> = paradigm.iter().filter(|(f, _)| sl.accepted_forms.contains(f)).map(|(_, x)| desc(x)).filter(|d| !d.is_empty()).collect();
+            readings.push(answer.clone());
+            readings.sort();
+            readings.dedup();
+            let mut options: Vec<(usize, u64, String)> = paradigm
+                .iter()
+                .filter(|(f, _)| !sl.accepted_forms.contains(f))
+                .map(|(_, x)| {
+                    let d = desc(x);
+                    let diff = sl.features.keys().chain(x.keys()).filter(|k| !inherent.contains_key(*k) && sl.features.get(*k) != x.get(*k)).count();
+                    (diff, fnv(&format!("{}{d}", sl.form)), d)
+                })
+                .filter(|(_, _, d)| !d.is_empty() && !readings.contains(d))
+                .collect();
+            options.sort();
+            let mut choices = vec![answer.clone()];
+            for (_, _, d) in options {
+                if !choices.contains(&d) { choices.push(d); }
+                if choices.len() == 4 { break; }
+            }
+            if choices.len() < 3 { continue; }
+            choices.sort_by_key(|c| fnv(&format!("{}{c}", sl.form)));
+            let mut tiles = vec![sl.form.clone()];
+            tiles.extend(self.near_misses(i, sl, 3, &sl.form));
+            tiles.sort();
+            tiles.dedup();
+            let used = self.stats.form_count.get(&sl.form).copied().unwrap_or(0);
+            let checks = vec![
+                Check { name: "form attested".into(), ok: used > 0, detail: format!("{}: {used}× in target text", sl.form) },
+                Check { name: "flags".into(), ok: true, detail: String::new() },
+            ];
+            let gloss = lemmas[i].glosses.first().cloned().unwrap_or_default();
+            let mk = |kind: &str, dir: String, prompt: String, ans: String, acc: Vec<String>, tiles: Vec<String>| Item {
+                id: format!("{}-l{}-{}-{:012x}", self.curriculum.id, lesson, kind, fnv(&format!("{kind}|{}|{}", sl.lemma_id, sl.form)) & 0xffff_ffff_ffff),
+                curriculum: self.curriculum.id.clone(),
+                lesson,
+                direction: dir,
+                template: format!("grammar:{kind}"),
+                prompt,
+                answer: ans,
+                accepted_answers: acc,
+                tiles,
+                slots: vec![sl.clone()],
+                verification: Verification { status: "pass".into(), checks: checks.clone() },
+                sources: self.sources.clone(),
+                licence: self.licence.clone(),
+            };
+            let head = if gloss.is_empty() { format!("{{{}}}", sl.headword) } else { format!("{{{}}} ({gloss})", sl.headword) };
+            produce.push(mk("produce", format!("en->{}", self.target_lang), format!("{head}: {answer}"), sl.form.clone(), vec![sl.form.clone()], tiles));
+            parse.push(mk("parse", format!("{}->en", self.target_lang), sl.form.clone(), answer.clone(), readings, choices));
+        }
+        produce.extend(parse);
+        produce
     }
 
     /// Other forms of a slot's word, closest first: fewest differing features, then most
@@ -614,4 +709,52 @@ impl<'a> Generator<'a> {
             licence: self.licence.clone(),
         }
     }
+}
+
+/// An English description of a form's grammar, e.g. "3rd person plural present" or
+/// "accusative singular" (same order as the studio: person, case, number, gender, tense,
+/// mood, voice). Inherent features (a noun's gender) are left out.
+pub fn describe(f: &Features, inherent: &Features) -> String {
+    const ORDER: [&str; 8] = ["person", "case", "number", "gender", "tense", "mood", "voice", "degree"];
+    let label = |k: &str, v: &str| -> String {
+        match (k, v) {
+            ("person", "1") | ("person", "1st") => "1st person".into(),
+            ("person", "2") | ("person", "2nd") => "2nd person".into(),
+            ("person", "3") | ("person", "3rd") => "3rd person".into(),
+            (_, "sg") => "singular".into(),
+            (_, "pl") => "plural".into(),
+            (_, "du") => "dual".into(),
+            (_, "nom") => "nominative".into(),
+            (_, "acc") => "accusative".into(),
+            (_, "gen") => "genitive".into(),
+            (_, "dat") => "dative".into(),
+            (_, "abl") => "ablative".into(),
+            (_, "ins") | (_, "instr") => "instrumental".into(),
+            (_, "loc") => "locative".into(),
+            (_, "voc") => "vocative".into(),
+            (_, "pres") | ("tense", "pr") => "present".into(),
+            (_, "impf") => "imperfect".into(),
+            (_, "fut") => "future".into(),
+            (_, "aor") => "aorist".into(),
+            (_, "perf") | (_, "pf") => "perfect".into(),
+            (_, "plup") => "pluperfect".into(),
+            (_, "ind") => "indicative".into(),
+            (_, "subj") => "subjunctive".into(),
+            (_, "opt") => "optative".into(),
+            (_, "imp") | (_, "impv") => "imperative".into(),
+            (_, "act") => "active".into(),
+            (_, "mid") => "middle".into(),
+            (_, "pass") => "passive".into(),
+            (_, "masc") => "masculine".into(),
+            (_, "fem") => "feminine".into(),
+            (_, "neut") => "neuter".into(),
+            (_, other) => other.to_string(),
+        }
+    };
+    let mut parts: Vec<String> = Vec::new();
+    for k in ORDER {
+        if inherent.contains_key(k) { continue; }
+        if let Some(v) = f.get(k) { parts.push(label(k, v)); }
+    }
+    parts.join(" ")
 }

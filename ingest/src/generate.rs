@@ -2,7 +2,7 @@
 //! build exercise items in both directions.
 
 use crate::curriculum::{bind, Curriculum, Lesson, Template, VARIABLE_VALUES};
-use crate::english::{capitalise, plural_noun, plural_verb};
+use crate::english::{capitalise, plural_noun, plural_present, third_singular};
 use crate::freq::{CorpusStats, ROLE_FEATURE};
 use crate::model::{Features, Pos};
 use crate::morph::{features_match, Morphology};
@@ -48,7 +48,7 @@ pub struct Item {
     pub answer: String,
     /// en->pli: grading is by the set of slot forms (any order); pli->en: these strings.
     pub accepted_answers: Vec<String>,
-    /// pli->en only: word tiles (answer words plus distractors), sorted.
+    /// Word tiles for tap-to-build answers: the answer's words plus distractors, sorted.
     pub tiles: Vec<String>,
     pub slots: Vec<FilledSlot>,
     pub verification: Verification,
@@ -271,8 +271,9 @@ impl<'a> Generator<'a> {
             let rendered = match (is_noun, plural) {
                 (true, false) => gloss.clone(),
                 (true, true) => plural_noun(&gloss),
-                (false, false) => gloss.clone(),
-                (false, true) => plural_verb(&gloss),
+                // Verb glosses are base forms ("go"); English marks only the 3rd singular.
+                (false, false) => third_singular(&gloss),
+                (false, true) => plural_present(&gloss),
             };
             english.insert(slot.name.clone(), (rendered.clone(), String::from(if plural { "pl" } else { "sg" }), is_noun));
             if want.get(ROLE_FEATURE).map(|c| c == "acc").unwrap_or(false) {
@@ -465,7 +466,22 @@ impl<'a> Generator<'a> {
         checks.push(Check { name: "flags".into(), ok: flags.is_empty(), detail: flags.join("; ") });
         let status = if flags.is_empty() { "pass" } else { "flag" };
         let (prompt, answer, accepted, tiles) = if en_to_target {
-            (s.english.clone(), s.target.clone(), vec![s.target.clone()], vec![])
+            // Tiles: the answer's words plus, per word, one other form of the same word
+            // (wrong case/number/person), so tile mode still tests the grammar.
+            let mut tiles: Vec<String> = s.target.trim_end_matches('.').split_whitespace().map(|w| w.to_lowercase()).collect();
+            for slot in &s.slots {
+                let Some(i) = lemmas.iter().position(|l| l.id == slot.lemma_id) else { continue };
+                let mut others: Vec<String> = self.morph.paradigm(i).into_iter().map(|(f, _)| f).filter(|f| !slot.accepted_forms.contains(f)).collect();
+                others.sort();
+                others.dedup();
+                others.sort_by_key(|f| fnv(&format!("{}{}", s.target, f)));
+                if let Some(f) = others.first() {
+                    tiles.push(f.clone());
+                }
+            }
+            tiles.sort();
+            tiles.dedup();
+            (s.english.clone(), s.target.clone(), vec![s.target.clone()], tiles)
         } else {
             let answer_words: Vec<String> = s.english.trim_end_matches('.').split_whitespace().map(|w| w.to_lowercase()).collect();
             let mut tiles: Vec<String> = answer_words.clone();

@@ -233,6 +233,8 @@ impl DpdLexicon {
                     || grammar.contains("in comps")
                     || grammar.split(',').any(|p| p.trim() == "prefix")
                     || is_form_entry(grammar);
+                // "*" marks paradigms written out in full in the template (empty stem); "!" marks
+                // an irregular stem used as is.
                 let stem = if stem_raw == "*" { String::new() } else { orth.normalise(&stem_raw.replace('!', "")) };
                 let uninflected = stem_raw == "-" && !not_a_word;
                 let class = if stem_raw == "-" || not_a_word { String::new() } else { g(c_pattern).to_string() };
@@ -255,12 +257,23 @@ impl DpdLexicon {
                     pos,
                     class,
                     inherent,
-                    glosses: glosses(m1, g(c_m2)),
+                    glosses: if pos == Pos::Verb {
+                        // DPD glosses verbs in the 3rd person singular ("goes"); the core wants
+                        // base forms. Glosses that aren't 3sg-shaped can't be converted safely.
+                        {
+                            // Copular senses ("is") go last: "becomes" makes a better lesson gloss.
+                            let mut v: Vec<String> = glosses(m1, g(c_m2)).iter().filter_map(|g| crate::english::base_form(g)).collect();
+                            v.sort_by_key(|g| g.starts_with("be ") || g == "be");
+                            v
+                        }
+                    } else {
+                        glosses(m1, g(c_m2))
+                    },
                     meta,
                     is_name,
                     uninflected,
                 });
-                stems.push(stem);
+                stems.push(vec![Some(stem)]);
             }
         }
         let version = git_head(root).unwrap_or_else(|| "unknown".into());
@@ -313,7 +326,7 @@ fn load_templates(dir: &Path, orth: &dyn Orthography) -> Result<HashMap<String, 
                 }
                 let Some(features) = dpd_tag_features(tag) else { continue };
                 let endings = endings.split(',').map(|e| orth.normalise(e.trim())).filter(|e| !e.is_empty()).collect();
-                rows.push(ParadigmRow { endings, features });
+                rows.push(ParadigmRow { endings, features, stem: 0 });
             }
         }
         if !name.is_empty() {

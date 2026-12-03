@@ -36,10 +36,38 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Write an idempotent SQL script loading a language, its texts, a curriculum and its
+    /// committed ingestion outputs into Colophon's database.
+    SeedSql {
+        #[arg(long)]
+        language: PathBuf,
+        #[arg(long)]
+        curriculum: PathBuf,
+        /// Directory with items.jsonl and vocabulary.csv
+        #[arg(long)]
+        items: PathBuf,
+        #[arg(long)]
+        out: PathBuf,
+    },
 }
 
 fn main() -> Result<()> {
-    let Cmd::Pali { curriculum, suttacentral, collection, dpd, out } = Cli::parse().cmd;
+    match Cli::parse().cmd {
+        Cmd::Pali { curriculum, suttacentral, collection, dpd, out } => pali(curriculum, suttacentral, collection, dpd, out),
+        Cmd::SeedSql { language, curriculum, items, out } => {
+            let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
+            let c = Curriculum::load(&curriculum)?;
+            if c.language != lang.id {
+                bail!("curriculum is for {}, language file is {}", c.language, lang.id);
+            }
+            std::fs::write(&out, colophon_ingest::seed::seed_sql(&lang, &c, &items)?)?;
+            eprintln!("wrote {}", out.display());
+            Ok(())
+        }
+    }
+}
+
+fn pali(curriculum: PathBuf, suttacentral: PathBuf, collection: String, dpd: PathBuf, out: PathBuf) -> Result<()> {
     let c = Curriculum::load(&curriculum)?;
     if c.language != "pli" {
         bail!("curriculum language is {}, this command builds Pāli", c.language);

@@ -33,11 +33,15 @@ pub fn features_match(have: &Features, want: &Features, inherent: &Features) -> 
 pub struct ParadigmRow {
     pub endings: Vec<String>,
     pub features: Features,
+    /// Which of the lemma's stems the endings attach to (0 for single-stem lexicons).
+    pub stem: usize,
 }
 
 pub struct ParadigmMorphology {
     pub lemmas: Vec<Lemma>,
-    pub stems: Vec<String>,
+    /// Per lemma, its stems (one for DPD; up to four principal-part stems for Whitaker).
+    /// None = the lemma lacks that stem (e.g. a defective verb); Some("") = endings are whole forms.
+    pub stems: Vec<Vec<Option<String>>>,
     pub paradigms: HashMap<String, Vec<ParadigmRow>>,
     index: HashMap<String, Vec<Analysis>>,
     empty: Vec<Analysis>,
@@ -46,7 +50,7 @@ pub struct ParadigmMorphology {
 impl ParadigmMorphology {
     pub fn new(
         lemmas: Vec<Lemma>,
-        stems: Vec<String>,
+        stems: Vec<Vec<Option<String>>>,
         paradigms: HashMap<String, Vec<ParadigmRow>>,
     ) -> Self {
         assert_eq!(lemmas.len(), stems.len());
@@ -106,9 +110,9 @@ impl Morphology for ParadigmMorphology {
             return vec![(l.citation.clone(), l.inherent.clone())];
         }
         let Some(rows) = self.paradigms.get(&l.class) else { return Vec::new() };
-        let stem = &self.stems[lemma];
         let mut out = Vec::new();
         for row in rows {
+            let Some(Some(stem)) = self.stems[lemma].get(row.stem) else { continue };
             let mut f = l.inherent.clone();
             f.extend(row.features.clone());
             for e in &row.endings {

@@ -166,6 +166,9 @@ create policy "scholars read" on public.item_history for select to authenticated
 create function public.record_item_history() returns trigger
 language plpgsql security definer set search_path = '' as $$
 begin
+  if tg_op = 'UPDATE' and new is not distinct from old then
+    return null;  -- re-seeding unchanged content isn't a change
+  end if;
   insert into public.item_history (item_id, operation, previous) values (old.id, tg_op, to_jsonb(old));
   return null;
 end $$;

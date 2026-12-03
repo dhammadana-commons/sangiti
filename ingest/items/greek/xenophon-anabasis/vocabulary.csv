@@ -1,0 +1,31 @@
+﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,noun,στρατιώτης,glaux:στρατιώτης,a masc,soldier,160.0,140
+1,noun,στρατηγός,glaux:στρατηγός,o masc,general,149.0,140
+1,noun,ἡμέρα,glaux:ἡμέρα,a fem,day,131.0,124
+1,noun,χώρα,glaux:χώρα,a fem,region,105.0,93
+1,noun,θεός,glaux:θεός,o masc,god,95.0,78
+1,verb,λέγω,glaux:λέγω,ω,say,511.0,402
+1,verb,ἔχω,glaux:ἔχω,ω,have,437.0,360
+1,verb,ποιέω,glaux:ποιέω,ω,do,273.0,246
+1,verb,δοκέω,glaux:δοκέω,ω,think,258.0,227
+1,verb,λαμβάνω,glaux:λαμβάνω,ω,receive,223.0,194
+2,noun,ποταμός,glaux:ποταμός,o masc,river,94.0,74
+2,noun,χωρίον,glaux:χωρίον,o neut,place,92.0,80
+2,noun,λοχαγός,glaux:λοχαγός,o masc,captain,90.0,80
+2,noun,κώμη,glaux:κώμη,a fem,village,86.0,72
+2,noun,ὅπλον,glaux:ὅπλον,o neut,instrument,85.0,74
+2,verb,ὁράω,glaux:ὁράω,ω,see,217.0,195
+2,verb,δέω,glaux:δέω,ω,bind,182.0,161
+2,verb,ἀκούω,glaux:ἀκούω,ω,hear,140.0,129
+2,verb,κελεύω,glaux:κελεύω,ω,command,124.0,117
+2,verb,ἄρχω,glaux:ἄρχω,ω,reign,113.7,100
+3,noun,ὄρος,glaux:ὄρος,o neut,mountain,78.0,67
+3,noun,ἄνθρωπος,glaux:ἄνθρωπος,o masc,man,75.0,70
+3,noun,ὁδός,glaux:ὁδός,o fem,way,73.0,66
+3,noun,στρατιά,glaux:στρατιά,a fem,army,73.0,67
+3,noun,ἵππος,glaux:ἵππος,o masc,horse,66.0,52
+3,verb,ἄγω,glaux:ἄγω,ω,lead,110.0,99
+3,verb,μένω,glaux:μένω,ω,remain,89.0,84
+3,verb,διαβαίνω,glaux:διαβαίνω,ω,cross,85.0,64
+3,verb,ἥκω,glaux:ἥκω,ω,have come,81.0,74
+3,verb,πέμπω,glaux:πέμπω,ω,send,71.0,69

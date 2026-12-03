@@ -57,6 +57,26 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Build lesson items for an Ancient Greek curriculum from an annotated treebank text
+    /// (GLAUx / AGDT XML) and Dodson's lexicon for glosses.
+    Greek {
+        #[arg(long)]
+        curriculum: PathBuf,
+        /// Treebank XML of the target text, e.g. GLAUx xml/0032-006.xml
+        #[arg(long)]
+        treebank: PathBuf,
+        /// Text id used in segment ids, e.g. tlg0032.tlg006
+        #[arg(long)]
+        text_id: String,
+        /// Word attribute holding the citation leaf
+        #[arg(long, default_value = "div_section")]
+        cite_attr: String,
+        /// dodson.xml from biblicalhumanities/Dodson-Greek-Lexicon
+        #[arg(long)]
+        dodson: PathBuf,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Write an idempotent SQL script loading a language, its texts, a curriculum and its
     /// committed ingestion outputs into Colophon's database.
     SeedSql {
@@ -94,6 +114,28 @@ fn main() -> Result<()> {
             let mut ww = colophon_ingest::lang::latin::WhitakerLexicon::load(&words, &orth)?;
             let sources = vec![corpus.info(), ww.info.clone()];
             build(&c, &corpus, &orth, &mut ww.morphology, Vec::new(), sources, "CC-BY-SA-4.0", &out)
+        }
+        Cmd::Greek { curriculum, treebank, text_id, cite_attr, dodson, out } => {
+            let c = Curriculum::load(&curriculum)?;
+            if c.language != "grc" {
+                bail!("curriculum language is {}, this command builds Ancient Greek", c.language);
+            }
+            let orth = colophon_ingest::lang::greek::GreekOrthography;
+            let repo = treebank.parent().and_then(|p| p.parent()).unwrap_or(std::path::Path::new("."));
+            let info = SourceInfo {
+                id: format!("glaux:{text_id}"),
+                name: format!("GLAUx annotated corpus (Perseus text), {text_id}"),
+                licence: "CC-BY-SA-4.0".into(),
+                version: colophon_ingest::lang::pali::git_head(repo).unwrap_or_else(|| "unknown".into()),
+                conditions: "Attribution and share-alike: derived items carry CC BY-SA 4.0. Lemmas and morphology are automatic annotations.".into(),
+            };
+            eprintln!("loading treebank…");
+            let corpus = colophon_ingest::treebank::TreebankCorpus::load(&treebank, &text_id, &cite_attr, info, &orth)?;
+            eprintln!("building lexicon from {} tokens…", corpus.tokens.len());
+            let mut lex = colophon_ingest::lang::greek::GreekLexicon::from_treebank(&corpus.tokens, &dodson, &orth)?;
+            let untagged = std::mem::take(&mut lex.token_forms);
+            let sources = vec![corpus.info(), lex.info.clone()];
+            build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-SA-4.0", &out)
         }
         Cmd::SeedSql { language, curriculum, items, out } => {
             let lang = colophon_ingest::seed::LanguageFile::load(&language)?;

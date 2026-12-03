@@ -12,5 +12,11 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "Stylus contributors; Perseus Digital Library; William Whitaker (Whitaker's Words)"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
+[[annotations]]
+path = "ingest/items/greek/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Stylus contributors; GLAUx (Alek Keersmaekers); Perseus Digital Library"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
 # Code licence (AGPL-3.0-only or MIT) is undecided. Add an annotation for
 # all code and the matching text in LICENSES/ before the repo goes public.

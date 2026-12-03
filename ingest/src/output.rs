@@ -141,7 +141,7 @@ pub fn write_report(
         let words: Vec<String> = v.new.iter().map(|&i| format!("{} ({})", l[i].citation, l[i].glosses.first().cloned().unwrap_or_default())).collect();
         writeln!(r, "- New words: {}", words.join(", "))?;
         writeln!(r, "- Candidate sentences that passed parsing: {}", s.candidates)?;
-        writeln!(r, "- Items: {} English→Pāli, {} Pāli→English", count("en"), s.items.len() - count("en"))?;
+        writeln!(r, "- Items: {} English→target, {} target→English", count("en"), s.items.len() - count("en"))?;
         writeln!(r, "- Verifier: {} pass, {} flagged for attention (rejected forms never become items)\n", status("pass"), status("flag"))?;
     }
     fs::write(dir.join("report.md"), r)?;

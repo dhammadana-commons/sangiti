@@ -60,6 +60,43 @@ pub fn plural_verb(gloss: &str) -> String {
     words.join(" ")
 }
 
+/// Dictionary 3sg verb gloss ("goes forth", "is") to its base form ("go forth", "be"),
+/// or None when the gloss isn't shaped like a 3sg finite verb.
+pub fn base_form(gloss: &str) -> Option<String> {
+    let first = gloss.split_whitespace().next()?;
+    if first == "is" {
+        return Some(std::iter::once("be").chain(gloss.split_whitespace().skip(1)).collect::<Vec<_>>().join(" "));
+    }
+    (first == "has" || is_finite_3sg(gloss)).then(|| plural_verb(gloss))
+}
+
+/// Present-tense plural of a base-form verb gloss: only "be" changes ("be said" -> "are said").
+pub fn plural_present(base: &str) -> String {
+    match base.split_once(' ') {
+        Some(("be", rest)) => format!("are {rest}"),
+        None if base == "be" => "are".into(),
+        _ => base.to_string(),
+    }
+}
+
+/// Base-form verb gloss ("go forth") to third person singular ("goes forth"): inflect the first word.
+pub fn third_singular(gloss: &str) -> String {
+    let mut words: Vec<String> = gloss.split_whitespace().map(str::to_string).collect();
+    if let Some(w) = words.first_mut() {
+        let vowel = |c: char| "aeiou".contains(c);
+        *w = match w.as_str() {
+            "be" => "is".into(),
+            "have" => "has".into(),
+            "do" => "does".into(),
+            "go" => "goes".into(),
+            s if ["s", "x", "z", "ch", "sh"].iter().any(|e| s.ends_with(e)) => format!("{s}es"),
+            s if s.len() > 1 && s.ends_with('y') && !vowel(s.chars().rev().nth(1).unwrap()) => format!("{}ies", &s[..s.len() - 1]),
+            s => format!("{s}s"),
+        };
+    }
+    words.join(" ")
+}
+
 /// True when a verb gloss looks like a third-person-singular finite verb we can inflect.
 pub fn is_finite_3sg(gloss: &str) -> bool {
     let first = gloss.split_whitespace().next().unwrap_or("");
@@ -107,5 +144,9 @@ mod tests {
         assert_eq!(plural_verb("lives"), "live");
         assert_eq!(plural_verb("goes forth"), "go forth");
         assert_eq!(plural_verb("is"), "are");
+        for b in ["go", "teach", "carry", "die", "live", "go forth", "say", "abandon"] {
+            assert_eq!(plural_verb(&third_singular(b)), b);
+            assert_eq!(third_singular("be"), "is");
+        }
     }
 }

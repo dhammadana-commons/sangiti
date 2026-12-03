@@ -1,0 +1,38 @@
+# Language pack metadata: what Stylus shows on "What are you learning?" and how learners
+# type answers. Loaded into Colophon's `languages` and `texts` tables by `seed-sql`.
+
+id = "pli"
+name = "Pāli"
+native_name = "Pāli"
+# Brāhmī letter pa: an early script Pāli was written in.
+icon = "𑀧"
+sort = 1
+
+[input]
+# Tap-to-build from word tiles needs no keyboard; typed answers use the keyboard below.
+default_mode = "tiles"
+scripts = ["Latn"]
+# Answers are compared after NFC, lowercasing and dropping punctuation, plus these folds.
+fold = { "ṁ" = "ṃ", "ŋ" = "ṃ" }
+
+[input.keyboard]
+name = "Pāli (IAST)"
+rows = [
+  "a ā i ī u ū e o ṃ",
+  "k g ṅ c j ñ ṭ ḍ ṇ",
+  "t d n p b m y r l",
+  "v s h ḷ",
+]
+# Long-press alternatives on a base key.
+long_press = { a = "ā", i = "ī", u = "ū", m = "ṃ", n = "ṅ ñ ṇ", t = "ṭ", d = "ḍ", l = "ḷ" }
+# Typed shortcuts for hardware keyboards (Velthuis convention).
+shortcuts = { aa = "ā", ii = "ī", uu = "ū", ".m" = "ṃ", '"n' = "ṅ", "~n" = "ñ", ".t" = "ṭ", ".d" = "ḍ", ".n" = "ṇ", ".l" = "ḷ" }
+
+[[text]]
+id = "suttacentral:mn"
+title = "Majjhima Nikāya"
+subtitle = "The Middle-Length Discourses: 152 suttas"
+# Dharma wheel.
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/mn"

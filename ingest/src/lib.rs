@@ -13,5 +13,6 @@ pub mod lang;
 pub mod model;
 pub mod morph;
 pub mod output;
+pub mod seed;
 pub mod text;
 pub mod vocab;

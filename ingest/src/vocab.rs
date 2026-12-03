@@ -2,7 +2,6 @@
 //! inflection class the curriculum has taught by that lesson.
 
 use crate::curriculum::{Curriculum, VocabRule};
-use crate::english;
 use crate::freq::CorpusStats;
 use crate::model::{Lemma, Pos};
 use crate::morph::Morphology;
@@ -37,8 +36,9 @@ pub fn exclusion(l: &Lemma, rule: &VocabRule) -> Option<&'static str> {
         return Some("compound");
     }
     let Some(g) = l.glosses.first() else { return Some("no gloss") };
-    if l.pos == Pos::Verb && !english::is_finite_3sg(g) {
-        return Some("gloss not an English 3sg verb");
+    // "be" glosses (copulas, passives: "is said to be") need a complement the templates can't give.
+    if l.pos == Pos::Verb && matches!(g.split_whitespace().next(), None | Some("be")) {
+        return Some("verb gloss empty or copular");
     }
     if !meta_matches(l, &rule.require_meta) {
         return Some("metadata filter");

@@ -65,6 +65,8 @@ struct Sentence {
     english_variants: Vec<String>,
     checks: Vec<Check>,
     attested_pairs: bool,
+    /// Every form in the sentence occurs in the target text.
+    attested_forms: bool,
     score: f64,
     lemmas: Vec<usize>,
 }
@@ -80,7 +82,7 @@ fn fnv(s: &str) -> u64 {
 
 /// Template variables with the values each ranges over: a variable bound to `person`
 /// takes 1st/2nd/3rd, any other takes sg/pl.
-fn variables(t: &Template) -> Vec<(String, &'static [&'static str])> {
+pub(crate) fn variables(t: &Template) -> Vec<(String, &'static [&'static str])> {
     let mut v: Vec<(String, &'static [&'static str])> = t
         .slots
         .iter()
@@ -92,7 +94,7 @@ fn variables(t: &Template) -> Vec<(String, &'static [&'static str])> {
     v
 }
 
-fn bindings(vars: &[(String, &'static [&'static str])]) -> Vec<BTreeMap<String, String>> {
+pub(crate) fn bindings(vars: &[(String, &'static [&'static str])]) -> Vec<BTreeMap<String, String>> {
     let mut out = vec![BTreeMap::new()];
     for (v, values) in vars {
         out = out
@@ -396,6 +398,7 @@ impl<'a> Generator<'a> {
         if !ok {
             return None; // a form that doesn't parse back is rejected outright
         }
+        let attested_forms = checks.iter().filter(|c| c.name == "form attested").all(|c| c.ok);
         Some(Sentence {
             template: t.clone(),
             from_current_lesson,
@@ -405,6 +408,7 @@ impl<'a> Generator<'a> {
             english_variants,
             checks,
             attested_pairs: attested,
+            attested_forms,
             score,
             lemmas: choice.iter().flatten().copied().collect(),
         })
@@ -458,6 +462,17 @@ impl<'a> Generator<'a> {
     pub fn lesson_items(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab, per_direction: usize) -> (Vec<Item>, usize) {
         let mut pool = self.candidates(lesson, earlier, v);
         let available = pool.len();
+        // Only forms the text uses, unless that leaves too few sentences to practise with:
+        // then the best unattested ones top it up (they stay flagged for review).
+        const MIN_SENTENCES: usize = 8;
+        let attested = pool.iter().filter(|s| s.attested_forms).count();
+        if attested >= MIN_SENTENCES {
+            pool.retain(|s| s.attested_forms);
+        } else {
+            let mut keep_unattested = MIN_SENTENCES - attested;
+            pool.sort_by(|a, b| b.score.total_cmp(&a.score));
+            pool.retain(|s| s.attested_forms || { let k = keep_unattested > 0; keep_unattested = keep_unattested.saturating_sub(1); k });
+        }
         let need = per_direction * 2;
         let mut uses: HashMap<usize, u32> = HashMap::new();
         let mut picked: Vec<Sentence> = Vec::new();
@@ -466,8 +481,12 @@ impl<'a> Generator<'a> {
                 .max_by(|&a, &b| {
                     let key = |s: &Sentence| {
                         let penalty: f64 = s.lemmas.iter().map(|l| *uses.get(l).unwrap_or(&0) as f64).sum();
-                        // Attested pairings always come first; then current-lesson templates; then variety.
-                        let bonus = if s.from_current_lesson { 2.0 } else { 0.0 } + if s.attested_pairs { 1000.0 } else { 0.0 };
+                        // Forms the text actually uses come first, then attested pairings, then
+                        // current-lesson templates, then variety. Unattested forms only fill
+                        // a lesson that has too few attested sentences (and are flagged).
+                        let bonus = if s.from_current_lesson { 2.0 } else { 0.0 }
+                            + if s.attested_pairs { 1000.0 } else { 0.0 }
+                            + if s.attested_forms { 100_000.0 } else { 0.0 };
                         s.score + bonus - 1.5 * penalty
                     };
                     key(&pool[a]).total_cmp(&key(&pool[b])).then_with(|| fnv(&pool[b].target).cmp(&fnv(&pool[a].target)))
@@ -497,6 +516,35 @@ impl<'a> Generator<'a> {
         (en, available)
     }
 
+    /// Other forms of a slot's word, closest first: fewest differing features, then most
+    /// used in the target text.
+    fn near_misses(&self, lemma: usize, slot: &FilledSlot, n: usize, salt: &str) -> Vec<String> {
+        let inherent = &self.morph.lemmas()[lemma].inherent;
+        let mut cands: Vec<(usize, u32, u64, String)> = self
+            .morph
+            .paradigm(lemma)
+            .into_iter()
+            .filter(|(f, _)| !slot.accepted_forms.contains(f))
+            .map(|(f, feats)| {
+                let keys: HashSet<&String> = slot.features.keys().chain(feats.keys()).filter(|k| !inherent.contains_key(*k)).collect();
+                let diff = keys.iter().filter(|k| slot.features.get(**k) != feats.get(**k)).count();
+                let used = self.stats.form_count.get(&f).copied().unwrap_or(0);
+                (diff, used, fnv(&format!("{salt}{f}")), f)
+            })
+            .collect();
+        cands.sort_by(|a, b| a.0.cmp(&b.0).then(b.1.cmp(&a.1)).then(a.2.cmp(&b.2)));
+        let mut out: Vec<String> = Vec::new();
+        for (_, _, _, f) in cands {
+            if !out.contains(&f) {
+                out.push(f);
+            }
+            if out.len() == n {
+                break;
+            }
+        }
+        out
+    }
+
     fn item(&self, lesson: u32, s: &Sentence, en_to_target: bool, v: &LessonVocab) -> Item {
         let lemmas = self.morph.lemmas();
         let direction = if en_to_target { format!("en->{}", self.target_lang) } else { format!("{}->en", self.target_lang) };
@@ -514,18 +562,14 @@ impl<'a> Generator<'a> {
         checks.push(Check { name: "flags".into(), ok: flags.is_empty(), detail: flags.join("; ") });
         let status = if flags.is_empty() { "pass" } else { "flag" };
         let (prompt, answer, accepted, tiles) = if en_to_target {
-            // Tiles: the answer's words plus, per word, one other form of the same word
-            // (wrong case/number/person), so tile mode still tests the grammar.
+            // Tiles: the answer's words plus near misses: other forms of the same word that
+            // differ in as few features as possible (pres 3rd pl for pres 2nd pl, not an
+            // aorist), preferring forms the text uses, so tile mode tests the grammar.
             let mut tiles: Vec<String> = s.target.trim_end_matches('.').split_whitespace().map(|w| w.to_lowercase()).collect();
+            let per_slot = if s.slots.len() <= 2 { 2 } else { 1 };
             for slot in &s.slots {
                 let Some(i) = lemmas.iter().position(|l| l.id == slot.lemma_id) else { continue };
-                let mut others: Vec<String> = self.morph.paradigm(i).into_iter().map(|(f, _)| f).filter(|f| !slot.accepted_forms.contains(f)).collect();
-                others.sort();
-                others.dedup();
-                others.sort_by_key(|f| fnv(&format!("{}{}", s.target, f)));
-                if let Some(f) = others.first() {
-                    tiles.push(f.clone());
-                }
+                tiles.extend(self.near_misses(i, slot, per_slot, &s.target));
             }
             tiles.sort();
             tiles.dedup();

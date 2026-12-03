@@ -37,10 +37,16 @@ Use this list when adding a language or a text. Items marked **enforced** make
       **Enforced.** Explanations are proposals until a scholar approves them
       (`lessons.intro_status`).
 - [ ] **New words**: about 10 per lesson, roughly half nouns and half verbs where the
-      grammar allows, chosen by frequency in the target text. **Warned** outside 6–14.
+      grammar allows, chosen by how often the forms the lesson actually teaches occur
+      in the target text (not the lemma's total count, which includes participles and
+      compounds). **Warned** outside 6–14.
       Shown as flashcards and a matching round before the exercises.
 - [ ] **Exercises**: about 30 in each direction (English→target, target→English).
       **Warned** below 20 in either direction.
+- [ ] **Attested forms only**: every word form in an exercise occurs in the target
+      text. **Enforced** (a "form attested" check that fails stops `seed-sql`).
+- [ ] **Distractor tiles** are near misses: other forms of the same word that differ
+      in one or two features (case, number, person), never random words.
 
 ## 4. Language pack
 
@@ -57,6 +63,10 @@ Use this list when adding a language or a text. Items marked **enforced** make
       groups, interleaved early in the path (the first before lesson 1). For scripts,
       drills go both ways (glyph↔romanisation); for romanised languages, sound→letter.
       **Enforced** (at least one, before lesson 1).
+- [ ] **Teaching script**: where the language has its own script, set
+      `[input] display_script = true`. The app then shows words, tables, tiles and
+      prompts in the native script, with romanisation beneath as a help only. All script
+      lessons, including clusters and whole-word reading, come before lesson 1.
 
 ## 5. Checks and review
 

@@ -9,6 +9,9 @@ sort = 4
 
 [input]
 default_mode = "tiles"
+# Teach in Devanāgarī: the app shows target text in the script (from script_keyboard.to_roman)
+# with IAST beneath. Items and grading stay in IAST.
+display_script = true
 scripts = ["Latn"]
 # Learners type IAST. Diacritics are taught but optional in answers for now: each
 # marked letter folds to its plain letter; ṁ is a variant spelling of ṃ.
@@ -74,7 +77,7 @@ url = "https://github.com/OliverHellwig/sanskrit"
 title = "Devanāgarī: the vowels"
 before_lesson = 1
 explain = """
-Sanskrit is usually printed in **Devanāgarī**, read left to right, with a line along the top joining the letters of a word. This course writes Sanskrit in **IAST**, a romanisation with one letter (or letter + mark) per sound, so you can start reading at once; these script lessons teach the Devanāgarī alongside it.
+Sanskrit is printed in **Devanāgarī**, read left to right, with a line along the top joining the letters of a word. This course teaches Sanskrit in Devanāgarī, so these first lessons teach you to read it before any grammar. Under each Sanskrit word you will also see it in **IAST**, a romanisation with one letter (or letter + mark) per sound, as a help while you learn.
 
 A line over a vowel in IAST (**ā ī ū**) means it is long: held about twice as long. **e** and **o** are always long. **ṛ** is a vowel: an r with a little vowel sound, as in American "pretty" said quickly.
 
@@ -119,7 +122,7 @@ letters = [
 
 [[script]]
 title = "Devanāgarī: retroflex and dental consonants"
-before_lesson = 2
+before_lesson = 1
 explain = """
 Sanskrit has two sets of t, d and n sounds. The **retroflex** ones, written with a dot below (**ṭ ḍ ṇ**), are made with the tongue tip curled back to the roof of the mouth. The **dental** ones (**t d n**) are made with the tongue against the back of the upper teeth, softer than English t and d.
 
@@ -140,7 +143,7 @@ letters = [
 
 [[script]]
 title = "Devanāgarī: lips, semivowels and hissing sounds"
-before_lesson = 2
+before_lesson = 1
 explain = """
 The last row of stops is made with the lips: **p ph b bh m**. Again **ph** is a p with a breath ("uphill"), not an f.
 
@@ -164,7 +167,7 @@ letters = [
 
 [[script]]
 title = "Devanāgarī: vowel signs"
-before_lesson = 3
+before_lesson = 1
 explain = """
 After a consonant, a vowel other than **a** is written as a small sign attached to the consonant, not as a full letter: क *ka* becomes का *kā*, कि *ki*, कु *ku* and so on. The sign for **i** is written before the consonant but read after it.
 
@@ -182,4 +185,50 @@ letters = [
   { glyph = "को", roman = "ko", sound = "k + o" },
   { glyph = "कौ", roman = "kau", sound = "k + au" },
   { glyph = "क्", roman = "k", sound = "k with no vowel" },
+]
+
+[[script]]
+title = "Devanāgarī: consonant clusters"
+before_lesson = 1
+explain = """
+When two consonants come together with no vowel between them, Devanāgarī joins them into one cluster (a *conjunct*): the first loses its built-in a and is written smaller or squeezed against the second. Most clusters are easy to read once you know the letters; a few have their own shapes and are worth learning by sight.
+
+An **r** before a consonant is written as a small hook above it (र्म is *rma*); an **r** after a consonant is a small stroke below (त्र is *tra*).
+"""
+letters = [
+  { glyph = "क्ष", roman = "kṣa", sound = "k + ṣ: its own shape" },
+  { glyph = "ज्ञ", roman = "jña", sound = "j + ñ: its own shape, often said 'gya'" },
+  { glyph = "त्र", roman = "tra", sound = "t + r: r as a stroke below" },
+  { glyph = "श्र", roman = "śra", sound = "ś + r" },
+  { glyph = "र्म", roman = "rma", sound = "r + m: r as a hook above" },
+  { glyph = "त्त", roman = "tta", sound = "a doubled t" },
+  { glyph = "द्ध", roman = "ddha", sound = "d + dh" },
+  { glyph = "न्त", roman = "nta", sound = "n + t" },
+  { glyph = "स्त", roman = "sta", sound = "s + t" },
+  { glyph = "द्य", roman = "dya", sound = "d + y" },
+  { glyph = "त्व", roman = "tva", sound = "t + v" },
+  { glyph = "प्र", roman = "pra", sound = "p + r" },
+]
+
+[[script]]
+title = "Devanāgarī: reading whole words"
+before_lesson = 1
+explain = """
+Put the letters, vowel signs and clusters together and you can read Sanskrit words. Read each one syllable by syllable: a consonant (or cluster) with its vowel, the built-in a when there is no sign.
+
+These are words you will meet in the texts. Read the Devanāgarī first, then check yourself against the IAST.
+"""
+letters = [
+  { glyph = "योग", roman = "yoga", sound = "yo-ga" },
+  { glyph = "कर्म", roman = "karma", sound = "kar-ma" },
+  { glyph = "धर्म", roman = "dharma", sound = "dhar-ma" },
+  { glyph = "ज्ञान", roman = "jñāna", sound = "jñā-na" },
+  { glyph = "चित्त", roman = "citta", sound = "cit-ta" },
+  { glyph = "पुरुष", roman = "puruṣa", sound = "pu-ru-ṣa" },
+  { glyph = "प्रकृति", roman = "prakṛti", sound = "pra-kṛ-ti" },
+  { glyph = "समाधि", roman = "samādhi", sound = "sa-mā-dhi" },
+  { glyph = "आत्मन्", roman = "ātman", sound = "āt-man: the virāma ends the word in n" },
+  { glyph = "ईश्वर", roman = "īśvara", sound = "īś-va-ra" },
+  { glyph = "दुःख", roman = "duḥkha", sound = "duḥ-kha" },
+  { glyph = "सत्त्व", roman = "sattva", sound = "sat-tva" },
 ]

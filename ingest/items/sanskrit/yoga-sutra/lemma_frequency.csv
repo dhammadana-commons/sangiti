@@ -31,7 +31,7 @@
 30,dhyāna,dcs:dhyāna,noun,a neut,meditation,5.00,5
 31,eva,dcs:eva,particle,,so,5.00,5
 32,hetu,dcs:hetu,noun,vowel masc,cause,5.00,5
-33,jaya,dcs:jaya,noun,a masc,victory,5.00,5
+33,jaya,dcs:jaya,noun,a masc,mastery,5.00,5
 34,khyāti,dcs:khyāti,noun,vowel fem,perception,5.00,5
 35,kāla,dcs:kāla,noun,a masc,the black in the eye,5.00,5
 36,pratiṣṭhā,dcs:pratiṣṭhā,noun,ā fem,,5.00,5
@@ -39,7 +39,7 @@
 38,ātman,dcs:ātman,noun,consonant masc,breath,5.00,5
 39,īśvara,dcs:īśvara,noun,a masc,,5.00,5
 40,sukha,dcs:sukha,noun,a neut,ease,4.90,5
-41,abhyāsa,dcs:abhyāsa,noun,a masc,addition,4.00,4
+41,abhyāsa,dcs:abhyāsa,noun,a masc,practice,4.00,4
 42,avidyā,dcs:avidyā,noun,ā fem,,4.00,4
 43,bheda,dcs:bheda,noun,a masc,breaking,4.00,4
 44,guṇa,dcs:guṇa,noun,a masc,strand,4.00,4
@@ -52,10 +52,10 @@
 51,mātra,dcs:mātra,noun,a neut,,4.00,4
 52,phala,dcs:phala,noun,a neut,,4.00,4
 53,prakāśa,dcs:prakāśa,noun,a masc,lustre,4.00,4
-54,praṇidhāna,dcs:praṇidhāna,noun,a neut,application,4.00,4
+54,praṇidhāna,dcs:praṇidhāna,noun,a neut,devotion,4.00,4
 55,sattva,dcs:sattva,noun,a neut,being,4.00,4
 56,saṃskāra,dcs:saṃskāra,noun,a masc,preparation,4.00,4
-57,saṃyoga,dcs:saṃyoga,noun,a masc,conjunction,4.00,4
+57,saṃyoga,dcs:saṃyoga,noun,a masc,union,4.00,4
 58,siddhi,dcs:siddhi,noun,vowel fem,putting aside,4.00,4
 59,smṛti,dcs:smṛti,noun,vowel fem,remembrance,4.00,4
 60,sūkṣma,dcs:sūkṣma,adjective,,minute,4.00,4
@@ -64,14 +64,14 @@
 63,viveka,dcs:viveka,noun,a masc,discrimination,4.00,4
 64,para,dcs:para,pronoun,,farther,3.88,4
 65,as,dcs:as,verb,other,,3.00,3
-66,bhoga,dcs:bhoga,noun,a masc,curve,3.00,3
+66,bhoga,dcs:bhoga,noun,a masc,experience,3.00,3
 67,darśana,dcs:darśana,noun,a neut,seeing,3.00,3
 68,dharma,dcs:dharma,noun,a masc,established order,3.00,3
 69,dhāraṇā,dcs:dhāraṇā,noun,ā fem,wearing,3.00,3
 70,draṣṭṛ,dcs:draṣṭṛ,adjective,,one who sees,3.00,3
 71,iti,dcs:iti,particle,,so,3.00,3
 72,janman,dcs:janman,noun,consonant neut,birth,3.00,3
-73,kaivalya,dcs:kaivalya,noun,a neut,absolute oneness,3.00,3
+73,kaivalya,dcs:kaivalya,noun,a neut,liberation,3.00,3
 74,karman,dcs:karman,noun,consonant neut,action,3.00,3
 75,kriyā,dcs:kriyā,noun,ā fem,making,3.00,3
 76,nidrā,dcs:nidrā,noun,ā fem,sleep,3.00,3
@@ -85,17 +85,17 @@
 84,vairāgya,dcs:vairāgya,noun,a neut,growing pale,3.00,3
 85,vipāka,dcs:vipāka,noun,a masc,ripening,3.00,3
 86,vitarka,dcs:vitarka,noun,a masc,,3.00,3
-87,viśeṣa,dcs:viśeṣa,noun,a masc,difference,3.00,3
+87,viśeṣa,dcs:viśeṣa,noun,a masc,distinction,3.00,3
 88,yoga,dcs:yoga,noun,a masc,yoga,3.00,3
 89,ādi,dcs:ādi,noun,vowel masc,beginning,3.00,3
 90,ālambana,dcs:ālambana,noun,a neut,,3.00,3
 91,āvaraṇa,dcs:āvaraṇa,noun,a neut,,3.00,3
 92,sthiti,dcs:sthiti,noun,vowel fem,standing,2.83,3
-93,abhiniveśa,dcs:abhiniveśa,noun,a masc,proneness to,2.00,2
+93,abhiniveśa,dcs:abhiniveśa,noun,a masc,clinging to life,2.00,2
 94,adhimātra,dcs:adhimātra,adjective,,excessive,2.00,2
 95,ahiṃsā,dcs:ahiṃsā,noun,ā fem,,2.00,2
 96,an,dcs:an,particle,,breathe,2.00,2
-97,anabhighāta,dcs:anabhighāta,noun,a masc,non-obstruction,2.00,2
+97,anabhighāta,dcs:anabhighāta,noun,a masc,immunity,2.00,2
 98,anavaccheda,dcs:anavaccheda,noun,a masc,,2.00,2
 99,antarāya,dcs:antarāya,noun,a masc,obstacle,2.00,2
 100,anupātin,dcs:anupātin,adjective,,,2.00,2
@@ -172,7 +172,7 @@
 171,śuddhi,dcs:śuddhi,noun,vowel fem,purification,2.00,2
 172,śvāsa,dcs:śvāsa,noun,a masc,hissing,2.00,2
 173,dṛśya,dcs:dṛśya,noun,a neut,visibility,1.78,4
-174,bhū,dcs:bhū,verb,thematic act,exist,1.39,2
+174,bhū,dcs:bhū,verb,thematic act,become,1.39,2
 175,dṛśi,dcs:dṛśi,noun,vowel fem,seeing,1.21,2
 176,abhiman,dcs:abhiman,verb,other,set mind on,1.00,1
 177,abhivyakti,dcs:abhivyakti,noun,vowel fem,,1.00,1

@@ -1,9 +1,11 @@
 # Sanskrit course for reading the Yoga Sūtras of Patañjali.
 #
-# Lesson ORDER follows E. D. Perry, "A Sanskrit Primer" (Ginn, 1885; public domain),
-# itself based on Bühler's Leitfaden. Only the sequence of grammar topics is used,
-# restated in our own words; vocabulary comes from frequency in the Yoga Sūtras and sentences
-# from the templates below. Forms are pada (pre-sandhi) forms, as beginners learn them.
+# Lesson topics follow E. D. Perry, "A Sanskrit Primer" (Ginn, 1885; public domain),
+# itself based on Bühler's Leitfaden, restated in our own words. The Yoga Sūtras is almost
+# all nouns (it has very few finite verbs), so the Primer's noun and verb topics are blended
+# by the text's own counts: nouns and verbless sentences first, then the few verbs the text
+# uses. Vocabulary comes from the forms the Yoga Sūtras actually uses; sentences from the
+# templates below. Forms are pada (pre-sandhi) forms, as beginners learn them.
 
 id = "san-yoga-sutra"
 language = "san"
@@ -17,54 +19,71 @@ title = "A Sanskrit Primer, based on Bühler's Leitfaden"
 author = "Edward Delavan Perry"
 edition = "Ginn and Company, Boston, 1885"
 licence = "public domain"
-note = "Order of grammar topics only, restated in our own words; no text, vocabulary or exercises copied."
+note = "Grammar topics only, restated in our own words and reordered nouns first for this text; no text, vocabulary or exercises copied."
 
 [[lesson]]
 number = 1
-topic = "present tense of thematic (a-class) verbs, active: all three persons, singular and plural; subject pronouns are left out"
+topic = "a-stem nouns, masculine and neuter: the nominative (subject), and sentences with no verb"
 explain = """
-Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root *bhū* "be, become" comes the stem *bhava-*. The person and number are added as endings:
+The Yoga Sūtras is written almost entirely in nouns, so this course starts with them.
 
-- **-āmi** "I", **-asi** "you (one person)", **-ati** "he, she, it";
-- **-āmaḥ** "we", **-atha** "you (several)", **-anti** "they".
+Nouns ending in **-a** are masculine ({puruṣa} "self") or neuter ({jñāna} "knowledge"). The form that names the **subject** is the *nominative*:
 
-So *bhavāmi* "I am", *bhavanti* "they are". Because the ending already says who, Sanskrit usually leaves out "I", "you" and "they". (There is also a *dual*, for exactly two, which comes later.)
+- masculine {-aḥ} "one", {-āḥ} "several": {puruṣaḥ}, {puruṣāḥ};
+- neuter {-am} "one", {-āni} "several": {jñānam}, {jñānāni}.
 
-The forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.
+Sanskrit needs no verb "is": two nominatives side by side make a sentence, {jñānam phalam} "knowledge is the fruit". The sūtras are built this way. Sanskrit has no "the" or "a".
 """
 
 [[lesson.table]]
-title = "present tense, active"
-pos = "verb"
-class = "thematic act"
-rows = "person"
+title = "a-stem masculine"
+pos = "noun"
+class = "a masc"
+rows = "case"
 cols = "number"
+row_values = ["nom"]
 col_values = ["sg", "pl"]
-filter = { tense = "pres", mood = "ind", voice = "act" }
+
+[[lesson.table]]
+title = "a-stem neuter"
+pos = "noun"
+class = "a neut"
+rows = "case"
+cols = "number"
+row_values = ["nom"]
+col_values = ["sg", "pl"]
 
 [[lesson.vocab]]
-pos = "verb"
-count = 8
-classes = ["thematic act"]
+pos = "noun"
+count = 10
+classes = ["a masc", "a neut"]
 
 [[lesson.template]]
-id = "V"
-target_order = ["V"]
-english = "{subj:V} {V}."
+id = "N"
+target_order = ["N"]
+english = "{N}."
 slots = [
-  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "$p", number = "$n" } },
+  { name = "N", pos = "noun", features = { case = "nom", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-is-P"
+target_order = ["S", "P"]
+english = "{S} is {P}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "sg" } },
+  { name = "P", pos = "noun", features = { case = "nom", number = "sg" } },
 ]
 
 [[lesson]]
 number = 2
-topic = "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object); more thematic verbs"
+topic = "the accusative (object), and the present tense, third person, of the verbs the text uses"
 explain = """
-Nouns ending in **-a** are masculine (*deva* "god") or neuter (*phala* "fruit").
+The **object** of a verb is *accusative*: masculine {-am} "one", {-ān} "several"; neuter the same as the nominative ({-am}, {-āni}).
 
-- The **subject** is *nominative*: masculine **-aḥ / -āḥ** (*devaḥ*, *devāḥ*), neuter **-am / -āni** (*phalam*, *phalāni*).
-- The **object** is *accusative*: masculine **-am / -ān**, neuter the same as the nominative.
+Most Sanskrit verbs build their present tense on a **stem ending in -a**: from the root {bhū} "be, become" comes {bhavati} "it becomes", {bhavanti} "they become". The Yoga Sūtras uses only a handful of verbs, so here are the ones it has.
 
-Word order is free because the endings carry the meaning; the usual order is subject, object, verb: *devaḥ phalam paśyati* "the god sees the fruit". Sanskrit has no "the" or "a".
+Word order is free because the endings carry the meaning; the usual order is subject, object, verb.
 """
 
 [[lesson.table]]
@@ -77,22 +96,23 @@ row_values = ["nom", "acc"]
 col_values = ["sg", "pl"]
 
 [[lesson.table]]
-title = "a-stem neuter"
-pos = "noun"
-class = "a neut"
-rows = "case"
+title = "present tense, third person"
+pos = "verb"
+class = "thematic act"
+rows = "person"
 cols = "number"
-row_values = ["nom", "acc"]
+row_values = ["3rd"]
 col_values = ["sg", "pl"]
+filter = { tense = "pres", mood = "ind", voice = "act" }
 
 [[lesson.vocab]]
 pos = "noun"
-count = 8
+count = 6
 classes = ["a masc", "a neut"]
 
 [[lesson.vocab]]
 pos = "verb"
-count = 4
+count = 3
 classes = ["thematic act"]
 
 [[lesson.template]]
@@ -124,5 +144,16 @@ slots = [
 "abhāva" = "absence"
 "duḥkha" = "suffering"
 "anubhū" = "experience"
-"bhū" = "exist"
+"bhū" = "become"
+"dṛś" = "see"
 "yoga" = "yoga"
+"abhyāsa" = "practice"
+"jaya" = "mastery"
+"kaivalya" = "liberation"
+"praṇidhāna" = "devotion"
+"saṃyoga" = "union"
+"viśeṣa" = "distinction"
+"bhoga" = "experience"
+"abhiniveśa" = "clinging to life"
+"anabhighāta" = "immunity"
+"jñāna" = "knowledge"

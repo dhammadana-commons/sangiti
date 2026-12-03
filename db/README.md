@@ -29,3 +29,8 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 | `scholars` | academic accounts and roles |
 | `reviews` | append-only scholar decisions on items |
 | `item_history` | previous versions of items, with who and when |
+| `lesson_reviews` | append-only scholar decisions on a lesson's teaching notes |
+| `content_history` | previous versions of languages, texts, curricula, lessons and vocabulary, with who and when |
+| `item_counts` (view) | items per lesson and status, for the studio's progress bars |
+
+A review takes effect when it is inserted: triggers (`apply_item_review`, `apply_lesson_review`) set the status, or apply the correction, as the table owner. So scholars can review without being able to edit content directly, and the change still lands in the history under their id. Re-seeding never overwrites a corrected or rejected item, or a corrected explanation.

@@ -11,3 +11,6 @@ target/
 .DS_Store
 .idea/
 .vscode/
+
+# Studio build output
+studio/dist/

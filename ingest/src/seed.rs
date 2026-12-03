@@ -249,7 +249,7 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
         // A changed explanation goes back to review; an unchanged one keeps its status.
         writeln!(
             s,
-            "insert into public.lessons (curriculum_id, number, topic, kind, sort, intro) values ({}, {}, {}, 'grammar', {}, {})\n  on conflict (curriculum_id, number) do update set topic = excluded.topic, kind = excluded.kind, sort = excluded.sort, intro = excluded.intro,\n  intro_status = case when lessons.intro->'explain' is distinct from excluded.intro->'explain' then 'proposed' else lessons.intro_status end;",
+            "insert into public.lessons (curriculum_id, number, topic, kind, sort, intro) values ({}, {}, {}, 'grammar', {}, {})\n  on conflict (curriculum_id, number) do update set topic = excluded.topic, kind = excluded.kind, sort = excluded.sort,\n  intro = case when lessons.intro_status = 'corrected' then excluded.intro || jsonb_build_object('explain', lessons.intro->'explain') else excluded.intro end,\n  intro_status = case when lessons.intro_status = 'corrected' then 'corrected' when lessons.intro->'explain' is distinct from excluded.intro->'explain' then 'proposed' else lessons.intro_status end;",
             q(&c.id), l.number, q(&l.topic), l.number, qj(&intro)
         )?;
     }
@@ -282,7 +282,7 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
         ids.push(q(&text("id")));
         writeln!(
             s,
-            "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, slots = excluded.slots, verification = excluded.verification, sources = excluded.sources, licence = excluded.licence;",
+            "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, slots = excluded.slots, verification = excluded.verification, sources = excluded.sources, licence = excluded.licence,\n    status = case when (items.prompt, items.answer, items.accepted_answers) is distinct from (excluded.prompt, excluded.answer, excluded.accepted_answers) then 'proposed' else items.status end\n    where items.status not in ('corrected', 'rejected');",
             q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
             qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(&text("licence"))
         )?;
@@ -294,7 +294,7 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
             ids.push(q(&text("id")));
             writeln!(
                 s,
-                "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, verification = excluded.verification;",
+                "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, verification = excluded.verification\n    where items.status not in ('corrected', 'rejected');",
                 q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
                 qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(licence)
             )?;

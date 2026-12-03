@@ -1,0 +1,31 @@
+# Language pack metadata for Latin. See pli.toml for the fields.
+
+id = "lat"
+name = "Latin"
+native_name = "Lingua Latina"
+icon = "🏛"
+sort = 2
+
+[input]
+default_mode = "tiles"
+scripts = ["Latn"]
+# Vowel length is taught but not required in answers; j and i are the same letter.
+fold = { "ā" = "a", "ē" = "e", "ī" = "i", "ō" = "o", "ū" = "u", "ȳ" = "y", "j" = "i" }
+
+[input.keyboard]
+name = "Latin"
+rows = [
+  "q w e r t y u i o p",
+  "a s d f g h j k l",
+  "z x c v b n m",
+]
+long_press = { a = "ā", e = "ē", i = "ī", o = "ō", u = "ū", y = "ȳ" }
+shortcuts = { "a_" = "ā", "e_" = "ē", "i_" = "ī", "o_" = "ō", "u_" = "ū" }
+
+[[text]]
+id = "perseus:phi0448.phi001"
+title = "De Bello Gallico"
+subtitle = "Caesar's Gallic War, books 1–8 (Holmes 1914)"
+icon = "⚔"
+source = "Perseus Digital Library, canonical-latinLit (CC BY-SA 4.0)"
+url = "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-lat2:1.1/"

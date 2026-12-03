@@ -129,7 +129,7 @@ pub fn write_report(
     writeln!(r, "\n## Target text\n")?;
     writeln!(r, "- Segments: {segments}")?;
     writeln!(r, "- Tokens: {}", stats.tokens)?;
-    writeln!(r, "- Lemmatised: {} ({:.1}%), of which {} via sandhi rules and {} via DPD's enclitic forms", stats.known, pct(stats.known, stats.tokens), stats.via_sandhi, stats.via_enclitic_list)?;
+    writeln!(r, "- Lemmatised: {} ({:.1}%), of which {} via sandhi or enclitic rules and {} via untagged lexicon forms", stats.known, pct(stats.known, stats.tokens), stats.via_sandhi, stats.via_enclitic_list)?;
     writeln!(r, "- Ambiguous (more than one lemma): {} ({:.1}% of lemmatised)", stats.ambiguous, pct(stats.ambiguous, stats.known))?;
     writeln!(r, "- Not lemmatised: {} tokens, {} distinct (see `unknown_tokens.csv`; mostly compounds and sandhi)", stats.tokens - stats.known, stats.unknown.len())?;
     writeln!(r, "\n## Lessons\n")?;

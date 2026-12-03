@@ -30,3 +30,48 @@ subtitle = "Caesar's Gallic War, books 1–8 (Holmes 1914)"
 icon = "⚔"
 source = "Perseus Digital Library, canonical-latinLit (CC BY-SA 4.0)"
 url = "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-lat2:1.1/"
+
+# ---------------------------------------------------------------- script lessons
+# Latin uses our own alphabet, so its "script" lessons teach the restored classical
+# pronunciation and the long-vowel marks (macrons) this course writes. Descriptions are
+# our own approximations for English speakers.
+
+[[script]]
+title = "How Latin sounds: vowels and macrons"
+before_lesson = 1
+explain = """
+Latin is written in the letters you know, but its spelling is regular: each letter has one sound. Vowels are short or long; this course marks long vowels with a line, a **macron** (**ā ē ī ō ū**). Romans didn't write macrons, and you may leave them out in answers, but saying vowels long or short changes meaning: *malum* "evil", *mālum* "apple".
+
+Two vowels together often make one sound (a *diphthong*): **ae** like "eye", **au** like "cow", **oe** like "boy".
+"""
+drill = ["sound->glyph"]
+letters = [
+  { glyph = "a", roman = "a", sound = "short, like the a in 'about'" },
+  { glyph = "ā", roman = "ā", sound = "long, like the a in 'father'" },
+  { glyph = "e", roman = "e", sound = "short, like the e in 'pet'" },
+  { glyph = "ē", roman = "ē", sound = "long, like the ey in 'they'" },
+  { glyph = "i", roman = "i", sound = "short, like the i in 'pit'" },
+  { glyph = "ī", roman = "ī", sound = "long, like the ee in 'machine'" },
+  { glyph = "ō", roman = "ō", sound = "long, like the o in 'note'" },
+  { glyph = "ū", roman = "ū", sound = "long, like the oo in 'food'" },
+  { glyph = "ae", roman = "ae", sound = "like 'eye'" },
+  { glyph = "au", roman = "au", sound = "like the ow in 'cow'" },
+]
+
+[[script]]
+title = "How Latin sounds: consonants"
+before_lesson = 2
+explain = """
+Most consonants sound as in English, with a few rules: **c** and **g** are always hard (*Caesar* is "Kaisar"), **v** sounds like English w (*vīcī* "weekee"), **i** before a vowel at the start of a word is a y (*iam* "yam"), and **r** is rolled. Double consonants are held longer.
+"""
+drill = ["sound->glyph"]
+letters = [
+  { glyph = "c", roman = "c", sound = "always hard, like the k in 'king'" },
+  { glyph = "g", roman = "g", sound = "always hard, like the g in 'get'" },
+  { glyph = "v", roman = "v", sound = "like the w in 'wine'" },
+  { glyph = "i", roman = "i", sound = "before a vowel at the start of a word, like the y in 'yes'" },
+  { glyph = "r", roman = "r", sound = "rolled, as in Italian" },
+  { glyph = "s", roman = "s", sound = "always s as in 'sun', never z" },
+  { glyph = "qu", roman = "qu", sound = "like the qu in 'quick'" },
+  { glyph = "ch", roman = "ch", sound = "k with a breath (in Greek loanwords)" },
+]

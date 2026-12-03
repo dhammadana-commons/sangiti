@@ -30,3 +30,80 @@ subtitle = "Xenophon's march of the Ten Thousand, books 1–7"
 icon = "⛰"
 source = "Perseus Digital Library text, lemmatised in GLAUx (CC BY-SA 4.0)"
 url = "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0032.tlg006.perseus-grc2:1.1.1/"
+
+# ---------------------------------------------------------------- script lessons
+# The Greek alphabet, with the restored classical pronunciation most courses teach.
+# Sound descriptions are our own approximations for English speakers.
+
+[[script]]
+title = "Greek alphabet: α to θ"
+before_lesson = 1
+explain = """
+Greek has 24 letters. Many look like Latin letters, and some of those are traps: **η** is a long *e*, not an n; **ρ** is r; **χ** is a breathy k, not an x.
+
+Lowercase letters are used for running text; capitals mark proper names and the start of a paragraph. Accents and breathings come in a later lesson: for now, answers accept words without them.
+"""
+letters = [
+  { glyph = "α", roman = "a", sound = "a as in 'father' (short or long)" },
+  { glyph = "β", roman = "b", sound = "b as in 'bed'" },
+  { glyph = "γ", roman = "g", sound = "g as in 'go'; before κ γ χ, ng as in 'sing'" },
+  { glyph = "δ", roman = "d", sound = "d as in 'dog'" },
+  { glyph = "ε", roman = "e", sound = "short e as in 'pet'" },
+  { glyph = "ζ", roman = "z", sound = "zd as in 'wisdom'" },
+  { glyph = "η", roman = "ē", sound = "long e, like the ai in 'air'" },
+  { glyph = "θ", roman = "th", sound = "t with a breath, as in 'hothouse'" },
+]
+
+[[script]]
+title = "Greek alphabet: ι to π"
+before_lesson = 1
+explain = """
+**ξ** stands for two sounds, *ks*, as x does in English. **ο** is always short; its long partner, **ω**, comes in the next group.
+"""
+letters = [
+  { glyph = "ι", roman = "i", sound = "i as in 'machine' (short or long)" },
+  { glyph = "κ", roman = "k", sound = "k as in 'skin'" },
+  { glyph = "λ", roman = "l", sound = "l as in 'let'" },
+  { glyph = "μ", roman = "m", sound = "m as in 'man'" },
+  { glyph = "ν", roman = "n", sound = "n as in 'net'" },
+  { glyph = "ξ", roman = "x", sound = "ks as in 'box'" },
+  { glyph = "ο", roman = "o", sound = "short o as in 'pot'" },
+  { glyph = "π", roman = "p", sound = "p as in 'spin'" },
+]
+
+[[script]]
+title = "Greek alphabet: ρ to ω"
+before_lesson = 2
+explain = """
+Sigma has two lowercase shapes: **σ** inside a word and **ς** at the end (*στρατιώτας*). **υ** was pronounced like French u or German ü. **φ χ** are p and k with a breath after them, like θ.
+"""
+letters = [
+  { glyph = "ρ", roman = "r", sound = "a rolled r" },
+  { glyph = "σ", roman = "s", sound = "s as in 'sun' (inside a word)" },
+  { glyph = "ς", roman = "s", sound = "s at the end of a word" },
+  { glyph = "τ", roman = "t", sound = "t as in 'stop'" },
+  { glyph = "υ", roman = "u", sound = "like French u in 'lune'" },
+  { glyph = "φ", roman = "ph", sound = "p with a breath, as in 'uphill'" },
+  { glyph = "χ", roman = "kh", sound = "k with a breath, as in 'backhand'" },
+  { glyph = "ψ", roman = "ps", sound = "ps as in 'lapse'" },
+  { glyph = "ω", roman = "ō", sound = "long o, like the aw in 'saw'" },
+]
+
+[[script]]
+title = "Breathings and diphthongs"
+before_lesson = 3
+explain = """
+Every word starting with a vowel carries a **breathing** mark: **ἁ** (rough, an h sound before the vowel: *ὁ* "ho") or **ἀ** (smooth, no h). Initial ρ always takes the rough breathing (ῥ, rh).
+
+Pairs of vowels that make one sound (**diphthongs**) are common: **αι ει οι ου αυ ευ**. An iota written small under a long vowel (**ᾳ ῃ ῳ**, *iota subscript*) was once pronounced but later fell silent.
+"""
+letters = [
+  { glyph = "ἁ", roman = "ha", sound = "rough breathing: h before the vowel" },
+  { glyph = "ἀ", roman = "a", sound = "smooth breathing: no h" },
+  { glyph = "αι", roman = "ai", sound = "like the ai in 'aisle'" },
+  { glyph = "ει", roman = "ei", sound = "like the ei in 'vein'" },
+  { glyph = "οι", roman = "oi", sound = "like the oi in 'oil'" },
+  { glyph = "ου", roman = "ou", sound = "like the oo in 'food'" },
+  { glyph = "αυ", roman = "au", sound = "like the ow in 'cow'" },
+  { glyph = "ευ", roman = "eu", sound = "e + u run together" },
+]

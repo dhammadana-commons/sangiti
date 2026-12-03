@@ -11,9 +11,40 @@ sequence_credit = "Colophon shared opening arc (subject-verb, object, accompanim
 target_text = "perseus:phi0448.phi001"
 items_per_direction = 30
 
+[order_source]
+title = "Colophon shared opening arc"
+author = "Colophon"
+edition = "2026 (interim, until the course is re-sequenced after a public-domain primer)"
+licence = "own work"
+note = "Our own three-step opening (subject and verb, object, accompaniment), shared by all languages."
+
 [[lesson]]
 number = 1
 topic = "first and second declension nouns, nominative singular and plural; present tense, third person"
+explain = """
+Latin, like English, has subjects and verbs, but it marks them with **endings** rather than word order.
+
+- A **subject** noun is in the *nominative*. Nouns ending in **-a** (first declension, mostly feminine: *prōvincia* "province") make the plural in **-ae**; nouns ending in **-us** (second declension, mostly masculine: *equus* "horse") make it in **-ī**.
+- The verb agrees with the subject: **-t** for one (*pugnat* "he fights"), **-nt** for more than one (*pugnant* "they fight").
+
+There are no words for "the" and "a". Caesar usually puts the verb at the end.
+"""
+
+[[lesson.table]]
+title = "nominative, first and second declension"
+pos = "noun"
+class = "n2.1 M"
+rows = "case"
+cols = "number"
+row_values = ["nom"]
+
+[[lesson.table]]
+title = "present tense, third person"
+pos = "verb"
+rows = "person"
+cols = "number"
+row_values = ["3rd"]
+filter = { tense = "pres", mood = "ind", voice = "act" }
 
 [[lesson.vocab]]
 pos = "noun"
@@ -37,6 +68,19 @@ slots = [
 [[lesson]]
 number = 2
 topic = "accusative singular and plural: the direct object; subject-object-verb order"
+explain = """
+The **direct object** goes into the *accusative*: **-am / -ās** for -a nouns, **-um / -ōs** for -us nouns. *Caesar legiōnem dūcit* "Caesar leads the legion".
+
+Because the ending says who is doing what, word order is free, but Caesar's habit is subject, object, verb.
+"""
+
+[[lesson.table]]
+title = "nominative and accusative"
+pos = "noun"
+class = "n1.1 F"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
 
 [[lesson.vocab]]
 pos = "noun"
@@ -62,6 +106,17 @@ slots = [
 [[lesson]]
 number = 3
 topic = "ablative singular and plural: accompaniment with cum"
+explain = """
+The *ablative* is a many-purpose case. After the preposition *cum* "with" it names a companion: *cum legiōnibus* "with the legions". Its endings are **-ā / -īs** for -a nouns and **-ō / -īs** for -us nouns.
+"""
+
+[[lesson.table]]
+title = "nominative, accusative, ablative"
+pos = "noun"
+class = "n2.1 M"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "abl"]
 
 [[lesson.vocab]]
 pos = "noun"

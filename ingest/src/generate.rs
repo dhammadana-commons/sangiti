@@ -1,8 +1,8 @@
 //! Fill each lesson's sentence templates from its vocabulary, verify every form, and
 //! build exercise items in both directions.
 
-use crate::curriculum::{bind, Curriculum, Lesson, Template, VARIABLE_VALUES};
-use crate::english::{capitalise, plural_noun, plural_present, third_singular};
+use crate::curriculum::{bind, Curriculum, Lesson, Template, PERSON_VALUES, VARIABLE_VALUES};
+use crate::english::{capitalise, first_singular, plural_noun, plural_present, subject_pronouns, third_singular};
 use crate::freq::{CorpusStats, ROLE_FEATURE};
 use crate::model::{Features, Pos};
 use crate::morph::{features_match, Morphology};
@@ -78,25 +78,27 @@ fn fnv(s: &str) -> u64 {
     h
 }
 
-fn variables(t: &Template) -> Vec<String> {
-    let mut v: Vec<String> = t
+/// Template variables with the values each ranges over: a variable bound to `person`
+/// takes 1st/2nd/3rd, any other takes sg/pl.
+fn variables(t: &Template) -> Vec<(String, &'static [&'static str])> {
+    let mut v: Vec<(String, &'static [&'static str])> = t
         .slots
         .iter()
-        .flat_map(|s| s.features.values())
-        .filter_map(|v| v.strip_prefix('$').map(str::to_string))
+        .flat_map(|s| s.features.iter())
+        .filter_map(|(k, v)| v.strip_prefix('$').map(|n| (n.to_string(), if k == "person" { PERSON_VALUES } else { VARIABLE_VALUES })))
         .collect();
     v.sort();
-    v.dedup();
+    v.dedup_by(|a, b| a.0 == b.0);
     v
 }
 
-fn bindings(vars: &[String]) -> Vec<BTreeMap<String, String>> {
+fn bindings(vars: &[(String, &'static [&'static str])]) -> Vec<BTreeMap<String, String>> {
     let mut out = vec![BTreeMap::new()];
-    for v in vars {
+    for (v, values) in vars {
         out = out
             .into_iter()
             .flat_map(|b| {
-                VARIABLE_VALUES.iter().map(move |val| {
+                values.iter().map(move |val| {
                     let mut b = b.clone();
                     b.insert(v.clone(), val.to_string());
                     b
@@ -237,6 +239,9 @@ impl<'a> Generator<'a> {
         let mut ok = true;
         let mut english: HashMap<String, (String, String, bool)> = HashMap::new(); // slot -> (text, sg|pl, is_noun)
         let mut accusatives: Vec<String> = Vec::new();
+        // `{subj:V}` in the English pattern: the pronoun implied by verb slot V's person
+        // and number (Sanskrit and Latin drop subject pronouns).
+        let mut subjects: HashMap<String, Vec<&'static str>> = HashMap::new();
         for (slot, &lemma) in t.slots.iter().zip(choice) {
             let lemma = match (&slot.literal, lemma) {
                 (Some(lit), _) => {
@@ -300,13 +305,19 @@ impl<'a> Generator<'a> {
             let gloss = lemmas[lemma].glosses[0].clone();
             let plural = want.get("number").map(|n| n == "pl").unwrap_or(false);
             let is_noun = lemmas[lemma].pos == Pos::Noun;
+            let person = want.get("person").map(String::as_str).unwrap_or("3rd");
             let rendered = match (is_noun, plural) {
                 (true, false) => gloss.clone(),
                 (true, true) => plural_noun(&gloss),
                 // Verb glosses are base forms ("go"); English marks only the 3rd singular.
+                (false, false) if person == "1st" => first_singular(&gloss),
+                (false, false) if person == "2nd" => plural_present(&gloss),
                 (false, false) => third_singular(&gloss),
                 (false, true) => plural_present(&gloss),
             };
+            if !is_noun && want.contains_key("person") {
+                subjects.insert(slot.name.clone(), subject_pronouns(person, plural));
+            }
             english.insert(slot.name.clone(), (rendered.clone(), String::from(if plural { "pl" } else { "sg" }), is_noun));
             if want.get(ROLE_FEATURE).map(|c| c == "acc").unwrap_or(false) {
                 accusatives.push(slot.name.clone());
@@ -354,6 +365,11 @@ impl<'a> Generator<'a> {
                 canonical = canonical.replace(&ph, text);
                 variants = variants.into_iter().map(|v| v.replace(&ph, text)).collect();
             }
+        }
+        for (name, prons) in &subjects {
+            let ph = format!("{{subj:{name}}}");
+            canonical = canonical.replace(&ph, prons[0]);
+            variants = variants.iter().flat_map(|v| prons.iter().map(|p| v.replace(&ph, p))).collect();
         }
         let canonical = capitalise(&canonical);
         let mut english_variants: Vec<String> = variants.iter().map(|v| capitalise(v)).collect();

@@ -1,0 +1,128 @@
+# Sanskrit course for reading the Yoga Sūtras of Patañjali.
+#
+# Lesson ORDER follows E. D. Perry, "A Sanskrit Primer" (Ginn, 1885; public domain),
+# itself based on Bühler's Leitfaden. Only the sequence of grammar topics is used,
+# restated in our own words; vocabulary comes from frequency in the Yoga Sūtras and sentences
+# from the templates below. Forms are pada (pre-sandhi) forms, as beginners learn them.
+
+id = "san-yoga-sutra"
+language = "san"
+title = "Sanskrit for the Yoga Sūtras"
+sequence_credit = "grammar sequence after E. D. Perry, A Sanskrit Primer (1885, public domain); order only, restated."
+target_text = "dcs:ys"
+items_per_direction = 30
+
+[order_source]
+title = "A Sanskrit Primer, based on Bühler's Leitfaden"
+author = "Edward Delavan Perry"
+edition = "Ginn and Company, Boston, 1885"
+licence = "public domain"
+note = "Order of grammar topics only, restated in our own words; no text, vocabulary or exercises copied."
+
+[[lesson]]
+number = 1
+topic = "present tense of thematic (a-class) verbs, active: all three persons, singular and plural; subject pronouns are left out"
+explain = """
+Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root *bhū* "be, become" comes the stem *bhava-*. The person and number are added as endings:
+
+- **-āmi** "I", **-asi** "you (one person)", **-ati** "he, she, it";
+- **-āmaḥ** "we", **-atha** "you (several)", **-anti** "they".
+
+So *bhavāmi* "I am", *bhavanti* "they are". Because the ending already says who, Sanskrit usually leaves out "I", "you" and "they". (There is also a *dual*, for exactly two, which comes later.)
+
+The forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.
+"""
+
+[[lesson.table]]
+title = "present tense, active"
+pos = "verb"
+class = "thematic act"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+filter = { tense = "pres", mood = "ind", voice = "act" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 8
+classes = ["thematic act"]
+
+[[lesson.template]]
+id = "V"
+target_order = ["V"]
+english = "{subj:V} {V}."
+slots = [
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "$p", number = "$n" } },
+]
+
+[[lesson]]
+number = 2
+topic = "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object); more thematic verbs"
+explain = """
+Nouns ending in **-a** are masculine (*deva* "god") or neuter (*phala* "fruit").
+
+- The **subject** is *nominative*: masculine **-aḥ / -āḥ** (*devaḥ*, *devāḥ*), neuter **-am / -āni** (*phalam*, *phalāni*).
+- The **object** is *accusative*: masculine **-am / -ān**, neuter the same as the nominative.
+
+Word order is free because the endings carry the meaning; the usual order is subject, object, verb: *devaḥ phalam paśyati* "the god sees the fruit". Sanskrit has no "the" or "a".
+"""
+
+[[lesson.table]]
+title = "a-stem masculine"
+pos = "noun"
+class = "a masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
+col_values = ["sg", "pl"]
+
+[[lesson.table]]
+title = "a-stem neuter"
+pos = "noun"
+class = "a neut"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 8
+classes = ["a masc", "a neut"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+classes = ["thematic act"]
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# Reviewed glosses: the sense the Yoga Sūtras use where Macdonell's first sense differs.
+[glosses]
+"citta" = "mind"
+"artha" = "object"
+"rūpa" = "form"
+"puruṣa" = "self"
+"viṣaya" = "sense object"
+"abhāva" = "absence"
+"duḥkha" = "suffering"
+"anubhū" = "experience"
+"bhū" = "exist"
+"yoga" = "yoga"

@@ -22,6 +22,97 @@ pub struct LanguageFile {
     pub input: toml::Table,
     #[serde(default)]
     pub text: Vec<TextEntry>,
+    /// Writing-system lessons, interleaved into every curriculum's path.
+    #[serde(default)]
+    pub script: Vec<ScriptGroup>,
+}
+
+/// One script lesson: a group of letters (or sound rules for romanised languages) taught
+/// before grammar lesson `before_lesson`.
+#[derive(Deserialize, Clone)]
+pub struct ScriptGroup {
+    pub title: String,
+    pub before_lesson: u32,
+    /// Teaching text (Markdown, original wording).
+    #[serde(default)]
+    pub explain: String,
+    /// Drill directions: "glyph->roman", "roman->glyph" (scripts) or "sound->glyph"
+    /// (romanised languages: pick the letter that a description fits).
+    #[serde(default = "default_drill")]
+    pub drill: Vec<String>,
+    pub letters: Vec<Letter>,
+}
+
+fn default_drill() -> Vec<String> {
+    vec!["glyph->roman".into(), "roman->glyph".into()]
+}
+
+#[derive(Deserialize, serde::Serialize, Clone)]
+pub struct Letter {
+    pub glyph: String,
+    pub roman: String,
+    /// How it sounds, in plain English.
+    pub sound: String,
+}
+
+pub struct ScriptLesson {
+    pub number: u32,
+    pub topic: String,
+    pub sort: f64,
+    pub intro: Value,
+    pub items: Vec<Value>,
+}
+
+/// Script lessons for a curriculum: numbered from 101 so they never clash with grammar
+/// lessons; `sort` places each just before its grammar lesson.
+pub fn script_lessons(lang: &LanguageFile, c: &Curriculum) -> Vec<ScriptLesson> {
+    let mut out = Vec::new();
+    let mut before_count: std::collections::HashMap<u32, u32> = Default::default();
+    for (k, g) in lang.script.iter().enumerate() {
+        let n = before_count.entry(g.before_lesson).or_default();
+        *n += 1;
+        let number = 101 + k as u32;
+        let sort = g.before_lesson as f64 - 1.0 + 0.1 * *n as f64;
+        let intro = serde_json::json!({ "number": number, "topic": g.title, "explain": g.explain, "letters": g.letters, "tables": [], "words": [] });
+        let mut items = Vec::new();
+        for (i, l) in g.letters.iter().enumerate() {
+            // Distractors: the next letters in the group that aren't equivalent answers.
+            let same = |o: &Letter| o.roman == l.roman || o.glyph == l.glyph || o.sound == l.sound;
+            let others: Vec<&Letter> = (1..g.letters.len()).map(|d| &g.letters[(i + d) % g.letters.len()]).filter(|o| !same(o)).take(3).collect();
+            for dir in &g.drill {
+                // Every letter in the group with the same prompt is a right answer (σ and ς are both "s").
+                let accepted: Vec<String> = match dir.as_str() {
+                    "glyph->roman" => g.letters.iter().filter(|o| o.glyph == l.glyph).map(|o| o.roman.clone()).collect(),
+                    "roman->glyph" => g.letters.iter().filter(|o| o.roman == l.roman).map(|o| o.glyph.clone()).collect(),
+                    _ => g.letters.iter().filter(|o| o.sound == l.sound).map(|o| o.glyph.clone()).collect(),
+                };
+                let (prompt, answer, tiles): (String, String, Vec<String>) = match dir.as_str() {
+                    "glyph->roman" => (l.glyph.clone(), l.roman.clone(), std::iter::once(&l.roman).chain(others.iter().map(|o| &o.roman)).cloned().collect()),
+                    "roman->glyph" => (l.roman.clone(), l.glyph.clone(), std::iter::once(&l.glyph).chain(others.iter().map(|o| &o.glyph)).cloned().collect()),
+                    "sound->glyph" => (l.sound.clone(), l.glyph.clone(), std::iter::once(&l.glyph).chain(others.iter().map(|o| &o.glyph)).cloned().collect()),
+                    _ => continue,
+                };
+                let mut tiles = tiles;
+                tiles.sort();
+                tiles.dedup();
+                items.push(serde_json::json!({
+                    "id": format!("{}-s{}-{}-{}", c.id, k + 1, dir.replace("->", "2"), i + 1),
+                    "lesson": number,
+                    "direction": dir,
+                    "template": "script",
+                    "prompt": prompt,
+                    "answer": answer,
+                    "accepted_answers": accepted,
+                    "tiles": tiles,
+                    "slots": [],
+                    "verification": { "status": "pass", "checks": [], "note": l.sound },
+                    "sources": [format!("language-pack:{}", lang.id)],
+                }));
+            }
+        }
+        out.push(ScriptLesson { number, topic: g.title.clone(), sort, intro, items });
+    }
+    out
 }
 
 #[derive(Deserialize)]
@@ -54,7 +145,74 @@ fn qj(v: &Value) -> String {
     format!("{}::jsonb", q(&v.to_string()))
 }
 
+/// Check a course against docs/course-spec.md. Errors stop `seed-sql`; warnings don't.
+pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (Vec<String>, Vec<String>) {
+    let mut err = Vec::new();
+    let mut warn = Vec::new();
+    if !lang.icon.as_deref().map(|i| i.contains("<svg")).unwrap_or(false) {
+        err.push(format!("{}: language icon must be an SVG", lang.id));
+    }
+    if !lang.input.contains_key("keyboard") {
+        err.push(format!("{}: no [input.keyboard]", lang.id));
+    }
+    if !lang.script.iter().any(|g| g.before_lesson <= 1) {
+        err.push(format!("{}: no [[script]] lesson before lesson 1", lang.id));
+    }
+    match lang.text.iter().find(|t| t.id == c.target_text) {
+        None => err.push(format!("{}: target text {} has no [[text]] entry in the language pack", c.id, c.target_text)),
+        Some(t) if t.source.is_none() || t.url.is_none() => err.push(format!("{}: text {} needs source and url", c.id, t.id)),
+        _ => {}
+    }
+    if c.order_source.title.trim().is_empty() || c.order_source.licence.trim().is_empty() {
+        err.push(format!("{}: [order_source] needs title and licence", c.id));
+    }
+    for l in &c.lesson {
+        if l.explain.as_deref().map(str::trim).unwrap_or("").is_empty() {
+            err.push(format!("{} lesson {}: no explain text", c.id, l.number));
+        }
+        if l.table.is_empty() {
+            err.push(format!("{} lesson {}: no [[lesson.table]]", c.id, l.number));
+        }
+        let words: usize = l.vocab.iter().map(|v| v.count).sum();
+        if !(6..=14).contains(&words) {
+            warn.push(format!("{} lesson {}: {words} new words (spec: about 10)", c.id, l.number));
+        }
+    }
+    let intros: Vec<Value> = fs::read_to_string(items_dir.join("lessons.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
+    if intros.is_empty() {
+        err.push(format!("{}: no lessons.json in {} (rebuild)", c.id, items_dir.display()));
+    }
+    for v in &intros {
+        if v.get("tables").and_then(Value::as_array).map(|a| a.is_empty()).unwrap_or(true) {
+            err.push(format!("{} lesson {}: tables came out empty (check class/example)", c.id, v["number"]));
+        }
+    }
+    let mut counts: std::collections::BTreeMap<(u64, bool), usize> = Default::default();
+    for line in fs::read_to_string(items_dir.join("items.jsonl")).unwrap_or_default().lines() {
+        if let Ok(v) = serde_json::from_str::<Value>(line) {
+            let to_en = v["direction"].as_str().map(|d| d.ends_with("->en")).unwrap_or(false);
+            *counts.entry((v["lesson"].as_u64().unwrap_or(0), to_en)).or_default() += 1;
+        }
+    }
+    for l in &c.lesson {
+        for to_en in [false, true] {
+            let n = counts.get(&(l.number as u64, to_en)).copied().unwrap_or(0);
+            if n < 20 {
+                warn.push(format!("{} lesson {}: {n} exercises {} (spec: about 30)", c.id, l.number, if to_en { "into English" } else { "from English" }));
+            }
+        }
+    }
+    (err, warn)
+}
+
 pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result<String> {
+    let (errors, warnings) = check_course(lang, c, items_dir);
+    for w in &warnings {
+        eprintln!("warning: {w}");
+    }
+    if !errors.is_empty() {
+        anyhow::bail!("course does not meet docs/course-spec.md:\n  {}", errors.join("\n  "));
+    }
     let jsonl = fs::read_to_string(items_dir.join("items.jsonl"))?;
     // A curriculum's licence follows its items' (which follow their sources).
     let licence = jsonl
@@ -78,16 +236,28 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
             q(&t.id), q(&lang.id), q(&t.title), qo(&t.subtitle), qo(&t.icon), qo(&t.source), qo(&t.url)
         )?;
     }
+    let order = serde_json::to_value(&c.order_source)?;
     writeln!(
         s,
-        "insert into public.curricula (id, language_id, text_id, title, credit, licence) values ({}, {}, {}, {}, {}, {})\n  on conflict (id) do update set title = excluded.title, credit = excluded.credit, licence = excluded.licence, updated_at = now();",
-        q(&c.id), q(&c.language), q(&c.target_text), q(&c.title), q(&c.sequence_credit), q(licence)
+        "insert into public.curricula (id, language_id, text_id, title, credit, licence, order_source) values ({}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set title = excluded.title, credit = excluded.credit, licence = excluded.licence, order_source = excluded.order_source, updated_at = now();",
+        q(&c.id), q(&c.language), q(&c.target_text), q(&c.title), q(&c.sequence_credit), q(licence), qj(&order)
     )?;
+    // Teaching sections (lessons.json from the build), keyed by lesson number.
+    let intros: Vec<Value> = fs::read_to_string(items_dir.join("lessons.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
     for l in &c.lesson {
+        let intro = intros.iter().find(|v| v.get("number").and_then(Value::as_u64) == Some(l.number as u64)).cloned().unwrap_or(Value::Object(Default::default()));
+        // A changed explanation goes back to review; an unchanged one keeps its status.
         writeln!(
             s,
-            "insert into public.lessons values ({}, {}, {}) on conflict (curriculum_id, number) do update set topic = excluded.topic;",
-            q(&c.id), l.number, q(&l.topic)
+            "insert into public.lessons (curriculum_id, number, topic, kind, sort, intro) values ({}, {}, {}, 'grammar', {}, {})\n  on conflict (curriculum_id, number) do update set topic = excluded.topic, kind = excluded.kind, sort = excluded.sort, intro = excluded.intro,\n  intro_status = case when lessons.intro->'explain' is distinct from excluded.intro->'explain' then 'proposed' else lessons.intro_status end;",
+            q(&c.id), l.number, q(&l.topic), l.number, qj(&intro)
+        )?;
+    }
+    for sl in script_lessons(lang, c) {
+        writeln!(
+            s,
+            "insert into public.lessons (curriculum_id, number, topic, kind, sort, intro) values ({}, {}, {}, 'script', {}, {})\n  on conflict (curriculum_id, number) do update set topic = excluded.topic, kind = excluded.kind, sort = excluded.sort, intro = excluded.intro;",
+            q(&c.id), sl.number, q(&sl.topic), sl.sort, qj(&sl.intro)
         )?;
     }
 
@@ -116,6 +286,19 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
             q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
             qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(&text("licence"))
         )?;
+    }
+    for sl in script_lessons(lang, c) {
+        for v in &sl.items {
+            let get = |k: &str| v.get(k).cloned().unwrap_or(Value::Null);
+            let text = |k: &str| get(k).as_str().unwrap_or_default().to_string();
+            ids.push(q(&text("id")));
+            writeln!(
+                s,
+                "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, verification = excluded.verification;",
+                q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
+                qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(licence)
+            )?;
+        }
     }
     // Items the engine no longer proposes go, unless a scholar has already acted on them.
     writeln!(

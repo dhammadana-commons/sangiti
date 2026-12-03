@@ -1,0 +1,187 @@
+[
+  {
+    "explain": "Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root *bhū* \"be, become\" comes the stem *bhava-*. The person and number are added as endings:\n\n- **-āmi** \"I\", **-asi** \"you (one person)\", **-ati** \"he, she, it\";\n- **-āmaḥ** \"we\", **-atha** \"you (several)\", **-anti** \"they\".\n\nSo *bhavāmi* \"I am\", *bhavanti* \"they are\". Because the ending already says who, Sanskrit usually leaves out \"I\", \"you\" and \"they\". (There is also a *dual*, for exactly two, which comes later.)\n\nThe forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "paśyāmi",
+            "paśyāmaḥ"
+          ],
+          [
+            "paśyasi",
+            "paśyatha"
+          ],
+          [
+            "paśyati",
+            "paśyanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "see",
+        "headword": "dṛś",
+        "lemma": "dcs:dṛś",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense, active"
+      }
+    ],
+    "topic": "present tense of thematic (a-class) verbs, active: all three persons, singular and plural; subject pronouns are left out",
+    "words": [
+      {
+        "count": 6.0,
+        "gloss": "see",
+        "headword": "dṛś",
+        "lemma": "dcs:dṛś",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "exist",
+        "headword": "bhū",
+        "lemma": "dcs:bhū",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "experience",
+        "headword": "anubhū",
+        "lemma": "dcs:anubhū",
+        "pos": "verb"
+      },
+      {
+        "count": 0.0,
+        "gloss": "stand",
+        "headword": "sthā",
+        "lemma": "dcs:sthā",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "Nouns ending in **-a** are masculine (*deva* \"god\") or neuter (*phala* \"fruit\").\n\n- The **subject** is *nominative*: masculine **-aḥ / -āḥ** (*devaḥ*, *devāḥ*), neuter **-am / -āni** (*phalam*, *phalāni*).\n- The **object** is *accusative*: masculine **-am / -ān**, neuter the same as the nominative.\n\nWord order is free because the endings carry the meaning; the usual order is subject, object, verb: *devaḥ phalam paśyati* \"the god sees the fruit\". Sanskrit has no \"the\" or \"a\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "arthaḥ",
+            "arthāḥ"
+          ],
+          [
+            "artham",
+            "arthān"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "object",
+        "headword": "artha",
+        "lemma": "dcs:artha",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "a-stem masculine"
+      },
+      {
+        "cells": [
+          [
+            "cittam",
+            "cittāni"
+          ],
+          [
+            "cittam",
+            "cittāni"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dcs:citta",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "a-stem neuter"
+      }
+    ],
+    "topic": "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object); more thematic verbs",
+    "words": [
+      {
+        "count": 12.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dcs:citta",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "object",
+        "headword": "artha",
+        "lemma": "dcs:artha",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "knowledge",
+        "headword": "jñāna",
+        "lemma": "dcs:jñāna",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "form",
+        "headword": "rūpa",
+        "lemma": "dcs:rūpa",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "suffering",
+        "headword": "duḥkha",
+        "lemma": "dcs:duḥkha",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "self",
+        "headword": "puruṣa",
+        "lemma": "dcs:puruṣa",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "sense object",
+        "headword": "viṣaya",
+        "lemma": "dcs:viṣaya",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "absence",
+        "headword": "abhāva",
+        "lemma": "dcs:abhāva",
+        "pos": "noun"
+      }
+    ]
+  }
+]

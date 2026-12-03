@@ -37,3 +37,50 @@ subtitle = "The Middle-Length Discourses: 152 suttas"
 icon = "☸"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/mn"
+
+# ---------------------------------------------------------------- script lessons
+# Pāli has been written in many scripts; this course uses the standard romanisation.
+# These lessons teach what its letters and marks sound like. Descriptions are our own
+# approximations for English speakers.
+
+[[script]]
+title = "How Pāli sounds: vowels and nasals"
+before_lesson = 1
+explain = """
+Pāli has been written in many Asian scripts (Sinhala, Burmese, Thai, Devanāgarī); this course uses the international **romanisation**, where marks on letters change their sound.
+
+A line over a vowel (**ā ī ū**) makes it long. **e** and **o** are long too, except before two consonants. **ṃ** (*niggahīta*) is a nasal hum after a vowel, as in *dhammaṃ*.
+"""
+drill = ["sound->glyph"]
+letters = [
+  { glyph = "a", roman = "a", sound = "short, like the u in 'but'" },
+  { glyph = "ā", roman = "ā", sound = "long, like the a in 'father'" },
+  { glyph = "i", roman = "i", sound = "short, like the i in 'bit'" },
+  { glyph = "ī", roman = "ī", sound = "long, like the ee in 'feet'" },
+  { glyph = "u", roman = "u", sound = "short, like the u in 'put'" },
+  { glyph = "ū", roman = "ū", sound = "long, like the oo in 'food'" },
+  { glyph = "e", roman = "e", sound = "like the a in 'gate'" },
+  { glyph = "o", roman = "o", sound = "like the o in 'go'" },
+  { glyph = "ṃ", roman = "ṃ", sound = "a nasal hum after a vowel" },
+]
+
+[[script]]
+title = "How Pāli sounds: consonants"
+before_lesson = 2
+explain = """
+An **h** after a consonant means a puff of breath, not a new sound: **th** as in "hothouse" (never "thin"), **ph** as in "uphill" (never "phone"), **bh** as in "clubhouse". **c** is always the ch of "church".
+
+A dot below (**ṭ ḍ ṇ ḷ**) marks sounds made with the tongue curled back. **ṅ** is the ng of "sing"; **ñ** the ny of "canyon".
+"""
+drill = ["sound->glyph"]
+letters = [
+  { glyph = "c", roman = "c", sound = "ch as in 'church'" },
+  { glyph = "th", roman = "th", sound = "t with a breath, as in 'hothouse'" },
+  { glyph = "ph", roman = "ph", sound = "p with a breath, as in 'uphill'" },
+  { glyph = "bh", roman = "bh", sound = "b with a breath, as in 'clubhouse'" },
+  { glyph = "ṭ", roman = "ṭ", sound = "t with the tongue curled back" },
+  { glyph = "ṇ", roman = "ṇ", sound = "n with the tongue curled back" },
+  { glyph = "ṅ", roman = "ṅ", sound = "ng as in 'sing'" },
+  { glyph = "ñ", roman = "ñ", sound = "ny as in 'canyon'" },
+  { glyph = "ḷ", roman = "ḷ", sound = "l with the tongue curled back" },
+]

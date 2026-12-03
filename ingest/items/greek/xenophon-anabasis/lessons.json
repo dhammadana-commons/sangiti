@@ -1,0 +1,340 @@
+[
+  {
+    "explain": "Greek marks the **subject** with the *nominative* ending and, unlike Latin, has a word for \"the\": the **article**, which changes to match its noun.\n\n- Nouns in **-ος** (mostly masculine, *ὁ στρατηγός* \"the general\") make the plural in **-οι**; nouns in **-η / -α** (mostly feminine, *ἡ ἡμέρα* \"the day\") make it in **-αι**.\n- The article in the nominative: **ὁ, ἡ, τό** (singular), **οἱ, αἱ, τά** (plural).\n- The verb ends in **-ει** for one subject and **-ουσι(ν)** for more than one: *λέγει* \"he says\", *λέγουσι* \"they say\".\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "στρατηγός",
+            "στρατηγώ",
+            "στρατηγοί"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "du",
+          "pl"
+        ],
+        "gloss": "general",
+        "headword": "στρατηγός",
+        "lemma": "glaux:στρατηγός",
+        "row_feature": "case",
+        "rows": [
+          "nom"
+        ],
+        "title": "nominative with the article"
+      },
+      {
+        "cells": [
+          [
+            "λέγει",
+            "λέγουσι / λέγουσιν"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "say",
+        "headword": "λέγω",
+        "lemma": "glaux:λέγω",
+        "row_feature": "person",
+        "rows": [
+          "3rd"
+        ],
+        "title": "present tense, third person"
+      }
+    ],
+    "topic": "first and second declension nouns with the article, nominative singular and plural; present tense, third person",
+    "words": [
+      {
+        "count": 160.0,
+        "gloss": "soldier",
+        "headword": "στρατιώτης",
+        "lemma": "glaux:στρατιώτης",
+        "pos": "noun"
+      },
+      {
+        "count": 149.0,
+        "gloss": "general",
+        "headword": "στρατηγός",
+        "lemma": "glaux:στρατηγός",
+        "pos": "noun"
+      },
+      {
+        "count": 131.0,
+        "gloss": "day",
+        "headword": "ἡμέρα",
+        "lemma": "glaux:ἡμέρα",
+        "pos": "noun"
+      },
+      {
+        "count": 105.0,
+        "gloss": "region",
+        "headword": "χώρα",
+        "lemma": "glaux:χώρα",
+        "pos": "noun"
+      },
+      {
+        "count": 95.0,
+        "gloss": "god",
+        "headword": "θεός",
+        "lemma": "glaux:θεός",
+        "pos": "noun"
+      },
+      {
+        "count": 511.0,
+        "gloss": "say",
+        "headword": "λέγω",
+        "lemma": "glaux:λέγω",
+        "pos": "verb"
+      },
+      {
+        "count": 437.0,
+        "gloss": "have",
+        "headword": "ἔχω",
+        "lemma": "glaux:ἔχω",
+        "pos": "verb"
+      },
+      {
+        "count": 273.0,
+        "gloss": "do",
+        "headword": "ποιέω",
+        "lemma": "glaux:ποιέω",
+        "pos": "verb"
+      },
+      {
+        "count": 258.0,
+        "gloss": "think",
+        "headword": "δοκέω",
+        "lemma": "glaux:δοκέω",
+        "pos": "verb"
+      },
+      {
+        "count": 223.0,
+        "gloss": "receive",
+        "headword": "λαμβάνω",
+        "lemma": "glaux:λαμβάνω",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "The **direct object** goes into the *accusative*, and its article follows: **τόν, τήν, τό** / **τούς, τάς, τά**. -ος nouns end in **-ον / -ους**, -η/-α nouns in **-ην (-αν) / -ας**.\n\n*ὁ στρατηγὸς τοὺς στρατιώτας ἄγει* \"the general leads the soldiers\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ποταμός",
+            "ποταμοί"
+          ],
+          [
+            "ποταμόν",
+            "ποταμούς"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "river",
+        "headword": "ποταμός",
+        "lemma": "glaux:ποταμός",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "nominative and accusative"
+      }
+    ],
+    "topic": "accusative singular and plural: the direct object",
+    "words": [
+      {
+        "count": 94.0,
+        "gloss": "river",
+        "headword": "ποταμός",
+        "lemma": "glaux:ποταμός",
+        "pos": "noun"
+      },
+      {
+        "count": 92.0,
+        "gloss": "place",
+        "headword": "χωρίον",
+        "lemma": "glaux:χωρίον",
+        "pos": "noun"
+      },
+      {
+        "count": 90.0,
+        "gloss": "captain",
+        "headword": "λοχαγός",
+        "lemma": "glaux:λοχαγός",
+        "pos": "noun"
+      },
+      {
+        "count": 86.0,
+        "gloss": "village",
+        "headword": "κώμη",
+        "lemma": "glaux:κώμη",
+        "pos": "noun"
+      },
+      {
+        "count": 85.0,
+        "gloss": "instrument",
+        "headword": "ὅπλον",
+        "lemma": "glaux:ὅπλον",
+        "pos": "noun"
+      },
+      {
+        "count": 217.0,
+        "gloss": "see",
+        "headword": "ὁράω",
+        "lemma": "glaux:ὁράω",
+        "pos": "verb"
+      },
+      {
+        "count": 182.0,
+        "gloss": "bind",
+        "headword": "δέω",
+        "lemma": "glaux:δέω",
+        "pos": "verb"
+      },
+      {
+        "count": 140.0,
+        "gloss": "hear",
+        "headword": "ἀκούω",
+        "lemma": "glaux:ἀκούω",
+        "pos": "verb"
+      },
+      {
+        "count": 124.0,
+        "gloss": "command",
+        "headword": "κελεύω",
+        "lemma": "glaux:κελεύω",
+        "pos": "verb"
+      },
+      {
+        "count": 114.0,
+        "gloss": "reign",
+        "headword": "ἄρχω",
+        "lemma": "glaux:ἄρχω",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "The *genitive* has many uses. After **μετά** it means \"together with\": *μετὰ τῶν στρατιωτῶν* \"with the soldiers\". The genitive article is **τοῦ, τῆς, τοῦ** / **τῶν**.\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ἄνθρωπος",
+            "ἄνθρωποι"
+          ],
+          [
+            "ἄνθρωπον",
+            "ἀνθρώπους"
+          ],
+          [
+            "",
+            "ἀνθρώπων"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "man",
+        "headword": "ἄνθρωπος",
+        "lemma": "glaux:ἄνθρωπος",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "gen"
+        ],
+        "title": "nominative, accusative, genitive"
+      }
+    ],
+    "topic": "genitive singular and plural: accompaniment with μετά",
+    "words": [
+      {
+        "count": 78.0,
+        "gloss": "mountain",
+        "headword": "ὄρος",
+        "lemma": "glaux:ὄρος",
+        "pos": "noun"
+      },
+      {
+        "count": 75.0,
+        "gloss": "man",
+        "headword": "ἄνθρωπος",
+        "lemma": "glaux:ἄνθρωπος",
+        "pos": "noun"
+      },
+      {
+        "count": 73.0,
+        "gloss": "way",
+        "headword": "ὁδός",
+        "lemma": "glaux:ὁδός",
+        "pos": "noun"
+      },
+      {
+        "count": 73.0,
+        "gloss": "army",
+        "headword": "στρατιά",
+        "lemma": "glaux:στρατιά",
+        "pos": "noun"
+      },
+      {
+        "count": 66.0,
+        "gloss": "horse",
+        "headword": "ἵππος",
+        "lemma": "glaux:ἵππος",
+        "pos": "noun"
+      },
+      {
+        "count": 110.0,
+        "gloss": "lead",
+        "headword": "ἄγω",
+        "lemma": "glaux:ἄγω",
+        "pos": "verb"
+      },
+      {
+        "count": 89.0,
+        "gloss": "remain",
+        "headword": "μένω",
+        "lemma": "glaux:μένω",
+        "pos": "verb"
+      },
+      {
+        "count": 85.0,
+        "gloss": "cross",
+        "headword": "διαβαίνω",
+        "lemma": "glaux:διαβαίνω",
+        "pos": "verb"
+      },
+      {
+        "count": 81.0,
+        "gloss": "have come",
+        "headword": "ἥκω",
+        "lemma": "glaux:ἥκω",
+        "pos": "verb"
+      },
+      {
+        "count": 71.0,
+        "gloss": "send",
+        "headword": "πέμπω",
+        "lemma": "glaux:πέμπω",
+        "pos": "verb"
+      }
+    ]
+  }
+]

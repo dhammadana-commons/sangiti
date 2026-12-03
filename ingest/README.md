@@ -10,9 +10,24 @@ cargo run --release -p colophon-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
+Sanskrit (two courses share the lexicon; see `scripts/fetch-sanskrit.sh`):
+
+```
+D=data/sanskrit/dcs/dcs/data/conllu/files
+cargo run --release -p colophon-ingest -- sanskrit --curriculum curricula/sanskrit-bhagavad-gita.toml \
+  --target "$D/Mahābhārata" --target-filter BhaGī --text-id bhg \
+  --lexicon-dir "$D/Yogasūtra" --lexicon-dir "$D/Yogasūtrabhāṣya" --lexicon-dir "$D/Haṭhayogapradīpikā" \
+  --md data/sanskrit/csl-orig/v02/md/md.txt --out items/sanskrit/bhagavad-gita
+cargo run --release -p colophon-ingest -- check --language languages/san.toml \
+  --curriculum curricula/sanskrit-bhagavad-gita.toml --items items/sanskrit/bhagavad-gita
+```
+
+Every course must meet [docs/course-spec.md](../docs/course-spec.md); `check` and
+`seed-sql` enforce what they can.
+
 Outputs (committed, CC BY-NC-SA 4.0 for Pāli): `items.jsonl` (one item per line), `review.csv`
 (spreadsheet review with decision columns), `vocabulary.csv`, `lemma_frequency.csv`,
-`unknown_tokens.csv`, `report.md` (sources, versions, coverage, per-lesson counts).
+`unknown_tokens.csv`, `lessons.json` (teaching sections: explanation, paradigm tables, new words), `report.md` (sources, versions, coverage, per-lesson counts).
 
 Assumptions about inputs and what the engine guarantees: [docs/ingestion-contract.md](docs/ingestion-contract.md).
 

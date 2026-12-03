@@ -1,0 +1,338 @@
+[
+  {
+    "explain": "Latin, like English, has subjects and verbs, but it marks them with **endings** rather than word order.\n\n- A **subject** noun is in the *nominative*. Nouns ending in **-a** (first declension, mostly feminine: *prōvincia* \"province\") make the plural in **-ae**; nouns ending in **-us** (second declension, mostly masculine: *equus* \"horse\") make it in **-ī**.\n- The verb agrees with the subject: **-t** for one (*pugnat* \"he fights\"), **-nt** for more than one (*pugnant* \"they fight\").\n\nThere are no words for \"the\" and \"a\". Caesar usually puts the verb at the end.\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "legatus",
+            "legati"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "envoy",
+        "headword": "legatus",
+        "lemma": "ww:25481",
+        "row_feature": "case",
+        "rows": [
+          "nom"
+        ],
+        "title": "nominative, first and second declension"
+      },
+      {
+        "cells": [
+          [
+            "habet",
+            "habent"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "have",
+        "headword": "habeo",
+        "lemma": "ww:21842",
+        "row_feature": "person",
+        "rows": [
+          "3rd"
+        ],
+        "title": "present tense, third person"
+      }
+    ],
+    "topic": "first and second declension nouns, nominative singular and plural; present tense, third person",
+    "words": [
+      {
+        "count": 140.0,
+        "gloss": "envoy",
+        "headword": "legatus",
+        "lemma": "ww:25481",
+        "pos": "noun"
+      },
+      {
+        "count": 99.0,
+        "gloss": "Roman",
+        "headword": "romanus",
+        "lemma": "ww:33790",
+        "pos": "noun"
+      },
+      {
+        "count": 76.0,
+        "gloss": "mind",
+        "headword": "animus",
+        "lemma": "ww:3518",
+        "pos": "noun"
+      },
+      {
+        "count": 75.0,
+        "gloss": "sum",
+        "headword": "summa",
+        "lemma": "ww:36417",
+        "pos": "noun"
+      },
+      {
+        "count": 66.0,
+        "gloss": "camp",
+        "headword": "castra",
+        "lemma": "ww:8476",
+        "pos": "noun"
+      },
+      {
+        "count": 174.0,
+        "gloss": "have",
+        "headword": "habeo",
+        "lemma": "ww:21842",
+        "pos": "verb"
+      },
+      {
+        "count": 143.0,
+        "gloss": "send",
+        "headword": "mitto",
+        "lemma": "ww:27090",
+        "pos": "verb"
+      },
+      {
+        "count": 141.0,
+        "gloss": "see",
+        "headword": "video",
+        "lemma": "ww:38867",
+        "pos": "verb"
+      },
+      {
+        "count": 113.0,
+        "gloss": "order",
+        "headword": "iubeo",
+        "lemma": "ww:24956",
+        "pos": "verb"
+      },
+      {
+        "count": 83.0,
+        "gloss": "value",
+        "headword": "existimo",
+        "lemma": "ww:19830",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "The **direct object** goes into the *accusative*: **-am / -ās** for -a nouns, **-um / -ōs** for -us nouns. *Caesar legiōnem dūcit* \"Caesar leads the legion\".\n\nBecause the ending says who is doing what, word order is free, but Caesar's habit is subject, object, verb.\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "silva",
+            "silvae"
+          ],
+          [
+            "silvam",
+            "silvas"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "wood",
+        "headword": "silva",
+        "lemma": "ww:35149",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "nominative and accusative"
+      }
+    ],
+    "topic": "accusative singular and plural: the direct object; subject-object-verb order",
+    "words": [
+      {
+        "count": 65.0,
+        "gloss": "wood",
+        "headword": "silva",
+        "lemma": "ww:35149",
+        "pos": "noun"
+      },
+      {
+        "count": 58.0,
+        "gloss": "plenty",
+        "headword": "copia",
+        "lemma": "ww:14196",
+        "pos": "noun"
+      },
+      {
+        "count": 56.0,
+        "gloss": "province",
+        "headword": "provincia",
+        "lemma": "ww:32142",
+        "pos": "noun"
+      },
+      {
+        "count": 56.0,
+        "gloss": "number",
+        "headword": "numerus",
+        "lemma": "ww:28114",
+        "pos": "noun"
+      },
+      {
+        "count": 55.0,
+        "gloss": "seat",
+        "headword": "locus",
+        "lemma": "ww:25854",
+        "pos": "noun"
+      },
+      {
+        "count": 82.0,
+        "gloss": "become acquainted with",
+        "headword": "cognosco",
+        "lemma": "ww:10869",
+        "pos": "verb"
+      },
+      {
+        "count": 49.0,
+        "gloss": "take hold",
+        "headword": "capio",
+        "lemma": "ww:8010",
+        "pos": "verb"
+      },
+      {
+        "count": 45.0,
+        "gloss": "give",
+        "headword": "do",
+        "lemma": "ww:15587",
+        "pos": "verb"
+      },
+      {
+        "count": 44.0,
+        "gloss": "collect",
+        "headword": "cogo",
+        "lemma": "ww:10835",
+        "pos": "verb"
+      },
+      {
+        "count": 44.0,
+        "gloss": "make",
+        "headword": "facio",
+        "lemma": "ww:20211",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "The *ablative* is a many-purpose case. After the preposition *cum* \"with\" it names a companion: *cum legiōnibus* \"with the legions\". Its endings are **-ā / -īs** for -a nouns and **-ō / -īs** for -us nouns.\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "annus",
+            "anni"
+          ],
+          [
+            "annum",
+            "annos"
+          ],
+          [
+            "anno",
+            "annis"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "year",
+        "headword": "annus",
+        "lemma": "ww:3549",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "abl"
+        ],
+        "title": "nominative, accusative, ablative"
+      }
+    ],
+    "topic": "ablative singular and plural: accompaniment with cum",
+    "words": [
+      {
+        "count": 54.0,
+        "gloss": "year",
+        "headword": "annus",
+        "lemma": "ww:3549",
+        "pos": "noun"
+      },
+      {
+        "count": 51.0,
+        "gloss": "wall",
+        "headword": "murus",
+        "lemma": "ww:27465",
+        "pos": "noun"
+      },
+      {
+        "count": 48.0,
+        "gloss": "manner",
+        "headword": "modus",
+        "lemma": "ww:27107",
+        "pos": "noun"
+      },
+      {
+        "count": 47.0,
+        "gloss": "cause",
+        "headword": "causa",
+        "lemma": "ww:8709",
+        "pos": "noun"
+      },
+      {
+        "count": 44.0,
+        "gloss": "neighbor",
+        "headword": "proximus",
+        "lemma": "ww:32158",
+        "pos": "noun"
+      },
+      {
+        "count": 71.0,
+        "gloss": "keep back",
+        "headword": "recipio",
+        "lemma": "ww:33097",
+        "pos": "verb"
+      },
+      {
+        "count": 62.0,
+        "gloss": "begin",
+        "headword": "coepio",
+        "lemma": "ww:10807",
+        "pos": "verb"
+      },
+      {
+        "count": 59.0,
+        "gloss": "leave behind",
+        "headword": "relinquo",
+        "lemma": "ww:33340",
+        "pos": "verb"
+      },
+      {
+        "count": 54.0,
+        "gloss": "order",
+        "headword": "impero",
+        "lemma": "ww:22869",
+        "pos": "verb"
+      },
+      {
+        "count": 49.0,
+        "gloss": "bear",
+        "headword": "gero",
+        "lemma": "ww:21486",
+        "pos": "verb"
+      }
+    ]
+  }
+]

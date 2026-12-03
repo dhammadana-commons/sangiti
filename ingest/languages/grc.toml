@@ -3,7 +3,8 @@
 id = "grc"
 name = "Ancient Greek"
 native_name = "Ἑλληνική"
-icon = "Α"
+# The Parthenon (SVG drawn for Colophon; currentColor takes the app's accent).
+icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1em" height="1em" fill="currentColor"><path d="M32 7 4 19.5V22h56v-2.5z"/><rect x="5" y="23.5" width="54" height="4" rx=".6"/><rect x="7.0" y="29.5" width="3.8" height="21"/><rect x="13.6" y="29.5" width="3.8" height="21"/><rect x="20.2" y="29.5" width="3.8" height="21"/><rect x="26.8" y="29.5" width="3.8" height="21"/><rect x="33.4" y="29.5" width="3.8" height="21"/><rect x="40.0" y="29.5" width="3.8" height="21"/><rect x="46.6" y="29.5" width="3.8" height="21"/><rect x="53.2" y="29.5" width="3.8" height="21"/><rect x="4" y="52" width="56" height="3" rx=".6"/><rect x="2" y="56.5" width="60" height="3.5" rx=".6"/></svg>'
 sort = 3
 
 [input]

@@ -6,13 +6,20 @@ Colophon is the scholar app for Stylus. Reviewers accept, reject or correct gene
 
 Private, pre-build. Nothing to build yet: for the current milestone (Pāli lessons 1–3), review happens in a spreadsheet. This repo starts when the pipeline in [stylus](https://github.com/stylus-commons/stylus) produces items worth reviewing.
 
-## Open decision: backend
+## Backend: Git-backed on GitHub (decided 2026-12-03)
+
+Review items live as files in a GitHub repo; each accept, reject or correction is a commit, so provenance and attribution come from Git. The review UI is a static site on GitHub Pages, written in Rust (compiled to WebAssembly). Options that were considered:
 
 | Option | Reviewer login | Cost | Ops effort | Notes |
 | --- | --- | --- | --- | --- |
 | Git-backed, static review UI | GitHub account, or a small serverless proxy | Free | Low | Bilara (SuttaCentral) works this way; provenance comes free with Git |
 | Managed backend (Supabase, or Cloudflare Workers + D1) | Email or magic link | Free tier to a few £/month | Low | Best fit for non-technical scholars |
 | Self-hosted VPS + Postgres | Anything | Cheap | High | Only once a grant pays for it |
+
+## Known gaps
+
+- Reviewers need a GitHub account. Scholars without one will need either help signing up or, later, a small sign-in proxy.
+- GitHub's OAuth web flow needs a client secret, so a purely static UI can't log reviewers in by itself. Options: reviewers paste a fine-grained token, or a tiny token-exchange function.
 
 ## Fixed rules
 

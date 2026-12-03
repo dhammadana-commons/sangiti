@@ -1,34 +1,25 @@
 # Colophon
 
-Colophon is the scholar app for Stylus. Reviewers accept, reject or correct generated exercises and add course material. Every contribution carries the reviewer's name, and the full record can be exported.
+Colophon is the shared course database for Stylus, plus the academic sign-in that controls who can change it. Scholars accept, reject or correct lesson items, and every change is attributed to a verified reviewer.
 
 ## Status
 
-Private, pre-build. Nothing to build yet: for the current milestone (Pāli lessons 1–3), review happens in a spreadsheet. This repo starts when the pipeline in [stylus](https://github.com/stylus-commons/stylus) produces items worth reviewing.
+Private, pre-build. For Pāli lessons 1–3, review happens in a spreadsheet. Colophon's first content will be loaded from [ingest](https://github.com/stylus-commons/ingest).
 
-## Backend: Git-backed on GitHub (decided 2026-12-03)
+## Design (decided 2026-12-03)
 
-Review items live as files in a GitHub repo; each accept, reject or correction is a commit, so provenance and attribution come from Git. The review UI is a static site on GitHub Pages, written in Rust (compiled to WebAssembly). Options that were considered:
+- **A database, not Git.** Items live in a hosted database. Anyone can read approved items; only signed-in reviewers can write, and only through policies the database enforces (Postgres row-level security or equivalent).
+- **Auth is the core job.** Reviewers sign in with an email or institutional login; roles (reviewer, editor, admin) decide what they can change.
+- **Every write is recorded.** Each change stores who made it, when, and the previous version. Items keep stable IDs; corrections create new versions.
+- **Source ingestion is separate.** Ingest builds and verifies candidate items; Colophon only stores, reviews and publishes them.
+- **Publishing:** approved items are exported as versioned lesson packs for Stylus.
 
-| Option | Reviewer login | Cost | Ops effort | Notes |
-| --- | --- | --- | --- | --- |
-| Git-backed, static review UI | GitHub account, or a small serverless proxy | Free | Low | Bilara (SuttaCentral) works this way; provenance comes free with Git |
-| Managed backend (Supabase, or Cloudflare Workers + D1) | Email or magic link | Free tier to a few £/month | Low | Best fit for non-technical scholars |
-| Self-hosted VPS + Postgres | Anything | Cheap | High | Only once a grant pays for it |
+Candidate host: Supabase (Postgres, auth and row-level security in one free tier). To confirm when the build starts.
 
-## Known gaps
+## Open record
 
-- Reviewers need a GitHub account. Scholars without one will need either help signing up or, later, a small sign-in proxy.
-- GitHub's OAuth web flow needs a client secret, so a purely static UI can't log reviewers in by itself. Options: reviewers paste a fine-grained token, or a tiny token-exchange function.
+The live database is a convenience. Reviews are exported regularly to a public Git repo and published as versioned Zenodo snapshots with DOIs, which is the citable record. Scholar contributions are CC BY or CC BY-SA, except where an upstream source forces NC (Pāli via DPD).
 
-## Fixed rules
+## Stack and licence
 
-- Whatever the backend, reviews are exported regularly to a public Git repo and published as versioned Zenodo snapshots with DOIs. The open record is canonical; the live backend is a convenience.
-- Items keep stable IDs. A correction creates a new version; history is never overwritten.
-- Each item records its sources, so licences and credits apply item by item (Pāli items are CC BY-NC-SA 4.0 via DPD).
-- Scholar contributions are licensed CC BY or CC BY-SA, without NC, except where an upstream source forces NC.
-- Collect the minimum personal data (UK GDPR).
-
-## Licence
-
-Code licence undecided (AGPL-3.0 or MIT, same decision as Stylus). Set before the repo goes public.
+Rust; code on GitHub. Code licence undecided (AGPL-3.0 or MIT), set before going public. Collect the minimum personal data (UK GDPR).

@@ -189,7 +189,9 @@ languages whose words don't change form; use them rather than per-language code:
       intended lemma and features; failures never become items. No AI at runtime; any
       AI-drafted text is a proposal, verified and scholar-reviewed at build time.
 - [ ] **Scholar review** in Saṅgīti for everything generated: items, glosses and
-      explanations.
+      explanations. Scholars can also edit lessons directly in the studio's lesson
+      builder (sections, word lists, tables, new exercises from templates); their edits
+      are attributed, versioned and kept when the course is re-seeded.
 - [ ] **Generic app features need no per-language code**: the path with unlocks,
       spaced repetition, offline caching, teaching screens and script drills all run
       from the data above. If a new language needs app code, that's a bug in the spec.

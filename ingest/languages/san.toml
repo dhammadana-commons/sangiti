@@ -25,6 +25,30 @@ rows = [
 long_press = { a = "ā", i = "ī", u = "ū", r = "ṛ ṝ", m = "ṃ", h = "ḥ", n = "ṅ ñ ṇ", t = "ṭ", d = "ḍ", s = "ś ṣ", l = "ḷ" }
 shortcuts = { aa = "ā", ii = "ī", uu = "ū", ".r" = "ṛ", ".m" = "ṃ", ".h" = "ḥ", '"n' = "ṅ", "~n" = "ñ", ".t" = "ṭ", ".d" = "ḍ", ".n" = "ṇ", '"s' = "ś", ".s" = "ṣ" }
 
+
+# A second on-screen keyboard in the native script. What the learner types is shown in
+# Devanāgarī and converted to IAST (to_roman) before it is checked, so both keyboards are
+# marked the same. Generic for any Brahmic script: consonants carry the inherent vowel
+# unless a vowel sign or the virama follows.
+[input.script_keyboard]
+name = "देवनागरी"
+rows = [
+  "अ इ उ ऋ ऌ ए ओ ं ः",
+  "ा ि ी ु ू ृ े ै ो ौ",
+  "क ग ङ च ज ञ ट ड ण",
+  "त द न प ब म य र ल",
+  "व श ष स ह ् ऽ",
+]
+long_press = { "अ" = "आ", "इ" = "ई", "उ" = "ऊ", "ऋ" = "ॠ", "ए" = "ऐ", "ओ" = "औ", "क" = "ख", "ग" = "घ", "च" = "छ", "ज" = "झ", "ट" = "ठ", "ड" = "ढ", "त" = "थ", "द" = "ध", "प" = "फ", "ब" = "भ", "ृ" = "ॄ", "ं" = "ँ" }
+
+[input.script_keyboard.to_roman]
+inherent = "a"
+virama = "्"
+consonants = { "क" = "k", "ख" = "kh", "ग" = "g", "घ" = "gh", "ङ" = "ṅ", "च" = "c", "छ" = "ch", "ज" = "j", "झ" = "jh", "ञ" = "ñ", "ट" = "ṭ", "ठ" = "ṭh", "ड" = "ḍ", "ढ" = "ḍh", "ण" = "ṇ", "त" = "t", "थ" = "th", "द" = "d", "ध" = "dh", "न" = "n", "प" = "p", "फ" = "ph", "ब" = "b", "भ" = "bh", "म" = "m", "य" = "y", "र" = "r", "ल" = "l", "ळ" = "ḷ", "व" = "v", "श" = "ś", "ष" = "ṣ", "स" = "s", "ह" = "h" }
+vowels = { "अ" = "a", "आ" = "ā", "इ" = "i", "ई" = "ī", "उ" = "u", "ऊ" = "ū", "ऋ" = "ṛ", "ॠ" = "ṝ", "ऌ" = "ḷ", "ए" = "e", "ऐ" = "ai", "ओ" = "o", "औ" = "au" }
+signs = { "ा" = "ā", "ि" = "i", "ी" = "ī", "ु" = "u", "ू" = "ū", "ृ" = "ṛ", "ॄ" = "ṝ", "ॢ" = "ḷ", "े" = "e", "ै" = "ai", "ो" = "o", "ौ" = "au" }
+marks = { "ं" = "ṃ", "ँ" = "m̐", "ः" = "ḥ", "ऽ" = "'", "।" = ".", "॥" = ".", "़" = "" }
+
 [[text]]
 id = "dcs:bhg"
 title = "Bhagavad Gītā"

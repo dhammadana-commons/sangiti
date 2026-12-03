@@ -77,6 +77,38 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Build lesson items for a Sanskrit curriculum from Digital Corpus of Sanskrit
+    /// CoNLL-U files and Macdonell's dictionary (Cologne `md.txt`) for glosses.
+    Sanskrit {
+        #[arg(long)]
+        curriculum: PathBuf,
+        /// Directory of the target text's CoNLL-U files (a DCS `files/<Text>` folder)
+        #[arg(long)]
+        target: PathBuf,
+        /// Only files whose name contains this, e.g. `BhaGī` inside Mahābhārata
+        #[arg(long, default_value = "")]
+        target_filter: String,
+        /// Text id used in segment ids, e.g. `bhg`
+        #[arg(long)]
+        text_id: String,
+        /// Further DCS folders whose attested forms enrich the lexicon (not counted)
+        #[arg(long)]
+        lexicon_dir: Vec<PathBuf>,
+        /// md.txt from sanskrit-lexicon/csl-orig v02/md
+        #[arg(long)]
+        md: PathBuf,
+        #[arg(long)]
+        out: PathBuf,
+    },
+    /// Check a course against docs/course-spec.md (the checks seed-sql also runs).
+    Check {
+        #[arg(long)]
+        language: PathBuf,
+        #[arg(long)]
+        curriculum: PathBuf,
+        #[arg(long)]
+        items: PathBuf,
+    },
     /// Write an idempotent SQL script loading a language, its texts, a curriculum and its
     /// committed ingestion outputs into Colophon's database.
     SeedSql {
@@ -137,6 +169,58 @@ fn main() -> Result<()> {
             let sources = vec![corpus.info(), lex.info.clone()];
             build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-SA-4.0", &out)
         }
+        Cmd::Sanskrit { curriculum, target, target_filter, text_id, lexicon_dir, md, out } => {
+            use colophon_ingest::conllu::ConlluCorpus;
+            let c = Curriculum::load(&curriculum)?;
+            if c.language != "san" {
+                bail!("curriculum language is {}, this command builds Sanskrit", c.language);
+            }
+            let orth = colophon_ingest::lang::sanskrit::SanskritOrthography;
+            let repo = target.ancestors().find(|p| p.join(".git").exists()).unwrap_or(std::path::Path::new("."));
+            let version = colophon_ingest::lang::pali::git_head(repo).unwrap_or_else(|| "unknown".into());
+            let info = |id: &str| SourceInfo {
+                id: format!("dcs:{id}"),
+                name: format!("Digital Corpus of Sanskrit (Hellwig), {id}"),
+                licence: "CC-BY-4.0".into(),
+                version: version.clone(),
+                conditions: "Attribution: credit Oliver Hellwig, DCS. Lemmas and morphology are DCS annotations.".into(),
+            };
+            let files = ConlluCorpus::files_in(&target, |n| n.contains(target_filter.as_str()))?;
+            eprintln!("loading {} target files…", files.len());
+            let corpus = ConlluCorpus::load(&files, &text_id, info(&text_id), &orth)?;
+            let mut words = corpus.words.clone();
+            for d in &lexicon_dir {
+                let fs = ConlluCorpus::files_in(d, |_| true)?;
+                let extra = ConlluCorpus::load(&fs, "lex", info("lex"), &orth)?;
+                // Offset segment numbers so transitivity counts stay per sentence.
+                let base = words.iter().map(|w| w.segment).max().unwrap_or(0) + 1;
+                words.extend(extra.words.into_iter().map(|mut w| {
+                    w.segment += base;
+                    w
+                }));
+            }
+            eprintln!("building lexicon from {} words…", words.len());
+            let mut lex = colophon_ingest::lang::sanskrit::SanskritLexicon::from_words(&words, &md)?;
+            let untagged = std::mem::take(&mut lex.token_forms);
+            let sources = vec![corpus.info(), lex.info.clone()];
+            build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
+        }
+        Cmd::Check { language, curriculum, items } => {
+            let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
+            let c = Curriculum::load(&curriculum)?;
+            let (errors, warnings) = colophon_ingest::seed::check_course(&lang, &c, &items);
+            for w in &warnings {
+                println!("warning: {w}");
+            }
+            for e in &errors {
+                println!("error: {e}");
+            }
+            if !errors.is_empty() {
+                bail!("{} error(s)", errors.len());
+            }
+            println!("{}: meets the course spec", c.id);
+            Ok(())
+        }
         Cmd::SeedSql { language, curriculum, items, out } => {
             let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
             let c = Curriculum::load(&curriculum)?;
@@ -180,6 +264,12 @@ fn build(
 ) -> Result<()> {
     // Index the corpus vocabulary plus every form of every lemma a curriculum slot could use,
     // so generated forms can be re-analysed against the whole lexicon.
+    // Reviewed gloss overrides from the curriculum file, by citation form.
+    for l in morphology.lemmas.iter_mut() {
+        if let Some(g) = c.glosses.get(&l.citation) {
+            l.glosses = vec![g.clone()];
+        }
+    }
     let mut vocab_set = vocabulary(corpus, orth);
     let classes: HashSet<&String> = c.lesson.iter().flat_map(|l| l.vocab.iter().flat_map(|v| v.classes.iter())).collect();
     let extra: Vec<String> = {
@@ -222,6 +312,8 @@ fn build(
     std::fs::create_dir_all(out)?;
     output::write_items(out, &all)?;
     output::write_vocab(out, &vocab, morph, &stats)?;
+    let intros = colophon_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
+    std::fs::write(out.join("lessons.json"), serde_json::to_string_pretty(&intros)? + "\n")?;
     output::write_frequency(out, morph, &stats, 2000)?;
     output::write_report(out, &c.title, &c.sequence_credit, &sources, &stats, corpus.segments().len(), &summaries, &vocab, morph)?;
     eprintln!("wrote {}", out.display());

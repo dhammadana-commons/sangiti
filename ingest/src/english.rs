@@ -79,6 +79,29 @@ pub fn plural_present(base: &str) -> String {
     }
 }
 
+/// First person singular present of a base-form gloss: only "be" changes ("am").
+pub fn first_singular(base: &str) -> String {
+    match base.split_once(' ') {
+        Some(("be", rest)) => format!("am {rest}"),
+        None if base == "be" => "am".into(),
+        _ => base.to_string(),
+    }
+}
+
+/// English subject pronouns for a person and number, preferred first.
+pub fn subject_pronouns(person: &str, plural: bool) -> Vec<&'static str> {
+    match (person, plural) {
+        ("1st", false) => vec!["I"],
+        ("1st", true) => vec!["we"],
+        // "you all" keeps the plural apart in English→target prompts; plain "you" is
+        // still accepted when translating into English.
+        ("2nd", false) => vec!["you"],
+        ("2nd", true) => vec!["you all", "you"],
+        (_, false) => vec!["he", "she", "it"],
+        (_, true) => vec!["they"],
+    }
+}
+
 /// Base-form verb gloss ("go forth") to third person singular ("goes forth"): inflect the first word.
 pub fn third_singular(gloss: &str) -> String {
     let mut words: Vec<String> = gloss.split_whitespace().map(str::to_string).collect();

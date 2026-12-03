@@ -12,9 +12,39 @@ sequence_credit = "Colophon shared opening arc (subject-verb, object, accompanim
 target_text = "perseus:tlg0032.tlg006"
 items_per_direction = 30
 
+[order_source]
+title = "Colophon shared opening arc"
+author = "Colophon"
+edition = "2026 (interim, until the course is re-sequenced after a public-domain primer)"
+licence = "own work"
+note = "Our own three-step opening (subject and verb, object, accompaniment), shared by all languages."
+
 [[lesson]]
 number = 1
 topic = "first and second declension nouns with the article, nominative singular and plural; present tense, third person"
+explain = """
+Greek marks the **subject** with the *nominative* ending and, unlike Latin, has a word for "the": the **article**, which changes to match its noun.
+
+- Nouns in **-ος** (mostly masculine, *ὁ στρατηγός* "the general") make the plural in **-οι**; nouns in **-η / -α** (mostly feminine, *ἡ ἡμέρα* "the day") make it in **-αι**.
+- The article in the nominative: **ὁ, ἡ, τό** (singular), **οἱ, αἱ, τά** (plural).
+- The verb ends in **-ει** for one subject and **-ουσι(ν)** for more than one: *λέγει* "he says", *λέγουσι* "they say".
+"""
+
+[[lesson.table]]
+title = "nominative with the article"
+pos = "noun"
+class = "o masc"
+rows = "case"
+cols = "number"
+row_values = ["nom"]
+
+[[lesson.table]]
+title = "present tense, third person"
+pos = "verb"
+rows = "person"
+cols = "number"
+row_values = ["3rd"]
+filter = { tense = "pres", mood = "ind", voice = "act" }
 
 [[lesson.vocab]]
 pos = "noun"
@@ -39,6 +69,19 @@ slots = [
 [[lesson]]
 number = 2
 topic = "accusative singular and plural: the direct object"
+explain = """
+The **direct object** goes into the *accusative*, and its article follows: **τόν, τήν, τό** / **τούς, τάς, τά**. -ος nouns end in **-ον / -ους**, -η/-α nouns in **-ην (-αν) / -ας**.
+
+*ὁ στρατηγὸς τοὺς στρατιώτας ἄγει* "the general leads the soldiers".
+"""
+
+[[lesson.table]]
+title = "nominative and accusative"
+pos = "noun"
+class = "o masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
 
 [[lesson.vocab]]
 pos = "noun"
@@ -66,6 +109,17 @@ slots = [
 [[lesson]]
 number = 3
 topic = "genitive singular and plural: accompaniment with μετά"
+explain = """
+The *genitive* has many uses. After **μετά** it means "together with": *μετὰ τῶν στρατιωτῶν* "with the soldiers". The genitive article is **τοῦ, τῆς, τοῦ** / **τῶν**.
+"""
+
+[[lesson.table]]
+title = "nominative, accusative, genitive"
+pos = "noun"
+class = "o masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "gen"]
 
 [[lesson.vocab]]
 pos = "noun"

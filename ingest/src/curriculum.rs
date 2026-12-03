@@ -15,13 +15,58 @@ pub struct Curriculum {
     pub title: String,
     /// Credit for the lesson sequence (order only; never text, vocabulary or exercises).
     pub sequence_credit: String,
+    /// Where the lesson order comes from: required, shown in course credits.
+    pub order_source: OrderSource,
     pub target_text: String,
     #[serde(default)]
     pub items_per_direction: usize,
     pub lesson: Vec<Lesson>,
+    /// Reviewed English glosses that replace the dictionary's, keyed by citation form
+    /// (a dictionary's first sense is often not the one the text uses).
+    #[serde(default)]
+    pub glosses: BTreeMap<String, String>,
     /// Remaining lessons in sequence: topics only, not yet encoded.
     #[serde(default)]
     pub outline: Vec<OutlineEntry>,
+}
+
+/// The grammar a curriculum's lesson order follows. Only the order is used, restated in
+/// our own words; `licence` records the book's status (e.g. public domain, all rights
+/// reserved), `note` what was and wasn't taken.
+#[derive(Debug, Deserialize, serde::Serialize, Clone)]
+pub struct OrderSource {
+    pub title: String,
+    pub author: String,
+    pub edition: String,
+    pub licence: String,
+    pub note: String,
+    #[serde(default)]
+    pub url: Option<String>,
+}
+
+/// A paradigm table shown in a lesson's teaching section, filled from the morphology.
+#[derive(Debug, Deserialize, Clone)]
+pub struct TableSpec {
+    pub title: String,
+    pub pos: Pos,
+    /// Inflection class of the example word; the lesson's first new word of this class
+    /// is used, else the commonest in the text.
+    #[serde(default)]
+    pub class: Option<String>,
+    /// Citation form of the example word, overriding the automatic choice.
+    #[serde(default)]
+    pub example: Option<String>,
+    /// Feature shown down the rows and across the columns, e.g. "case" and "number".
+    pub rows: String,
+    pub cols: String,
+    /// Values to show, in order (default: every value present, in grammar order).
+    #[serde(default)]
+    pub row_values: Vec<String>,
+    #[serde(default)]
+    pub col_values: Vec<String>,
+    /// Fixed features for every cell, e.g. { tense = "pres", mood = "ind", voice = "act" }.
+    #[serde(default)]
+    pub filter: BTreeMap<String, String>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -34,6 +79,12 @@ pub struct OutlineEntry {
 pub struct Lesson {
     pub number: u32,
     pub topic: String,
+    /// Teaching text shown before the exercises (Markdown). Original wording only: never
+    /// copied from the grammar the order follows. Reviewed by scholars like the items.
+    #[serde(default)]
+    pub explain: Option<String>,
+    #[serde(default)]
+    pub table: Vec<TableSpec>,
     /// New lemmas introduced, per part of speech.
     pub vocab: Vec<VocabRule>,
     pub template: Vec<Template>,
@@ -95,11 +146,16 @@ pub struct Literal {
 
 /// Values a `$variable` can take.
 pub const VARIABLE_VALUES: &[&str] = &["sg", "pl"];
+/// Values a `$variable` bound to `person` takes.
+pub const PERSON_VALUES: &[&str] = &["1st", "2nd", "3rd"];
 
 impl Curriculum {
     pub fn load(path: &Path) -> Result<Self> {
         let text = std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
         let c: Curriculum = toml::from_str(&text).with_context(|| format!("parsing {}", path.display()))?;
+        if c.order_source.title.trim().is_empty() || c.order_source.licence.trim().is_empty() {
+            bail!("{}: order_source needs a title and a licence status", path.display());
+        }
         for l in &c.lesson {
             for t in &l.template {
                 for name in &t.target_order {
@@ -119,7 +175,7 @@ impl Curriculum {
                         }
                         continue;
                     }
-                    if !t.english.contains(&format!("{{{}}}", s.name)) {
+                    if !t.english.contains(&format!("{{{}}}", s.name)) && !t.english.contains(&format!("{{subj:{}}}", s.name)) {
                         bail!("lesson {} template {}: english pattern lacks {{{}}}", l.number, t.id, s.name);
                     }
                 }

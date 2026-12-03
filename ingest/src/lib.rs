@@ -5,10 +5,12 @@
 //! words; `generate` fills curriculum templates and verifies every form; `output` writes
 //! items, a review spreadsheet and a report. Only `lang/` knows about a specific language.
 
+pub mod conllu;
 pub mod curriculum;
 pub mod english;
 pub mod freq;
 pub mod generate;
+pub mod intro;
 pub mod lang;
 pub mod model;
 pub mod morph;

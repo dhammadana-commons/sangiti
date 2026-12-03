@@ -1,0 +1,161 @@
+# Language pack metadata for Sanskrit. See pli.toml for the fields.
+
+id = "san"
+name = "Sanskrit"
+native_name = "संस्कृतम्"
+# A lotus (drawn for Colophon; currentColor takes the app's accent).
+icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1em" height="1em" fill="currentColor"><path d="M32 8c-5 6-7.5 12.5-7.5 19S27 39.5 32 45c5-5.5 7.5-11.5 7.5-18S37 14 32 8z"/><path d="M13 20c-.6 7.5 1 14 5 19s9.6 7.6 13 8c-1.6-4.6-4.2-10-8-14.6-3.2-3.9-6.6-7.4-10-12.4z"/><path d="M51 20c.6 7.5-1 14-5 19s-9.6 7.6-13 8c1.6-4.6 4.2-10 8-14.6 3.2-3.9 6.6-7.4 10-12.4z"/><path d="M3 32c2.8 6 7 10.2 12.5 12.6 5.4 2.4 11 2.8 16.5 2.4-4.5-3.4-9.6-6.8-15-9.4C12.6 35.6 8 34 3 32z"/><path d="M61 32c-2.8 6-7 10.2-12.5 12.6-5.4 2.4-11 2.8-16.5 2.4 4.5-3.4 9.6-6.8 15-9.4C51.4 35.6 56 34 61 32z"/><rect x="10" y="50" width="44" height="3.2" rx="1.6"/><rect x="17" y="55.5" width="30" height="3" rx="1.5"/></svg>'
+sort = 4
+
+[input]
+default_mode = "tiles"
+scripts = ["Latn"]
+# Learners type IAST. Diacritics are taught but optional in answers for now: each
+# marked letter folds to its plain letter; ṁ is a variant spelling of ṃ.
+fold = { "ṁ" = "ṃ", "ā" = "a", "ī" = "i", "ū" = "u", "ṛ" = "r", "ṝ" = "r", "ḷ" = "l", "ṃ" = "m", "ḥ" = "h", "ṅ" = "n", "ñ" = "n", "ṭ" = "t", "ḍ" = "d", "ṇ" = "n", "ś" = "s", "ṣ" = "s" }
+
+[input.keyboard]
+name = "Sanskrit (IAST)"
+rows = [
+  "a ā i ī u ū ṛ e o",
+  "k g ṅ c j ñ ṭ ḍ ṇ",
+  "t d n p b m y r l",
+  "v ś ṣ s h ṃ ḥ",
+]
+long_press = { a = "ā", i = "ī", u = "ū", r = "ṛ ṝ", m = "ṃ", h = "ḥ", n = "ṅ ñ ṇ", t = "ṭ", d = "ḍ", s = "ś ṣ", l = "ḷ" }
+shortcuts = { aa = "ā", ii = "ī", uu = "ū", ".r" = "ṛ", ".m" = "ṃ", ".h" = "ḥ", '"n' = "ṅ", "~n" = "ñ", ".t" = "ṭ", ".d" = "ḍ", ".n" = "ṇ", '"s' = "ś", ".s" = "ṣ" }
+
+[[text]]
+id = "dcs:bhg"
+title = "Bhagavad Gītā"
+subtitle = "Kṛṣṇa's teaching to Arjuna, Mahābhārata 6.23–40, 18 chapters"
+icon = "🏹"
+source = "Digital Corpus of Sanskrit (Oliver Hellwig), lemmatised and tagged (CC BY 4.0)"
+url = "https://github.com/OliverHellwig/sanskrit"
+
+[[text]]
+id = "dcs:ys"
+title = "Yoga Sūtras"
+subtitle = "Patañjali's 195 aphorisms on yoga, 4 chapters"
+icon = "🧘"
+source = "Digital Corpus of Sanskrit (Oliver Hellwig), lemmatised and tagged (CC BY 4.0)"
+url = "https://github.com/OliverHellwig/sanskrit"
+
+# ---------------------------------------------------------------- script lessons
+# Devanāgarī, the script Sanskrit is usually printed in. Courses use IAST romanisation
+# for answers; these lessons teach reading the script and what each IAST letter sounds
+# like. Sound descriptions are our own approximations for English speakers.
+
+[[script]]
+title = "Devanāgarī: the vowels"
+before_lesson = 1
+explain = """
+Sanskrit is usually printed in **Devanāgarī**, read left to right, with a line along the top joining the letters of a word. This course writes Sanskrit in **IAST**, a romanisation with one letter (or letter + mark) per sound, so you can start reading at once; these script lessons teach the Devanāgarī alongside it.
+
+A line over a vowel in IAST (**ā ī ū**) means it is long: held about twice as long. **e** and **o** are always long. **ṛ** is a vowel: an r with a little vowel sound, as in American "pretty" said quickly.
+
+Two marks follow vowels: **ṃ** (anusvāra, a nasal hum like the n in French "bon") and **ḥ** (visarga, a breath h echoing the vowel before it: *aḥ* ≈ "a-ha").
+"""
+letters = [
+  { glyph = "अ", roman = "a", sound = "short, like the u in 'but'" },
+  { glyph = "आ", roman = "ā", sound = "long, like the a in 'father'" },
+  { glyph = "इ", roman = "i", sound = "short, like the i in 'bit'" },
+  { glyph = "ई", roman = "ī", sound = "long, like the ee in 'feet'" },
+  { glyph = "उ", roman = "u", sound = "short, like the u in 'put'" },
+  { glyph = "ऊ", roman = "ū", sound = "long, like the oo in 'food'" },
+  { glyph = "ऋ", roman = "ṛ", sound = "a vowel r, like the ri in 'rhythm' said quickly" },
+  { glyph = "ए", roman = "e", sound = "long, like the a in 'gate'" },
+  { glyph = "ऐ", roman = "ai", sound = "like the ai in 'aisle'" },
+  { glyph = "ओ", roman = "o", sound = "long, like the o in 'go'" },
+  { glyph = "औ", roman = "au", sound = "like the ow in 'cow'" },
+  { glyph = "ं", roman = "ṃ", sound = "a nasal hum after a vowel" },
+  { glyph = "ः", roman = "ḥ", sound = "a breathy h after a vowel" },
+]
+
+[[script]]
+title = "Devanāgarī: throat and palate consonants"
+before_lesson = 1
+explain = """
+Each consonant letter includes a following short **a**: क is *ka*, not just *k*. The consonants are arranged by where in the mouth they are made, in rows of five: plain, **aspirated** (with a puff of breath, written with **h**), voiced, voiced aspirated, and nasal.
+
+So **kh** is not the ch of "loch" but a k with a breath after it, as in "packhorse"; **gh** as in "doghouse". **c** is always the ch of "church", never a k or s.
+"""
+letters = [
+  { glyph = "क", roman = "ka", sound = "k as in 'skin'" },
+  { glyph = "ख", roman = "kha", sound = "k with a breath, as in 'packhorse'" },
+  { glyph = "ग", roman = "ga", sound = "g as in 'go'" },
+  { glyph = "घ", roman = "gha", sound = "g with a breath, as in 'doghouse'" },
+  { glyph = "ङ", roman = "ṅa", sound = "ng as in 'sing'" },
+  { glyph = "च", roman = "ca", sound = "ch as in 'church'" },
+  { glyph = "छ", roman = "cha", sound = "ch with a breath, as in 'church-hall'" },
+  { glyph = "ज", roman = "ja", sound = "j as in 'jam'" },
+  { glyph = "झ", roman = "jha", sound = "j with a breath, as in 'hedgehog'" },
+  { glyph = "ञ", roman = "ña", sound = "ny as in 'canyon'" },
+]
+
+[[script]]
+title = "Devanāgarī: retroflex and dental consonants"
+before_lesson = 2
+explain = """
+Sanskrit has two sets of t, d and n sounds. The **retroflex** ones, written with a dot below (**ṭ ḍ ṇ**), are made with the tongue tip curled back to the roof of the mouth. The **dental** ones (**t d n**) are made with the tongue against the back of the upper teeth, softer than English t and d.
+
+**th** is a t with a breath ("hothouse"), never the th of "thin".
+"""
+letters = [
+  { glyph = "ट", roman = "ṭa", sound = "t with the tongue curled back" },
+  { glyph = "ठ", roman = "ṭha", sound = "curled-back t with a breath" },
+  { glyph = "ड", roman = "ḍa", sound = "d with the tongue curled back" },
+  { glyph = "ढ", roman = "ḍha", sound = "curled-back d with a breath" },
+  { glyph = "ण", roman = "ṇa", sound = "n with the tongue curled back" },
+  { glyph = "त", roman = "ta", sound = "t with the tongue on the teeth" },
+  { glyph = "थ", roman = "tha", sound = "t with a breath, as in 'hothouse'" },
+  { glyph = "द", roman = "da", sound = "d with the tongue on the teeth" },
+  { glyph = "ध", roman = "dha", sound = "d with a breath, as in 'redhead'" },
+  { glyph = "न", roman = "na", sound = "n with the tongue on the teeth" },
+]
+
+[[script]]
+title = "Devanāgarī: lips, semivowels and hissing sounds"
+before_lesson = 2
+explain = """
+The last row of stops is made with the lips: **p ph b bh m**. Again **ph** is a p with a breath ("uphill"), not an f.
+
+Then come **y r l v** and three hissing sounds: **ś** (sh as in "shine"), **ṣ** (a sh with the tongue curled back) and **s** (as in "sun"); and **h**.
+"""
+letters = [
+  { glyph = "प", roman = "pa", sound = "p as in 'spin'" },
+  { glyph = "फ", roman = "pha", sound = "p with a breath, as in 'uphill'" },
+  { glyph = "ब", roman = "ba", sound = "b as in 'bat'" },
+  { glyph = "भ", roman = "bha", sound = "b with a breath, as in 'clubhouse'" },
+  { glyph = "म", roman = "ma", sound = "m as in 'mat'" },
+  { glyph = "य", roman = "ya", sound = "y as in 'yes'" },
+  { glyph = "र", roman = "ra", sound = "a tapped r" },
+  { glyph = "ल", roman = "la", sound = "l as in 'love'" },
+  { glyph = "व", roman = "va", sound = "between v and w" },
+  { glyph = "श", roman = "śa", sound = "sh as in 'shine'" },
+  { glyph = "ष", roman = "ṣa", sound = "sh with the tongue curled back" },
+  { glyph = "स", roman = "sa", sound = "s as in 'sun'" },
+  { glyph = "ह", roman = "ha", sound = "h as in 'hat'" },
+]
+
+[[script]]
+title = "Devanāgarī: vowel signs"
+before_lesson = 3
+explain = """
+After a consonant, a vowel other than **a** is written as a small sign attached to the consonant, not as a full letter: क *ka* becomes का *kā*, कि *ki*, कु *ku* and so on. The sign for **i** is written before the consonant but read after it.
+
+A small slanting stroke below (्, the *virāma*) cancels the built-in a: क् is plain *k*.
+"""
+letters = [
+  { glyph = "का", roman = "kā", sound = "ka with a long ā" },
+  { glyph = "कि", roman = "ki", sound = "k + short i (the sign comes first)" },
+  { glyph = "की", roman = "kī", sound = "k + long ī" },
+  { glyph = "कु", roman = "ku", sound = "k + short u" },
+  { glyph = "कू", roman = "kū", sound = "k + long ū" },
+  { glyph = "कृ", roman = "kṛ", sound = "k + vowel ṛ" },
+  { glyph = "के", roman = "ke", sound = "k + e" },
+  { glyph = "कै", roman = "kai", sound = "k + ai" },
+  { glyph = "को", roman = "ko", sound = "k + o" },
+  { glyph = "कौ", roman = "kau", sound = "k + au" },
+  { glyph = "क्", roman = "k", sound = "k with no vowel" },
+]

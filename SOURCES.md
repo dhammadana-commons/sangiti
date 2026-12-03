@@ -8,6 +8,8 @@ Every generated item records which sources it came from, so credits and licence 
 | [Digital Pāḷi Dictionary](https://github.com/digitalpalidictionary/dpd-db) | Lemmas, paradigms, sandhi, grammar | CC BY-NC-SA 4.0 (docs site says CC BY-NC 4.0) | All Pāli content inherits NC and SA. Credit DPD and Bhikkhu Bodhirasa. |
 | de Silva, *Pali Primer* (VRI) | Lesson order only | All rights reserved | Sequence credited; no text, vocabulary or exercises copied. |
 | VRI Chaṭṭha Saṅgāyana (tipitaka.org XML) | Not used | Unclear | Avoid unless the licence is clarified. |
+| [Perseus canonical-latinLit](https://github.com/PerseusDL/canonical-latinLit) (Caesar, *De Bello Gallico*, phi0448.phi001) | Latin target text, frequencies | CC BY-SA 4.0 | Fetched by `ingest/scripts/fetch-latin.sh`; never committed. Latin items inherit SA. |
+| [Whitaker's Words](https://github.com/mk270/whitakers-words) (pinned commit e958a5b) | Latin stems, inflections, glosses | Free use and redistribution (William Whitaker's notice) | Credit William Whitaker. Lexicon is fetched, not committed. |
 | Pāli Practice (QotoQot / DhammaBytes) | Not used; prior art only | CC BY-NC-SA (to confirm) | Don't reuse its code. |
 
 Fetched data goes in `data/` (git-ignored).

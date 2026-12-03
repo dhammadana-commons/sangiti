@@ -1,0 +1,97 @@
+# Latin course for reading Caesar, De Bello Gallico.
+#
+# Lesson order: Colophon's shared opening arc (subject and verb; direct object;
+# accompaniment), the same three steps every language starts with, so courses can be
+# compared. Vocabulary comes from frequency in the target text; sentences from templates.
+
+id = "lat-caesar-dbg"
+language = "lat"
+title = "Latin for Caesar's Gallic War"
+sequence_credit = "Colophon shared opening arc (subject-verb, object, accompaniment); own sequence."
+target_text = "perseus:phi0448.phi001"
+items_per_direction = 30
+
+[[lesson]]
+number = 1
+topic = "first and second declension nouns, nominative singular and plural; present tense, third person"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["n1.1 F", "n1.1 M", "n2.1 M"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["v1.1", "v2.1", "v3.1"]
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson]]
+number = 2
+topic = "accusative singular and plural: the direct object; subject-object-verb order"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["n1.1 F", "n1.1 M", "n2.1 M"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["v1.1", "v2.1", "v3.1"]
+require_meta = { trans = "trans" }
+
+[[lesson.template]]
+id = "S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson]]
+number = 3
+topic = "ablative singular and plural: accompaniment with cum"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["n1.1 F", "n1.1 M", "n2.1 M"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["v1.1", "v2.1", "v3.1"]
+
+[[lesson.template]]
+id = "S-with-C-V"
+target_order = ["S", "W", "C", "V"]
+english = "{S} {V} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "W", literal = { headword = "cum", english = "with" } },
+  { name = "C", pos = "noun", features = { case = "abl", number = "$c" } },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-with-C-O-V"
+target_order = ["S", "W", "C", "O", "V"]
+english = "{S} {V} {O} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "W", literal = { headword = "cum", english = "with" } },
+  { name = "C", pos = "noun", features = { case = "abl", number = "$c" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]

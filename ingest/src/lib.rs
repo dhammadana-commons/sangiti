@@ -14,5 +14,6 @@ pub mod model;
 pub mod morph;
 pub mod output;
 pub mod seed;
+pub mod tei;
 pub mod text;
 pub mod vocab;

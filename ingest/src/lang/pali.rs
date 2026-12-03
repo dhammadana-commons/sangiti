@@ -1,0 +1,327 @@
+//! Pāli adapter: SuttaCentral bilara-data (corpus) and the Digital Pāḷi Dictionary
+//! (lexicon and paradigms).
+//!
+//! Input assumptions are checked, not trusted: see `docs/ingestion-contract.md`.
+
+use crate::model::{Features, Lemma, Pos, Segment, SourceInfo};
+use crate::morph::{ParadigmMorphology, ParadigmRow};
+use crate::text::{Corpus, Orthography};
+use anyhow::{bail, Context, Result};
+use std::collections::{BTreeMap, HashMap};
+use std::fs;
+use std::path::{Path, PathBuf};
+use unicode_normalization::UnicodeNormalization;
+
+// ---------------------------------------------------------------- orthography
+
+pub struct PaliOrthography;
+
+impl Orthography for PaliOrthography {
+    fn normalise(&self, s: &str) -> String {
+        // Niggahīta is written ṃ (DPD), ṁ (SuttaCentral) or ŋ (older e-texts). Unify on ṃ.
+        let s: String = s.nfc().collect::<String>().to_lowercase();
+        s.replace('ṁ', "ṃ").replace('ŋ', "ṃ").replace('ɲ', "ñ")
+    }
+
+    fn tokenise(&self, s: &str) -> Vec<String> {
+        s.split(|c: char| c.is_whitespace() || matches!(c, '-' | '—' | '–' | '/'))
+            .map(|w| w.chars().filter(|c| c.is_alphabetic()).collect::<String>())
+            .filter(|w| !w.is_empty())
+            .collect()
+    }
+
+    fn unsandhi(&self, t: &str) -> Vec<String> {
+        // Quotation particle: X + ti / iti. "bhāsissāmīti" -> "bhāsissāmi", "dhammanti" -> "dhammaṃ".
+        let mut out = Vec::new();
+        if let Some(base) = t.strip_suffix("ti") {
+            if let Some(b) = base.strip_suffix('n') {
+                out.push(format!("{b}ṃ"));
+            }
+            out.push(base.to_string());
+            let mut chars: Vec<char> = base.chars().collect();
+            if let Some(last) = chars.last_mut() {
+                let short = match *last { 'ī' => Some('i'), 'ū' => Some('u'), 'ā' => Some('a'), _ => None };
+                if let Some(s) = short {
+                    *last = s;
+                    out.push(chars.iter().collect());
+                }
+            }
+        }
+        out
+    }
+}
+
+// ---------------------------------------------------------------- corpus
+
+/// One collection (e.g. the Majjhima Nikāya) from SuttaCentral bilara-data.
+pub struct BilaraCorpus {
+    segments: Vec<Segment>,
+    info: SourceInfo,
+}
+
+impl BilaraCorpus {
+    /// `root` is a bilara-data checkout; `collection` a path under `root/pli/ms/sutta`, e.g. `mn`.
+    pub fn load(root: &Path, collection: &str, orth: &dyn Orthography) -> Result<Self> {
+        let dir = root.join("root/pli/ms/sutta").join(collection);
+        let mut files: Vec<PathBuf> = fs::read_dir(&dir)
+            .with_context(|| format!("reading {}", dir.display()))?
+            .filter_map(|e| e.ok().map(|e| e.path()))
+            .filter(|p| p.to_string_lossy().ends_with("_root-pli-ms.json"))
+            .collect();
+        if files.is_empty() {
+            bail!("no *_root-pli-ms.json files in {}", dir.display());
+        }
+        // Natural order: mn2 before mn10.
+        files.sort_by_key(|p| {
+            let name = p.file_name().unwrap().to_string_lossy().to_string();
+            let digits: String = name.chars().skip_while(|c| !c.is_ascii_digit()).take_while(|c| c.is_ascii_digit()).collect();
+            (digits.parse::<u32>().unwrap_or(0), name)
+        });
+        let mut segments = Vec::new();
+        for f in files {
+            let raw = fs::read(&f)?;
+            let text = String::from_utf8(raw).with_context(|| format!("{} is not UTF-8", f.display()))?;
+            // serde_json preserves file order only with an ordered map; sort by segment id instead.
+            let map: BTreeMap<String, String> = serde_json::from_str(&text)
+                .with_context(|| format!("{} is not a flat JSON object of segment id -> text", f.display()))?;
+            let mut segs: Vec<(String, String)> = map.into_iter().collect();
+            segs.sort_by(|a, b| segment_key(&a.0).cmp(&segment_key(&b.0)));
+            for (id, t) in segs {
+                let (text_id, _) = id.split_once(':').with_context(|| format!("segment id without ':' : {id}"))?;
+                // Segment x:0.n are titles and headings, not running text.
+                if id.split_once(':').map(|(_, n)| n.starts_with("0.")).unwrap_or(false) {
+                    continue;
+                }
+                segments.push(Segment { text_id: text_id.to_string(), segment_id: id.clone(), text: orth.normalise(&t) });
+            }
+        }
+        let version = git_head(root).unwrap_or_else(|| "unknown".into());
+        Ok(Self {
+            segments,
+            info: SourceInfo {
+                id: format!("suttacentral:{collection}"),
+                name: format!("SuttaCentral bilara-data, Mahāsaṅgīti Pāli, {collection}"),
+                licence: "CC0-1.0".into(),
+                version,
+                conditions: "SuttaCentral asks that its texts not be used for AI projects. Used here for counting only; no text is sent to an AI.".into(),
+            },
+        })
+    }
+}
+
+fn segment_key(id: &str) -> Vec<u32> {
+    id.split(|c: char| !c.is_ascii_digit()).filter(|s| !s.is_empty()).map(|s| s.parse().unwrap_or(0)).collect()
+}
+
+impl Corpus for BilaraCorpus {
+    fn info(&self) -> SourceInfo {
+        self.info.clone()
+    }
+    fn segments(&self) -> &[Segment] {
+        &self.segments
+    }
+}
+
+pub fn git_head(dir: &Path) -> Option<String> {
+    let out = std::process::Command::new("git").arg("-C").arg(dir).args(["rev-parse", "HEAD"]).output().ok()?;
+    out.status.success().then(|| String::from_utf8_lossy(&out.stdout).trim().to_string())
+}
+
+// ---------------------------------------------------------------- lexicon
+
+pub struct DpdLexicon {
+    pub morphology: ParadigmMorphology,
+    /// Forms with enclitics attached, from DPD's `inflections_api_ca_eva_iti` column.
+    pub enclitic_forms: Vec<(String, usize)>,
+    pub info: SourceInfo,
+}
+
+/// Map one DPD grammar tag (e.g. `masc nom sg`, `reflx pr 3rd pl`) to features.
+pub fn dpd_tag_features(tag: &str) -> Option<Features> {
+    let mut f = Features::new();
+    for t in tag.split_whitespace() {
+        let (k, v) = match t {
+            "masc" | "fem" | "nt" | "x" => ("gender", t),
+            "nom" | "acc" | "instr" | "dat" | "abl" | "gen" | "loc" | "voc" => ("case", t),
+            "sg" | "pl" => ("number", t),
+            "1st" | "2nd" | "3rd" => ("person", t),
+            "pr" | "imp" | "opt" | "fut" | "aor" | "perf" | "imperf" | "cond" => ("tense", t),
+            "reflx" => ("voice", t),
+            "in" | "comps" => return None, // "in comps": compound-initial form, not a word
+            other => ("other", other),
+        };
+        f.insert(k.to_string(), v.to_string());
+    }
+    (!f.is_empty()).then_some(f)
+}
+
+fn dpd_pos(pos: &str) -> (Pos, Features) {
+    match pos {
+        "masc" | "fem" | "nt" => (Pos::Noun, [("gender".to_string(), pos.to_string())].into()),
+        "pr" => (Pos::Verb, Features::new()),
+        "adj" | "pp" | "prp" | "ptp" => (Pos::Adjective, Features::new()),
+        "pron" => (Pos::Pronoun, Features::new()),
+        "ind" | "prefix" | "sandhi" | "idiom" => (Pos::Particle, Features::new()),
+        _ => (Pos::Other, Features::new()),
+    }
+}
+
+/// First gloss of a DPD meaning: `man; male; person` -> `man`; strips parentheses.
+pub fn glosses(meaning_1: &str, meaning_2: &str) -> Vec<String> {
+    let src = if meaning_1.trim().is_empty() { meaning_2 } else { meaning_1 };
+    src.split(';')
+        .map(|g| {
+            let mut s = String::new();
+            let mut depth = 0;
+            for c in g.chars() {
+                match c {
+                    '(' => depth += 1,
+                    ')' => depth -= 1,
+                    _ if depth == 0 => s.push(c),
+                    _ => {}
+                }
+            }
+            s.split_whitespace().collect::<Vec<_>>().join(" ")
+        })
+        .filter(|g| !g.is_empty())
+        .collect()
+}
+
+impl DpdLexicon {
+    /// `root` is a dpd-db checkout with `db/backup_tsv/dpd_headwords_part_*.tsv` and
+    /// `db/inflections/templates/*.tsv`.
+    pub fn load(root: &Path, orth: &dyn Orthography) -> Result<Self> {
+        let paradigms = load_templates(&root.join("db/inflections/templates"), orth)?;
+        let dir = root.join("db/backup_tsv");
+        let mut parts: Vec<PathBuf> = fs::read_dir(&dir)
+            .with_context(|| format!("reading {}", dir.display()))?
+            .filter_map(|e| e.ok().map(|e| e.path()))
+            .filter(|p| p.file_name().unwrap().to_string_lossy().starts_with("dpd_headwords_part_"))
+            .collect();
+        parts.sort();
+        if parts.is_empty() {
+            bail!("no dpd_headwords_part_*.tsv in {}", dir.display());
+        }
+        let mut lemmas = Vec::new();
+        let mut stems = Vec::new();
+        let mut enclitic_forms = Vec::new();
+        for p in parts {
+            let mut rdr = csv::ReaderBuilder::new().delimiter(b'\t').flexible(true).from_path(&p)?;
+            let headers = rdr.headers()?.clone();
+            let col = |name: &str| headers.iter().position(|h| h == name).with_context(|| format!("column {name} missing in {}", p.display()));
+            let (c_id, c_lemma, c_pos, c_m1, c_m2, c_stem, c_pattern, c_trans, c_plus, c_api) = (
+                col("id")?, col("lemma_1")?, col("pos")?, col("meaning_1")?, col("meaning_2")?, col("stem")?,
+                col("pattern")?, col("trans")?, col("plus_case")?, col("inflections_api_ca_eva_iti")?,
+            );
+            let (c_grammar, c_compound) = (col("grammar")?, col("compound_type")?);
+            for rec in rdr.records() {
+                let rec = rec?;
+                let g = |i: usize| rec.get(i).unwrap_or("");
+                let headword = orth.normalise(g(c_lemma));
+                let citation = headword.split_whitespace().next().unwrap_or("").to_string();
+                let (pos, inherent) = dpd_pos(g(c_pos));
+                let m1 = g(c_m1);
+                let first_gloss = m1.split(';').next().unwrap_or("");
+                let is_name = first_gloss.contains("name of") || first_gloss.contains("proper name");
+                let stem_raw = g(c_stem);
+                let grammar = g(c_grammar);
+                let dpd_pos = g(c_pos);
+                // Entries that are not independent inflecting words: letters, roots, affixes;
+                // compound-initial forms ("in comps"); and headwords that are themselves an
+                // inflected form of another lemma ("masc, nom pl of bhikkhu").
+                let not_a_word = matches!(dpd_pos, "letter" | "root" | "suffix" | "prefix" | "cs" | "ve")
+                    || grammar.contains("in comps")
+                    || grammar.split(',').any(|p| p.trim() == "prefix")
+                    || is_form_entry(grammar);
+                let stem = if stem_raw == "*" { String::new() } else { orth.normalise(&stem_raw.replace('!', "")) };
+                let uninflected = stem_raw == "-" && !not_a_word;
+                let class = if stem_raw == "-" || not_a_word { String::new() } else { g(c_pattern).to_string() };
+                let mut meta = BTreeMap::new();
+                meta.insert("dpd_pos".into(), g(c_pos).to_string());
+                if !g(c_trans).is_empty() { meta.insert("trans".into(), g(c_trans).to_string()); }
+                if !g(c_plus).is_empty() { meta.insert("plus_case".into(), g(c_plus).to_string()); }
+                if !g(c_compound).is_empty() || grammar.split(',').any(|p| p.trim() == "comp") {
+                    meta.insert("compound".into(), "yes".into());
+                }
+                if not_a_word { meta.insert("not_a_word".into(), "yes".into()); }
+                let idx = lemmas.len();
+                for f in g(c_api).split(',').filter(|f| !f.is_empty()) {
+                    enclitic_forms.push((orth.normalise(f), idx));
+                }
+                lemmas.push(Lemma {
+                    id: format!("dpd:{}", g(c_id)),
+                    headword,
+                    citation,
+                    pos,
+                    class,
+                    inherent,
+                    glosses: glosses(m1, g(c_m2)),
+                    meta,
+                    is_name,
+                    uninflected,
+                });
+                stems.push(stem);
+            }
+        }
+        let version = git_head(root).unwrap_or_else(|| "unknown".into());
+        Ok(Self {
+            morphology: ParadigmMorphology::new(lemmas, stems, paradigms),
+            enclitic_forms,
+            info: SourceInfo {
+                id: "dpd".into(),
+                name: "Digital Pāḷi Dictionary (Bodhirasa Bhikkhu)".into(),
+                licence: "CC-BY-NC-SA-4.0".into(),
+                version,
+                conditions: "Non-commercial, share-alike: everything derived from DPD inherits CC BY-NC-SA 4.0.".into(),
+            },
+        })
+    }
+}
+
+/// "masc, nom pl of bhikkhu", "pr, opt 3rd sg of bhavati": the headword is itself one
+/// inflected form of another lemma, so its "paradigm" would only add spurious analyses.
+fn is_form_entry(grammar: &str) -> bool {
+    grammar.split(',').any(|part| {
+        let w: Vec<&str> = part.split_whitespace().collect();
+        match w.iter().position(|x| *x == "of") {
+            Some(i) => w[..i].iter().any(|x| *x == "sg" || *x == "pl"),
+            None => false,
+        }
+    })
+}
+
+/// DPD inflection templates: first row is a header; each later row is a label followed
+/// by (endings, tag) pairs, endings comma-separated.
+fn load_templates(dir: &Path, orth: &dyn Orthography) -> Result<HashMap<String, Vec<ParadigmRow>>> {
+    let mut out = HashMap::new();
+    for e in fs::read_dir(dir).with_context(|| format!("reading {}", dir.display()))? {
+        let p = e?.path();
+        if p.extension().map(|x| x != "tsv").unwrap_or(true) {
+            continue;
+        }
+        let text = fs::read_to_string(&p).with_context(|| format!("{} is not UTF-8", p.display()))?;
+        let mut lines = text.lines();
+        let header = lines.next().unwrap_or("");
+        let name = header.split('\t').next().unwrap_or("").trim().to_string();
+        let mut rows = Vec::new();
+        for line in lines {
+            let cells: Vec<&str> = line.split('\t').collect();
+            for pair in cells.get(1..).unwrap_or(&[]).chunks(2) {
+                let (endings, tag) = (pair[0].trim(), pair.get(1).map(|s| s.trim()).unwrap_or(""));
+                if endings.is_empty() || tag.is_empty() {
+                    continue;
+                }
+                let Some(features) = dpd_tag_features(tag) else { continue };
+                let endings = endings.split(',').map(|e| orth.normalise(e.trim())).filter(|e| !e.is_empty()).collect();
+                rows.push(ParadigmRow { endings, features });
+            }
+        }
+        if !name.is_empty() {
+            out.insert(name, rows);
+        }
+    }
+    if out.is_empty() {
+        bail!("no inflection templates in {}", dir.display());
+    }
+    Ok(out)
+}

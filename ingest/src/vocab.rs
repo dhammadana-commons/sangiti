@@ -1,0 +1,80 @@
+//! Pick each lesson's new vocabulary: the most frequent lemmas in the target text whose
+//! inflection class the curriculum has taught by that lesson.
+
+use crate::curriculum::{Curriculum, VocabRule};
+use crate::english;
+use crate::freq::CorpusStats;
+use crate::model::{Lemma, Pos};
+use crate::morph::Morphology;
+use std::collections::{BTreeMap, HashSet};
+
+#[derive(Debug, Clone)]
+pub struct LessonVocab {
+    pub lesson: u32,
+    pub new: Vec<usize>,
+    pub cumulative: Vec<usize>,
+}
+
+pub fn meta_matches(l: &Lemma, require: &BTreeMap<String, String>) -> bool {
+    require.iter().all(|(k, v)| l.meta.get(k) == Some(v))
+}
+
+/// Why a lemma can't be vocabulary for this rule, or None if it can.
+pub fn exclusion(l: &Lemma, rule: &VocabRule) -> Option<&'static str> {
+    if l.pos != rule.pos {
+        return Some("pos");
+    }
+    if !rule.classes.contains(&l.class) {
+        return Some("class not taught");
+    }
+    if l.is_name {
+        return Some("proper name");
+    }
+    if l.meta.contains_key("not_a_word") {
+        return Some("not an independent word");
+    }
+    if !rule.allow_compounds && l.meta.contains_key("compound") {
+        return Some("compound");
+    }
+    let Some(g) = l.glosses.first() else { return Some("no gloss") };
+    if l.pos == Pos::Verb && !english::is_finite_3sg(g) {
+        return Some("gloss not an English 3sg verb");
+    }
+    if !meta_matches(l, &rule.require_meta) {
+        return Some("metadata filter");
+    }
+    None
+}
+
+pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Vec<LessonVocab> {
+    let lemmas = morph.lemmas();
+    let mut order: Vec<usize> = (0..lemmas.len()).filter(|&i| stats.lemma_count[i] > 0.0).collect();
+    order.sort_by(|&a, &b| stats.lemma_count[b].total_cmp(&stats.lemma_count[a]).then(a.cmp(&b)));
+    let mut chosen: Vec<usize> = Vec::new();
+    // A citation form shared with a proper name (ānanda "joy" / Ānanda) is excluded: the
+    // corpus counts can't tell the homonyms apart, and the name usually dominates.
+    let mut citations: HashSet<String> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.clone()).collect();
+    let mut out = Vec::new();
+    for lesson in &c.lesson {
+        let mut new = Vec::new();
+        for rule in &lesson.vocab {
+            let mut taken = 0;
+            for &i in &order {
+                if taken == rule.count {
+                    break;
+                }
+                let l = &lemmas[i];
+                // Homonyms share every form, so a learner can't tell them apart: one per citation form.
+                if chosen.contains(&i) || citations.contains(&l.citation) || exclusion(l, rule).is_some() {
+                    continue;
+                }
+                chosen.push(i);
+                citations.insert(l.citation.clone());
+                new.push(i);
+                taken += 1;
+            }
+        }
+        out.push(LessonVocab { lesson: lesson.number, new, cumulative: chosen.clone() });
+    }
+    out
+}

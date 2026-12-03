@@ -1,0 +1,135 @@
+# Pāli course for reading the Majjhima Nikāya.
+#
+# Lesson ORDER follows Lily de Silva, "Pali Primer" (Vipassana Research Institute),
+# 2008 e-text edition. Only the sequence of grammar topics is used, restated in our own
+# words. No text, vocabulary lists or exercises are taken from the book: vocabulary comes
+# from frequency in the target text, sentences from the templates below.
+
+id = "pli-desilva-mn"
+language = "pli"
+title = "Pāli for the Majjhima Nikāya"
+sequence_credit = "grammar sequence after Lily de Silva, Pali Primer (VRI); order only, nothing copied."
+target_text = "suttacentral:mn"
+items_per_direction = 30
+
+# ------------------------------------------------------------------ lesson 1
+[[lesson]]
+number = 1
+topic = "a-stem masculine nouns, nominative singular and plural; present tense, third person"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ati pr"]
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pr", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 2
+[[lesson]]
+number = 2
+topic = "a-stem masculine nouns, accusative singular and plural (direct object, goal of motion)"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ati pr"]
+require_meta = { trans = "trans" }
+
+[[lesson.template]]
+id = "S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pr", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ lesson 3
+[[lesson]]
+number = 3
+topic = "a-stem masculine nouns, instrumental singular and plural (means; accompaniment with saddhiṃ)"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ati pr"]
+
+[[lesson.template]]
+id = "S-C-with-V"
+target_order = ["S", "C", "W", "V"]
+english = "{S} {V} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "C", pos = "noun", features = { case = "instr", number = "$c" } },
+  { name = "W", literal = { headword = "saddhiṃ", accept = ["saha"], english = "with" } },
+  { name = "V", pos = "verb", features = { tense = "pr", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-C-with-O-V"
+target_order = ["S", "C", "W", "O", "V"]
+english = "{S} {V} {O} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "C", pos = "noun", features = { case = "instr", number = "$c" } },
+  { name = "W", literal = { headword = "saddhiṃ", accept = ["saha"], english = "with" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pr", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ not yet encoded
+# Topic sequence only, in our own words, to be encoded lesson by lesson.
+outline = [
+  { number = 4, topic = "a-stem masculine nouns: ablative" },
+  { number = 5, topic = "a-stem masculine nouns: dative" },
+  { number = 6, topic = "a-stem masculine nouns: genitive" },
+  { number = 7, topic = "a-stem masculine nouns: locative" },
+  { number = 8, topic = "a-stem masculine nouns: vocative; a-stem neuter nouns" },
+  { number = 9, topic = "absolutive (gerund)" },
+  { number = 10, topic = "infinitive" },
+  { number = 11, topic = "present participle, masculine and neuter" },
+  { number = 12, topic = "present tense, all persons" },
+  { number = 13, topic = "present tense, other verb classes" },
+  { number = 14, topic = "future tense" },
+  { number = 15, topic = "optative" },
+  { number = 16, topic = "imperative" },
+  { number = 17, topic = "past tense (aorist)" },
+  { number = 18, topic = "ā-stem feminine nouns" },
+  { number = 19, topic = "past participle" },
+  { number = 20, topic = "i- and ī-stem feminine nouns" },
+  { number = 21, topic = "present participle, feminine" },
+  { number = 22, topic = "future passive participle" },
+  { number = 23, topic = "causative verbs" },
+  { number = 24, topic = "u-stem feminine nouns" },
+  { number = 25, topic = "i-stem masculine nouns" },
+  { number = 26, topic = "ī-stem masculine nouns" },
+  { number = 27, topic = "u- and ū-stem masculine nouns" },
+  { number = 28, topic = "agent nouns and kinship nouns (-ar stems)" },
+  { number = 29, topic = "i- and u-stem neuter nouns" },
+  { number = 30, topic = "adjectives in -vantu and -mantu" },
+  { number = 31, topic = "personal pronouns" },
+  { number = 32, topic = "relative, demonstrative and interrogative pronouns" },
+]

@@ -1,0 +1,120 @@
+//! Morphology interface plus a generic stem + ending implementation.
+//!
+//! `ParadigmMorphology` covers any language whose inflection can be written as
+//! "stem + ending, per paradigm class" (Pāli via DPD, and in principle Latin, Greek or
+//! Sanskrit paradigm tables). Languages that need something else (e.g. Akkadian root
+//! and pattern morphology) implement `Morphology` directly.
+
+use crate::model::{Analysis, Features, Lemma};
+use std::collections::{HashMap, HashSet};
+
+pub trait Morphology {
+    fn lemmas(&self) -> &[Lemma];
+    /// All analyses of a normalised surface form.
+    fn analyse(&self, form: &str) -> &[Analysis];
+    /// Every form of `lemma` whose features match `want` exactly (see `features_match`).
+    fn generate(&self, lemma: usize, want: &Features) -> Vec<String>;
+    /// Every (form, features) pair of a lemma.
+    fn paradigm(&self, lemma: usize) -> Vec<(String, Features)>;
+}
+
+/// `have` matches `want` when every wanted key has the wanted value, and every other key
+/// in `have` is an inherent feature of the lemma (so e.g. reflexive-voice forms are not
+/// returned when the active voice was asked for by leaving `voice` unset).
+pub fn features_match(have: &Features, want: &Features, inherent: &Features) -> bool {
+    want.iter().all(|(k, v)| have.get(k) == Some(v))
+        && have
+            .keys()
+            .all(|k| want.contains_key(k) || inherent.contains_key(k))
+}
+
+/// One row of a paradigm table: alternative endings sharing one feature bundle.
+#[derive(Debug, Clone)]
+pub struct ParadigmRow {
+    pub endings: Vec<String>,
+    pub features: Features,
+}
+
+pub struct ParadigmMorphology {
+    pub lemmas: Vec<Lemma>,
+    pub stems: Vec<String>,
+    pub paradigms: HashMap<String, Vec<ParadigmRow>>,
+    index: HashMap<String, Vec<Analysis>>,
+    empty: Vec<Analysis>,
+}
+
+impl ParadigmMorphology {
+    pub fn new(
+        lemmas: Vec<Lemma>,
+        stems: Vec<String>,
+        paradigms: HashMap<String, Vec<ParadigmRow>>,
+    ) -> Self {
+        assert_eq!(lemmas.len(), stems.len());
+        Self { lemmas, stems, paradigms, index: HashMap::new(), empty: Vec::new() }
+    }
+
+    /// Index every generated form that occurs in `vocabulary` (the corpus's distinct
+    /// tokens). Indexing only attested forms keeps memory small for large lexicons.
+    pub fn build_index(&mut self, vocabulary: &HashSet<String>) {
+        let mut index: HashMap<String, Vec<Analysis>> = HashMap::new();
+        for lemma in 0..self.lemmas.len() {
+            for (form, features) in self.paradigm(lemma) {
+                if vocabulary.contains(&form) {
+                    let a = Analysis { lemma, features: Some(features) };
+                    let entry = index.entry(form).or_default();
+                    if !entry.contains(&a) {
+                        entry.push(a);
+                    }
+                }
+            }
+        }
+        self.index = index;
+    }
+
+    /// Add analyses that map a form to a lemma without features (e.g. a source's list of
+    /// forms with enclitics attached). Ignored when the form already has a full analysis
+    /// for that lemma.
+    pub fn add_untagged(&mut self, form: String, lemma: usize) {
+        let entry = self.index.entry(form).or_default();
+        if !entry.iter().any(|a| a.lemma == lemma) {
+            entry.push(Analysis { lemma, features: None });
+        }
+    }
+}
+
+impl Morphology for ParadigmMorphology {
+    fn lemmas(&self) -> &[Lemma] {
+        &self.lemmas
+    }
+
+    fn analyse(&self, form: &str) -> &[Analysis] {
+        self.index.get(form).map(|v| v.as_slice()).unwrap_or(&self.empty)
+    }
+
+    fn generate(&self, lemma: usize, want: &Features) -> Vec<String> {
+        let inherent = &self.lemmas[lemma].inherent;
+        self.paradigm(lemma)
+            .into_iter()
+            .filter(|(_, f)| features_match(f, want, inherent))
+            .map(|(form, _)| form)
+            .collect()
+    }
+
+    fn paradigm(&self, lemma: usize) -> Vec<(String, Features)> {
+        let l = &self.lemmas[lemma];
+        if l.uninflected {
+            return vec![(l.citation.clone(), l.inherent.clone())];
+        }
+        let Some(rows) = self.paradigms.get(&l.class) else { return Vec::new() };
+        let stem = &self.stems[lemma];
+        let mut out = Vec::new();
+        for row in rows {
+            let mut f = l.inherent.clone();
+            f.extend(row.features.clone());
+            for e in &row.endings {
+                out.push((format!("{stem}{e}"), f.clone()));
+            }
+        }
+        out
+    }
+}

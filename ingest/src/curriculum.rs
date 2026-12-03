@@ -74,6 +74,11 @@ pub struct Slot {
     pub features: BTreeMap<String, String>,
     #[serde(default)]
     pub require_meta: BTreeMap<String, String>,
+    /// For `pos = "article"`: the noun slot whose case, number and gender the article
+    /// takes. That slot must come earlier in `slots`. Articles add no English word (the
+    /// noun's "the" already covers them).
+    #[serde(default)]
+    pub agree: Option<String>,
     /// Fixed word (e.g. a postposition), looked up by headword and verified like any form.
     #[serde(default)]
     pub literal: Option<Literal>,
@@ -105,6 +110,14 @@ impl Curriculum {
                 for s in &t.slots {
                     if s.literal.is_none() && s.pos.is_none() {
                         bail!("lesson {} template {} slot {}: needs pos or literal", l.number, t.id, s.name);
+                    }
+                    if s.pos == Some(Pos::Article) {
+                        let Some(a) = &s.agree else { bail!("lesson {} template {} slot {}: article needs agree", l.number, t.id, s.name) };
+                        let before = t.slots.iter().take_while(|x| x.name != s.name).any(|x| &x.name == a && x.pos == Some(Pos::Noun));
+                        if !before {
+                            bail!("lesson {} template {} slot {}: agree must name an earlier noun slot", l.number, t.id, s.name);
+                        }
+                        continue;
                     }
                     if !t.english.contains(&format!("{{{}}}", s.name)) {
                         bail!("lesson {} template {}: english pattern lacks {{{}}}", l.number, t.id, s.name);

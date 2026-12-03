@@ -127,6 +127,12 @@ impl<'a> Generator<'a> {
         c.first().copied()
     }
 
+    /// The language's article: the most frequent lemma with `Pos::Article`.
+    fn find_article(&self) -> Option<usize> {
+        let lemmas = self.morph.lemmas();
+        (0..lemmas.len()).filter(|&i| lemmas[i].pos == Pos::Article).max_by(|&a, &b| self.stats.lemma_count[a].total_cmp(&self.stats.lemma_count[b]))
+    }
+
     /// Pick the canonical form among alternative endings: the ending most used across the
     /// whole class in the target text, discounted by the form's number of readings in its
     /// own paradigm (sāvakena over sāvakā for instr sg; sāvakā over archaic sāvakāse for nom pl).
@@ -153,7 +159,7 @@ impl<'a> Generator<'a> {
     /// the same class in the target text. Cached per (class, features).
     fn class_ending_scores(&self, lemma: usize, want: &Features, n: usize) -> Vec<u64> {
         let lemmas = self.morph.lemmas();
-        let key = (lemmas[lemma].class.clone(), crate::model::features_label(want));
+        let key = (lemmas[lemma].class.clone(), format!("{}#{n}", crate::model::features_label(want)));
         if let Some(v) = self.ending_cache.borrow().get(&key) {
             return v.clone();
         }
@@ -256,6 +262,32 @@ impl<'a> Generator<'a> {
                     continue;
                 }
                 (None, Some(l)) => l,
+                (None, None) if slot.pos == Some(Pos::Article) => {
+                    // Agreement: case and number from the noun slot, gender from the noun.
+                    let head = slot.agree.as_deref().and_then(|a| slots.iter().find(|f: &&FilledSlot| f.slot == a))?;
+                    let noun = lemmas.iter().position(|l| l.id == head.lemma_id)?;
+                    let art = self.find_article()?;
+                    let mut want = head.features.clone();
+                    want.retain(|k, _| k == "case" || k == "number");
+                    want.insert("gender".into(), lemmas[noun].inherent.get("gender")?.clone());
+                    let forms = self.morph.generate(art, &want);
+                    if forms.is_empty() {
+                        return None;
+                    }
+                    let form = self.canonical(art, &want, &forms);
+                    ok &= self.verify_slot(art, &want, &form, &mut checks);
+                    slots.push(FilledSlot {
+                        slot: slot.name.clone(),
+                        lemma_id: lemmas[art].id.clone(),
+                        headword: lemmas[art].headword.clone(),
+                        features: want,
+                        form,
+                        accepted_forms: forms,
+                        english: String::new(),
+                        new_in_lesson: false,
+                    });
+                    continue;
+                }
                 (None, None) => return None,
             };
             let want = bind(&slot.features, vars);
@@ -372,7 +404,7 @@ impl<'a> Generator<'a> {
                 .slots
                 .iter()
                 .map(|s| {
-                    if s.literal.is_some() {
+                    if s.literal.is_some() || s.pos == Some(Pos::Article) {
                         vec![None]
                     } else {
                         v.cumulative

@@ -57,6 +57,26 @@ impl ParadigmMorphology {
         Self { lemmas, stems, paradigms, index: HashMap::new(), empty: Vec::new() }
     }
 
+    /// Morphology from attested forms only, for languages whose sources are annotated
+    /// corpora rather than paradigm tables (a treebank gives form + lemma + features per
+    /// token). Each lemma gets its own table of the forms seen; nothing is generated
+    /// beyond them, so every form the pipeline produces is attested.
+    pub fn attested(mut lemmas: Vec<Lemma>, forms: Vec<Vec<(String, Features)>>) -> Self {
+        assert_eq!(lemmas.len(), forms.len());
+        let mut paradigms = HashMap::new();
+        for (l, fs) in lemmas.iter_mut().zip(forms) {
+            if l.uninflected {
+                continue;
+            }
+            let key = format!("attested:{}", l.id);
+            l.meta.insert("paradigm".into(), key.clone());
+            let rows = fs.into_iter().map(|(form, features)| ParadigmRow { endings: vec![form], features, stem: 0 }).collect();
+            paradigms.insert(key, rows);
+        }
+        let stems = vec![vec![Some(String::new())]; lemmas.len()];
+        Self::new(lemmas, stems, paradigms)
+    }
+
     /// Index every generated form that occurs in `vocabulary` (the corpus's distinct
     /// tokens). Indexing only attested forms keeps memory small for large lexicons.
     pub fn build_index(&mut self, vocabulary: &HashSet<String>) {
@@ -109,7 +129,10 @@ impl Morphology for ParadigmMorphology {
         if l.uninflected {
             return vec![(l.citation.clone(), l.inherent.clone())];
         }
-        let Some(rows) = self.paradigms.get(&l.class) else { return Vec::new() };
+        // `meta.paradigm` overrides the class as the table key (attested-form lexicons
+        // keep a teaching class like `o masc` while each lemma has its own table).
+        let key = l.meta.get("paradigm").unwrap_or(&l.class);
+        let Some(rows) = self.paradigms.get(key) else { return Vec::new() };
         let mut out = Vec::new();
         for row in rows {
             let Some(Some(stem)) = self.stems[lemma].get(row.stem) else { continue };

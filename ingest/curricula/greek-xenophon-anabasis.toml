@@ -1,0 +1,106 @@
+# Ancient Greek course for reading Xenophon, Anabasis.
+#
+# Lesson order: Colophon's shared opening arc (subject and verb; direct object;
+# accompaniment). Vocabulary comes from frequency in the target text. Morphology is
+# attested-only (GLAUx annotations), so every form in an exercise occurs in the Anabasis.
+# Nouns take the article, which agrees with them (slots with pos = "article").
+
+id = "grc-xenophon-anabasis"
+language = "grc"
+title = "Greek for Xenophon's Anabasis"
+sequence_credit = "Colophon shared opening arc (subject-verb, object, accompaniment); own sequence."
+target_text = "perseus:tlg0032.tlg006"
+items_per_direction = 30
+
+[[lesson]]
+number = 1
+topic = "first and second declension nouns with the article, nominative singular and plural; present tense, third person"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["o masc", "o fem", "o neut", "a fem", "a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ω"]
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["AS", "S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "AS", pos = "article", agree = "S" },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson]]
+number = 2
+topic = "accusative singular and plural: the direct object"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["o masc", "o fem", "o neut", "a fem", "a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ω"]
+require_meta = { trans = "trans" }
+
+[[lesson.template]]
+id = "S-O-V"
+target_order = ["AS", "S", "AO", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "AS", pos = "article", agree = "S" },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "AO", pos = "article", agree = "O" },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson]]
+number = 3
+topic = "genitive singular and plural: accompaniment with μετά"
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["o masc", "o fem", "o neut", "a fem", "a masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["ω"]
+
+[[lesson.template]]
+id = "S-with-C-V"
+target_order = ["AS", "S", "W", "AC", "C", "V"]
+english = "{S} {V} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "AS", pos = "article", agree = "S" },
+  { name = "W", literal = { headword = "μετά", english = "with" } },
+  { name = "C", pos = "noun", features = { case = "gen", number = "$c" } },
+  { name = "AC", pos = "article", agree = "C" },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-with-C-O-V"
+target_order = ["AS", "S", "W", "AC", "C", "AO", "O", "V"]
+english = "{S} {V} {O} {W} {C}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "AS", pos = "article", agree = "S" },
+  { name = "W", literal = { headword = "μετά", english = "with" } },
+  { name = "C", pos = "noun", features = { case = "gen", number = "$c" } },
+  { name = "AC", pos = "article", agree = "C" },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "AO", pos = "article", agree = "O" },
+  { name = "V", pos = "verb", features = { tense = "pres", voice = "act", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]

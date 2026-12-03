@@ -18,6 +18,8 @@ pub enum Pos {
     Verb,
     Adjective,
     Pronoun,
+    /// Inflected article; filled by agreement with a noun slot (see `Slot::agree`).
+    Article,
     Particle,
     Other,
 }

@@ -92,13 +92,14 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
     for lesson in &c.lesson {
         let mut new = Vec::new();
         for rule in &lesson.vocab {
-            // Words whose taught forms the text uses come first, by how often; the rest
-            // (none of those forms in the text) follow by overall frequency.
+            // Most frequent roots first (all forms of the root counted). A root whose forms
+            // taught in this lesson never occur in the text waits: it would have no
+            // attested exercises here, and comes back in the lesson that teaches its forms.
             let mut ranked: Vec<(u64, usize)> = order
                 .iter()
                 .map(|&i| (taught_forms_count(lesson, &lemmas[i], i, morph, stats).unwrap_or(1), i))
                 .collect();
-            ranked.sort_by(|a, b| (b.0 > 0).cmp(&(a.0 > 0)).then(b.0.cmp(&a.0)));
+            ranked.sort_by(|a, b| (b.0 > 0).cmp(&(a.0 > 0))); // stable: keeps root-frequency order
             let mut taken = 0;
             for &(_, i) in &ranked {
                 if taken == rule.count {

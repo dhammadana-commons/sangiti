@@ -1,20 +1,20 @@
 ﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
-1,noun,jñāna,dcs:jñāna,a neut,knowledge,8.0,8
 1,noun,citta,dcs:citta,a neut,mind,12.0,12
 1,noun,artha,dcs:artha,a masc,object,8.0,6
-1,noun,abhāva,dcs:abhāva,a masc,absence,6.0,4
-1,noun,kaivalya,dcs:kaivalya,a neut,liberation,3.0,3
+1,noun,jñāna,dcs:jñāna,a neut,knowledge,8.0,8
 1,noun,duḥkha,dcs:duḥkha,a neut,suffering,7.9,7
+1,noun,abhāva,dcs:abhāva,a masc,absence,6.0,4
+1,noun,pratyaya,dcs:pratyaya,a masc,confidence,6.0,6
+1,noun,dhyāna,dcs:dhyāna,a neut,meditation,5.0,5
 1,noun,jaya,dcs:jaya,a masc,mastery,5.0,5
+1,noun,sukha,dcs:sukha,a neut,ease,4.9,5
 1,noun,abhyāsa,dcs:abhyāsa,a masc,practice,4.0,4
-1,noun,praṇidhāna,dcs:praṇidhāna,a neut,devotion,4.0,4
-1,noun,saṃyoga,dcs:saṃyoga,a masc,union,4.0,4
 2,noun,viṣaya,dcs:viṣaya,a masc,sense object,7.0,7
-2,noun,bhoga,dcs:bhoga,a masc,experience,3.0,3
-2,noun,viśeṣa,dcs:viśeṣa,a masc,distinction,3.0,3
-2,noun,yoga,dcs:yoga,a masc,yoga,3.0,3
-2,noun,abhiniveśa,dcs:abhiniveśa,a masc,clinging to life,2.0,2
-2,noun,anabhighāta,dcs:anabhighāta,a masc,immunity,2.0,2
+2,noun,bheda,dcs:bheda,a masc,breaking,4.0,4
+2,noun,kleśa,dcs:kleśa,a masc,torment,4.0,4
+2,noun,kṣaya,dcs:kṣaya,a masc,abode,4.0,4
+2,noun,praṇidhāna,dcs:praṇidhāna,a neut,devotion,4.0,4
+2,noun,saṃyoga,dcs:saṃyoga,a masc,union,4.0,4
 2,verb,dṛś,dcs:dṛś,thematic act,see,6.0,7
 2,verb,bhū,dcs:bhū,thematic act,become,1.4,2
 2,verb,anubhū,dcs:anubhū,thematic act,experience,1.0,1

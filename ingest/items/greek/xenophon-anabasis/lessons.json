@@ -29,8 +29,8 @@
       {
         "cells": [
           [
-            "δοκεῖ",
-            "δοκοῦσι"
+            "λέγει",
+            "λέγουσι / λέγουσιν"
           ]
         ],
         "col_feature": "number",
@@ -38,9 +38,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "think",
-        "headword": "δοκέω",
-        "lemma": "glaux:δοκέω",
+        "gloss": "say",
+        "headword": "λέγω",
+        "lemma": "glaux:λέγω",
         "row_feature": "person",
         "rows": [
           "3rd"
@@ -65,97 +65,6 @@
         "pos": "noun"
       },
       {
-        "count": 85.0,
-        "gloss": "instrument",
-        "headword": "ὅπλον",
-        "lemma": "glaux:ὅπλον",
-        "pos": "noun"
-      },
-      {
-        "count": 92.0,
-        "gloss": "place",
-        "headword": "χωρίον",
-        "lemma": "glaux:χωρίον",
-        "pos": "noun"
-      },
-      {
-        "count": 59.0,
-        "gloss": "ship",
-        "headword": "πλοῖον",
-        "lemma": "glaux:πλοῖον",
-        "pos": "noun"
-      },
-      {
-        "count": 258.0,
-        "gloss": "think",
-        "headword": "δοκέω",
-        "lemma": "glaux:δοκέω",
-        "pos": "verb"
-      },
-      {
-        "count": 511.0,
-        "gloss": "say",
-        "headword": "λέγω",
-        "lemma": "glaux:λέγω",
-        "pos": "verb"
-      },
-      {
-        "count": 182.0,
-        "gloss": "bind",
-        "headword": "δέω",
-        "lemma": "glaux:δέω",
-        "pos": "verb"
-      },
-      {
-        "count": 124.0,
-        "gloss": "command",
-        "headword": "κελεύω",
-        "lemma": "glaux:κελεύω",
-        "pos": "verb"
-      },
-      {
-        "count": 217.0,
-        "gloss": "see",
-        "headword": "ὁράω",
-        "lemma": "glaux:ὁράω",
-        "pos": "verb"
-      }
-    ]
-  },
-  {
-    "explain": "The **direct object** goes into the *accusative*, and its article follows: **τόν, τήν, τό** / **τούς, τάς, τά**. -ος nouns end in **-ον / -ους**, -η/-α nouns in **-ην (-αν) / -ας**.\n\n*ὁ στρατηγὸς τοὺς στρατιώτας ἄγει* \"the general leads the soldiers\".\n",
-    "number": 2,
-    "tables": [
-      {
-        "cells": [
-          [
-            "λοχαγός",
-            "λοχαγοί"
-          ],
-          [
-            "λοχαγόν",
-            "λοχαγούς"
-          ]
-        ],
-        "col_feature": "number",
-        "cols": [
-          "sg",
-          "pl"
-        ],
-        "gloss": "captain",
-        "headword": "λοχαγός",
-        "lemma": "glaux:λοχαγός",
-        "row_feature": "case",
-        "rows": [
-          "nom",
-          "acc"
-        ],
-        "title": "nominative and accusative"
-      }
-    ],
-    "topic": "accusative singular and plural: the direct object",
-    "words": [
-      {
         "count": 131.0,
         "gloss": "day",
         "headword": "ἡμέρα",
@@ -170,31 +79,17 @@
         "pos": "noun"
       },
       {
-        "count": 90.0,
-        "gloss": "captain",
-        "headword": "λοχαγός",
-        "lemma": "glaux:λοχαγός",
+        "count": 95.0,
+        "gloss": "god",
+        "headword": "θεός",
+        "lemma": "glaux:θεός",
         "pos": "noun"
       },
       {
-        "count": 94.0,
-        "gloss": "river",
-        "headword": "ποταμός",
-        "lemma": "glaux:ποταμός",
-        "pos": "noun"
-      },
-      {
-        "count": 65.0,
-        "gloss": "stage",
-        "headword": "σταθμός",
-        "lemma": "glaux:σταθμός",
-        "pos": "noun"
-      },
-      {
-        "count": 71.0,
-        "gloss": "send",
-        "headword": "πέμπω",
-        "lemma": "glaux:πέμπω",
+        "count": 511.0,
+        "gloss": "say",
+        "headword": "λέγω",
+        "lemma": "glaux:λέγω",
         "pos": "verb"
       },
       {
@@ -205,24 +100,129 @@
         "pos": "verb"
       },
       {
-        "count": 71.0,
-        "gloss": "flee",
-        "headword": "φεύγω",
-        "lemma": "glaux:φεύγω",
+        "count": 273.0,
+        "gloss": "do",
+        "headword": "ποιέω",
+        "lemma": "glaux:ποιέω",
         "pos": "verb"
       },
       {
-        "count": 37.0,
-        "gloss": "seize tight hold of",
-        "headword": "καταλαμβάνω",
-        "lemma": "glaux:καταλαμβάνω",
+        "count": 258.0,
+        "gloss": "think",
+        "headword": "δοκέω",
+        "lemma": "glaux:δοκέω",
         "pos": "verb"
       },
       {
-        "count": 30.0,
-        "gloss": "prevent",
-        "headword": "κωλύω",
-        "lemma": "glaux:κωλύω",
+        "count": 223.0,
+        "gloss": "receive",
+        "headword": "λαμβάνω",
+        "lemma": "glaux:λαμβάνω",
+        "pos": "verb"
+      }
+    ]
+  },
+  {
+    "explain": "The **direct object** goes into the *accusative*, and its article follows: **τόν, τήν, τό** / **τούς, τάς, τά**. -ος nouns end in **-ον / -ους**, -η/-α nouns in **-ην (-αν) / -ας**.\n\n*ὁ στρατηγὸς τοὺς στρατιώτας ἄγει* \"the general leads the soldiers\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ποταμός",
+            "ποταμοί"
+          ],
+          [
+            "ποταμόν",
+            "ποταμούς"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "river",
+        "headword": "ποταμός",
+        "lemma": "glaux:ποταμός",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "nominative and accusative"
+      }
+    ],
+    "topic": "accusative singular and plural: the direct object",
+    "words": [
+      {
+        "count": 94.0,
+        "gloss": "river",
+        "headword": "ποταμός",
+        "lemma": "glaux:ποταμός",
+        "pos": "noun"
+      },
+      {
+        "count": 92.0,
+        "gloss": "place",
+        "headword": "χωρίον",
+        "lemma": "glaux:χωρίον",
+        "pos": "noun"
+      },
+      {
+        "count": 90.0,
+        "gloss": "captain",
+        "headword": "λοχαγός",
+        "lemma": "glaux:λοχαγός",
+        "pos": "noun"
+      },
+      {
+        "count": 86.0,
+        "gloss": "village",
+        "headword": "κώμη",
+        "lemma": "glaux:κώμη",
+        "pos": "noun"
+      },
+      {
+        "count": 85.0,
+        "gloss": "instrument",
+        "headword": "ὅπλον",
+        "lemma": "glaux:ὅπλον",
+        "pos": "noun"
+      },
+      {
+        "count": 217.0,
+        "gloss": "see",
+        "headword": "ὁράω",
+        "lemma": "glaux:ὁράω",
+        "pos": "verb"
+      },
+      {
+        "count": 182.0,
+        "gloss": "bind",
+        "headword": "δέω",
+        "lemma": "glaux:δέω",
+        "pos": "verb"
+      },
+      {
+        "count": 140.0,
+        "gloss": "hear",
+        "headword": "ἀκούω",
+        "lemma": "glaux:ἀκούω",
+        "pos": "verb"
+      },
+      {
+        "count": 124.0,
+        "gloss": "command",
+        "headword": "κελεύω",
+        "lemma": "glaux:κελεύω",
+        "pos": "verb"
+      },
+      {
+        "count": 114.0,
+        "gloss": "reign",
+        "headword": "ἄρχω",
+        "lemma": "glaux:ἄρχω",
         "pos": "verb"
       }
     ]
@@ -273,13 +273,6 @@
         "pos": "noun"
       },
       {
-        "count": 73.0,
-        "gloss": "way",
-        "headword": "ὁδός",
-        "lemma": "glaux:ὁδός",
-        "pos": "noun"
-      },
-      {
         "count": 75.0,
         "gloss": "man",
         "headword": "ἄνθρωπος",
@@ -287,25 +280,25 @@
         "pos": "noun"
       },
       {
-        "count": 86.0,
-        "gloss": "village",
-        "headword": "κώμη",
-        "lemma": "glaux:κώμη",
+        "count": 73.0,
+        "gloss": "way",
+        "headword": "ὁδός",
+        "lemma": "glaux:ὁδός",
+        "pos": "noun"
+      },
+      {
+        "count": 73.0,
+        "gloss": "army",
+        "headword": "στρατιά",
+        "lemma": "glaux:στρατιά",
         "pos": "noun"
       },
       {
         "count": 66.0,
-        "gloss": "infantry",
-        "headword": "ὁπλίτης",
-        "lemma": "glaux:ὁπλίτης",
+        "gloss": "horse",
+        "headword": "ἵππος",
+        "lemma": "glaux:ἵππος",
         "pos": "noun"
-      },
-      {
-        "count": 69.0,
-        "gloss": "think",
-        "headword": "νομίζω",
-        "lemma": "glaux:νομίζω",
-        "pos": "verb"
       },
       {
         "count": 110.0,
@@ -315,24 +308,31 @@
         "pos": "verb"
       },
       {
-        "count": 7.0,
-        "gloss": "flow",
-        "headword": "ῥέω",
-        "lemma": "glaux:ῥέω",
-        "pos": "verb"
-      },
-      {
-        "count": 273.0,
-        "gloss": "do",
-        "headword": "ποιέω",
-        "lemma": "glaux:ποιέω",
-        "pos": "verb"
-      },
-      {
         "count": 89.0,
         "gloss": "remain",
         "headword": "μένω",
         "lemma": "glaux:μένω",
+        "pos": "verb"
+      },
+      {
+        "count": 85.0,
+        "gloss": "cross",
+        "headword": "διαβαίνω",
+        "lemma": "glaux:διαβαίνω",
+        "pos": "verb"
+      },
+      {
+        "count": 81.0,
+        "gloss": "have come",
+        "headword": "ἥκω",
+        "lemma": "glaux:ἥκω",
+        "pos": "verb"
+      },
+      {
+        "count": 71.0,
+        "gloss": "send",
+        "headword": "πέμπω",
+        "lemma": "glaux:πέμπω",
         "pos": "verb"
       }
     ]

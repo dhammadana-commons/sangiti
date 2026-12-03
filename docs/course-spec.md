@@ -37,9 +37,10 @@ Use this list when adding a language or a text. Items marked **enforced** make
       **Enforced.** Explanations are proposals until a scholar approves them
       (`lessons.intro_status`).
 - [ ] **New words**: about 10 per lesson, roughly half nouns and half verbs where the
-      grammar allows, chosen by how often the forms the lesson actually teaches occur
-      in the target text (not the lemma's total count, which includes participles and
-      compounds). **Warned** outside 6–14.
+      grammar allows, most frequent roots in the target text first (frequency bias,
+      counting every form of the root). A root is only taught in a lesson whose taught
+      forms of it occur in the text; otherwise it waits for a lesson that does.
+      **Warned** outside 6–14.
       Shown as flashcards and a matching round before the exercises.
 - [ ] **Exercises**: about 30 in each direction (English→target, target→English).
       **Warned** below 20 in either direction.

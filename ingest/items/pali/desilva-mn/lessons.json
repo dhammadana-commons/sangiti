@@ -6,8 +6,8 @@
       {
         "cells": [
           [
-            "puriso",
-            "purisā / purisāse"
+            "samaṇo",
+            "samaṇā / samaṇāse"
           ]
         ],
         "col_feature": "number",
@@ -15,9 +15,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "man",
-        "headword": "purisa",
-        "lemma": "dpd:47031",
+        "gloss": "ascetic",
+        "headword": "samaṇa",
+        "lemma": "dpd:59177",
         "row_feature": "case",
         "rows": [
           "nom"
@@ -49,10 +49,17 @@
     "topic": "a-stem masculine nouns, nominative singular and plural; present tense, third person",
     "words": [
       {
-        "count": 122.0,
-        "gloss": "man",
-        "headword": "purisa",
-        "lemma": "dpd:47031",
+        "count": 306.0,
+        "gloss": "ascetic",
+        "headword": "samaṇa",
+        "lemma": "dpd:59177",
+        "pos": "noun"
+      },
+      {
+        "count": 301.0,
+        "gloss": "disciple",
+        "headword": "sāvaka",
+        "lemma": "dpd:62632",
         "pos": "noun"
       },
       {
@@ -63,24 +70,17 @@
         "pos": "noun"
       },
       {
-        "count": 306.0,
-        "gloss": "ascetic",
-        "headword": "samaṇa",
-        "lemma": "dpd:59177",
-        "pos": "noun"
-      },
-      {
-        "count": 36.0,
-        "gloss": "death",
-        "headword": "bheda",
-        "lemma": "dpd:50270",
-        "pos": "noun"
-      },
-      {
         "count": 175.0,
         "gloss": "person",
         "headword": "puggala",
         "lemma": "dpd:46448",
+        "pos": "noun"
+      },
+      {
+        "count": 155.0,
+        "gloss": "sense desire",
+        "headword": "kāma",
+        "lemma": "dpd:20959",
         "pos": "noun"
       },
       {
@@ -91,24 +91,10 @@
         "pos": "verb"
       },
       {
-        "count": 74.0,
-        "gloss": "appear",
-        "headword": "uppajjati",
-        "lemma": "dpd:16535",
-        "pos": "verb"
-      },
-      {
-        "count": 106.0,
-        "gloss": "go",
-        "headword": "gacchati",
-        "lemma": "dpd:24043",
-        "pos": "verb"
-      },
-      {
-        "count": 108.0,
-        "gloss": "exist",
-        "headword": "vijjati",
-        "lemma": "dpd:67615",
+        "count": 185.0,
+        "gloss": "become",
+        "headword": "bhavati",
+        "lemma": "dpd:49534",
         "pos": "verb"
       },
       {
@@ -116,6 +102,20 @@
         "gloss": "think",
         "headword": "maññati",
         "lemma": "dpd:50807",
+        "pos": "verb"
+      },
+      {
+        "count": 111.0,
+        "gloss": "ask",
+        "headword": "pucchati",
+        "lemma": "dpd:46484",
+        "pos": "verb"
+      },
+      {
+        "count": 110.0,
+        "gloss": "give up",
+        "headword": "pajahati",
+        "lemma": "dpd:39683",
         "pos": "verb"
       }
     ]
@@ -127,12 +127,12 @@
       {
         "cells": [
           [
-            "ayo",
-            "ayā / ayāse"
+            "loko",
+            "lokā / lokāse"
           ],
           [
-            "ayaṃ",
-            "aye"
+            "lokaṃ",
+            "loke"
           ]
         ],
         "col_feature": "number",
@@ -140,9 +140,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "good luck",
-        "headword": "aya",
-        "lemma": "dpd:8709",
+        "gloss": "world",
+        "headword": "loka",
+        "lemma": "dpd:55972",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -154,20 +154,6 @@
     "topic": "a-stem masculine nouns, accusative singular and plural (direct object, goal of motion)",
     "words": [
       {
-        "count": 0.0,
-        "gloss": "good luck",
-        "headword": "aya",
-        "lemma": "dpd:8709",
-        "pos": "noun"
-      },
-      {
-        "count": 7.0,
-        "gloss": "next letter",
-        "headword": "para",
-        "lemma": "dpd:42858",
-        "pos": "noun"
-      },
-      {
         "count": 152.0,
         "gloss": "world",
         "headword": "loka",
@@ -175,18 +161,53 @@
         "pos": "noun"
       },
       {
-        "count": 89.0,
-        "gloss": "time",
-        "headword": "samaya",
-        "lemma": "dpd:59451",
+        "count": 151.0,
+        "gloss": "homeless spiritual seeker",
+        "headword": "paribbājaka",
+        "lemma": "dpd:43744",
         "pos": "noun"
       },
       {
-        "count": 6.0,
-        "gloss": "being",
-        "headword": "bhava",
-        "lemma": "dpd:49519",
+        "count": 144.0,
+        "gloss": "impurity",
+        "headword": "upakkilesa",
+        "lemma": "dpd:15373",
         "pos": "noun"
+      },
+      {
+        "count": 122.0,
+        "gloss": "death",
+        "headword": "māra",
+        "lemma": "dpd:52373",
+        "pos": "noun"
+      },
+      {
+        "count": 122.0,
+        "gloss": "man",
+        "headword": "purisa",
+        "lemma": "dpd:47031",
+        "pos": "noun"
+      },
+      {
+        "count": 108.0,
+        "gloss": "wish",
+        "headword": "ākaṅkhati",
+        "lemma": "dpd:10988",
+        "pos": "verb"
+      },
+      {
+        "count": 106.0,
+        "gloss": "go",
+        "headword": "gacchati",
+        "lemma": "dpd:24043",
+        "pos": "verb"
+      },
+      {
+        "count": 91.0,
+        "gloss": "say",
+        "headword": "vadati",
+        "lemma": "dpd:66122",
+        "pos": "verb"
       },
       {
         "count": 90.0,
@@ -201,27 +222,6 @@
         "headword": "passati",
         "lemma": "dpd:44738",
         "pos": "verb"
-      },
-      {
-        "count": 19.0,
-        "gloss": "come to",
-        "headword": "āpajjati",
-        "lemma": "dpd:11835",
-        "pos": "verb"
-      },
-      {
-        "count": 33.0,
-        "gloss": "train",
-        "headword": "sikkhati",
-        "lemma": "dpd:62712",
-        "pos": "verb"
-      },
-      {
-        "count": 27.0,
-        "gloss": "walk",
-        "headword": "carati",
-        "lemma": "dpd:26276",
-        "pos": "verb"
       }
     ]
   },
@@ -232,16 +232,16 @@
       {
         "cells": [
           [
-            "kāyo",
-            "kāyā / kāyāse"
+            "pabbajito",
+            "pabbajitā / pabbajitāse"
           ],
           [
-            "kāyaṃ",
-            "kāye"
+            "pabbajitaṃ",
+            "pabbajite"
           ],
           [
-            "kāyā / kāyena",
-            "kāyebhi / kāyehi"
+            "pabbajitā / pabbajitena",
+            "pabbajitebhi / pabbajitehi"
           ]
         ],
         "col_feature": "number",
@@ -249,9 +249,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "body",
-        "headword": "kāya",
-        "lemma": "dpd:21131",
+        "gloss": "monk",
+        "headword": "pabbajita",
+        "lemma": "dpd:42476",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -264,52 +264,45 @@
     "topic": "a-stem masculine nouns, instrumental singular and plural (means; accompaniment with saddhiṃ)",
     "words": [
       {
-        "count": 87.0,
-        "gloss": "body",
-        "headword": "kāya",
-        "lemma": "dpd:21131",
+        "count": 112.0,
+        "gloss": "monk",
+        "headword": "pabbajita",
+        "lemma": "dpd:42476",
         "pos": "noun"
       },
       {
-        "count": 54.0,
-        "gloss": "son",
-        "headword": "suta",
-        "lemma": "dpd:63773",
+        "count": 108.0,
+        "gloss": "ending",
+        "headword": "nirodha",
+        "lemma": "dpd:38097",
         "pos": "noun"
       },
       {
-        "count": 86.0,
-        "gloss": "master",
-        "headword": "kusala",
-        "lemma": "dpd:22622",
+        "count": 104.0,
+        "gloss": "Jain",
+        "headword": "nigaṇṭha",
+        "lemma": "dpd:36844",
         "pos": "noun"
       },
       {
-        "count": 81.0,
-        "gloss": "being",
-        "headword": "satta",
-        "lemma": "dpd:57676",
+        "count": 96.0,
+        "gloss": "human being",
+        "headword": "manussa",
+        "lemma": "dpd:51177",
         "pos": "noun"
       },
       {
-        "count": 301.0,
-        "gloss": "disciple",
-        "headword": "sāvaka",
-        "lemma": "dpd:62632",
+        "count": 96.0,
+        "gloss": "exhaustion",
+        "headword": "parikkhaya",
+        "lemma": "dpd:43231",
         "pos": "noun"
       },
       {
-        "count": 97.0,
-        "gloss": "lead",
-        "headword": "saṃvattati",
-        "lemma": "dpd:61869",
-        "pos": "verb"
-      },
-      {
-        "count": 185.0,
-        "gloss": "become",
-        "headword": "bhavati",
-        "lemma": "dpd:49534",
+        "count": 108.0,
+        "gloss": "exist",
+        "headword": "vijjati",
+        "lemma": "dpd:67615",
         "pos": "verb"
       },
       {
@@ -320,17 +313,24 @@
         "pos": "verb"
       },
       {
-        "count": 38.0,
-        "gloss": "dwindle",
-        "headword": "parihāyati",
-        "lemma": "dpd:44360",
-        "pos": "verb"
-      },
-      {
         "count": 107.0,
         "gloss": "increase more and more",
         "headword": "abhivaḍḍhati",
         "lemma": "dpd:8292",
+        "pos": "verb"
+      },
+      {
+        "count": 97.0,
+        "gloss": "lead",
+        "headword": "saṃvattati",
+        "lemma": "dpd:61869",
+        "pos": "verb"
+      },
+      {
+        "count": 82.0,
+        "gloss": "grasp",
+        "headword": "upādiyati",
+        "lemma": "dpd:16365",
         "pos": "verb"
       }
     ]

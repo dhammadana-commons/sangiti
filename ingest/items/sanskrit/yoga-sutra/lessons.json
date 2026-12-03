@@ -27,8 +27,8 @@
       {
         "cells": [
           [
-            "jñānam",
-            "jñānāni"
+            "cittam",
+            "cittāni"
           ]
         ],
         "col_feature": "number",
@@ -36,9 +36,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "knowledge",
-        "headword": "jñāna",
-        "lemma": "dcs:jñāna",
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dcs:citta",
         "row_feature": "case",
         "rows": [
           "nom"
@@ -48,13 +48,6 @@
     ],
     "topic": "a-stem nouns, masculine and neuter: the nominative (subject), and sentences with no verb",
     "words": [
-      {
-        "count": 8.0,
-        "gloss": "knowledge",
-        "headword": "jñāna",
-        "lemma": "dcs:jñāna",
-        "pos": "noun"
-      },
       {
         "count": 12.0,
         "gloss": "mind",
@@ -70,17 +63,10 @@
         "pos": "noun"
       },
       {
-        "count": 6.0,
-        "gloss": "absence",
-        "headword": "abhāva",
-        "lemma": "dcs:abhāva",
-        "pos": "noun"
-      },
-      {
-        "count": 3.0,
-        "gloss": "liberation",
-        "headword": "kaivalya",
-        "lemma": "dcs:kaivalya",
+        "count": 8.0,
+        "gloss": "knowledge",
+        "headword": "jñāna",
+        "lemma": "dcs:jñāna",
         "pos": "noun"
       },
       {
@@ -91,6 +77,27 @@
         "pos": "noun"
       },
       {
+        "count": 6.0,
+        "gloss": "absence",
+        "headword": "abhāva",
+        "lemma": "dcs:abhāva",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "confidence",
+        "headword": "pratyaya",
+        "lemma": "dcs:pratyaya",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "meditation",
+        "headword": "dhyāna",
+        "lemma": "dcs:dhyāna",
+        "pos": "noun"
+      },
+      {
         "count": 5.0,
         "gloss": "mastery",
         "headword": "jaya",
@@ -98,24 +105,17 @@
         "pos": "noun"
       },
       {
+        "count": 5.0,
+        "gloss": "ease",
+        "headword": "sukha",
+        "lemma": "dcs:sukha",
+        "pos": "noun"
+      },
+      {
         "count": 4.0,
         "gloss": "practice",
         "headword": "abhyāsa",
         "lemma": "dcs:abhyāsa",
-        "pos": "noun"
-      },
-      {
-        "count": 4.0,
-        "gloss": "devotion",
-        "headword": "praṇidhāna",
-        "lemma": "dcs:praṇidhāna",
-        "pos": "noun"
-      },
-      {
-        "count": 4.0,
-        "gloss": "union",
-        "headword": "saṃyoga",
-        "lemma": "dcs:saṃyoga",
         "pos": "noun"
       }
     ]
@@ -182,38 +182,38 @@
         "pos": "noun"
       },
       {
-        "count": 3.0,
-        "gloss": "experience",
-        "headword": "bhoga",
-        "lemma": "dcs:bhoga",
+        "count": 4.0,
+        "gloss": "breaking",
+        "headword": "bheda",
+        "lemma": "dcs:bheda",
         "pos": "noun"
       },
       {
-        "count": 3.0,
-        "gloss": "distinction",
-        "headword": "viśeṣa",
-        "lemma": "dcs:viśeṣa",
+        "count": 4.0,
+        "gloss": "torment",
+        "headword": "kleśa",
+        "lemma": "dcs:kleśa",
         "pos": "noun"
       },
       {
-        "count": 3.0,
-        "gloss": "yoga",
-        "headword": "yoga",
-        "lemma": "dcs:yoga",
+        "count": 4.0,
+        "gloss": "abode",
+        "headword": "kṣaya",
+        "lemma": "dcs:kṣaya",
         "pos": "noun"
       },
       {
-        "count": 2.0,
-        "gloss": "clinging to life",
-        "headword": "abhiniveśa",
-        "lemma": "dcs:abhiniveśa",
+        "count": 4.0,
+        "gloss": "devotion",
+        "headword": "praṇidhāna",
+        "lemma": "dcs:praṇidhāna",
         "pos": "noun"
       },
       {
-        "count": 2.0,
-        "gloss": "immunity",
-        "headword": "anabhighāta",
-        "lemma": "dcs:anabhighāta",
+        "count": 4.0,
+        "gloss": "union",
+        "headword": "saṃyoga",
+        "lemma": "dcs:saṃyoga",
         "pos": "noun"
       },
       {

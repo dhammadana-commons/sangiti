@@ -6,8 +6,8 @@
       {
         "cells": [
           [
-            "romanus",
-            "romani"
+            "legatus",
+            "legati"
           ]
         ],
         "col_feature": "number",
@@ -15,9 +15,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "Roman",
-        "headword": "romanus",
-        "lemma": "ww:33790",
+        "gloss": "envoy",
+        "headword": "legatus",
+        "lemma": "ww:25481",
         "row_feature": "case",
         "rows": [
           "nom"
@@ -27,8 +27,8 @@
       {
         "cells": [
           [
-            "mittit",
-            "mittunt"
+            "habet",
+            "habent"
           ]
         ],
         "col_feature": "number",
@@ -36,9 +36,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "send",
-        "headword": "mitto",
-        "lemma": "ww:27090",
+        "gloss": "have",
+        "headword": "habeo",
+        "lemma": "ww:21842",
         "row_feature": "person",
         "rows": [
           "3rd"
@@ -49,17 +49,10 @@
     "topic": "first and second declension nouns, nominative singular and plural; present tense, third person",
     "words": [
       {
-        "count": 66.0,
-        "gloss": "camp",
-        "headword": "castra",
-        "lemma": "ww:8476",
-        "pos": "noun"
-      },
-      {
-        "count": 47.0,
-        "gloss": "cause",
-        "headword": "causa",
-        "lemma": "ww:8709",
+        "count": 140.0,
+        "gloss": "envoy",
+        "headword": "legatus",
+        "lemma": "ww:25481",
         "pos": "noun"
       },
       {
@@ -70,24 +63,45 @@
         "pos": "noun"
       },
       {
-        "count": 0.0,
-        "gloss": "party in law suit",
-        "headword": "reus",
-        "lemma": "ww:33040",
+        "count": 76.0,
+        "gloss": "mind",
+        "headword": "animus",
+        "lemma": "ww:3518",
         "pos": "noun"
       },
       {
-        "count": 38.0,
-        "gloss": "flight",
-        "headword": "fuga",
-        "lemma": "ww:21138",
+        "count": 75.0,
+        "gloss": "sum",
+        "headword": "summa",
+        "lemma": "ww:36417",
         "pos": "noun"
+      },
+      {
+        "count": 66.0,
+        "gloss": "camp",
+        "headword": "castra",
+        "lemma": "ww:8476",
+        "pos": "noun"
+      },
+      {
+        "count": 174.0,
+        "gloss": "have",
+        "headword": "habeo",
+        "lemma": "ww:21842",
+        "pos": "verb"
       },
       {
         "count": 143.0,
         "gloss": "send",
         "headword": "mitto",
         "lemma": "ww:27090",
+        "pos": "verb"
+      },
+      {
+        "count": 141.0,
+        "gloss": "see",
+        "headword": "video",
+        "lemma": "ww:38867",
         "pos": "verb"
       },
       {
@@ -98,24 +112,10 @@
         "pos": "verb"
       },
       {
-        "count": 24.0,
-        "gloss": "set up",
-        "headword": "constituo",
-        "lemma": "ww:13569",
-        "pos": "verb"
-      },
-      {
-        "count": 21.0,
-        "gloss": "stretch",
-        "headword": "contendo",
-        "lemma": "ww:13749",
-        "pos": "verb"
-      },
-      {
-        "count": 54.0,
-        "gloss": "order",
-        "headword": "impero",
-        "lemma": "ww:22869",
+        "count": 83.0,
+        "gloss": "value",
+        "headword": "existimo",
+        "lemma": "ww:19830",
         "pos": "verb"
       }
     ]
@@ -127,12 +127,12 @@
       {
         "cells": [
           [
-            "copia",
-            "copiae"
+            "silva",
+            "silvae"
           ],
           [
-            "copiam",
-            "copias"
+            "silvam",
+            "silvas"
           ]
         ],
         "col_feature": "number",
@@ -140,9 +140,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "plenty",
-        "headword": "copia",
-        "lemma": "ww:14196",
+        "gloss": "wood",
+        "headword": "silva",
+        "lemma": "ww:35149",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -154,24 +154,10 @@
     "topic": "accusative singular and plural: the direct object; subject-object-verb order",
     "words": [
       {
-        "count": 55.0,
-        "gloss": "seat",
-        "headword": "locus",
-        "lemma": "ww:25854",
-        "pos": "noun"
-      },
-      {
-        "count": 2.0,
-        "gloss": "his men",
-        "headword": "suus",
-        "lemma": "ww:35971",
-        "pos": "noun"
-      },
-      {
-        "count": 140.0,
-        "gloss": "envoy",
-        "headword": "legatus",
-        "lemma": "ww:25481",
+        "count": 65.0,
+        "gloss": "wood",
+        "headword": "silva",
+        "lemma": "ww:35149",
         "pos": "noun"
       },
       {
@@ -182,24 +168,38 @@
         "pos": "noun"
       },
       {
-        "count": 75.0,
-        "gloss": "sum",
-        "headword": "summa",
-        "lemma": "ww:36417",
+        "count": 56.0,
+        "gloss": "province",
+        "headword": "provincia",
+        "lemma": "ww:32142",
         "pos": "noun"
       },
       {
-        "count": 44.0,
-        "gloss": "make",
-        "headword": "facio",
-        "lemma": "ww:20211",
+        "count": 56.0,
+        "gloss": "number",
+        "headword": "numerus",
+        "lemma": "ww:28114",
+        "pos": "noun"
+      },
+      {
+        "count": 55.0,
+        "gloss": "seat",
+        "headword": "locus",
+        "lemma": "ww:25854",
+        "pos": "noun"
+      },
+      {
+        "count": 82.0,
+        "gloss": "become acquainted with",
+        "headword": "cognosco",
+        "lemma": "ww:10869",
         "pos": "verb"
       },
       {
-        "count": 20.0,
-        "gloss": "cut",
-        "headword": "accido",
-        "lemma": "ww:403",
+        "count": 49.0,
+        "gloss": "take hold",
+        "headword": "capio",
+        "lemma": "ww:8010",
         "pos": "verb"
       },
       {
@@ -210,17 +210,17 @@
         "pos": "verb"
       },
       {
-        "count": 82.0,
-        "gloss": "become acquainted with",
-        "headword": "cognosco",
-        "lemma": "ww:10869",
+        "count": 44.0,
+        "gloss": "collect",
+        "headword": "cogo",
+        "lemma": "ww:10835",
         "pos": "verb"
       },
       {
-        "count": 16.0,
-        "gloss": "point out",
-        "headword": "demonstro",
-        "lemma": "ww:16583",
+        "count": 44.0,
+        "gloss": "make",
+        "headword": "facio",
+        "lemma": "ww:20211",
         "pos": "verb"
       }
     ]
@@ -232,16 +232,16 @@
       {
         "cells": [
           [
-            "numerus",
-            "numeri"
+            "annus",
+            "anni"
           ],
           [
-            "numerum",
-            "numeros"
+            "annum",
+            "annos"
           ],
           [
-            "numero",
-            "numeris"
+            "anno",
+            "annis"
           ]
         ],
         "col_feature": "number",
@@ -249,9 +249,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "number",
-        "headword": "numerus",
-        "lemma": "ww:28114",
+        "gloss": "year",
+        "headword": "annus",
+        "lemma": "ww:3549",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -264,45 +264,45 @@
     "topic": "ablative singular and plural: accompaniment with cum",
     "words": [
       {
-        "count": 56.0,
-        "gloss": "number",
-        "headword": "numerus",
-        "lemma": "ww:28114",
+        "count": 54.0,
+        "gloss": "year",
+        "headword": "annus",
+        "lemma": "ww:3549",
         "pos": "noun"
       },
       {
-        "count": 28.0,
-        "gloss": "people",
-        "headword": "populus",
-        "lemma": "ww:30954",
+        "count": 51.0,
+        "gloss": "wall",
+        "headword": "murus",
+        "lemma": "ww:27465",
         "pos": "noun"
       },
       {
-        "count": 1.0,
-        "gloss": "chiefs",
-        "headword": "primus",
-        "lemma": "ww:31631",
+        "count": 48.0,
+        "gloss": "manner",
+        "headword": "modus",
+        "lemma": "ww:27107",
         "pos": "noun"
       },
       {
-        "count": 76.0,
-        "gloss": "mind",
-        "headword": "animus",
-        "lemma": "ww:3518",
+        "count": 47.0,
+        "gloss": "cause",
+        "headword": "causa",
+        "lemma": "ww:8709",
         "pos": "noun"
       },
       {
-        "count": 8.0,
-        "gloss": "many men",
-        "headword": "",
-        "lemma": "ww:39317",
+        "count": 44.0,
+        "gloss": "neighbor",
+        "headword": "proximus",
+        "lemma": "ww:32158",
         "pos": "noun"
       },
       {
-        "count": 174.0,
-        "gloss": "have",
-        "headword": "habeo",
-        "lemma": "ww:21842",
+        "count": 71.0,
+        "gloss": "keep back",
+        "headword": "recipio",
+        "lemma": "ww:33097",
         "pos": "verb"
       },
       {
@@ -313,24 +313,24 @@
         "pos": "verb"
       },
       {
-        "count": 38.0,
-        "gloss": "set up",
-        "headword": "instituo",
-        "lemma": "ww:24311",
+        "count": 59.0,
+        "gloss": "leave behind",
+        "headword": "relinquo",
+        "lemma": "ww:33340",
         "pos": "verb"
       },
       {
-        "count": 0.0,
-        "gloss": "adore",
-        "headword": "venero",
-        "lemma": "ww:38594",
+        "count": 54.0,
+        "gloss": "order",
+        "headword": "impero",
+        "lemma": "ww:22869",
         "pos": "verb"
       },
       {
-        "count": 71.0,
-        "gloss": "keep back",
-        "headword": "recipio",
-        "lemma": "ww:33097",
+        "count": 49.0,
+        "gloss": "bear",
+        "headword": "gero",
+        "lemma": "ww:21486",
         "pos": "verb"
       }
     ]

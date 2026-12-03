@@ -1,31 +1,31 @@
 ﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
-1,noun,castra,ww:8476,n1.1 F,camp,65.6,247
-1,noun,causa,ww:8709,n1.1 F,cause,47.4,161
+1,noun,legatus,ww:25481,n2.1 M,envoy,139.7,135
 1,noun,romanus,ww:33790,n2.1 M,Roman,99.0,181
-1,noun,reus,ww:33040,n2.1 M,party in law suit,0.1,69
-1,noun,fuga,ww:21138,n1.1 F,flight,37.7,79
+1,noun,animus,ww:3518,n2.1 M,mind,76.1,77
+1,noun,summa,ww:36417,n1.1 F,sum,74.5,88
+1,noun,castra,ww:8476,n1.1 F,camp,65.6,247
+1,verb,habeo,ww:21842,v2.1,have,174.0,163
 1,verb,mitto,ww:27090,v3.1,send,142.7,141
+1,verb,video,ww:38867,v2.1,see,141.0,138
 1,verb,iubeo,ww:24956,v2.1,order,113.0,109
-1,verb,constituo,ww:13569,v3.1,set up,24.3,71
-1,verb,contendo,ww:13749,v3.1,stretch,21.0,83
-1,verb,impero,ww:22869,v1.1,order,53.6,53
-2,noun,locus,ww:25854,n2.1 M,seat,54.9,291
-2,noun,suus,ww:35971,n2.1 M,his men,1.8,262
-2,noun,legatus,ww:25481,n2.1 M,envoy,139.7,135
+1,verb,existimo,ww:19830,v1.1,value,83.0,83
+2,noun,silva,ww:35149,n1.1 F,wood,65.0,59
 2,noun,copia,ww:14196,n1.1 F,plenty,58.0,171
-2,noun,summa,ww:36417,n1.1 F,sum,74.5,88
-2,verb,facio,ww:20211,v3.1,make,43.8,164
-2,verb,accido,ww:403,v3.1,cut,19.7,56
-2,verb,do,ww:15587,v1.1,give,45.2,90
+2,noun,provincia,ww:32142,n1.1 F,province,56.0,52
+2,noun,numerus,ww:28114,n2.1 M,number,55.9,113
+2,noun,locus,ww:25854,n2.1 M,seat,54.9,291
 2,verb,cognosco,ww:10869,v3.1,become acquainted with,82.0,80
-2,verb,demonstro,ww:16583,v1.1,point out,16.0,32
-3,noun,numerus,ww:28114,n2.1 M,number,55.9,113
-3,noun,populus,ww:30954,n2.1 M,people,28.2,75
-3,noun,primus,ww:31631,n2.1 M,chiefs,1.5,86
-3,noun,animus,ww:3518,n2.1 M,mind,76.1,77
-3,noun,,ww:39317,n2.1 M,many men,8.3,75
-3,verb,habeo,ww:21842,v2.1,have,174.0,163
-3,verb,coepio,ww:10807,v3.1,begin,61.7,62
-3,verb,instituo,ww:24311,v3.1,set up,38.0,38
-3,verb,venero,ww:38594,v1.1,adore,0.1,16
+2,verb,capio,ww:8010,v3.1,take hold,49.3,50
+2,verb,do,ww:15587,v1.1,give,45.2,90
+2,verb,cogo,ww:10835,v3.1,collect,44.0,43
+2,verb,facio,ww:20211,v3.1,make,43.8,164
+3,noun,annus,ww:3549,n2.1 M,year,53.8,51
+3,noun,murus,ww:27465,n2.1 M,wall,50.6,43
+3,noun,modus,ww:27107,n2.1 M,manner,48.4,50
+3,noun,causa,ww:8709,n1.1 F,cause,47.4,161
+3,noun,proximus,ww:32158,n2.1 M,neighbor,43.9,45
 3,verb,recipio,ww:33097,v3.1,keep back,70.7,70
+3,verb,coepio,ww:10807,v3.1,begin,61.7,62
+3,verb,relinquo,ww:33340,v3.1,leave behind,59.1,75
+3,verb,impero,ww:22869,v1.1,order,53.6,53
+3,verb,gero,ww:21486,v3.1,bear,49.0,48

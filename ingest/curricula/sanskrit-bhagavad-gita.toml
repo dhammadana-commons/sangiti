@@ -23,12 +23,12 @@ note = "Order of grammar topics only, restated in our own words; no text, vocabu
 number = 1
 topic = "present tense of thematic (a-class) verbs, active: all three persons, singular and plural; subject pronouns are left out"
 explain = """
-Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root *bhū* "be, become" comes the stem *bhava-*. The person and number are added as endings:
+Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root {bhū} "be, become" comes the stem {bhava-}. The person and number are added as endings:
 
-- **-āmi** "I", **-asi** "you (one person)", **-ati** "he, she, it";
-- **-āmaḥ** "we", **-atha** "you (several)", **-anti** "they".
+- {-āmi} "I", {-asi} "you (one person)", {-ati} "he, she, it";
+- {-āmaḥ} "we", {-atha} "you (several)", {-anti} "they".
 
-So *bhavāmi* "I am", *bhavanti* "they are". Because the ending already says who, Sanskrit usually leaves out "I", "you" and "they". (There is also a *dual*, for exactly two, which comes later.)
+So {bhavāmi} "I am", {bhavanti} "they are". Because the ending already says who, Sanskrit usually leaves out "I", "you" and "they". (There is also a *dual*, for exactly two, which comes later.)
 
 The forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.
 """
@@ -59,12 +59,12 @@ slots = [
 number = 2
 topic = "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object); more thematic verbs"
 explain = """
-Nouns ending in **-a** are masculine (*deva* "god") or neuter (*phala* "fruit").
+Nouns ending in **-a** are masculine ({deva} "god") or neuter ({phala} "fruit").
 
-- The **subject** is *nominative*: masculine **-aḥ / -āḥ** (*devaḥ*, *devāḥ*), neuter **-am / -āni** (*phalam*, *phalāni*).
-- The **object** is *accusative*: masculine **-am / -ān**, neuter the same as the nominative.
+- The **subject** is *nominative*: masculine {-aḥ} / {-āḥ} ({devaḥ}, {devāḥ}), neuter {-am} / {-āni} ({phalam}, {phalāni}).
+- The **object** is *accusative*: masculine {-am} / {-ān}, neuter the same as the nominative.
 
-Word order is free because the endings carry the meaning; the usual order is subject, object, verb: *devaḥ phalam paśyati* "the god sees the fruit". Sanskrit has no "the" or "a".
+Word order is free because the endings carry the meaning; the usual order is subject, object, verb: {devaḥ phalam paśyati} "the god sees the fruit". Sanskrit has no "the" or "a".
 """
 
 [[lesson.table]]

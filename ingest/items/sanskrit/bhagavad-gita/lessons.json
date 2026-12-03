@@ -1,21 +1,21 @@
 [
   {
-    "explain": "Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root *bhū* \"be, become\" comes the stem *bhava-*. The person and number are added as endings:\n\n- **-āmi** \"I\", **-asi** \"you (one person)\", **-ati** \"he, she, it\";\n- **-āmaḥ** \"we\", **-atha** \"you (several)\", **-anti** \"they\".\n\nSo *bhavāmi* \"I am\", *bhavanti* \"they are\". Because the ending already says who, Sanskrit usually leaves out \"I\", \"you\" and \"they\". (There is also a *dual*, for exactly two, which comes later.)\n\nThe forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.\n",
+    "explain": "Most Sanskrit verbs form their present tense from a **stem ending in -a**: from the root {bhū} \"be, become\" comes the stem {bhava-}. The person and number are added as endings:\n\n- {-āmi} \"I\", {-asi} \"you (one person)\", {-ati} \"he, she, it\";\n- {-āmaḥ} \"we\", {-atha} \"you (several)\", {-anti} \"they\".\n\nSo {bhavāmi} \"I am\", {bhavanti} \"they are\". Because the ending already says who, Sanskrit usually leaves out \"I\", \"you\" and \"they\". (There is also a *dual*, for exactly two, which comes later.)\n\nThe forms here are written as single words before *sandhi*, the sound changes Sanskrit makes where words meet; those come in a later lesson.\n",
     "number": 1,
     "tables": [
       {
         "cells": [
           [
-            "bhavāmi",
-            "bhavāmaḥ"
+            "paśyāmi",
+            "paśyāmaḥ"
           ],
           [
-            "bhavasi",
-            "bhavatha"
+            "paśyasi",
+            "paśyatha"
           ],
           [
-            "bhavati",
-            "bhavanti"
+            "paśyati",
+            "paśyanti"
           ]
         ],
         "col_feature": "number",
@@ -23,9 +23,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "exist",
-        "headword": "bhū",
-        "lemma": "dcs:bhū",
+        "gloss": "see",
+        "headword": "dṛś",
+        "lemma": "dcs:dṛś",
         "row_feature": "person",
         "rows": [
           "1st",
@@ -38,6 +38,13 @@
     "topic": "present tense of thematic (a-class) verbs, active: all three persons, singular and plural; subject pronouns are left out",
     "words": [
       {
+        "count": 44.0,
+        "gloss": "see",
+        "headword": "dṛś",
+        "lemma": "dcs:dṛś",
+        "pos": "verb"
+      },
+      {
         "count": 71.0,
         "gloss": "exist",
         "headword": "bhū",
@@ -45,10 +52,10 @@
         "pos": "verb"
       },
       {
-        "count": 44.0,
-        "gloss": "see",
-        "headword": "dṛś",
-        "lemma": "dcs:dṛś",
+        "count": 11.0,
+        "gloss": "deserve",
+        "headword": "arh",
+        "lemma": "dcs:arh",
         "pos": "verb"
       },
       {
@@ -59,31 +66,17 @@
         "pos": "verb"
       },
       {
+        "count": 8.0,
+        "gloss": "attain",
+        "headword": "adhigam",
+        "lemma": "dcs:adhigam",
+        "pos": "verb"
+      },
+      {
         "count": 28.0,
         "gloss": "stand",
         "headword": "sthā",
         "lemma": "dcs:sthā",
-        "pos": "verb"
-      },
-      {
-        "count": 24.0,
-        "gloss": "abandon",
-        "headword": "tyaj",
-        "lemma": "dcs:tyaj",
-        "pos": "verb"
-      },
-      {
-        "count": 20.0,
-        "gloss": "behold",
-        "headword": "paś",
-        "lemma": "dcs:paś",
-        "pos": "verb"
-      },
-      {
-        "count": 13.0,
-        "gloss": "release",
-        "headword": "muc",
-        "lemma": "dcs:muc",
         "pos": "verb"
       },
       {
@@ -92,11 +85,18 @@
         "headword": "bhaj",
         "lemma": "dcs:bhaj",
         "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "desire",
+        "headword": "kāṅkṣ",
+        "lemma": "dcs:kāṅkṣ",
+        "pos": "verb"
       }
     ]
   },
   {
-    "explain": "Nouns ending in **-a** are masculine (*deva* \"god\") or neuter (*phala* \"fruit\").\n\n- The **subject** is *nominative*: masculine **-aḥ / -āḥ** (*devaḥ*, *devāḥ*), neuter **-am / -āni** (*phalam*, *phalāni*).\n- The **object** is *accusative*: masculine **-am / -ān**, neuter the same as the nominative.\n\nWord order is free because the endings carry the meaning; the usual order is subject, object, verb: *devaḥ phalam paśyati* \"the god sees the fruit\". Sanskrit has no \"the\" or \"a\".\n",
+    "explain": "Nouns ending in **-a** are masculine ({deva} \"god\") or neuter ({phala} \"fruit\").\n\n- The **subject** is *nominative*: masculine {-aḥ} / {-āḥ} ({devaḥ}, {devāḥ}), neuter {-am} / {-āni} ({phalam}, {phalāni}).\n- The **object** is *accusative*: masculine {-am} / {-ān}, neuter the same as the nominative.\n\nWord order is free because the endings carry the meaning; the usual order is subject, object, verb: {devaḥ phalam paśyati} \"the god sees the fruit\". Sanskrit has no \"the\" or \"a\".\n",
     "number": 2,
     "tables": [
       {
@@ -183,20 +183,6 @@
         "pos": "noun"
       },
       {
-        "count": 44.0,
-        "gloss": "sacrifice",
-        "headword": "yajña",
-        "lemma": "dcs:yajña",
-        "pos": "noun"
-      },
-      {
-        "count": 41.0,
-        "gloss": "sense",
-        "headword": "indriya",
-        "lemma": "dcs:indriya",
-        "pos": "noun"
-      },
-      {
         "count": 36.0,
         "gloss": "happiness",
         "headword": "sukha",
@@ -204,38 +190,52 @@
         "pos": "noun"
       },
       {
-        "count": 36.0,
-        "gloss": "desire",
-        "headword": "kāma",
-        "lemma": "dcs:kāma",
+        "count": 44.0,
+        "gloss": "sacrifice",
+        "headword": "yajña",
+        "lemma": "dcs:yajña",
         "pos": "noun"
       },
       {
-        "count": 11.0,
-        "gloss": "deserve",
-        "headword": "arh",
-        "lemma": "dcs:arh",
+        "count": 23.0,
+        "gloss": "man",
+        "headword": "puruṣa",
+        "lemma": "dcs:puruṣa",
+        "pos": "noun"
+      },
+      {
+        "count": 29.0,
+        "gloss": "becoming",
+        "headword": "bhāva",
+        "lemma": "dcs:bhāva",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "move",
+        "headword": "car",
+        "lemma": "dcs:car",
         "pos": "verb"
       },
       {
-        "count": 11.0,
-        "gloss": "conquer",
-        "headword": "ji",
-        "lemma": "dcs:ji",
+        "count": 4.0,
+        "gloss": "look along",
+        "headword": "anupaś",
+        "lemma": "dcs:anupaś",
         "pos": "verb"
       },
       {
-        "count": 9.0,
-        "gloss": "remember",
-        "headword": "smṛ",
-        "lemma": "dcs:smṛ",
+        "count": 3.0,
+        "gloss": "come forth",
+        "headword": "prabhū",
+        "lemma": "dcs:prabhū",
         "pos": "verb"
       },
       {
         "count": 8.0,
-        "gloss": "attain",
-        "headword": "adhigam",
-        "lemma": "dcs:adhigam",
+        "gloss": "flame",
+        "headword": "śuc",
+        "lemma": "dcs:śuc",
         "pos": "verb"
       }
     ]

@@ -1,7 +1,8 @@
 //! Pick each lesson's new vocabulary: the most frequent lemmas in the target text whose
 //! inflection class the curriculum has taught by that lesson.
 
-use crate::curriculum::{Curriculum, VocabRule};
+use crate::curriculum::{bind, Curriculum, Lesson, VocabRule};
+use crate::generate::{bindings, variables};
 use crate::freq::CorpusStats;
 use crate::model::{Lemma, Pos};
 use crate::morph::Morphology;
@@ -46,6 +47,36 @@ pub fn exclusion(l: &Lemma, rule: &VocabRule) -> Option<&'static str> {
     None
 }
 
+/// How often the forms a lesson's templates would ask of this lemma occur in the target
+/// text: a verb taught for its present tense ranks by its present forms, not by its
+/// participles. None when no template of the lesson has a slot for this part of speech.
+fn taught_forms_count(lesson: &Lesson, lemma: &Lemma, i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> Option<u64> {
+    let (seen, any) = taught(lesson, lemma, i, morph);
+    any.then(|| seen.iter().map(|f| stats.form_count.get(f).copied().unwrap_or(0) as u64).sum())
+}
+
+fn taught_forms(lesson: &Lesson, lemma: &Lemma, i: usize, morph: &dyn Morphology) -> HashSet<String> {
+    taught(lesson, lemma, i, morph).0
+}
+
+/// The forms a lesson's templates would generate for this lemma, and whether any template
+/// has a slot for it at all.
+fn taught(lesson: &Lesson, lemma: &Lemma, i: usize, morph: &dyn Morphology) -> (HashSet<String>, bool) {
+    let mut seen: HashSet<String> = HashSet::new();
+    let mut any = false;
+    for t in &lesson.template {
+        for slot in t.slots.iter().filter(|s| s.literal.is_none() && s.pos == Some(lemma.pos) && meta_matches(lemma, &s.require_meta)) {
+            any = true;
+            for b in bindings(&variables(t)) {
+                for f in morph.generate(i, &bind(&slot.features, &b)) {
+                    seen.insert(f);
+                }
+            }
+        }
+    }
+    (seen, any)
+}
+
 pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Vec<LessonVocab> {
     let lemmas = morph.lemmas();
     let mut order: Vec<usize> = (0..lemmas.len()).filter(|&i| stats.lemma_count[i] > 0.0).collect();
@@ -54,12 +85,22 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
     // A citation form shared with a proper name (ānanda "joy" / Ānanda) is excluded: the
     // corpus counts can't tell the homonyms apart, and the name usually dominates.
     let mut citations: HashSet<String> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.clone()).collect();
+    // Surface forms of words already chosen: a second lemma that shares them (DCS has both
+    // dṛś and paś for paśyati) would teach the same word twice.
+    let mut taken_forms: HashSet<String> = HashSet::new();
     let mut out = Vec::new();
     for lesson in &c.lesson {
         let mut new = Vec::new();
         for rule in &lesson.vocab {
+            // Words whose taught forms the text uses come first, by how often; the rest
+            // (none of those forms in the text) follow by overall frequency.
+            let mut ranked: Vec<(u64, usize)> = order
+                .iter()
+                .map(|&i| (taught_forms_count(lesson, &lemmas[i], i, morph, stats).unwrap_or(1), i))
+                .collect();
+            ranked.sort_by(|a, b| (b.0 > 0).cmp(&(a.0 > 0)).then(b.0.cmp(&a.0)));
             let mut taken = 0;
-            for &i in &order {
+            for &(_, i) in &ranked {
                 if taken == rule.count {
                     break;
                 }
@@ -68,6 +109,11 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
                 if chosen.contains(&i) || citations.contains(&l.citation) || exclusion(l, rule).is_some() {
                     continue;
                 }
+                let forms = taught_forms(lesson, l, i, morph);
+                if forms.iter().any(|f| taken_forms.contains(f)) {
+                    continue;
+                }
+                taken_forms.extend(forms);
                 chosen.push(i);
                 citations.insert(l.citation.clone());
                 new.push(i);

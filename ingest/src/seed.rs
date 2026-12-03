@@ -192,6 +192,11 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
         if let Ok(v) = serde_json::from_str::<Value>(line) {
             let to_en = v["direction"].as_str().map(|d| d.ends_with("->en")).unwrap_or(false);
             *counts.entry((v["lesson"].as_u64().unwrap_or(0), to_en)).or_default() += 1;
+            // Every word form shown to a learner must occur in the target text.
+            let unattested = v["verification"]["checks"].as_array().into_iter().flatten().any(|k| k["name"] == "form attested" && k["ok"] == false);
+            if unattested {
+                err.push(format!("{} item {}: uses a form the target text never has ({})", c.id, v["id"].as_str().unwrap_or("?"), v["answer"].as_str().unwrap_or("")));
+            }
         }
     }
     for l in &c.lesson {

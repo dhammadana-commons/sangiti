@@ -440,7 +440,7 @@ fn stale_items_sql(s: &mut String, c: &Curriculum, ids: &[String]) -> Result<()>
     Ok(())
 }
 
-/// One lesson of kind 'reading' per phase-two unit (db/migrations/0009_reading_units.sql),
+/// One lesson of kind 'reading' per phase-two unit (db/migrations/0011_reading_units.sql),
 /// numbered UNIT_LESSON_BASE + unit, to hold the unit's passage exercises. The unit's
 /// teaching text and words stay in reading_stages.
 fn reading_lessons_sql(s: &mut String, c: &Curriculum, items_dir: &Path) -> Result<()> {
@@ -449,8 +449,8 @@ fn reading_lessons_sql(s: &mut String, c: &Curriculum, items_dir: &Path) -> Resu
     let base = crate::reading::UNIT_LESSON_BASE;
     let stages = r["stages"].as_array().cloned().unwrap_or_default();
     if !stages.is_empty() {
-        // Migration 0009, idempotent, so a seed loads into a database that predates it.
-        s.push_str(include_str!("../../db/migrations/0009_reading_units.sql").lines().filter(|l| !l.starts_with("--") && !l.trim().is_empty()).collect::<Vec<_>>().join("\n").as_str());
+        // Migration 0011, idempotent, so a seed loads into a database that predates it.
+        s.push_str(include_str!("../../db/migrations/0011_reading_units.sql").lines().filter(|l| !l.starts_with("--") && !l.trim().is_empty()).collect::<Vec<_>>().join("\n").as_str());
         s.push('\n');
     }
     for st in &stages {

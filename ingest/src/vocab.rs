@@ -24,7 +24,11 @@ pub fn exclusion(l: &Lemma, rule: &VocabRule) -> Option<&'static str> {
     if l.pos != rule.pos {
         return Some("pos");
     }
-    if !rule.classes.contains(&l.class) {
+    if !rule.words.is_empty() {
+        if !rule.words.contains(&l.citation) {
+            return Some("not among the lesson's named words");
+        }
+    } else if !rule.classes.is_empty() && !rule.classes.contains(&l.class) {
         return Some("class not taught");
     }
     if l.is_name {

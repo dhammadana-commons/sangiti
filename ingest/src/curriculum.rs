@@ -51,6 +51,19 @@ pub struct OrderSource {
 #[derive(Debug, Deserialize, Clone)]
 pub struct TableSpec {
     pub title: String,
+    /// "paradigm" (default): forms of one word by feature. "usage": for languages without
+    /// paradigms, the commonest phrases of the target text containing the `example` word,
+    /// each with a word-by-word gloss (attested by construction).
+    #[serde(default)]
+    pub kind: Option<String>,
+    /// Usage tables: words of context after and before the example word (default 1 and 0),
+    /// and the most phrases to show (default 8).
+    #[serde(default)]
+    pub after: Option<usize>,
+    #[serde(default)]
+    pub before: Option<usize>,
+    #[serde(default)]
+    pub limit: Option<usize>,
     pub pos: Pos,
     /// Inflection class of the example word; the lesson's first new word of this class
     /// is used, else the commonest in the text.
@@ -60,7 +73,10 @@ pub struct TableSpec {
     #[serde(default)]
     pub example: Option<String>,
     /// Feature shown down the rows and across the columns, e.g. "case" and "number".
+    /// Not used by usage tables.
+    #[serde(default)]
     pub rows: String,
+    #[serde(default)]
     pub cols: String,
     /// Values to show, in order (default: every value present, in grammar order).
     #[serde(default)]
@@ -97,8 +113,15 @@ pub struct Lesson {
 pub struct VocabRule {
     pub pos: Pos,
     pub count: usize,
-    /// Allowed inflection classes (cumulative classes are the union over lessons).
+    /// Allowed inflection classes (cumulative classes are the union over lessons). Empty:
+    /// any class (uninflected languages).
+    #[serde(default)]
     pub classes: Vec<String>,
+    /// Named words to teach here, by citation form, most frequent first: function words
+    /// (negatives, particles) are grammar, taught in the lesson that teaches their
+    /// construction rather than by frequency alone. Other candidates are skipped.
+    #[serde(default)]
+    pub words: Vec<String>,
     /// Lemma metadata that must match, e.g. { trans = "trans" }.
     #[serde(default)]
     pub require_meta: BTreeMap<String, String>,
@@ -140,6 +163,10 @@ pub struct Slot {
     /// Fixed word (e.g. a postposition), looked up by headword and verified like any form.
     #[serde(default)]
     pub literal: Option<Literal>,
+    /// Render a noun without an article in English ("there is no form", "form is
+    /// emptiness"), for constructions where "the" would be wrong.
+    #[serde(default)]
+    pub bare: bool,
 }
 
 #[derive(Debug, Deserialize, Clone)]

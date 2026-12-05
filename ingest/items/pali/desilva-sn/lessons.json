@@ -6,8 +6,8 @@
       {
         "cells": [
           [
-            "loko",
-            "lokā / lokāse"
+            "dhammo",
+            "dhammā / dhammāse"
           ]
         ],
         "col_feature": "number",
@@ -15,9 +15,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "world",
-        "headword": "loka",
-        "lemma": "dpd:55972",
+        "gloss": "teaching; thing",
+        "headword": "dhamma",
+        "lemma": "dpd:34626",
         "row_feature": "case",
         "rows": [
           "nom"
@@ -49,6 +49,13 @@
     "topic": "a-stem masculine nouns, nominative singular and plural; present tense, third person",
     "words": [
       {
+        "count": 154.0,
+        "gloss": "teaching; thing",
+        "headword": "dhamma",
+        "lemma": "dpd:34626",
+        "pos": "noun"
+      },
+      {
         "count": 225.0,
         "gloss": "world",
         "headword": "loka",
@@ -74,13 +81,6 @@
         "gloss": "road",
         "headword": "magga",
         "lemma": "dpd:50495",
-        "pos": "noun"
-      },
-      {
-        "count": 85.0,
-        "gloss": "body",
-        "headword": "kāya",
-        "lemma": "dpd:21131",
         "pos": "noun"
       },
       {
@@ -165,12 +165,12 @@
       {
         "cells": [
           [
-            "brāhmaṇo",
-            "brāhmaṇā / brāhmaṇāse"
+            "kāyo",
+            "kāyā / kāyāse"
           ],
           [
-            "brāhmaṇaṃ",
-            "brāhmaṇe"
+            "kāyaṃ",
+            "kāye"
           ]
         ],
         "col_feature": "number",
@@ -178,9 +178,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "Brahman",
-        "headword": "brāhmaṇa",
-        "lemma": "dpd:49033",
+        "gloss": "body",
+        "headword": "kāya",
+        "lemma": "dpd:21131",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -191,6 +191,13 @@
     ],
     "topic": "a-stem masculine nouns, accusative singular and plural (direct object, goal of motion)",
     "words": [
+      {
+        "count": 85.0,
+        "gloss": "body",
+        "headword": "kāya",
+        "lemma": "dpd:21131",
+        "pos": "noun"
+      },
       {
         "count": 146.0,
         "gloss": "Brahman",
@@ -217,13 +224,6 @@
         "gloss": "deity",
         "headword": "deva",
         "lemma": "dpd:34018",
-        "pos": "noun"
-      },
-      {
-        "count": 277.0,
-        "gloss": "death",
-        "headword": "māra",
-        "lemma": "dpd:52373",
         "pos": "noun"
       },
       {
@@ -308,16 +308,16 @@
       {
         "cells": [
           [
-            "phasso",
-            "phassā / phassāse"
+            "māro",
+            "mārā / mārāse"
           ],
           [
-            "phassaṃ",
-            "phasse"
+            "māraṃ",
+            "māre"
           ],
           [
-            "phassā / phassena",
-            "phassebhi / phassehi"
+            "mārā / mārena",
+            "mārebhi / mārehi"
           ]
         ],
         "col_feature": "number",
@@ -325,9 +325,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "sense contact",
-        "headword": "phassa",
-        "lemma": "dpd:47646",
+        "gloss": "death",
+        "headword": "māra",
+        "lemma": "dpd:52373",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -339,6 +339,13 @@
     ],
     "topic": "a-stem masculine nouns, instrumental singular and plural (means; accompaniment with saddhiṃ)",
     "words": [
+      {
+        "count": 277.0,
+        "gloss": "death",
+        "headword": "māra",
+        "lemma": "dpd:52373",
+        "pos": "noun"
+      },
       {
         "count": 120.0,
         "gloss": "sense contact",
@@ -365,13 +372,6 @@
         "gloss": "danger",
         "headword": "ādīnava",
         "lemma": "dpd:11627",
-        "pos": "noun"
-      },
-      {
-        "count": 111.0,
-        "gloss": "arising",
-        "headword": "uppāda",
-        "lemma": "dpd:16653",
         "pos": "noun"
       },
       {
@@ -456,20 +456,20 @@
       {
         "cells": [
           [
-            "assādo",
-            "assādā / assādāse"
+            "uppādo",
+            "uppādā / uppādāse"
           ],
           [
-            "assādaṃ",
-            "assāde"
+            "uppādaṃ",
+            "uppāde"
           ],
           [
-            "assādā / assādena",
-            "assādebhi / assādehi"
+            "uppādā / uppādena",
+            "uppādebhi / uppādehi"
           ],
           [
-            "assādato / assādamhā / assādasmā / assādā",
-            "assādato / assādebhi / assādehi"
+            "uppādato / uppādamhā / uppādasmā / uppādā",
+            "uppādato / uppādebhi / uppādehi"
           ]
         ],
         "col_feature": "number",
@@ -477,9 +477,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "enjoyment",
-        "headword": "assāda",
-        "lemma": "dpd:10042",
+        "gloss": "arising",
+        "headword": "uppāda",
+        "lemma": "dpd:16653",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -492,6 +492,13 @@
     ],
     "topic": "a-stem masculine nouns, ablative singular and plural (motion away, cause)",
     "words": [
+      {
+        "count": 111.0,
+        "gloss": "arising",
+        "headword": "uppāda",
+        "lemma": "dpd:16653",
+        "pos": "noun"
+      },
       {
         "count": 217.0,
         "gloss": "enjoyment",
@@ -518,13 +525,6 @@
         "gloss": "fading of desire",
         "headword": "virāga",
         "lemma": "dpd:68871",
-        "pos": "noun"
-      },
-      {
-        "count": 175.0,
-        "gloss": "homeless spiritual seeker",
-        "headword": "paribbājaka",
-        "lemma": "dpd:43744",
         "pos": "noun"
       },
       {
@@ -609,24 +609,24 @@
       {
         "cells": [
           [
-            "satto",
-            "sattā / sattāse"
+            "paribbājako",
+            "paribbājakā / paribbājakāse"
           ],
           [
-            "sattaṃ",
-            "satte"
+            "paribbājakaṃ",
+            "paribbājake"
           ],
           [
-            "sattā / sattena",
-            "sattebhi / sattehi"
+            "paribbājakā / paribbājakena",
+            "paribbājakebhi / paribbājakehi"
           ],
           [
-            "sattato / sattamhā / sattasmā / sattā",
-            "sattato / sattebhi / sattehi"
+            "paribbājakato / paribbājakamhā / paribbājakasmā / paribbājakā",
+            "paribbājakato / paribbājakebhi / paribbājakehi"
           ],
           [
-            "sattassa / sattāya",
-            "sattānaṃ"
+            "paribbājakassa / paribbājakāya",
+            "paribbājakānaṃ"
           ]
         ],
         "col_feature": "number",
@@ -634,9 +634,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "being",
-        "headword": "satta",
-        "lemma": "dpd:57676",
+        "gloss": "homeless spiritual seeker",
+        "headword": "paribbājaka",
+        "lemma": "dpd:43744",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -650,6 +650,13 @@
     ],
     "topic": "a-stem masculine nouns, dative singular and plural (recipient, purpose)",
     "words": [
+      {
+        "count": 175.0,
+        "gloss": "homeless spiritual seeker",
+        "headword": "paribbājaka",
+        "lemma": "dpd:43744",
+        "pos": "noun"
+      },
       {
         "count": 87.0,
         "gloss": "being",
@@ -676,13 +683,6 @@
         "gloss": "second consonant of each vagga",
         "headword": "dutiya",
         "lemma": "dpd:33116",
-        "pos": "noun"
-      },
-      {
-        "count": 36.0,
-        "gloss": "death",
-        "headword": "bheda",
-        "lemma": "dpd:50270",
         "pos": "noun"
       },
       {
@@ -767,28 +767,28 @@
       {
         "cells": [
           [
-            "chando",
-            "chandā / chandāse"
+            "bhedo",
+            "bhedā / bhedāse"
           ],
           [
-            "chandaṃ",
-            "chande"
+            "bhedaṃ",
+            "bhede"
           ],
           [
-            "chandā / chandena",
-            "chandebhi / chandehi"
+            "bhedā / bhedena",
+            "bhedebhi / bhedehi"
           ],
           [
-            "chandato / chandamhā / chandasmā / chandā",
-            "chandato / chandebhi / chandehi"
+            "bhedato / bhedamhā / bhedasmā / bhedā",
+            "bhedato / bhedebhi / bhedehi"
           ],
           [
-            "chandassa / chandāya",
-            "chandānaṃ"
+            "bhedassa / bhedāya",
+            "bhedānaṃ"
           ],
           [
-            "chandassa",
-            "chandāna / chandānaṃ"
+            "bhedassa",
+            "bhedāna / bhedānaṃ"
           ]
         ],
         "col_feature": "number",
@@ -796,9 +796,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "interest",
-        "headword": "chanda",
-        "lemma": "dpd:27392",
+        "gloss": "death",
+        "headword": "bheda",
+        "lemma": "dpd:50270",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -813,6 +813,13 @@
     ],
     "topic": "a-stem masculine nouns, genitive singular and plural (possession, relation)",
     "words": [
+      {
+        "count": 36.0,
+        "gloss": "death",
+        "headword": "bheda",
+        "lemma": "dpd:50270",
+        "pos": "noun"
+      },
       {
         "count": 71.0,
         "gloss": "interest",
@@ -839,13 +846,6 @@
         "gloss": "venerable",
         "headword": "mārisa",
         "lemma": "dpd:52429",
-        "pos": "noun"
-      },
-      {
-        "count": 17.0,
-        "gloss": "time",
-        "headword": "kāla",
-        "lemma": "dpd:21392",
         "pos": "noun"
       },
       {
@@ -930,32 +930,32 @@
       {
         "cells": [
           [
-            "kāmo",
-            "kāmā / kāmāse"
+            "kālo",
+            "kālā / kālāse"
           ],
           [
-            "kāmaṃ",
-            "kāme"
+            "kālaṃ",
+            "kāle"
           ],
           [
-            "kāmā / kāmena",
-            "kāmebhi / kāmehi"
+            "kālā / kālena",
+            "kālebhi / kālehi"
           ],
           [
-            "kāmato / kāmamhā / kāmasmā / kāmā",
-            "kāmato / kāmebhi / kāmehi"
+            "kālato / kālamhā / kālasmā / kālā",
+            "kālato / kālebhi / kālehi"
           ],
           [
-            "kāmassa / kāmāya",
-            "kāmānaṃ"
+            "kālassa / kālāya",
+            "kālānaṃ"
           ],
           [
-            "kāmassa",
-            "kāmāna / kāmānaṃ"
+            "kālassa",
+            "kālāna / kālānaṃ"
           ],
           [
-            "kāmamhi / kāmasmiṃ / kāme",
-            "kāmesu"
+            "kālamhi / kālasmiṃ / kāle",
+            "kālesu"
           ]
         ],
         "col_feature": "number",
@@ -963,9 +963,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "sense desire",
-        "headword": "kāma",
-        "lemma": "dpd:20959",
+        "gloss": "time",
+        "headword": "kāla",
+        "lemma": "dpd:21392",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -981,6 +981,13 @@
     ],
     "topic": "a-stem masculine nouns, locative singular and plural (place, time, topic)",
     "words": [
+      {
+        "count": 17.0,
+        "gloss": "time",
+        "headword": "kāla",
+        "lemma": "dpd:21392",
+        "pos": "noun"
+      },
       {
         "count": 58.0,
         "gloss": "sense desire",
@@ -1007,13 +1014,6 @@
         "gloss": "exhaustion",
         "headword": "parikkhaya",
         "lemma": "dpd:43231",
-        "pos": "noun"
-      },
-      {
-        "count": 54.0,
-        "gloss": "sequence",
-        "headword": "anupāda",
-        "lemma": "dpd:4801",
         "pos": "noun"
       },
       {
@@ -1169,13 +1169,6 @@
         "pos": "noun"
       },
       {
-        "count": 145.0,
-        "gloss": "taking up",
-        "headword": "atta",
-        "lemma": "dpd:2435",
-        "pos": "noun"
-      },
-      {
         "count": 305.0,
         "gloss": "pain",
         "headword": "dukkha",
@@ -1187,6 +1180,13 @@
         "gloss": "death",
         "headword": "maraṇa",
         "lemma": "dpd:51445",
+        "pos": "noun"
+      },
+      {
+        "count": 52.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dpd:26555",
         "pos": "noun"
       },
       {
@@ -1391,11 +1391,11 @@
         "reading": true
       },
       {
-        "count": 388.0,
-        "gloss": "three",
-        "headword": "ti",
-        "lemma": "dpd:30430",
-        "pos": "other",
+        "count": 971.0,
+        "gloss": "understand",
+        "headword": "pajānāti",
+        "lemma": "dpd:39702",
+        "pos": "verb",
         "reading": true
       }
     ]
@@ -1515,19 +1515,19 @@
         "pos": "particle"
       },
       {
-        "count": 971.0,
-        "gloss": "understand",
-        "headword": "pajānāti",
-        "lemma": "dpd:39702",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 646.0,
         "gloss": "as it is",
         "headword": "yathābhūta",
         "lemma": "dpd:53653",
         "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 388.0,
+        "gloss": "three",
+        "headword": "ti",
+        "lemma": "dpd:30430",
+        "pos": "other",
         "reading": true
       },
       {
@@ -1589,6 +1589,13 @@
     "topic": "present participle (-nta, -māna), masculine and neuter",
     "words": [
       {
+        "count": 54.0,
+        "gloss": "sequence",
+        "headword": "anupāda",
+        "lemma": "dpd:4801",
+        "pos": "noun"
+      },
+      {
         "count": 106.0,
         "gloss": "fourth consonant of each vagga",
         "headword": "catuttha",
@@ -1614,13 +1621,6 @@
         "gloss": "way",
         "headword": "paṭipada",
         "lemma": "dpd:40545",
-        "pos": "noun"
-      },
-      {
-        "count": 97.0,
-        "gloss": "first consonant of each vagga",
-        "headword": "paṭhama",
-        "lemma": "dpd:41152",
         "pos": "noun"
       },
       {
@@ -1681,19 +1681,19 @@
         "reading": true
       },
       {
-        "count": 79.0,
-        "gloss": "think",
-        "headword": "maññatī",
-        "lemma": "dpd:77091",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 5.0,
         "gloss": "me; my",
         "headword": "me",
         "lemma": "dpd:53168",
         "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 79.0,
+        "gloss": "think",
+        "headword": "maññatī",
+        "lemma": "dpd:77091",
+        "pos": "verb",
         "reading": true
       }
     ]
@@ -1737,6 +1737,13 @@
     "topic": "present tense, all persons",
     "words": [
       {
+        "count": 97.0,
+        "gloss": "first consonant of each vagga",
+        "headword": "paṭhama",
+        "lemma": "dpd:41152",
+        "pos": "noun"
+      },
+      {
         "count": 78.0,
         "gloss": "stream",
         "headword": "sota",
@@ -1762,13 +1769,6 @@
         "gloss": "question",
         "headword": "pañha",
         "lemma": "dpd:40131",
-        "pos": "noun"
-      },
-      {
-        "count": 18.0,
-        "gloss": "giving",
-        "headword": "dāna",
-        "lemma": "dpd:32253",
         "pos": "noun"
       },
       {
@@ -1916,6 +1916,13 @@
     "topic": "present tense of other verb classes (-eti, -oti, -āti)",
     "words": [
       {
+        "count": 18.0,
+        "gloss": "giving",
+        "headword": "dāna",
+        "lemma": "dpd:32253",
+        "pos": "noun"
+      },
+      {
         "count": 13.0,
         "gloss": "wealth",
         "headword": "bhoga",
@@ -1927,13 +1934,6 @@
         "gloss": "wearing away",
         "headword": "khaya",
         "lemma": "dpd:23520",
-        "pos": "noun"
-      },
-      {
-        "count": 43.0,
-        "gloss": "effort",
-        "headword": "vīriya",
-        "lemma": "dpd:69911",
         "pos": "noun"
       },
       {
@@ -2008,18 +2008,18 @@
         "reading": true
       },
       {
+        "count": 122.0,
+        "gloss": "appoint",
+        "headword": "deseti",
+        "lemma": "dpd:81275",
+        "pos": "verb",
+        "reading": true
+      },
+      {
         "count": 387.0,
         "gloss": "disciple of the noble ones",
         "headword": "ariyasāvaka",
         "lemma": "dpd:9022",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 92.0,
-        "gloss": "consciousness",
-        "headword": "saññā",
-        "lemma": "dpd:57397",
         "pos": "noun",
         "reading": true
       }
@@ -2064,6 +2064,13 @@
     "topic": "future tense",
     "words": [
       {
+        "count": 43.0,
+        "gloss": "effort",
+        "headword": "vīriya",
+        "lemma": "dpd:69911",
+        "pos": "noun"
+      },
+      {
         "count": 10.0,
         "gloss": "noble person",
         "headword": "nāga",
@@ -2089,13 +2096,6 @@
         "gloss": "aversion",
         "headword": "dosa",
         "lemma": "dpd:34211",
-        "pos": "noun"
-      },
-      {
-        "count": 40.0,
-        "gloss": "food",
-        "headword": "āhāra",
-        "lemma": "dpd:13225",
         "pos": "noun"
       },
       {
@@ -2148,14 +2148,6 @@
         "pos": "particle"
       },
       {
-        "count": 109.0,
-        "gloss": "setting",
-        "headword": "atthaṅgama",
-        "lemma": "dpd:2632",
-        "pos": "noun",
-        "reading": true
-      },
-      {
         "count": 679.0,
         "gloss": "someone",
         "headword": "kaci",
@@ -2164,11 +2156,19 @@
         "reading": true
       },
       {
-        "count": 6.0,
-        "gloss": "is not pleasing",
-        "headword": "cittaṃ",
-        "lemma": "dpd:26676",
-        "pos": "particle",
+        "count": 109.0,
+        "gloss": "setting",
+        "headword": "atthaṅgama",
+        "lemma": "dpd:2632",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 92.0,
+        "gloss": "consciousness",
+        "headword": "saññā",
+        "lemma": "dpd:57397",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -2212,6 +2212,13 @@
     "topic": "optative (potential): -eyya",
     "words": [
       {
+        "count": 40.0,
+        "gloss": "food",
+        "headword": "āhāra",
+        "lemma": "dpd:13225",
+        "pos": "noun"
+      },
+      {
         "count": 79.0,
         "gloss": "disciple",
         "headword": "sāvaka",
@@ -2237,13 +2244,6 @@
         "gloss": "obstacle",
         "headword": "nīvaraṇa",
         "lemma": "dpd:38615",
-        "pos": "noun"
-      },
-      {
-        "count": 38.0,
-        "gloss": "person",
-        "headword": "puggala",
-        "lemma": "dpd:46448",
         "pos": "noun"
       },
       {
@@ -2360,6 +2360,13 @@
     "topic": "imperative",
     "words": [
       {
+        "count": 38.0,
+        "gloss": "person",
+        "headword": "puggala",
+        "lemma": "dpd:46448",
+        "pos": "noun"
+      },
+      {
         "count": 30.0,
         "gloss": "foe",
         "headword": "diṭṭha",
@@ -2385,13 +2392,6 @@
         "gloss": "heaven",
         "headword": "sagga",
         "lemma": "dpd:56555",
-        "pos": "noun"
-      },
-      {
-        "count": 75.0,
-        "gloss": "third consonant of each vagga",
-        "headword": "tatiya",
-        "lemma": "dpd:29428",
         "pos": "noun"
       },
       {
@@ -2508,6 +2508,13 @@
     "topic": "past tense (aorist)",
     "words": [
       {
+        "count": 75.0,
+        "gloss": "third consonant of each vagga",
+        "headword": "tatiya",
+        "lemma": "dpd:29428",
+        "pos": "noun"
+      },
+      {
         "count": 14.0,
         "gloss": "end",
         "headword": "anta",
@@ -2533,13 +2540,6 @@
         "gloss": "impurity",
         "headword": "upakkilesa",
         "lemma": "dpd:15373",
-        "pos": "noun"
-      },
-      {
-        "count": 68.0,
-        "gloss": "state of suffering",
-        "headword": "vinipāta",
-        "lemma": "dpd:68182",
         "pos": "noun"
       },
       {
@@ -2608,11 +2608,11 @@
         "reading": true
       },
       {
-        "count": 252.0,
-        "gloss": "do not know",
-        "headword": "nappajānāti",
-        "lemma": "dpd:35708",
-        "pos": "verb",
+        "count": 59.0,
+        "gloss": "thirst",
+        "headword": "taṇhā",
+        "lemma": "dpd:29349",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -2716,10 +2716,10 @@
         "pos": "noun"
       },
       {
-        "count": 151.0,
-        "gloss": "deity",
-        "headword": "devatā",
-        "lemma": "dpd:34038",
+        "count": 59.0,
+        "gloss": "craving",
+        "headword": "taṇhā",
+        "lemma": "dpd:29346",
         "pos": "noun"
       },
       {
@@ -2737,17 +2737,17 @@
         "pos": "verb"
       },
       {
-        "count": 132.0,
-        "gloss": "blow",
-        "headword": "vāti",
-        "lemma": "dpd:66766",
-        "pos": "verb"
-      },
-      {
         "count": 36.0,
         "gloss": "fill up",
         "headword": "paripūreti",
         "lemma": "dpd:43711",
+        "pos": "verb"
+      },
+      {
+        "count": 17.0,
+        "gloss": "teach",
+        "headword": "paññāpeti",
+        "lemma": "dpd:40048",
         "pos": "verb"
       },
       {
@@ -2765,14 +2765,6 @@
         "pos": "particle"
       },
       {
-        "count": 59.0,
-        "gloss": "with craving",
-        "headword": "taṇha",
-        "lemma": "dpd:29333",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
         "count": 90.0,
         "gloss": "do not exist",
         "headword": "natthi",
@@ -2786,6 +2778,14 @@
         "headword": "asanta",
         "lemma": "dpd:9432",
         "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 298.0,
+        "gloss": "two",
+        "headword": "dvi",
+        "lemma": "dpd:34379",
+        "pos": "other",
         "reading": true
       }
     ]
@@ -2839,6 +2839,13 @@
     "topic": "past participle (-ta, -na)",
     "words": [
       {
+        "count": 151.0,
+        "gloss": "deity",
+        "headword": "devatā",
+        "lemma": "dpd:34038",
+        "pos": "noun"
+      },
+      {
         "count": 74.0,
         "gloss": "speech",
         "headword": "vācā",
@@ -2867,24 +2874,10 @@
         "pos": "noun"
       },
       {
-        "count": 78.0,
-        "gloss": "wisdom",
-        "headword": "paññā",
-        "lemma": "dpd:39994",
-        "pos": "noun"
-      },
-      {
         "count": 113.0,
         "gloss": "abstain",
         "headword": "paṭiviramati",
         "lemma": "dpd:41054",
-        "pos": "verb"
-      },
-      {
-        "count": 17.0,
-        "gloss": "teach",
-        "headword": "paññāpeti",
-        "lemma": "dpd:40048",
         "pos": "verb"
       },
       {
@@ -2909,6 +2902,13 @@
         "pos": "verb"
       },
       {
+        "count": 39.0,
+        "gloss": "become detached",
+        "headword": "virajjati",
+        "lemma": "dpd:68818",
+        "pos": "verb"
+      },
+      {
         "count": 11.0,
         "gloss": "until then",
         "headword": "tāva",
@@ -2923,19 +2923,19 @@
         "pos": "particle"
       },
       {
+        "count": 25.0,
+        "gloss": "take",
+        "headword": "ādadāti",
+        "lemma": "dpd:11499",
+        "pos": "verb",
+        "reading": true
+      },
+      {
         "count": 121.0,
         "gloss": "happiness",
         "headword": "sukha",
         "lemma": "dpd:89694",
         "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 0.0,
-        "gloss": "preaches the Dhamma",
-        "headword": "dhammaṃ",
-        "lemma": "dpd:34930",
-        "pos": "particle",
         "reading": true
       },
       {
@@ -3110,13 +3110,6 @@
         "pos": "noun"
       },
       {
-        "count": 39.0,
-        "gloss": "become detached",
-        "headword": "virajjati",
-        "lemma": "dpd:68818",
-        "pos": "verb"
-      },
-      {
         "count": 20.0,
         "gloss": "teach",
         "headword": "paññapeti",
@@ -3135,6 +3128,13 @@
         "gloss": "delight",
         "headword": "nandati",
         "lemma": "dpd:35611",
+        "pos": "verb"
+      },
+      {
+        "count": 25.0,
+        "gloss": "protect",
+        "headword": "rakkhati",
+        "lemma": "dpd:54351",
         "pos": "verb"
       },
       {
@@ -3160,19 +3160,19 @@
         "reading": true
       },
       {
-        "count": 298.0,
-        "gloss": "two",
-        "headword": "dvi",
-        "lemma": "dpd:34379",
-        "pos": "other",
-        "reading": true
-      },
-      {
         "count": 212.0,
         "gloss": "I indeed",
         "headword": "khvāhaṃ",
         "lemma": "dpd:23994",
         "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 244.0,
+        "gloss": "truth of the Buddha",
+        "headword": "ariyasacca",
+        "lemma": "dpd:9019",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -3184,24 +3184,24 @@
       {
         "cells": [
           [
-            "rakkhatī / rakkhantī / rakkhamānā",
-            "rakkhatiyo / rakkhatī / rakkhantiyo / rakkhantī / rakkhamānā / rakkhamānāyo"
+            "bhuñjatī / bhuñjantī / bhuñjamānā",
+            "bhuñjatiyo / bhuñjatī / bhuñjantiyo / bhuñjantī / bhuñjamānā / bhuñjamānāyo"
           ],
           [
-            "rakkhatiṃ / rakkhantiṃ / rakkhamānaṃ",
-            "rakkhatiyo / rakkhatī / rakkhantiyo / rakkhantī / rakkhamānā / rakkhamānāyo"
+            "bhuñjatiṃ / bhuñjantiṃ / bhuñjamānaṃ",
+            "bhuñjatiyo / bhuñjatī / bhuñjantiyo / bhuñjantī / bhuñjamānā / bhuñjamānāyo"
           ],
           [
-            "rakkhatiyā / rakkhantiyā / rakkhamānāya",
-            "rakkhatīhi / rakkhantīhi / rakkhamānāhi"
+            "bhuñjatiyā / bhuñjantiyā / bhuñjamānāya",
+            "bhuñjatīhi / bhuñjantīhi / bhuñjamānāhi"
           ],
           [
-            "rakkhatiyā / rakkhantiyā / rakkhamānāya",
-            "rakkhatīnaṃ / rakkhantīnaṃ / rakkhamānānaṃ"
+            "bhuñjatiyā / bhuñjantiyā / bhuñjamānāya",
+            "bhuñjatīnaṃ / bhuñjantīnaṃ / bhuñjamānānaṃ"
           ],
           [
-            "rakkhatiyaṃ / rakkhatiyā / rakkhantiyaṃ / rakkhantiyā / rakkhamānāya / rakkhamānāyaṃ",
-            "rakkhatīsu / rakkhantīsu / rakkhamānāsu"
+            "bhuñjatiyaṃ / bhuñjatiyā / bhuñjantiyaṃ / bhuñjantiyā / bhuñjamānāya / bhuñjamānāyaṃ",
+            "bhuñjatīsu / bhuñjantīsu / bhuñjamānāsu"
           ]
         ],
         "col_feature": "number",
@@ -3209,9 +3209,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "protect",
-        "headword": "rakkhati",
-        "lemma": "dpd:54351",
+        "gloss": "eat",
+        "headword": "bhuñjati",
+        "lemma": "dpd:50083",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -3230,6 +3230,13 @@
         "gloss": "companionship",
         "headword": "sahabyatā",
         "lemma": "dpd:61410",
+        "pos": "noun"
+      },
+      {
+        "count": 78.0,
+        "gloss": "wisdom",
+        "headword": "paññā",
+        "lemma": "dpd:39994",
         "pos": "noun"
       },
       {
@@ -3252,20 +3259,6 @@
         "headword": "abhiññā",
         "lemma": "dpd:7679",
         "pos": "noun"
-      },
-      {
-        "count": 44.0,
-        "gloss": "complete comprehension",
-        "headword": "pariññā",
-        "lemma": "dpd:43401",
-        "pos": "noun"
-      },
-      {
-        "count": 25.0,
-        "gloss": "protect",
-        "headword": "rakkhati",
-        "lemma": "dpd:54351",
-        "pos": "verb"
       },
       {
         "count": 25.0,
@@ -3296,6 +3289,13 @@
         "pos": "verb"
       },
       {
+        "count": 68.0,
+        "gloss": "come to mind",
+        "headword": "paṭibhāti",
+        "lemma": "dpd:40689",
+        "pos": "verb"
+      },
+      {
         "count": 37.0,
         "gloss": "in many ways",
         "headword": "bahudhā",
@@ -3310,14 +3310,6 @@
         "pos": "particle"
       },
       {
-        "count": 244.0,
-        "gloss": "truth of the Buddha",
-        "headword": "ariyasacca",
-        "lemma": "dpd:9019",
-        "pos": "noun",
-        "reading": true
-      },
-      {
         "count": 163.0,
         "gloss": "leading to the cessation of suffering",
         "headword": "dukkhanirodhagāmī",
@@ -3326,11 +3318,19 @@
         "reading": true
       },
       {
-        "count": 151.0,
-        "gloss": "whole",
-        "headword": "sabba",
-        "lemma": "dpd:58773",
-        "pos": "pronoun",
+        "count": 57.0,
+        "gloss": "element of awakening",
+        "headword": "bojjhaṅga",
+        "lemma": "dpd:76178",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 65.0,
+        "gloss": "evil one",
+        "headword": "pāpimant",
+        "lemma": "dpd:45657",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -3397,10 +3397,10 @@
         "pos": "noun"
       },
       {
-        "count": 63.0,
-        "gloss": "fortified town",
-        "headword": "pura",
-        "lemma": "dpd:46945",
+        "count": 18.0,
+        "gloss": "rock",
+        "headword": "pabbata",
+        "lemma": "dpd:42495",
         "pos": "noun"
       },
       {
@@ -3469,11 +3469,11 @@
         "reading": true
       },
       {
-        "count": 57.0,
-        "gloss": "element of awakening",
-        "headword": "bojjhaṅga",
-        "lemma": "dpd:76178",
-        "pos": "noun",
+        "count": 151.0,
+        "gloss": "whole",
+        "headword": "sabba",
+        "lemma": "dpd:58773",
+        "pos": "pronoun",
         "reading": true
       }
     ]
@@ -3517,6 +3517,20 @@
     "topic": "causative verbs",
     "words": [
       {
+        "count": 68.0,
+        "gloss": "state of suffering",
+        "headword": "vinipāta",
+        "lemma": "dpd:68182",
+        "pos": "noun"
+      },
+      {
+        "count": 63.0,
+        "gloss": "fortified town",
+        "headword": "pura",
+        "lemma": "dpd:46945",
+        "pos": "noun"
+      },
+      {
         "count": 21.0,
         "gloss": "seat",
         "headword": "āsana",
@@ -3528,20 +3542,6 @@
         "gloss": "change",
         "headword": "aññathatta",
         "lemma": "dpd:1542",
-        "pos": "noun"
-      },
-      {
-        "count": 61.0,
-        "gloss": "cymbal",
-        "headword": "samma",
-        "lemma": "dpd:60693",
-        "pos": "noun"
-      },
-      {
-        "count": 20.0,
-        "gloss": "passing away",
-        "headword": "accaya",
-        "lemma": "dpd:950",
         "pos": "noun"
       },
       {
@@ -3601,14 +3601,6 @@
         "pos": "particle"
       },
       {
-        "count": 97.0,
-        "gloss": "attending mindfully",
-        "headword": "satipaṭṭhāna",
-        "lemma": "dpd:57626",
-        "pos": "noun",
-        "reading": true
-      },
-      {
         "count": 295.0,
         "gloss": "be able",
         "headword": "sakkoti",
@@ -3621,6 +3613,14 @@
         "gloss": "lord of the gods",
         "headword": "devānaminda",
         "lemma": "dpd:34148",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 97.0,
+        "gloss": "attending mindfully",
+        "headword": "satipaṭṭhāna",
+        "lemma": "dpd:57626",
         "pos": "noun",
         "reading": true
       }
@@ -3732,13 +3732,6 @@
         "pos": "noun"
       },
       {
-        "count": 68.0,
-        "gloss": "come to mind",
-        "headword": "paṭibhāti",
-        "lemma": "dpd:40689",
-        "pos": "verb"
-      },
-      {
         "count": 16.0,
         "gloss": "soften",
         "headword": "paṭippassambhati",
@@ -3760,6 +3753,13 @@
         "pos": "verb"
       },
       {
+        "count": 21.0,
+        "gloss": "blow",
+        "headword": "vāyati",
+        "lemma": "dpd:66852",
+        "pos": "verb"
+      },
+      {
         "count": 26.0,
         "gloss": "more",
         "headword": "bhiyyo",
@@ -3774,26 +3774,26 @@
         "pos": "particle"
       },
       {
-        "count": 65.0,
-        "gloss": "evil one",
-        "headword": "pāpimant",
-        "lemma": "dpd:45657",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 459.0,
-        "gloss": "with eight parts",
-        "headword": "aṭṭhaṅgika",
-        "lemma": "dpd:1747",
+        "count": 63.0,
+        "gloss": "part of",
+        "headword": "ekacca",
+        "lemma": "dpd:17433",
         "pos": "adjective",
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "Buddha's eight-part path",
-        "headword": "ariyo",
-        "lemma": "dpd:9050",
+        "count": 167.0,
+        "gloss": "stability",
+        "headword": "samādhi",
+        "lemma": "dpd:59624",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 492.0,
+        "gloss": "just like",
+        "headword": "seyyathāpi",
+        "lemma": "dpd:64953",
         "pos": "particle",
         "reading": true
       }
@@ -3906,13 +3906,6 @@
       },
       {
         "count": 21.0,
-        "gloss": "blow",
-        "headword": "vāyati",
-        "lemma": "dpd:66852",
-        "pos": "verb"
-      },
-      {
-        "count": 21.0,
         "gloss": "uncover",
         "headword": "vivarati",
         "lemma": "dpd:69552",
@@ -3933,6 +3926,13 @@
         "pos": "verb"
       },
       {
+        "count": 19.0,
+        "gloss": "die one's last death",
+        "headword": "parinibbāyati",
+        "lemma": "dpd:43595",
+        "pos": "verb"
+      },
+      {
         "count": 26.0,
         "gloss": "by one's own",
         "headword": "sayaṃ",
@@ -3947,27 +3947,27 @@
         "pos": "particle"
       },
       {
-        "count": 63.0,
-        "gloss": "part of",
-        "headword": "ekacca",
-        "lemma": "dpd:17433",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 492.0,
-        "gloss": "just like",
-        "headword": "seyyathāpi",
-        "lemma": "dpd:64953",
-        "pos": "particle",
-        "reading": true
-      },
-      {
         "count": 81.0,
         "gloss": "other",
         "headword": "añña",
         "lemma": "dpd:80675",
         "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 117.0,
+        "gloss": "who belongs to another sect",
+        "headword": "aññatitthiya",
+        "lemma": "dpd:1524",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 459.0,
+        "gloss": "with eight parts",
+        "headword": "aṭṭhaṅgika",
+        "lemma": "dpd:1747",
+        "pos": "adjective",
         "reading": true
       }
     ]
@@ -4078,13 +4078,6 @@
         "pos": "noun"
       },
       {
-        "count": 19.0,
-        "gloss": "die one's last death",
-        "headword": "parinibbāyati",
-        "lemma": "dpd:43595",
-        "pos": "verb"
-      },
-      {
         "count": 29.0,
         "gloss": "live",
         "headword": "jīvati",
@@ -4106,6 +4099,13 @@
         "pos": "verb"
       },
       {
+        "count": 18.0,
+        "gloss": "appear",
+        "headword": "pātubhavati",
+        "lemma": "dpd:45453",
+        "pos": "verb"
+      },
+      {
         "count": 20.0,
         "gloss": "once",
         "headword": "sakiṃ",
@@ -4120,18 +4120,18 @@
         "pos": "particle"
       },
       {
-        "count": 117.0,
-        "gloss": "who belongs to another sect",
-        "headword": "aññatitthiya",
-        "lemma": "dpd:1524",
-        "pos": "adjective",
+        "count": 1.0,
+        "gloss": "Buddha's eight-part path",
+        "headword": "ariyo",
+        "lemma": "dpd:9050",
+        "pos": "particle",
         "reading": true
       },
       {
-        "count": 187.0,
-        "gloss": "great king",
-        "headword": "mahārāja",
-        "lemma": "dpd:51909",
+        "count": 44.0,
+        "gloss": "complete comprehension",
+        "headword": "pariññā",
+        "lemma": "dpd:43401",
         "pos": "noun",
         "reading": true
       },
@@ -4251,13 +4251,6 @@
         "pos": "noun"
       },
       {
-        "count": 18.0,
-        "gloss": "appear",
-        "headword": "pātubhavati",
-        "lemma": "dpd:45453",
-        "pos": "verb"
-      },
-      {
         "count": 26.0,
         "gloss": "go beyond",
         "headword": "accayati",
@@ -4276,6 +4269,13 @@
         "gloss": "drink",
         "headword": "pivati",
         "lemma": "dpd:46294",
+        "pos": "verb"
+      },
+      {
+        "count": 25.0,
+        "gloss": "delight",
+        "headword": "pīṇeti",
+        "lemma": "dpd:46360",
         "pos": "verb"
       },
       {
@@ -4301,19 +4301,19 @@
         "reading": true
       },
       {
+        "count": 187.0,
+        "gloss": "great king",
+        "headword": "mahārāja",
+        "lemma": "dpd:51909",
+        "pos": "noun",
+        "reading": true
+      },
+      {
         "count": 501.0,
         "gloss": "five",
         "headword": "pañca",
         "lemma": "dpd:39751",
         "pos": "other",
-        "reading": true
-      },
-      {
-        "count": 48.0,
-        "gloss": "present",
-        "headword": "paccuppanna",
-        "lemma": "dpd:39544",
-        "pos": "noun",
         "reading": true
       }
     ]
@@ -4424,13 +4424,6 @@
         "pos": "noun"
       },
       {
-        "count": 25.0,
-        "gloss": "delight",
-        "headword": "pīṇeti",
-        "lemma": "dpd:46360",
-        "pos": "verb"
-      },
-      {
         "count": 17.0,
         "gloss": "endure",
         "headword": "khamati",
@@ -4452,6 +4445,13 @@
         "pos": "verb"
       },
       {
+        "count": 11.0,
+        "gloss": "pervade",
+        "headword": "pharati",
+        "lemma": "dpd:47556",
+        "pos": "verb"
+      },
+      {
         "count": 10.0,
         "gloss": "indeed",
         "headword": "nūna",
@@ -4464,6 +4464,14 @@
         "headword": "micchā",
         "lemma": "dpd:52577",
         "pos": "particle"
+      },
+      {
+        "count": 48.0,
+        "gloss": "present",
+        "headword": "paccuppanna",
+        "lemma": "dpd:39544",
+        "pos": "noun",
+        "reading": true
       },
       {
         "count": 35.0,
@@ -4479,14 +4487,6 @@
         "headword": "panāvuso",
         "lemma": "dpd:42307",
         "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 122.0,
-        "gloss": "woman",
-        "headword": "mātugāma",
-        "lemma": "dpd:52216",
-        "pos": "noun",
         "reading": true
       }
     ]
@@ -4597,13 +4597,6 @@
         "pos": "noun"
       },
       {
-        "count": 11.0,
-        "gloss": "pervade",
-        "headword": "pharati",
-        "lemma": "dpd:47556",
-        "pos": "verb"
-      },
-      {
         "count": 9.0,
         "gloss": "carry",
         "headword": "harati",
@@ -4625,6 +4618,13 @@
         "pos": "verb"
       },
       {
+        "count": 22.0,
+        "gloss": "experience",
+        "headword": "paccanubhoti",
+        "lemma": "dpd:39349",
+        "pos": "verb"
+      },
+      {
         "count": 19.0,
         "gloss": "good",
         "headword": "sāhu",
@@ -4639,19 +4639,19 @@
         "pos": "particle"
       },
       {
+        "count": 122.0,
+        "gloss": "woman",
+        "headword": "mātugāma",
+        "lemma": "dpd:52216",
+        "pos": "noun",
+        "reading": true
+      },
+      {
         "count": 13.0,
         "gloss": "old age",
         "headword": "vayas",
         "lemma": "dpd:66336",
         "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 0.0,
-        "gloss": "among doctrines grasped after evaluation",
-        "headword": "dhammesu",
-        "lemma": "dpd:35000",
-        "pos": "particle",
         "reading": true
       },
       {
@@ -4769,17 +4769,17 @@
         "pos": "adjective"
       },
       {
-        "count": 30.0,
-        "gloss": "breadth",
-        "headword": "vitthāra",
-        "lemma": "dpd:67928",
+        "count": 61.0,
+        "gloss": "cymbal",
+        "headword": "samma",
+        "lemma": "dpd:60693",
         "pos": "noun"
       },
       {
         "count": 20.0,
-        "gloss": "ball",
-        "headword": "piṇḍa",
-        "lemma": "dpd:46041",
+        "gloss": "passing away",
+        "headword": "accaya",
+        "lemma": "dpd:950",
         "pos": "noun"
       },
       {
@@ -4797,14 +4797,6 @@
         "pos": "particle"
       },
       {
-        "count": 4.0,
-        "gloss": "in brief",
-        "headword": "saṅkhittena",
-        "lemma": "dpd:56832",
-        "pos": "particle",
-        "reading": true
-      },
-      {
         "count": 120.0,
         "gloss": "changing in nature",
         "headword": "vipariṇāmadhamma",
@@ -4813,11 +4805,19 @@
         "reading": true
       },
       {
-        "count": 54.0,
-        "gloss": "righteous",
-        "headword": "sugatī",
-        "lemma": "dpd:63628",
+        "count": 265.0,
+        "gloss": "avid",
+        "headword": "ātāpī",
+        "lemma": "dpd:11470",
         "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 192.0,
+        "gloss": "covetousness and depression",
+        "headword": "abhijjhādomanassa",
+        "lemma": "dpd:7658",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -4926,6 +4926,20 @@
         "pos": "pronoun"
       },
       {
+        "count": 30.0,
+        "gloss": "breadth",
+        "headword": "vitthāra",
+        "lemma": "dpd:67928",
+        "pos": "noun"
+      },
+      {
+        "count": 20.0,
+        "gloss": "ball",
+        "headword": "piṇḍa",
+        "lemma": "dpd:46041",
+        "pos": "noun"
+      },
+      {
         "count": 59.0,
         "gloss": "merit",
         "headword": "puñña",
@@ -4937,20 +4951,6 @@
         "gloss": "sight",
         "headword": "dassana",
         "lemma": "dpd:32106",
-        "pos": "noun"
-      },
-      {
-        "count": 58.0,
-        "gloss": "full awakening",
-        "headword": "sambodha",
-        "lemma": "dpd:60601",
-        "pos": "noun"
-      },
-      {
-        "count": 21.0,
-        "gloss": "answer",
-        "headword": "veyyākaraṇa",
-        "lemma": "dpd:70409",
         "pos": "noun"
       },
       {
@@ -4996,27 +4996,27 @@
         "pos": "particle"
       },
       {
+        "count": 4.0,
+        "gloss": "in brief",
+        "headword": "saṅkhittena",
+        "lemma": "dpd:56832",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 89.0,
+        "gloss": "observing the body",
+        "headword": "kāyānupassī",
+        "lemma": "dpd:21263",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
         "count": 56.0,
         "gloss": "celibacy",
         "headword": "brahmacariya",
         "lemma": "dpd:80399",
         "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 147.0,
-        "gloss": "i.e.",
-        "headword": "seyyathidaṃ",
-        "lemma": "dpd:64954",
-        "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 79.0,
-        "gloss": "in what way?",
-        "headword": "kittāvatā",
-        "lemma": "dpd:21707",
-        "pos": "particle",
         "reading": true
       }
     ]
@@ -5084,6 +5084,20 @@
         "pos": "pronoun"
       },
       {
+        "count": 58.0,
+        "gloss": "full awakening",
+        "headword": "sambodha",
+        "lemma": "dpd:60601",
+        "pos": "noun"
+      },
+      {
+        "count": 21.0,
+        "gloss": "answer",
+        "headword": "veyyākaraṇa",
+        "lemma": "dpd:70409",
+        "pos": "noun"
+      },
+      {
         "count": 57.0,
         "gloss": "term",
         "headword": "adhivacana",
@@ -5096,27 +5110,6 @@
         "headword": "mesa",
         "lemma": "dpd:53290",
         "pos": "noun"
-      },
-      {
-        "count": 4.0,
-        "gloss": "beauty",
-        "headword": "vaṇṇa",
-        "lemma": "dpd:65894",
-        "pos": "noun"
-      },
-      {
-        "count": 55.0,
-        "gloss": "disease",
-        "headword": "roga",
-        "lemma": "dpd:55352",
-        "pos": "noun"
-      },
-      {
-        "count": 22.0,
-        "gloss": "experience",
-        "headword": "paccanubhoti",
-        "lemma": "dpd:39349",
-        "pos": "verb"
       },
       {
         "count": 14.0,
@@ -5140,6 +5133,13 @@
         "pos": "verb"
       },
       {
+        "count": 21.0,
+        "gloss": "speak",
+        "headword": "bhaṇati",
+        "lemma": "dpd:49227",
+        "pos": "verb"
+      },
+      {
         "count": 9.0,
         "gloss": "come on!",
         "headword": "handa",
@@ -5154,26 +5154,26 @@
         "pos": "particle"
       },
       {
+        "count": 147.0,
+        "gloss": "i.e.",
+        "headword": "seyyathidaṃ",
+        "lemma": "dpd:64954",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 79.0,
+        "gloss": "in what way?",
+        "headword": "kittāvatā",
+        "lemma": "dpd:21707",
+        "pos": "particle",
+        "reading": true
+      },
+      {
         "count": 107.0,
         "gloss": "age",
         "headword": "jāti",
         "lemma": "dpd:28211",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 265.0,
-        "gloss": "avid",
-        "headword": "ātāpī",
-        "lemma": "dpd:11470",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 192.0,
-        "gloss": "covetousness and depression",
-        "headword": "abhijjhādomanassa",
-        "lemma": "dpd:7658",
         "pos": "noun",
         "reading": true
       }

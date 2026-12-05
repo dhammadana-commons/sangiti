@@ -1,9 +1,9 @@
 ﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,noun,dhamma 1.01,dpd:34626,a masc,teaching; thing,154.1,1956
 1,noun,loka 1,dpd:55972,a masc,world,224.8,808
 1,noun,samaya 1.1,dpd:59451,a masc,time,135.0,713
 1,noun,saṅkhāra 1,dpd:56768,a masc,intention,261.3,657
 1,noun,magga 1,dpd:50495,a masc,road,89.5,537
-1,noun,kāya 1.1,dpd:21131,a masc,body,85.1,763
 1,verb,viharati 1,dpd:69661,ati pr,live,833.4,1511
 1,verb,uppajjati 1,dpd:16535,ati pr,appear,357.7,1116
 1,verb,nisīdati 1,dpd:38204,ati pr,sit,398.8,555
@@ -11,11 +11,11 @@
 1,verb,passati 1,dpd:44738,ati pr,see,176.9,579
 1,particle,kho,dpd:23966,,indeed,3248.5,6138
 1,particle,vā 1,dpd:66665,,or,936.8,1774
+2,noun,kāya 1.1,dpd:21131,a masc,body,85.1,763
 2,noun,brāhmaṇa 1,dpd:49033,a masc,Brahman,145.8,537
 2,noun,samaṇa 1,dpd:59177,a masc,ascetic,218.5,386
 2,noun,purisa 1,dpd:47031,a masc,man,82.2,383
 2,noun,deva 1,dpd:34018,a masc,deity,79.2,305
-2,noun,māra,dpd:52373,a masc,death,277.0,221
 2,verb,pajahati,dpd:39683,ati pr,give up,701.9,527
 2,verb,tiṭṭhati 3,dpd:30488,ati pr,remain,155.4,516
 2,verb,upasaṅkamati,dpd:16087,ati pr,approach,599.0,595
@@ -23,11 +23,11 @@
 2,verb,vadati 1,dpd:66122,ati pr,say,104.8,483
 2,particle,ca 2.1,dpd:25662,,and,1051.4,2747
 2,particle,na 1,dpd:35345,,no,573.9,2385
+3,noun,māra,dpd:52373,a masc,death,277.0,221
 3,noun,phassa 1,dpd:47646,a masc,sense contact,119.8,215
 3,noun,attha 1.1,dpd:2597,a masc,meaning,28.5,229
 3,noun,rāga 1.1,dpd:54789,a masc,desire,115.0,201
 3,noun,ādīnava 1,dpd:11627,a masc,danger,111.0,199
-3,noun,uppāda 1.1,dpd:16653,a masc,arising,110.5,203
 3,verb,gacchati 1,dpd:24043,ati pr,go,150.9,383
 3,verb,bhāsati 1.1,dpd:49753,ati pr,speak,141.7,402
 3,verb,maññati 1,dpd:50807,ati pr,think,136.6,338
@@ -35,11 +35,11 @@
 3,verb,nirujjhati,dpd:38062,ati pr,dissolve,383.5,369
 3,particle,evaṃ 1,dpd:18134,,thus,982.7,2434
 3,particle,atha 1,dpd:2794,,then,185.2,1476
+4,noun,uppāda 1.1,dpd:16653,a masc,arising,110.5,203
 4,noun,assāda,dpd:10042,a masc,enjoyment,217.0,194
 4,noun,samudaya 1,dpd:59985,a masc,source,69.7,192
 4,noun,rasa 1,dpd:54685,a masc,taste,24.5,202
 4,noun,virāga 1.1,dpd:68871,a masc,fading of desire,190.0,190
-4,noun,paribbājaka,dpd:43744,a masc,homeless spiritual seeker,175.0,165
 4,verb,upapajjati 1,dpd:15855,ati pr,re-arise,116.7,408
 4,verb,samanupassati 1,dpd:59345,ati pr,see,154.5,296
 4,verb,saṃsandati 1,dpd:61743,ati pr,interact,68.2,242
@@ -47,11 +47,11 @@
 4,verb,āgacchati 1,dpd:11143,ati pr,come,51.1,245
 4,particle,āvuso,dpd:13147,,sir,1088.0,1073
 4,particle,pana,dpd:42281,,moreover,443.3,850
+5,noun,paribbājaka,dpd:43744,a masc,homeless spiritual seeker,175.0,165
 5,noun,satta 2.1,dpd:57676,a masc,being,87.2,696
 5,noun,nirodha,dpd:38097,a masc,ending,171.4,300
 5,noun,pariyāya 01,dpd:43971,a masc,way,15.2,107
 5,noun,dutiya 4,dpd:33116,a masc,second consonant of each vagga,76.9,306
-5,noun,bheda 2,dpd:50270,a masc,death,36.0,279
 5,verb,paññāyati 4,dpd:40076,ati pr,happen,48.6,284
 5,verb,saṃvattati 1,dpd:61869,ati pr,lead,121.5,205
 5,verb,pucchati,dpd:46484,ati pr,ask,229.0,233
@@ -59,11 +59,11 @@
 5,verb,bujjhati,dpd:48500,ati pr,know,206.2,242
 5,particle,nu,dpd:38664,,surely?,262.0,773
 5,particle,iti,dpd:13466,,thus,662.6,516
+6,noun,bheda 2,dpd:50270,a masc,death,36.0,279
 6,noun,chanda 1,dpd:27392,a masc,interest,71.5,284
 6,noun,āsava 1.1,dpd:12811,a masc,discharge from a sore,38.7,133
 6,noun,sadda 1,dpd:57972,a masc,sound,19.2,124
 6,noun,mārisa,dpd:52429,a masc,venerable,125.0,123
-6,noun,kāla 1.1,dpd:21392,a masc,time,16.7,88
 6,verb,upādiyati,dpd:16365,ati pr,grasp,188.3,210
 6,verb,sikkhati 1,dpd:62711,ati pr,learn,53.7,117
 6,verb,chindati 1,dpd:27646,ati pr,cut off,24.5,94
@@ -71,11 +71,11 @@
 6,verb,parimuccati,dpd:43900,ati pr,escape,141.0,64
 6,particle,idha 1,dpd:13686,,here,125.0,657
 6,particle,tatra 1,dpd:29605,,there,92.1,413
+7,noun,kāla 1.1,dpd:21392,a masc,time,16.7,88
 7,noun,kāma 3,dpd:20959,a masc,sense desire,58.4,123
 7,noun,upāsaka,dpd:16404,a masc,lay disciple,113.0,108
 7,noun,sattha 1.1,dpd:57863,a masc,caravan,38.3,212
 7,noun,parikkhaya,dpd:43231,a masc,exhaustion,109.8,100
-7,noun,anupāda 1,dpd:4801,a masc,sequence,53.6,120
 7,verb,pavisati,dpd:44968,ati pr,enter,132.4,127
 7,verb,ākaṅkhati,dpd:10988,ati pr,wish,130.0,127
 7,verb,vūpasammati 1,dpd:70146,ati pr,subside completely,64.0,103
@@ -85,9 +85,9 @@
 7,particle,saddhiṃ,dpd:58108,,together,394.0,361
 8,noun,rūpa 1,dpd:55151,a nt,matter,194.3,867
 8,noun,viññāṇa 1,dpd:67692,a nt,awareness,506.5,764
-8,noun,atta 2.1,dpd:2435,a nt,taking up,144.9,508
 8,noun,dukkha 4,dpd:32878,a nt,pain,304.8,1294
 8,noun,maraṇa,dpd:51445,a nt,death,571.9,530
+8,noun,citta 1.1,dpd:26555,a nt,mind,52.2,619
 8,noun,ṭhāna 01,dpd:29032,a nt,place,32.9,276
 8,verb,bhamati,dpd:49421,ati pr,roam about,601.4,1868
 8,verb,vacati,dpd:65575,ati pr,speak,376.0,388
@@ -119,11 +119,11 @@
 10,verb,pariyesati,dpd:44012,ati pr,search,95.0,79
 10,particle,aññatra 1,dpd:1535,,elsewhere,97.4,119
 10,particle,api 1.1,dpd:6657,,just,18.1,212
+11,noun,anupāda 1,dpd:4801,a masc,sequence,53.6,120
 11,noun,catuttha 2,dpd:25900,a masc,fourth consonant of each vagga,106.1,235
 11,noun,manussa,dpd:51177,a masc,human being,103.9,91
 11,noun,saṃyojana 1,dpd:61682,a nt,fetter,48.8,195
 11,noun,paṭipada 1,dpd:40545,a nt,way,97.6,476
-11,noun,paṭhama 3,dpd:41152,a masc,first consonant of each vagga,97.1,316
 11,verb,phusati 1,dpd:47762,ati pr,touch,23.3,81
 11,verb,assasati,dpd:10008,ati pr,inhale,92.5,79
 11,verb,pahīyati 3.1,dpd:74640,ati pr,decrease,30.7,91
@@ -131,11 +131,11 @@
 11,verb,vindati 1.1,dpd:68276,ati pr,find,90.0,96
 11,particle,mā 1.1,dpd:52131,,do not,17.2,166
 11,particle,sādhu 2,dpd:62221,,well,57.3,281
+12,noun,paṭhama 3,dpd:41152,a masc,first consonant of each vagga,97.1,316
 12,noun,sota 1.1,dpd:65197,a masc,stream,77.7,92
 12,noun,ārāma 2,dpd:12461,a masc,pleasure,30.7,90
 12,noun,para 7,dpd:42858,a masc,next letter,91.5,610
 12,noun,pañha 2,dpd:40131,a masc,question,90.0,89
-12,noun,dāna 1.1,dpd:32253,a nt,giving,18.0,72
 12,verb,nābhinandati 1,dpd:36402,ati pr,do not take delight,44.0,79
 12,verb,pabbajati,dpd:42469,ati pr,ordain as a monastic,86.5,90
 12,verb,sārajjati,dpd:62443,ati pr,have lust,83.8,109
@@ -143,9 +143,9 @@
 12,verb,icchati 1.1,dpd:13354,ati pr,wish,80.2,97
 12,particle,yattha,dpd:53542,,wherever,38.3,126
 12,particle,hetu 3,dpd:89413,,because,121.5,384
+13,noun,dāna 1.1,dpd:32253,a nt,giving,18.0,72
 13,noun,bhoga 1.1,dpd:50332,a masc,wealth,12.6,76
 13,noun,khaya,dpd:23520,a masc,wearing away,88.0,84
-13,noun,vīriya 1,dpd:69911,a nt,effort,43.0,83
 13,verb,bhāveti,dpd:49849,eti pr,cultivate,1002.5,875
 13,verb,pajānāti,dpd:39702,āti pr,understand,970.9,787
 13,verb,karoti 1,dpd:20558,karoti pr,do,303.3,729
@@ -155,11 +155,11 @@
 13,verb,abhijānāti 1,dpd:7637,āti pr,experience,103.4,348
 13,particle,tathā,dpd:29660,,so,35.2,207
 13,particle,bahiddhā 1,dpd:48085,,externally,42.0,117
+14,noun,vīriya 1,dpd:69911,a nt,effort,43.0,83
 14,noun,nāga 4,dpd:36028,a masc,noble person,10.4,74
 14,noun,yoga 1,dpd:54211,a masc,yoke,20.1,78
 14,noun,moha 1,dpd:53383,a masc,illusion,40.0,64
 14,noun,dosa 1.1,dpd:34211,a masc,aversion,13.3,77
-14,noun,āhāra 1,dpd:13225,a masc,food,39.6,81
 14,verb,jānāti 1,dpd:28313,āti pr,know,98.2,347
 14,verb,deseti 1,dpd:34001,eti pr,preach,121.6,337
 14,verb,sameti 2.1,dpd:60163,eti pr,meet,63.4,257
@@ -167,11 +167,11 @@
 14,verb,byākaroti 1,dpd:48792,oti pr,answer,85.3,234
 14,particle,sammā 1,dpd:60788,,completely,52.0,194
 14,particle,kacci 1,dpd:19264,,I hope,20.0,37
+15,noun,āhāra 1,dpd:13225,a masc,food,39.6,81
 15,noun,sāvaka,dpd:62632,a masc,disciple,79.0,73
 15,noun,phoṭṭhabba 1,dpd:47825,a nt,touch,39.3,112
 15,noun,kamma 6,dpd:20240,a nt,volitional action,12.0,65
 15,noun,nīvaraṇa 1,dpd:38615,a masc,obstacle,42.8,67
-15,noun,puggala 1,dpd:46448,a masc,person,38.0,76
 15,verb,upeti 1,dpd:16494,eti pr,come,31.4,72
 15,verb,sapati 1,dpd:58610,ati pr,avow,72.5,691
 15,verb,vineti 1,dpd:68249,eti pr,train,36.2,193
@@ -179,11 +179,11 @@
 15,verb,paṭissuṇāti,dpd:40973,āti pr,agree,137.0,137
 15,particle,dāni,dpd:32290,,now,59.0,46
 15,particle,ettha 1,dpd:17945,,here,15.5,58
+16,noun,puggala 1,dpd:46448,a masc,person,38.0,76
 16,noun,diṭṭha 2.1,dpd:32431,a masc,foe,30.4,217
 16,noun,bala 1,dpd:47973,a nt,strength,18.9,65
 16,noun,vihāra 1,dpd:69685,a masc,dwelling,18.8,73
 16,noun,sagga 1.2,dpd:56555,a masc,heaven,37.7,113
-16,noun,tatiya 1.2,dpd:29428,a masc,third consonant of each vagga,75.3,262
 16,verb,āmanteti,dpd:12084,eti pr,invite,171.0,170
 16,verb,deti 1,dpd:33953,eti pr,give,27.2,131
 16,verb,dhāreti 1,dpd:35126,eti pr,hold up,17.8,108
@@ -191,11 +191,11 @@
 16,verb,gaṇhāti 1,dpd:24166,āti pr,grab hold,11.6,79
 16,particle,yadā,dpd:53738,,when,55.0,55
 16,particle,puna,dpd:46721,,again,28.4,83
+17,noun,tatiya 1.2,dpd:29428,a masc,third consonant of each vagga,75.3,262
 17,noun,anta 1,dpd:5642,a masc,end,14.1,68
 17,noun,pāda 7,dpd:45492,a nt,foot,12.4,71
 17,noun,pada 01,dpd:42049,a nt,foot,7.8,58
 17,noun,upakkilesa 1,dpd:15373,a masc,impurity,68.6,60
-17,noun,vinipāta,dpd:68182,a masc,state of suffering,68.0,68
 17,verb,sacchikaroti,dpd:57188,oti pr,know for oneself,168.0,166
 17,verb,vedeti 1,dpd:70328,eti pr,feel,71.5,116
 17,verb,dadāti,dpd:31832,āti pr,give,116.3,113
@@ -208,23 +208,23 @@
 18,noun,kathā 1,dpd:19850,ā fem,talk,148.0,466
 18,noun,jivhā,dpd:28513,ā fem,tongue,274.9,238
 18,noun,gāthā 1,dpd:24726,ā fem,verse,88.0,275
-18,noun,devatā,dpd:34038,ā fem,deity,151.0,142
+18,noun,taṇhā 1,dpd:29346,ā fem,craving,59.2,295
 18,verb,nappajānāti,dpd:35708,āti pr,do not know,252.0,159
 18,verb,parijānāti,dpd:43389,āti pr,know full well,216.7,181
-18,verb,vāti 1.1,dpd:66766,āti pr,blow,131.7,495
 18,verb,paripūreti 1,dpd:43711,eti pr,fill up,36.4,60
+18,verb,paññāpeti 1,dpd:40048,eti pr,teach,17.4,87
 18,particle,ambho,dpd:8679,,hey!,23.5,46
 18,particle,kira 1,dpd:21807,,really,23.0,69
+19,noun,devatā,dpd:34038,ā fem,deity,151.0,142
 19,noun,vācā 1,dpd:66692,ā fem,speech,73.7,142
 19,noun,nibbidā,dpd:37660,ā fem,dis-enchantment,108.0,108
 19,noun,bhāvanā 1,dpd:49796,ā fem,developing,33.3,81
 19,noun,disā 1,dpd:32650,ā fem,direction,27.0,77
-19,noun,paññā 1,dpd:39994,ā fem,wisdom,78.0,219
 19,verb,paṭiviramati,dpd:41054,ati pr,abstain,113.0,73
-19,verb,paññāpeti 1,dpd:40048,eti pr,teach,17.4,87
 19,verb,samāpajjati 1,dpd:59723,ati pr,enter,43.0,67
 19,verb,vitthāreti,dpd:67944,eti pr,"spread out, explains, expands",80.0,79
 19,verb,vijānāti 1,dpd:67580,āti pr,comprehend,39.9,64
+19,verb,virajjati 1,dpd:68818,ati pr,become detached,39.5,79
 19,particle,tāva 1,dpd:30371,,until then,11.2,42
 19,particle,upādāya 2,dpd:16351,,derived,10.0,157
 20,noun,diṭṭhi 1,dpd:32479,i fem,view,90.9,338
@@ -233,29 +233,29 @@
 20,noun,ṭhiti 1,dpd:29112,i fem,stability,17.1,68
 20,noun,pīti 1.1,dpd:46392,i fem,delight,63.0,58
 20,noun,vuddhi 1,dpd:70093,i fem,growth,22.5,45
-20,verb,virajjati 1,dpd:68818,ati pr,become detached,39.5,79
 20,verb,paññapeti 1,dpd:39984,eti pr,teach,19.7,75
 20,verb,pasaṃsati,dpd:44631,ati pr,praise,78.0,78
 20,verb,nandati,dpd:35611,ati pr,delight,77.7,85
+20,verb,rakkhati 1,dpd:54351,ati pr,protect,25.1,47
 20,particle,adho 1,dpd:3414,,below,20.0,24
 20,particle,ajja,dpd:1225,,today,39.0,25
 21,noun,sahabyatā,dpd:61410,ā fem,companionship,88.0,88
+21,noun,paññā 1,dpd:39994,ā fem,wisdom,78.0,219
 21,noun,pajā 1,dpd:39694,ā fem,offspring,19.5,60
 21,noun,esanā 1,dpd:18009,ā fem,searching,15.3,46
 21,noun,abhiññā 1,dpd:7679,ā fem,direct knowledge,22.1,259
-21,noun,pariññā 1,dpd:43401,ā fem,complete comprehension,43.8,133
-21,verb,rakkhati 1,dpd:54351,ati pr,protect,25.1,47
 21,verb,bhuñjati 1,dpd:50083,ati pr,eat,24.9,69
 21,verb,cavati 1,dpd:26349,ati pr,move,36.5,49
 21,verb,āyāti,dpd:12265,āti pr,approach,72.3,105
 21,verb,pakkamati 1,dpd:39074,ati pr,go,18.0,72
+21,verb,paṭibhāti,dpd:40689,āti pr,come to mind,67.6,60
 21,particle,bahudhā,dpd:48142,,in many ways,37.0,24
 21,particle,aññathā 1,dpd:1546,,differently,10.7,36
 22,noun,bhaya 2,dpd:49433,a nt,fear,33.7,89
 22,noun,agāra 1,dpd:526,a nt,dwelling,33.6,72
 22,noun,kusala 3,dpd:22622,a masc,wholesome,26.4,115
 22,noun,ghāna,dpd:25594,a nt,nose,66.0,66
-22,noun,pura 1.1,dpd:46945,a nt,fortified town,63.1,54
+22,noun,pabbata 1,dpd:42495,a masc,rock,17.9,67
 22,verb,paṭikaṅkhati,dpd:40179,ati pr,anticipate,79.0,79
 22,verb,sayati,dpd:60945,ati pr,lie down,77.5,103
 22,verb,maggati,dpd:50519,ati pr,track,67.0,506
@@ -263,10 +263,10 @@
 22,verb,kaṅkhati 1.1,dpd:19217,ati pr,have doubt,65.2,40
 22,particle,nissāya 5,dpd:38329,,nearby,15.2,76
 22,particle,musā 1,dpd:53048,,lie,6.5,27
+23,noun,vinipāta,dpd:68182,a masc,state of suffering,68.0,68
+23,noun,pura 1.1,dpd:46945,a nt,fortified town,63.1,54
 23,noun,āsana 1,dpd:12763,a nt,seat,21.0,63
 23,noun,aññathatta 1,dpd:1542,a nt,change,30.5,59
-23,noun,samma 2,dpd:60693,a nt,cymbal,60.9,199
-23,noun,accaya 1,dpd:950,a masc,passing away,20.2,49
 23,verb,ārādheti 1,dpd:12451,eti pr,satisfy,12.0,71
 23,verb,sukheti,dpd:63601,eti pr,make happy,56.5,42
 23,verb,samādapeti,dpd:59568,eti pr,arouse,44.0,44
@@ -281,10 +281,10 @@
 24,noun,bhīru 2,dpd:50048,u fem,fear,1.5,3
 24,noun,jambu,dpd:27967,u fem,rose-apple tree,1.0,2
 24,noun,vijju,dpd:67651,u fem,lightning,1.0,1
-24,verb,paṭibhāti,dpd:40689,āti pr,come to mind,67.6,60
 24,verb,paṭippassambhati 1,dpd:40633,ati pr,soften,16.2,53
 24,verb,parinibbāti 1,dpd:43577,āti pr,die one's last death,32.3,57
 24,verb,vasati 1,dpd:66449,ati pr,live,63.2,67
+24,verb,vāyati 1.1,dpd:66852,ati pr,blow,20.9,44
 24,particle,bhiyyo,dpd:50009,,more,26.0,26
 24,particle,aho 2.4,dpd:245,,oh may!,3.2,26
 25,noun,samādhi 1,dpd:59623,i masc,perfect peace of mind,167.5,197
@@ -293,10 +293,10 @@
 25,noun,jhāyi 1.1,dpd:28822,i masc,meditator,29.5,143
 25,noun,isi,dpd:13855,i masc,seer,28.0,28
 25,noun,pāṇi 1,dpd:45383,i masc,hand,25.4,47
-25,verb,vāyati 1.1,dpd:66852,ati pr,blow,20.9,44
 25,verb,vivarati 1,dpd:69552,ati pr,uncover,20.7,62
 25,verb,vāyamati,dpd:66861,ati pr,try,60.0,52
 25,verb,samādahati 1,dpd:59574,ati pr,compose,29.3,52
+25,verb,parinibbāyati 2,dpd:43595,ati pr,die one's last death,19.3,58
 25,particle,sayaṃ,dpd:60965,,by one's own,25.5,102
 25,particle,tuṇhī 1,dpd:30987,,silence,4.0,24
 26,noun,gihī,dpd:25037,ī masc,householder,18.0,18
@@ -305,10 +305,10 @@
 26,noun,tapassī 1,dpd:29931,ī masc,ascetic,9.0,16
 26,noun,pakkhī 1,dpd:39162,ī masc,bird,8.5,17
 26,noun,seṭṭhī,dpd:64847,ī masc,rich merchant,5.3,12
-26,verb,parinibbāyati 2,dpd:43595,ati pr,die one's last death,19.3,58
 26,verb,jīvati 1,dpd:28580,ati pr,live,28.5,59
 26,verb,sarati 1.1,dpd:61019,ati pr,remember,50.6,265
 26,verb,paccājāyati,dpd:39454,ati pr,take birth,54.0,22
+26,verb,pātubhavati 1,dpd:45453,ati pr,appear,17.6,53
 26,particle,sakiṃ,dpd:56358,,once,20.5,13
 26,particle,sabbadhi,dpd:58875,,everywhere,23.0,23
 27,noun,bhikkhu,dpd:49885,u masc,monk,9606.5,8145
@@ -317,10 +317,10 @@
 27,noun,maccu,dpd:50621,u masc,death,16.0,16
 27,noun,abhibhū 1,dpd:8014,ū masc,conqueror,7.8,23
 27,noun,nhāru 1,dpd:38943,u masc,tendon,6.0,8
-27,verb,pātubhavati 1,dpd:45453,ati pr,appear,17.6,53
 27,verb,accayati 1,dpd:954,ati pr,go beyond,26.3,75
 27,verb,ācikkhati 1,dpd:11332,ati pr,inform,25.5,51
 27,verb,pivati,dpd:46294,ati pr,drink,50.5,79
+27,verb,pīṇeti 1,dpd:46360,eti pr,delight,25.0,34
 27,particle,yatra 1,dpd:53561,,in which case,7.0,21
 27,particle,atho,dpd:2825,,and then,20.9,21
 28,noun,mātar,dpd:52175,mātar fem,mother,29.6,28
@@ -329,10 +329,10 @@
 28,noun,dātar 1,dpd:32246,ar masc,giver,7.0,14
 28,noun,ajjhupekkhitar,dpd:1389,ar masc,equanimous observer,13.0,13
 28,noun,bhattar 1,dpd:49301,ar masc,master,2.3,9
-28,verb,pīṇeti 1,dpd:46360,eti pr,delight,25.0,34
 28,verb,khamati 1,dpd:23486,ati pr,endure,16.6,50
 28,verb,asati 3.1,dpd:9393,ati pr,eat,24.9,153
 28,verb,pāpuṇāti 1,dpd:45663,āti pr,reach,11.6,58
+28,verb,pharati 1,dpd:47556,ati pr,pervade,11.5,27
 28,particle,nūna 1,dpd:38687,,indeed,10.0,20
 28,particle,micchā 1,dpd:52577,,false,6.7,18
 29,noun,cakkhu 1,dpd:25717,u nt,eye,98.7,347
@@ -341,10 +341,10 @@
 29,noun,dadhi,dpd:31857,i nt,curd,10.0,5
 29,noun,aṭṭhi 1.1,dpd:1853,i nt,bone,2.5,25
 29,noun,assu 1.1,dpd:10096,u nt,tears,5.8,29
-29,verb,pharati 1,dpd:47556,ati pr,pervade,11.5,27
 29,verb,harati 1,dpd:71010,ati pr,carry,9.2,35
 29,verb,ādiyati 1,dpd:11588,ati pr,take,15.3,44
 29,verb,paṭisaṃvedeti,dpd:40898,eti pr,undergo,44.8,45
+29,verb,paccanubhoti 1,dpd:39349,oti pr,experience,21.5,41
 29,particle,sāhu,dpd:62691,,good,19.0,19
 29,particle,yāva 1,dpd:54013,,as long as,8.8,122
 30,adjective,bhagavant 2,dpd:49140,ant adj,the Blessed One,1658.8,2638
@@ -355,16 +355,16 @@
 30,adjective,sampajāna 1,dpd:60224,a adj,clearly aware,273.0,267
 30,adjective,nicca 1,dpd:36976,a adj,permanent,81.4,261
 30,adjective,dibba,dpd:32606,a adj,divine,159.6,58
-30,noun,vitthāra 2,dpd:67928,a masc,breadth,30.1,113
-30,noun,piṇḍa 1,dpd:46041,a masc,ball,20.1,86
+30,noun,samma 2,dpd:60693,a nt,cymbal,60.9,199
+30,noun,accaya 1,dpd:950,a masc,passing away,20.2,49
 30,particle,sādhukaṃ,dpd:62227,,well,18.2,73
 30,particle,sadā,dpd:57946,,always,15.3,18
 31,pronoun,ahaṃ,dpd:10868,ahaṃ pron,I,3395.9,2855
 31,pronoun,tumha,dpd:31017,tvaṃ pron,you,1647.6,4037
+31,noun,vitthāra 2,dpd:67928,a masc,breadth,30.1,113
+31,noun,piṇḍa 1,dpd:46041,a masc,ball,20.1,86
 31,noun,puñña 1,dpd:46519,a nt,merit,58.5,98
 31,noun,dassana 1,dpd:32106,a nt,sight,11.7,58
-31,noun,sambodha,dpd:60601,a masc,full awakening,58.0,55
-31,noun,veyyākaraṇa 1,dpd:70409,a nt,answer,21.3,57
 31,verb,tenupasaṅkamati,dpd:31234,ati pr,go there,61.4,74
 31,verb,vuṭṭhahati 1,dpd:69974,ati pr,stand above,12.0,61
 31,verb,vivasati,dpd:83021,ati pr,live apart,52.5,105
@@ -373,13 +373,13 @@
 31,particle,pecca,dpd:47270,,after death,17.0,17
 32,pronoun,ima 1.1,dpd:13779,ima pron,this,3324.0,2872
 32,pronoun,eta,dpd:17847,ta pron,this,848.1,741
+32,noun,sambodha,dpd:60601,a masc,full awakening,58.0,55
+32,noun,veyyākaraṇa 1,dpd:70409,a nt,answer,21.3,57
 32,noun,adhivacana,dpd:3349,a nt,term,57.0,57
 32,noun,mesa,dpd:53290,a masc,ram,57.0,114
-32,noun,vaṇṇa 1.01,dpd:65894,a masc,beauty,4.1,58
-32,noun,roga,dpd:55352,a masc,disease,54.9,55
-32,verb,paccanubhoti 1,dpd:39349,oti pr,experience,21.5,41
 32,verb,abhivadati 1,dpd:8302,ati pr,welcome,14.0,40
 32,verb,vipariṇamati,dpd:68331,ati pr,change,42.0,42
 32,verb,anussarati 1.1,dpd:5326,ati pr,remember,17.5,29
+32,verb,bhaṇati 1,dpd:49227,ati pr,speak,20.9,40
 32,particle,handa,dpd:70989,,come on!,8.5,17
 32,particle,paṭikacca 1,dpd:40183,,previously,5.6,17

@@ -13,21 +13,21 @@ Bridge for graduates of `pli-desilva-mn` (Pāli for the Majjhima Nikāya): no gr
 
 - Tokens: 409978
 - Lemmatised: 405057 (98.8%)
-- Words known from the prior course: 658 lemma ids
+- Words known from the prior course: 657 lemma ids
 
 ## Coverage
 
 | Unit | Words known | Running words readable | Readable sentences | Passages |
 | ---: | ---: | ---: | ---: | ---: |
-| 0 | 639 | 53.0% | 1066 of 37824 | 0 |
-| 1 | 654 | 57.3% | 1340 of 37824 | 6 |
-| 2 | 669 | 59.4% | 1593 of 37824 | 6 |
-| 3 | 684 | 60.7% | 1686 of 37824 | 6 |
-| 4 | 699 | 61.8% | 1819 of 37824 | 6 |
-| 5 | 714 | 62.7% | 1937 of 37824 | 6 |
-| 6 | 729 | 63.5% | 2086 of 37824 | 6 |
-| 7 | 744 | 64.1% | 2222 of 37824 | 6 |
-| 8 | 759 | 64.8% | 2330 of 37824 | 6 |
+| 0 | 636 | 53.2% | 1081 of 37824 | 0 |
+| 1 | 651 | 57.5% | 1382 of 37824 | 6 |
+| 2 | 666 | 59.6% | 1639 of 37824 | 6 |
+| 3 | 681 | 60.9% | 1734 of 37824 | 6 |
+| 4 | 696 | 62.0% | 1870 of 37824 | 6 |
+| 5 | 711 | 62.9% | 1988 of 37824 | 6 |
+| 6 | 726 | 63.7% | 2142 of 37824 | 6 |
+| 7 | 741 | 64.4% | 2279 of 37824 | 6 |
+| 8 | 756 | 65.0% | 2387 of 37824 | 6 |
 
 Unit 0 is the starting point: what a graduate of the prior course can already read.
 

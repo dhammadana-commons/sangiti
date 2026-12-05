@@ -2,10 +2,229 @@
   "lesson_words": {},
   "extracts": [
     {
-      "id": "pli-bridge-mn-iti-r2-s1-iti1:4.1",
+      "id": "pli-bridge-mn-iti-r2-s1-iti82:4.1",
       "phase": 2,
       "unit": 1,
       "position": 1,
+      "segments": [
+        "iti82:4.1"
+      ],
+      "citation": "iti82:4.1",
+      "url": "https://suttacentral.net/iti82/en/sujato#iti82:4.1",
+      "pieces": [
+        {
+          "text": "Puna",
+          "form": "puna",
+          "status": "known",
+          "lemma": "dpd:46722",
+          "headword": "puna",
+          "gloss": "and what is more"
+        },
+        {
+          "text": "caparaṃ,",
+          "form": "caparaṃ",
+          "status": "known",
+          "lemma": "dpd:26212",
+          "headword": "caparaṃ",
+          "gloss": "and further"
+        },
+        {
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "yasmiṃ",
+          "form": "yasmiṃ",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "locative singular neuter"
+        },
+        {
+          "text": "samaye",
+          "form": "samaye",
+          "status": "known",
+          "lemma": "dpd:59456",
+          "headword": "samaya",
+          "gloss": "learning",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "ariyasāvako",
+          "form": "ariyasāvako",
+          "status": "known",
+          "lemma": "dpd:9022",
+          "headword": "ariyasāvaka",
+          "gloss": "disciple of the noble ones",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "āsavānaṃ",
+          "form": "āsavānaṃ",
+          "status": "known",
+          "lemma": "dpd:12814",
+          "headword": "āsava",
+          "gloss": "extract",
+          "grammar": "genitive plural"
+        },
+        {
+          "text": "khayā",
+          "form": "khayā",
+          "status": "known",
+          "lemma": "dpd:23520",
+          "headword": "khaya",
+          "gloss": "wearing away",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "anāsavaṃ",
+          "form": "anāsavaṃ",
+          "status": "name",
+          "lemma": "dpd:4054",
+          "headword": "anāsava",
+          "gloss": "name of a privately awakened Buddha",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "cetovimuttiṃ",
+          "form": "cetovimuttiṃ",
+          "status": "known",
+          "lemma": "dpd:27156",
+          "headword": "cetovimuttī",
+          "gloss": "mentally liberated",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "paññāvimuttiṃ",
+          "form": "paññāvimuttiṃ",
+          "status": "known",
+          "lemma": "dpd:40112",
+          "headword": "paññāvimuttī",
+          "gloss": "liberated by wisdom",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "diṭṭheva",
+          "form": "diṭṭheva",
+          "status": "known",
+          "lemma": "dpd:32431",
+          "headword": "diṭṭha",
+          "gloss": "foe"
+        },
+        {
+          "text": "dhamme",
+          "form": "dhamme",
+          "status": "known",
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "sayaṃ",
+          "form": "sayaṃ",
+          "status": "known",
+          "lemma": "dpd:60945",
+          "headword": "sayati",
+          "gloss": "lie down",
+          "grammar": "1st person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "sacchikatvā",
+          "form": "sacchikatvā",
+          "status": "known",
+          "lemma": "dpd:57188",
+          "headword": "sacchikaroti",
+          "gloss": "know for oneself",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "upasampajja",
+          "form": "upasampajja",
+          "status": "known",
+          "lemma": "dpd:80055",
+          "headword": "upasampajjati",
+          "grammar": "1st person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "viharati,",
+          "form": "viharati",
+          "status": "known",
+          "lemma": "dpd:69662",
+          "headword": "viharati",
+          "gloss": "stay",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "tasmiṃ",
+          "form": "tasmiṃ",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
+          "grammar": "locative singular neuter"
+        },
+        {
+          "text": "samaye",
+          "form": "samaye",
+          "status": "known",
+          "lemma": "dpd:59456",
+          "headword": "samaya",
+          "gloss": "learning",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "devesu",
+          "form": "devesu",
+          "status": "known",
+          "lemma": "dpd:34021",
+          "headword": "deva",
+          "gloss": "sky",
+          "grammar": "locative plural"
+        },
+        {
+          "text": "devasaddo",
+          "form": "devasaddo",
+          "status": "gloss",
+          "lemma": "dpd:34129",
+          "headword": "devasadda",
+          "gloss": "shout of the devas",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "niccharati:",
+          "form": "niccharati",
+          "status": "gloss",
+          "lemma": "dpd:88634",
+          "headword": "niccharatī",
+          "gloss": "wander",
+          "grammar": "3rd person singular present"
+        }
+      ],
+      "tokens": 22,
+      "known": 20,
+      "glossed": 2,
+      "occurrences": 1
+    },
+    {
+      "id": "pli-bridge-mn-iti-r2-s1-iti1:4.1",
+      "phase": 2,
+      "unit": 1,
+      "position": 2,
       "segments": [
         "iti1:4.1"
       ],
@@ -83,7 +302,7 @@
       "id": "pli-bridge-mn-iti-r2-s1-iti53:2.7",
       "phase": 2,
       "unit": 1,
-      "position": 2,
+      "position": 3,
       "segments": [
         "iti53:2.7"
       ],
@@ -270,7 +489,7 @@
       "id": "pli-bridge-mn-iti-r2-s1-iti1:2.4",
       "phase": 2,
       "unit": 1,
-      "position": 3,
+      "position": 4,
       "segments": [
         "iti1:2.4"
       ],
@@ -325,7 +544,7 @@
       "id": "pli-bridge-mn-iti-r2-s1-iti99:5.1",
       "phase": 2,
       "unit": 1,
-      "position": 4,
+      "position": 5,
       "segments": [
         "iti99:5.1"
       ],
@@ -422,7 +641,7 @@
         {
           "text": "dhamme",
           "form": "dhamme",
-          "status": "gloss",
+          "status": "known",
           "lemma": "dpd:34640",
           "headword": "dhamma",
           "gloss": "teaching; thing",
@@ -473,15 +692,15 @@
         }
       ],
       "tokens": 15,
-      "known": 14,
-      "glossed": 1,
+      "known": 15,
+      "glossed": 0,
       "occurrences": 1
     },
     {
       "id": "pli-bridge-mn-iti-r2-s1-iti97:5.2",
       "phase": 2,
       "unit": 1,
-      "position": 5,
+      "position": 6,
       "segments": [
         "iti97:5.2"
       ],
@@ -570,7 +789,7 @@
         {
           "text": "dhamme",
           "form": "dhamme",
-          "status": "gloss",
+          "status": "known",
           "lemma": "dpd:34640",
           "headword": "dhamma",
           "gloss": "teaching; thing",
@@ -621,15 +840,103 @@
         }
       ],
       "tokens": 14,
-      "known": 13,
-      "glossed": 1,
+      "known": 14,
+      "glossed": 0,
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-iti-r2-s1-iti70:3.1",
+      "id": "pli-bridge-mn-iti-r2-s2-iti1:3.5",
       "phase": 2,
-      "unit": 1,
-      "position": 6,
+      "unit": 2,
+      "position": 1,
+      "segments": [
+        "iti1:3.5"
+      ],
+      "citation": "iti1:3.5",
+      "url": "https://suttacentral.net/iti1/en/sujato#iti1:3.5",
+      "pieces": [
+        {
+          "text": "Pahāya",
+          "form": "pahāya",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "gerund"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "punāyanti,",
+          "form": "punāyanti",
+          "status": "known",
+          "lemma": "dpd:74359",
+          "headword": "punāyāti",
+          "gloss": "come again",
+          "grammar": "3rd person plural present",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 11
+    },
+    {
+      "id": "pli-bridge-mn-iti-r2-s2-iti1:3.6",
+      "phase": 2,
+      "unit": 2,
+      "position": 2,
+      "segments": [
+        "iti1:3.6"
+      ],
+      "citation": "iti1:3.6",
+      "url": "https://suttacentral.net/iti1/en/sujato#iti1:3.6",
+      "pieces": [
+        {
+          "text": "Imaṃ",
+          "form": "imaṃ",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "lokaṃ",
+          "form": "lokaṃ",
+          "status": "known",
+          "lemma": "dpd:55975",
+          "headword": "loka",
+          "gloss": "world of experience",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "kudācanan”ti.",
+          "form": "kudācananti",
+          "status": "known",
+          "lemma": "dpd:22320",
+          "headword": "kudācanaṃ",
+          "gloss": "at some time",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 11
+    },
+    {
+      "id": "pli-bridge-mn-iti-r2-s2-iti70:3.1",
+      "phase": 2,
+      "unit": 2,
+      "position": 3,
       "segments": [
         "iti70:3.1"
       ],
@@ -738,98 +1045,10 @@
       "occurrences": 3
     },
     {
-      "id": "pli-bridge-mn-iti-r2-s2-iti1:3.5",
-      "phase": 2,
-      "unit": 2,
-      "position": 1,
-      "segments": [
-        "iti1:3.5"
-      ],
-      "citation": "iti1:3.5",
-      "url": "https://suttacentral.net/iti1/en/sujato#iti1:3.5",
-      "pieces": [
-        {
-          "text": "Pahāya",
-          "form": "pahāya",
-          "status": "known",
-          "lemma": "dpd:39683",
-          "headword": "pajahati",
-          "gloss": "give up",
-          "grammar": "gerund"
-        },
-        {
-          "text": "na",
-          "form": "na",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "punāyanti,",
-          "form": "punāyanti",
-          "status": "known",
-          "lemma": "dpd:74359",
-          "headword": "punāyāti",
-          "gloss": "come again",
-          "grammar": "3rd person plural present",
-          "new": true
-        }
-      ],
-      "tokens": 3,
-      "known": 3,
-      "glossed": 0,
-      "occurrences": 11
-    },
-    {
-      "id": "pli-bridge-mn-iti-r2-s2-iti1:3.6",
-      "phase": 2,
-      "unit": 2,
-      "position": 2,
-      "segments": [
-        "iti1:3.6"
-      ],
-      "citation": "iti1:3.6",
-      "url": "https://suttacentral.net/iti1/en/sujato#iti1:3.6",
-      "pieces": [
-        {
-          "text": "Imaṃ",
-          "form": "imaṃ",
-          "status": "known",
-          "lemma": "dpd:13779",
-          "headword": "ima",
-          "gloss": "this",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "lokaṃ",
-          "form": "lokaṃ",
-          "status": "known",
-          "lemma": "dpd:55975",
-          "headword": "loka",
-          "gloss": "world of experience",
-          "grammar": "accusative singular"
-        },
-        {
-          "text": "kudācanan”ti.",
-          "form": "kudācananti",
-          "status": "known",
-          "lemma": "dpd:22320",
-          "headword": "kudācanaṃ",
-          "gloss": "at some time",
-          "new": true
-        }
-      ],
-      "tokens": 3,
-      "known": 3,
-      "glossed": 0,
-      "occurrences": 11
-    },
-    {
       "id": "pli-bridge-mn-iti-r2-s2-iti69:2.3",
       "phase": 2,
       "unit": 2,
-      "position": 3,
+      "position": 4,
       "segments": [
         "iti69:2.3"
       ],
@@ -961,7 +1180,7 @@
       "id": "pli-bridge-mn-iti-r2-s2-iti74:3.3",
       "phase": 2,
       "unit": 2,
-      "position": 4,
+      "position": 5,
       "segments": [
         "iti74:3.3"
       ],
@@ -1015,9 +1234,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular"
         },
         {
           "text": "saraṇaṃ",
@@ -1082,7 +1302,7 @@
       "id": "pli-bridge-mn-iti-r2-s2-iti74:5.6",
       "phase": 2,
       "unit": 2,
-      "position": 5,
+      "position": 6,
       "segments": [
         "iti74:5.6"
       ],
@@ -1136,9 +1356,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular"
         },
         {
           "text": "saraṇaṃ",
@@ -1200,72 +1421,49 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-iti-r2-s2-iti97:4.3",
+      "id": "pli-bridge-mn-iti-r2-s3-iti64:2.3",
       "phase": 2,
-      "unit": 2,
-      "position": 6,
+      "unit": 3,
+      "position": 1,
       "segments": [
-        "iti97:4.3"
+        "iti64:2.3"
       ],
-      "citation": "iti97:4.3",
-      "url": "https://suttacentral.net/iti97/en/sujato#iti97:4.3",
+      "citation": "iti64:2.3",
+      "url": "https://suttacentral.net/iti64/en/sujato#iti64:2.3",
       "pieces": [
         {
-          "text": "Evaṃ",
-          "form": "evaṃ",
+          "text": "Kāyaduccaritaṃ,",
+          "form": "kāyaduccaritaṃ",
           "status": "known",
-          "lemma": "dpd:18135",
-          "headword": "evaṃ",
-          "gloss": "yes!"
-        },
-        {
-          "text": "kho,",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
-        },
-        {
-          "text": "bhikkhave,",
-          "form": "bhikkhave",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "bhikkhu",
-          "form": "bhikkhu",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "kalyāṇadhammo",
-          "form": "kalyāṇadhammo",
-          "status": "known",
-          "lemma": "dpd:20651",
-          "headword": "kalyāṇadhamma",
-          "gloss": "good-natured",
-          "grammar": "nominative singular masculine",
+          "lemma": "dpd:21168",
+          "headword": "kāyaduccarita",
+          "gloss": "physical misconduct",
+          "grammar": "vocative singular",
           "new": true
         },
         {
-          "text": "hoti.",
-          "form": "hoti",
+          "text": "vacīduccaritaṃ,",
+          "form": "vacīduccaritaṃ",
           "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:65619",
+          "headword": "vacīduccarita",
+          "gloss": "bad speech",
+          "grammar": "vocative singular",
+          "new": true
+        },
+        {
+          "text": "manoduccaritaṃ—",
+          "form": "manoduccaritaṃ",
+          "status": "known",
+          "lemma": "dpd:51249",
+          "headword": "manoduccarita",
+          "gloss": "mental misconduct",
+          "grammar": "vocative singular",
+          "new": true
         }
       ],
-      "tokens": 6,
-      "known": 6,
+      "tokens": 3,
+      "known": 3,
       "glossed": 0,
       "occurrences": 1
     },
@@ -1273,7 +1471,7 @@
       "id": "pli-bridge-mn-iti-r2-s3-iti7:2.2",
       "phase": 2,
       "unit": 3,
-      "position": 1,
+      "position": 2,
       "segments": [
         "iti7:2.2"
       ],
@@ -1335,9 +1533,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -1384,7 +1583,7 @@
       "id": "pli-bridge-mn-iti-r2-s3-iti9:2.2",
       "phase": 2,
       "unit": 3,
-      "position": 2,
+      "position": 3,
       "segments": [
         "iti9:2.2"
       ],
@@ -1446,9 +1645,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -1495,7 +1695,7 @@
       "id": "pli-bridge-mn-iti-r2-s3-iti10:2.2",
       "phase": 2,
       "unit": 3,
-      "position": 3,
+      "position": 4,
       "segments": [
         "iti10:2.2"
       ],
@@ -1557,9 +1757,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -1606,7 +1807,7 @@
       "id": "pli-bridge-mn-iti-r2-s3-iti11:2.2",
       "phase": 2,
       "unit": 3,
-      "position": 4,
+      "position": 5,
       "segments": [
         "iti11:2.2"
       ],
@@ -1668,9 +1869,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -1717,7 +1919,7 @@
       "id": "pli-bridge-mn-iti-r2-s3-iti13:2.2",
       "phase": 2,
       "unit": 3,
-      "position": 5,
+      "position": 6,
       "segments": [
         "iti13:2.2"
       ],
@@ -1779,9 +1981,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -1822,52 +2025,6 @@
       "tokens": 11,
       "known": 10,
       "glossed": 1,
-      "occurrences": 1
-    },
-    {
-      "id": "pli-bridge-mn-iti-r2-s3-iti64:2.3",
-      "phase": 2,
-      "unit": 3,
-      "position": 6,
-      "segments": [
-        "iti64:2.3"
-      ],
-      "citation": "iti64:2.3",
-      "url": "https://suttacentral.net/iti64/en/sujato#iti64:2.3",
-      "pieces": [
-        {
-          "text": "Kāyaduccaritaṃ,",
-          "form": "kāyaduccaritaṃ",
-          "status": "known",
-          "lemma": "dpd:21168",
-          "headword": "kāyaduccarita",
-          "gloss": "physical misconduct",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "vacīduccaritaṃ,",
-          "form": "vacīduccaritaṃ",
-          "status": "known",
-          "lemma": "dpd:65619",
-          "headword": "vacīduccarita",
-          "gloss": "bad speech",
-          "grammar": "vocative singular",
-          "new": true
-        },
-        {
-          "text": "manoduccaritaṃ—",
-          "form": "manoduccaritaṃ",
-          "status": "known",
-          "lemma": "dpd:51249",
-          "headword": "manoduccarita",
-          "gloss": "mental misconduct",
-          "grammar": "vocative singular",
-          "new": true
-        }
-      ],
-      "tokens": 3,
-      "known": 3,
-      "glossed": 0,
       "occurrences": 1
     },
     {
@@ -2558,9 +2715,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -2732,9 +2890,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular"
         },
         {
           "text": "saraṇaṃ",
@@ -2943,9 +3102,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -3039,9 +3199,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -3145,9 +3306,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -3241,9 +3403,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -3347,9 +3510,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -3443,9 +3607,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -3549,9 +3714,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -3645,9 +3811,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -3751,9 +3918,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -3847,9 +4015,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -3953,9 +4122,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -4049,9 +4219,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -5025,9 +5196,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -5119,9 +5291,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -5224,9 +5397,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "avirājayaṃ",
@@ -5318,9 +5492,10 @@
           "text": "cittaṃ",
           "form": "cittaṃ",
           "status": "known",
-          "lemma": "dpd:26676",
-          "headword": "cittaṃ",
-          "gloss": "is not pleasing"
+          "lemma": "dpd:26563",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "vocative singular"
         },
         {
           "text": "virājayaṃ",
@@ -5368,57 +5543,57 @@
     {
       "phase": 2,
       "unit": 0,
-      "lemmas_known": 639,
-      "token_share": 0.6014884380260477,
-      "readable_segments": 68,
+      "lemmas_known": 636,
+      "token_share": 0.6053867280942677,
+      "readable_segments": 75,
       "segments": 1608
     },
     {
       "phase": 2,
       "unit": 1,
-      "lemmas_known": 654,
-      "token_share": 0.6289536635066891,
-      "readable_segments": 83,
+      "lemmas_known": 651,
+      "token_share": 0.6328519535749092,
+      "readable_segments": 90,
       "segments": 1608
     },
     {
       "phase": 2,
       "unit": 2,
-      "lemmas_known": 669,
-      "token_share": 0.6417117037299548,
-      "readable_segments": 88,
+      "lemmas_known": 666,
+      "token_share": 0.6460529813059271,
+      "readable_segments": 99,
       "segments": 1608
     },
     {
       "phase": 2,
       "unit": 3,
-      "lemmas_known": 684,
-      "token_share": 0.6543811464516701,
-      "readable_segments": 100,
-      "segments": 1608
-    },
-    {
-      "phase": 2,
-      "unit": 4,
-      "lemmas_known": 699,
-      "token_share": 0.6651014441392753,
+      "lemmas_known": 681,
+      "token_share": 0.6588110215291929,
       "readable_segments": 110,
       "segments": 1608
     },
     {
       "phase": 2,
-      "unit": 5,
-      "lemmas_known": 714,
-      "token_share": 0.6748471693098255,
+      "unit": 4,
+      "lemmas_known": 696,
+      "token_share": 0.6703286967307522,
       "readable_segments": 121,
       "segments": 1608
     },
     {
       "phase": 2,
+      "unit": 5,
+      "lemmas_known": 711,
+      "token_share": 0.6800744219013024,
+      "readable_segments": 132,
+      "segments": 1608
+    },
+    {
+      "phase": 2,
       "unit": 6,
-      "lemmas_known": 729,
-      "token_share": 0.6833525294586693,
-      "readable_segments": 129,
+      "lemmas_known": 726,
+      "token_share": 0.6885797820501461,
+      "readable_segments": 140,
       "segments": 1608
     }
   ],
@@ -5558,6 +5733,14 @@
       "follows": null,
       "words": [
         {
+          "count": 3.0,
+          "gloss": "craving",
+          "headword": "taṇhā",
+          "lemma": "dpd:29346",
+          "pos": "noun",
+          "reading": true
+        },
+        {
           "count": 12.0,
           "gloss": "like this",
           "headword": "evaṃbhūta",
@@ -5668,14 +5851,6 @@
           "lemma": "dpd:20651",
           "pos": "adjective",
           "reading": true
-        },
-        {
-          "count": 10.0,
-          "gloss": "physical misconduct",
-          "headword": "kāyaduccarita",
-          "lemma": "dpd:21168",
-          "pos": "noun",
-          "reading": true
         }
       ]
     },
@@ -5685,6 +5860,14 @@
       "explain": "15 more words of the Itivuttaka, chosen for the passages they open up.",
       "follows": null,
       "words": [
+        {
+          "count": 10.0,
+          "gloss": "physical misconduct",
+          "headword": "kāyaduccarita",
+          "lemma": "dpd:21168",
+          "pos": "noun",
+          "reading": true
+        },
         {
           "count": 10.0,
           "gloss": "gods and human beings",
@@ -5796,14 +5979,6 @@
           "lemma": "dpd:36127",
           "pos": "pronoun",
           "reading": true
-        },
-        {
-          "count": 9.0,
-          "gloss": "basis for good deeds",
-          "headword": "puññakiriyavatthu",
-          "lemma": "dpd:46525",
-          "pos": "noun",
-          "reading": true
         }
       ]
     },
@@ -5813,6 +5988,14 @@
       "explain": "15 more words of the Itivuttaka, chosen for the passages they open up.",
       "follows": null,
       "words": [
+        {
+          "count": 9.0,
+          "gloss": "basis for good deeds",
+          "headword": "puññakiriyavatthu",
+          "lemma": "dpd:46525",
+          "pos": "noun",
+          "reading": true
+        },
         {
           "count": 9.0,
           "gloss": "malevolent thought",
@@ -5859,14 +6042,6 @@
           "headword": "jāgara",
           "lemma": "dpd:28150",
           "pos": "adjective",
-          "reading": true
-        },
-        {
-          "count": 8.0,
-          "gloss": "indeed",
-          "headword": "ve",
-          "lemma": "dpd:70149",
-          "pos": "particle",
           "reading": true
         },
         {

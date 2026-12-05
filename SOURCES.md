@@ -32,12 +32,12 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Course built, plus bridge from MN |
 | Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Course built, plus bridge from MN |
 | Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN |
-| Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Ready; verse, uses the verse reader |
-| Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Ready; verse, uses the verse reader |
+| Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
+| Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
 | Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Course built, plus bridge from MN |
 | Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Course built, plus bridge from MN |
-| Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Ready; verse, uses the verse reader |
-| Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Ready; verse, uses the verse reader |
+| Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
+| Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
 | Vimānavatthu | `kn/vv` | 12,363 | 87.3% | 924 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Petavatthu | `kn/pv` | 10,384 | 91.3% | 681 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Jātaka (verses) | `kn/ja` | 87,030 | 87.6% | 8089 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
@@ -63,6 +63,31 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 What the gaps are (from `unknown_tokens.csv`, written by `--reading-only`): the Jātaka and Apadāna verses fuse words by vowel sandhi (*adāsahaṃ* = *adāsiṃ ahaṃ*, *kadāhaṃ*, *buddhapūjāyidaṃ*); the Paṭṭhāna and other Abhidhamma books are mostly negated or *paccaya* compounds (*nahetu*, *atthipaccayena*). Both need a splitter that turns one written token into several words, e.g. from DPD's deconstructor. Bold markup (`<b>`) in the Niddesas, Paṭisambhidāmagga and Paṭṭhāna is now stripped (Niddesas 84–86% → 93%).
 
 Fetched data goes in `data/` (git-ignored).
+
+## SuttaCentral and AI
+
+SuttaCentral releases its root texts as CC0 and asks that its work not be used for AI
+projects: not scraped or used for generative-AI datasets, models or applications built on
+them, and Bhante Sujato's translations not used in any project that uses AI
+([licensing question, 2025](https://discourse.suttacentral.net/t/licensing-question-retrieval-over-cc0-texts-does-this-fall-under-your-ai-request/45514),
+[Anything to say about AI](https://discourse.suttacentral.net/t/anything-to-say-about-ai/42240)).
+
+Thomas decided (2026-12-05) to keep bilara-data as the Pāli source, because Saṅgīti and
+Bahussuta are not AI applications: the build counts words and selects passages by
+deterministic rules, and the apps show the text as published. AI coding assistants help
+write the software, which is ordinary development; while debugging they see sample
+passages in build output, but nothing they write from them ships as course content. The
+line we hold:
+
+- **No SuttaCentral text is ever sent to a language model** to generate glosses,
+  explanations, sentences or translations, or used to train or fine-tune one. The build
+  (`sangiti-ingest`, `scripts/`) makes no network calls to any model; audited 2026-12-05.
+- **Sujato's translations are never copied or processed**: the apps only link to them on
+  suttacentral.net.
+- Lesson explanations are original prose (scholar-reviewed proposals). When they quote a
+  stock phrase (*evaṃ me sutaṃ*), it illustrates grammar and is not generated from the text.
+- If SuttaCentral objects, the Pāli courses switch edition (the public-domain Sri Lanka
+  Tripitaka Project is the fallback; VRI's Chaṭṭha Saṅgāyana has no public licence).
 
 ## Lesson order
 

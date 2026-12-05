@@ -13,19 +13,19 @@ Bridge for graduates of `pli-desilva-mn` (Pāli for the Majjhima Nikāya): no gr
 
 - Tokens: 19472
 - Lemmatised: 19306 (99.1%)
-- Words known from the prior course: 658 lemma ids
+- Words known from the prior course: 657 lemma ids
 
 ## Coverage
 
 | Unit | Words known | Running words readable | Readable sentences | Passages |
 | ---: | ---: | ---: | ---: | ---: |
-| 0 | 639 | 60.0% | 181 of 1778 | 0 |
-| 1 | 654 | 62.5% | 214 of 1778 | 6 |
-| 2 | 669 | 63.8% | 230 of 1778 | 6 |
-| 3 | 684 | 64.9% | 253 of 1778 | 6 |
-| 4 | 699 | 65.9% | 264 of 1778 | 6 |
-| 5 | 714 | 66.7% | 279 of 1778 | 6 |
-| 6 | 729 | 67.4% | 291 of 1778 | 6 |
+| 0 | 636 | 60.3% | 176 of 1778 | 0 |
+| 1 | 651 | 62.8% | 215 of 1778 | 6 |
+| 2 | 666 | 64.1% | 237 of 1778 | 6 |
+| 3 | 681 | 65.2% | 256 of 1778 | 6 |
+| 4 | 696 | 66.1% | 265 of 1778 | 6 |
+| 5 | 711 | 66.9% | 281 of 1778 | 6 |
+| 6 | 726 | 67.6% | 295 of 1778 | 6 |
 
 Unit 0 is the starting point: what a graduate of the prior course can already read.
 
@@ -35,20 +35,20 @@ velā (time), mahāsamudda (great sea), edisa (such), jaccandha (blind from birt
 
 ### Unit 2: New words 2
 
-nedisa (not of this kind), abhiramati (enjoy), nikkhamati (come out), kuṭṭhī (with leprosy), ki (who?), piṇḍapātapaṭikkanta (after returning from alms-round), parinibbāti (die one's last death), ambavana (mango grove), dussīla (unprincipled), agga (highest), ajānanta (not knowing), aroga (healthy), cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāra (robes, alms-food, accommodation, healthcare and medicinal ingredients), manāpika (likeable), lābhī (who gains)
+nedisa (not of this kind), abhiramati (enjoy), kuṭṭhī (with leprosy), ki (who?), piṇḍapātapaṭikkanta (after returning from alms-round), parinibbāti (die one's last death), ambavana (mango grove), dussīla (unprincipled), agga (highest), ajānanta (not knowing), aroga (healthy), cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāra (robes, alms-food, accommodation, healthcare and medicinal ingredients), manāpika (likeable), lābhī (who gains), samuttejeti (fire up)
 
 ### Unit 3: New words 3
 
-samuttejeti (fire up), sampahaṃseti (delight), cetiya (pagoda), sandasseti (explain), sassata (eternal), apacāyati (honour), pañcama (fifth), vatthu (land), attabhāva (being), asura (titan), rājamahāmatta (royal minister), bāhā (arm), ākirati (stir up), kalahajāta (quarrelling), gopālaka (young cowherd)
+sampahaṃseti (delight), cetiya (pagoda), sandasseti (explain), sassata (eternal), apacāyati (honour), pañcama (fifth), vatthu (land), attabhāva (being), asura (titan), rājamahāmatta (royal minister), bāhā (arm), ākirati (stir up), kalahajāta (quarrelling), gopālaka (young cowherd), pariggaṇhāti (grab)
 
 ### Unit 4: New words 4
 
-pariggaṇhāti (grab), brahmañña (devotion to Brahmans), bhaṇḍanajāta (blaming), magadhamahāmatta (chief minister of Magadha), sannipatati (gather together), sāmañña (ascetic life), sunidhavassakārā (names of two ministers of Magadha), vivādāpanna (fallen into dispute), padesa (place), majjhima (middle), garukaroti (honour), tīra (shore), āgantuka (guest), chaṭṭha (sixth), tela (oil)
+brahmañña (devotion to Brahmans), bhaṇḍanajāta (blaming), magadhamahāmatta (chief minister of Magadha), sannipatati (gather together), sāmañña (ascetic life), sunidhavassakārā (names of two ministers of Magadha), vivādāpanna (fallen into dispute), padesa (place), majjhima (middle), garukaroti (honour), tīra (shore), āgantuka (guest), chaṭṭha (sixth), tela (oil), sattama (seventh)
 
 ### Unit 5: New words 5
 
-sattama (seventh), sukhī (at ease), pāṭaligāmiya (from the village of Pāṭalī), ayya (master), jana (man), udapāna (well), jhāyati (think), nagara (town), paribbājikā (homeless female seeker), parivitakka (reflection), piṇḍapāta (alms food), piṇḍapātika (who collects alms-food), mukhasatti (sharp speech), accharāsata (one hundred celestial nymphs), pasāreti (stretch out)
+sukhī (at ease), pāṭaligāmiya (from the village of Pāṭalī), ayya (master), jana (man), vijāyati (be born), udapāna (well), jhāyati (think), nagara (town), paribbājikā (homeless female seeker), parivitakka (reflection), piṇḍapāta (alms food), piṇḍapātika (who collects alms-food), mukhasatti (sharp speech), accharāsata (one hundred celestial nymphs), antaradhāyati (disappear)
 
 ### Unit 6: New words 6
 
-antaradhāyati (disappear), antarākathā (conversation), araññagata (gone to the forest), asassata (not eternal), upāsikā (female disciple), navama (ninth), pañcamatta (five in number), paṭisallīyati (go into solitude), parinibbāyati (be completely quenched), pāṭibhoga (guarantor), bahussuta (very learned), buddhappamukha (led by the Buddha), bhojanīya (cooked food), rahogata (in private), rukkhamūlagata (gone to the foot of a tree)
+antarākathā (conversation), araññagata (gone to the forest), asassata (not eternal), upāsikā (female disciple), navama (ninth), pañcamatta (five in number), paṭisallīyati (go into solitude), parinibbāyati (be completely quenched), pāṭibhoga (guarantor), bahussuta (very learned), buddhappamukha (led by the Buddha), bhojanīya (cooked food), rahogata (in private), rukkhamūlagata (gone to the foot of a tree), sannisīdati (sit down together)

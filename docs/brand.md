@@ -95,4 +95,4 @@ python3 brand/tools/build_brand.py brand         # SVGs and PNGs
 
 ## Licence
 
-Not decided yet. Until it is, the logo and brand files are © Dhammadāna Commons, all rights reserved, and are not covered by the content licences in `REUSE.toml`.
+The brand files fall under the repo default in `REUSE.toml`: CC BY-NC-SA 4.0, © Dhammadāna Commons contributors. That lets others adapt the logo non-commercially. Many open projects instead keep their logo as a mark that forks may not use, so a fork can't pass itself off as Dhammadāna; doing that here means adding a `brand/**` annotation to `REUSE.toml` with a custom licence. Not decided.

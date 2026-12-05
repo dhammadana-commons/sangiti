@@ -17,7 +17,7 @@
 //! options include only one of its possible readings, and no distractor is another of its
 //! readings, so the item never depends on a contextual judgement the engine can't make.
 
-use super::{best, is_reference, status, Extract, ReadingSpec, ReadingStage, Seg, State};
+use super::{best, is_reference, senses, status, Extract, ReadingSpec, ReadingStage, Seg, State};
 use crate::curriculum::Curriculum;
 use crate::freq::CorpusStats;
 use crate::generate::{describe, Check, FilledSlot, Item, Verification};
@@ -179,7 +179,14 @@ pub fn exercises(x: &Ctx, unit: u32, passages: &[(Extract, Vec<usize>)]) -> Vec<
                 features: a.features.clone().unwrap_or_default(),
                 form: w.form.to_string(),
                 accepted_forms: vec![w.form.to_string()],
-                english: if w.status == 3 || l.is_name || is_reference(l) { crate::english::capitalise(&l.citation) } else { short_gloss(l).unwrap_or_default() },
+                // Every sense the spelling can have (samayaṃ: "time / learning"), since the
+                // engine can't tell which one the passage uses.
+                english: if w.status == 3 || l.is_name || is_reference(l) {
+                    crate::english::capitalise(&l.citation)
+                } else {
+                    let v = senses(w.tok, Some(a), lemmas, true);
+                    if v.is_empty() { short_gloss(l).unwrap_or_default() } else { v.join(" / ") }
+                },
                 new_in_lesson: x.fresh.contains(&a.lemma),
                 fixed: false,
             })

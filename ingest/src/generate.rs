@@ -85,6 +85,9 @@ struct Sentence {
     from_current_lesson: bool,
     slots: Vec<FilledSlot>,
     target: String,
+    /// The target sentence's words in order (tiles are built from these, not by splitting
+    /// `target` on spaces, so scripts without word spacing work).
+    words: Vec<String>,
     english: String,
     english_variants: Vec<String>,
     checks: Vec<Check>,
@@ -142,6 +145,8 @@ pub struct Generator<'a> {
     pub sources: Vec<String>,
     pub licence: String,
     pub target_lang: String,
+    /// How generated sentences are written (word spacing, final punctuation).
+    pub orth: &'a dyn crate::text::Orthography,
     pub ending_cache: std::cell::RefCell<HashMap<(String, String), Vec<u64>>>,
     /// How often each lemma has been used in exercises so far, across lessons: earlier
     /// words that have been practised least come back first.
@@ -153,9 +158,11 @@ impl<'a> Generator<'a> {
     fn find_literal(&self, headword: &str) -> Option<usize> {
         let lemmas = self.morph.lemmas();
         let mut c: Vec<usize> = (0..lemmas.len())
-            .filter(|&i| lemmas[i].pos == Pos::Particle && (lemmas[i].citation == headword || lemmas[i].headword == headword))
+            .filter(|&i| lemmas[i].citation == headword || lemmas[i].headword == headword)
             .collect();
-        c.sort_by(|&a, &b| self.stats.lemma_count[b].total_cmp(&self.stats.lemma_count[a]));
+        // Particles first (the usual fixed words), then any part of speech: uninflected
+        // languages build their constructions from fixed verbs and pronouns too (無, 是).
+        c.sort_by(|&a, &b| (lemmas[b].pos == Pos::Particle).cmp(&(lemmas[a].pos == Pos::Particle)).then(self.stats.lemma_count[b].total_cmp(&self.stats.lemma_count[a])));
         c.first().copied()
     }
 
@@ -366,7 +373,7 @@ impl<'a> Generator<'a> {
             let pos = lemmas[lemma].pos;
             let person = want.get("person").map(String::as_str).unwrap_or("3rd");
             let kind = match pos {
-                Pos::Noun if want.get(ROLE_FEATURE).map(|c| c == "voc").unwrap_or(false) => EnKind::Bare,
+                Pos::Noun if slot.bare || want.get(ROLE_FEATURE).map(|c| c == "voc").unwrap_or(false) => EnKind::Bare,
                 Pos::Noun => EnKind::Noun,
                 Pos::Adjective if slot.agree.is_some() => EnKind::Attach,
                 Pos::Pronoun if slot.agree.is_some() => EnKind::Det,
@@ -439,7 +446,7 @@ impl<'a> Generator<'a> {
         }
         // Target-language sentence in canonical order.
         let words: Vec<String> = t.target_order.iter().map(|n| slots.iter().find(|s| &s.slot == n).unwrap().form.clone()).collect();
-        let target = format!("{}.", capitalise(&words.join(" ")));
+        let target = self.orth.sentence(&words);
         // English: nouns take "the"; variants allow "a" (sg) or no article (pl).
         let mut variants: Vec<String> = vec![t.english.clone()];
         let mut canonical = t.english.clone();
@@ -507,6 +514,7 @@ impl<'a> Generator<'a> {
             from_current_lesson,
             slots,
             target,
+            words,
             english: canonical,
             english_variants,
             checks,
@@ -796,11 +804,20 @@ impl<'a> Generator<'a> {
             // Tiles: the answer's words plus near misses: other forms of the same word that
             // differ in as few features as possible (pres 3rd pl for pres 2nd pl, not an
             // aorist), preferring forms the text uses, so tile mode tests the grammar.
-            let mut tiles: Vec<String> = s.target.trim_end_matches('.').split_whitespace().map(|w| w.to_lowercase()).collect();
+            let mut tiles: Vec<String> = s.words.iter().map(|w| w.to_lowercase()).collect();
             let per_slot = if s.slots.len() <= 2 { 2 } else { 1 };
+            let in_sentence: HashSet<&str> = s.slots.iter().map(|x| x.lemma_id.as_str()).collect();
             for slot in &s.slots {
                 let Some(i) = lemmas.iter().position(|l| l.id == slot.lemma_id) else { continue };
-                tiles.extend(self.near_misses(i, slot, per_slot, &s.target));
+                let mut near = self.near_misses(i, slot, per_slot, &s.target);
+                if near.len() < per_slot && !slot.fixed {
+                    // Uninflected words have no other forms: the nearest miss is another
+                    // taught word of the same part of speech (色 for 空), not a random word.
+                    let mut same: Vec<usize> = v.cumulative.iter().copied().filter(|&j| j != i && lemmas[j].pos == lemmas[i].pos && !in_sentence.contains(lemmas[j].id.as_str())).collect();
+                    same.sort_by_key(|&j| fnv(&format!("{}{}", s.target, lemmas[j].id)));
+                    near.extend(same.into_iter().take(per_slot - near.len()).map(|j| lemmas[j].citation.clone()));
+                }
+                tiles.extend(near);
             }
             tiles.sort();
             tiles.dedup();

@@ -88,12 +88,12 @@ pub fn analyse_corpus(corpus: &dyn Corpus, orth: &dyn Orthography, morph: &dyn M
             for a in analyses {
                 let Some(f) = &a.features else { continue };
                 match lemmas[a.lemma].pos {
+                    // Languages without case (Chinese, Tibetan) pair nouns and verbs that
+                    // share a segment, with an empty role.
                     Pos::Noun => {
-                        if let Some(r) = f.get(ROLE_FEATURE) {
-                            nouns.insert((a.lemma, r.clone()));
-                        }
+                        nouns.insert((a.lemma, f.get(ROLE_FEATURE).cloned().unwrap_or_default()));
                     }
-                    Pos::Verb if f.get("person").map(|p| p == "3rd").unwrap_or(false) => {
+                    Pos::Verb if f.get("person").map(|p| p == "3rd").unwrap_or(f.is_empty()) => {
                         verbs.insert(a.lemma);
                     }
                     _ => {}

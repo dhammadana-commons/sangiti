@@ -25,3 +25,16 @@ Kept on purpose, because Buddhist texts in other languages will reuse them:
 
 The live database still has rows for the archived courses until they are hidden or
 removed there (see `db/README.md`).
+
+## Hidden but kept (2026-12-05)
+
+Later the same day, Thomas asked to show newcomers only the strongest courses: the
+Majjhima, the Dhammapada, and the Buddhist Sanskrit (Bodhicaryāvatāra), Classical Chinese
+(Heart Sūtra) and Classical Tibetan (Mdzangs blun) demos. Everything else stays on `main`, built and loaded into the live
+database, but its text is archived, so learners don't see it (editors and admins still do):
+
+- Pāli: Dīgha, Saṃyutta, Aṅguttara, Udāna, Itivuttaka, Vinaya (each with its Majjhima
+  bridge), and the verse courses for the Sutta Nipāta, Theragāthā and Therīgāthā
+
+The list lives in `db/seed/archive.sql`, which runs after the seeds in `live.txt`. To bring a
+course back, move its text id into the "archived = false" list and push to `main`.

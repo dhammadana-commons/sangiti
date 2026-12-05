@@ -62,7 +62,9 @@ pub struct BilaraCorpus {
 }
 
 impl BilaraCorpus {
-    /// `root` is a bilara-data checkout; `collection` a path under `root/pli/ms/sutta`, e.g. `mn`.
+    /// `root` is a bilara-data checkout; `collection` a path under `root/pli/ms`, e.g.
+    /// `sutta/dn`, `sutta/kn/snp`, `vinaya` or `abhidhamma/ds`. A bare sutta collection
+    /// (`mn`) is read as `sutta/mn`. Sub-folders (SN and AN vaggas, KN books) are read too.
     pub fn load(root: &Path, collection: &str, orth: &dyn Orthography) -> Result<Self> {
         Self::load_with(root, collection, orth, false)
     }
@@ -73,20 +75,17 @@ impl BilaraCorpus {
     /// segment id. The work (`text_id`) is then the file, e.g. the chapter `dhp1-20`, which is
     /// also SuttaCentral's page for it.
     pub fn load_with(root: &Path, collection: &str, orth: &dyn Orthography, verses: bool) -> Result<Self> {
-        let dir = root.join("root/pli/ms/sutta").join(collection);
-        let mut files: Vec<PathBuf> = fs::read_dir(&dir)
-            .with_context(|| format!("reading {}", dir.display()))?
-            .filter_map(|e| e.ok().map(|e| e.path()))
-            .filter(|p| p.to_string_lossy().ends_with("_root-pli-ms.json"))
-            .collect();
+        let base = root.join("root/pli/ms");
+        let dir = if base.join("sutta").join(collection).is_dir() { base.join("sutta").join(collection) } else { base.join(collection) };
+        let mut files = Vec::new();
+        collect_root_files(&dir, &mut files).with_context(|| format!("reading {}", dir.display()))?;
         if files.is_empty() {
-            bail!("no *_root-pli-ms.json files in {}", dir.display());
+            bail!("no *_root-pli-ms.json files under {}", dir.display());
         }
-        // Natural order: mn2 before mn10.
+        // Natural order on the path below `dir`: mn2 before mn10, sn1.2 before sn1.10, sn2 after sn1.
         files.sort_by_key(|p| {
-            let name = p.file_name().unwrap().to_string_lossy().to_string();
-            let digits: String = name.chars().skip_while(|c| !c.is_ascii_digit()).take_while(|c| c.is_ascii_digit()).collect();
-            (digits.parse::<u32>().unwrap_or(0), name)
+            let rel = p.strip_prefix(&dir).unwrap_or(p).to_string_lossy().to_string();
+            (segment_key(&rel), rel)
         });
         let mut segments: Vec<Segment> = Vec::new();
         for f in files {
@@ -138,6 +137,18 @@ impl BilaraCorpus {
             },
         })
     }
+}
+
+fn collect_root_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<()> {
+    for e in fs::read_dir(dir)? {
+        let p = e?.path();
+        if p.is_dir() {
+            collect_root_files(&p, out)?;
+        } else if p.to_string_lossy().ends_with("_root-pli-ms.json") {
+            out.push(p);
+        }
+    }
+    Ok(())
 }
 
 fn segment_key(id: &str) -> Vec<u32> {

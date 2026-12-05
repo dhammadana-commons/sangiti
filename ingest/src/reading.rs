@@ -63,6 +63,88 @@ pub struct ReadingSpec {
     pub stage: Vec<ReadingStage>,
 }
 
+/// A short path into this text for a learner who finished another course of the same
+/// language (`prior`): no grammar lessons, only the words of this text that the prior
+/// course didn't teach, in units that each unlock the most passages, with readings.
+/// Built as a curriculum of its own whose reading stages are the units.
+#[derive(Debug, Deserialize, Clone)]
+pub struct BridgeSpec {
+    /// Id and title of the course whose graduates this serves.
+    pub prior: String,
+    pub prior_title: String,
+    /// That course's build output (vocabulary.csv, readings.json), relative to this file.
+    pub prior_items: String,
+    #[serde(default = "d_units")]
+    pub units: usize,
+    #[serde(default = "d_words")]
+    pub new_words: usize,
+    #[serde(default = "d_per")]
+    pub passages: usize,
+    /// Lemma ids the prior course teaches (filled in by `Curriculum::load`).
+    #[serde(skip)]
+    pub known: Vec<String>,
+    /// `prior_items` resolved (filled in by `Curriculum::load`).
+    #[serde(skip)]
+    pub prior_dir: std::path::PathBuf,
+}
+
+fn d_units() -> usize { 8 }
+
+impl BridgeSpec {
+    /// Read the lemma ids a graduate of the prior course knows: its lesson vocabulary,
+    /// its reading words and its reading stages' words.
+    pub fn load_known(&mut self, dir: &std::path::Path) -> anyhow::Result<()> {
+        use anyhow::Context;
+        self.prior_dir = dir.to_path_buf();
+        let vocab = std::fs::read_to_string(dir.join("vocabulary.csv")).with_context(|| format!("reading {}/vocabulary.csv", dir.display()))?;
+        let mut rdr = csv::Reader::from_reader(vocab.trim_start_matches('\u{feff}').as_bytes());
+        let col = rdr.headers()?.iter().position(|h| h == "lemma id").context("vocabulary.csv has no 'lemma id' column")?;
+        for r in rdr.records() {
+            self.known.push(r?[col].to_string());
+        }
+        let readings: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(dir.join("readings.json")).with_context(|| format!("reading {}/readings.json", dir.display()))?)?;
+        let words = readings["lesson_words"].as_object().into_iter().flat_map(|m| m.values()).chain(readings["stages"].as_array().into_iter().flatten().map(|s| &s["words"]));
+        for list in words {
+            for w in list.as_array().into_iter().flatten() {
+                if let Some(id) = w["lemma"].as_str() {
+                    self.known.push(id.to_string());
+                }
+            }
+        }
+        if self.known.is_empty() {
+            anyhow::bail!("{}: prior course teaches no words", dir.display());
+        }
+        Ok(())
+    }
+
+    /// The units as reading stages: single sentences first, two-segment passages later.
+    pub fn stages(&self, text_name: &str) -> Vec<ReadingStage> {
+        (1..=self.units)
+            .map(|n| {
+                let explain = if n == 1 {
+                    format!("You have finished {} and know its grammar and words. {} uses most of them, plus words of its own. Each unit here teaches the {} words of {} that open up the most passages you can now read, then gives you those passages.\n\nRead each passage before tapping a word. New words are marked; tap one to see its meaning and grammar.", self.prior_title, crate::english::capitalise(text_name), self.new_words, text_name)
+                } else {
+                    format!("{} more words of {}, chosen for the passages they open up.", self.new_words, text_name)
+                };
+                ReadingStage {
+                    number: n as u32,
+                    title: format!("New words {n}"),
+                    explain,
+                    follows: None,
+                    new_words: self.new_words,
+                    unlock: Vec::new(),
+                    segments: if 2 * n > self.units { 2 } else { 1 },
+                    max_glossed: None,
+                    known_share: None,
+                    passages: self.passages,
+                    prefer: Vec::new(),
+                    pick: Some("frequency".into()),
+                }
+            })
+            .collect()
+    }
+}
+
 #[derive(Debug, Deserialize, Clone)]
 pub struct ReadingStage {
     pub number: u32,
@@ -92,6 +174,11 @@ pub struct ReadingStage {
     /// containing one are chosen first.
     #[serde(default)]
     pub prefer: Vec<String>,
+    /// How new words are chosen: "unlock" (default; the words that open the most
+    /// near-readable passages) or "frequency" (the commonest words of the text not yet
+    /// known, counting all homonyms of a headword together).
+    #[serde(default)]
+    pub pick: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -457,7 +544,30 @@ pub fn build(
 
     // ---------------------------------------------------------------- phase one
     let mut lesson_words: BTreeMap<u32, Vec<serde_json::Value>> = BTreeMap::new();
-    for (lesson, v) in c.lesson.iter().zip(vocab) {
+    let run_stages: Vec<ReadingStage> = match &c.bridge {
+        // Bridge: start from everything the prior course taught (all its grammar, every
+        // lesson and stage, and its words), then run the units as stages.
+        Some(b) => {
+            for lesson in &c.lesson {
+                st.grammar.extend(lesson_grammar(lesson));
+            }
+            for u in spec.stage.iter().flat_map(|s| s.unlock.iter()) {
+                if let Some((k, v)) = u.split_once('=') {
+                    st.grammar.insert((k.trim().into(), v.trim().into()));
+                }
+            }
+            let by_id: HashMap<&str, usize> = lemmas.iter().enumerate().map(|(i, l)| (l.id.as_str(), i)).collect();
+            for id in &b.known {
+                if let Some(&i) = by_id.get(id.as_str()) {
+                    st.learn(i, morph);
+                }
+            }
+            coverage.push(measure(&st, 2, 0));
+            b.stages(c.text_name.as_deref().unwrap_or("this text"))
+        }
+        None => spec.stage.clone(),
+    };
+    for (lesson, v) in c.lesson.iter().zip(vocab).filter(|_| c.bridge.is_none()) {
         for &l in &v.new {
             st.learn(l, morph);
         }
@@ -488,7 +598,7 @@ pub fn build(
 
     // ---------------------------------------------------------------- phase two
     let mut stages = Vec::new();
-    for stage in &spec.stage {
+    for stage in &run_stages {
         for u in &stage.unlock {
             if let Some((k, v)) = u.split_once('=') {
                 st.grammar.insert((k.trim().into(), v.trim().into()));
@@ -498,7 +608,11 @@ pub fn build(
         let share = stage.known_share.unwrap_or(spec.known_share);
         // Reading vocabulary, greedily: the word that would make the most near-readable
         // passages readable, ties to the more frequent; recomputed after each pick.
-        let fresh = greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary);
+        let fresh = if stage.pick.as_deref() == Some("frequency") {
+            frequent_words(stage.new_words, &mut st, morph, stats, &c.vocabulary)
+        } else {
+            greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary)
+        };
         let words = fresh.clone();
         stages.push(StageOut {
             number: stage.number,
@@ -549,6 +663,42 @@ fn word_json(i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> serde_jso
 /// segments readable (weighted by how often each recurs, and shared between the words a
 /// segment still lacks), ties to the more frequent word. Words are learnt into `st`.
 #[allow(clippy::too_many_arguments)]
+/// The `n` commonest words of the text the learner doesn't know yet: frequency over all
+/// homonyms of a headword, real words only (no names, no sandhi or idiom entries, no
+/// derived forms that belong to another headword, nothing without a gloss).
+fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &CorpusStats, ov: &crate::curriculum::VocabularyOverrides) -> Vec<usize> {
+    let lemmas = morph.lemmas();
+    let names: HashSet<&str> = lemmas
+        .iter()
+        .filter(|l| (l.is_name && !ov.allow_name_homonyms.contains(&l.citation)) || ov.exclude.iter().any(|x| *x == l.headword || *x == l.citation))
+        .map(|l| l.citation.as_str())
+        .collect();
+    let mut by_citation: HashMap<&str, (f64, usize)> = HashMap::new();
+    for (i, l) in lemmas.iter().enumerate() {
+        let skip = (l.is_name && !ov.allow_name_homonyms.contains(&l.citation))
+            || names.contains(l.citation.as_str())
+            || l.glosses.is_empty()
+            || l.meta.contains_key("not_a_word")
+            || l.meta.contains_key("form_entry")
+            || matches!(l.meta.get("dpd_pos").map(String::as_str), Some("sandhi" | "idiom" | "prefix" | "suffix" | "root"));
+        if skip || stats.lemma_count[i] <= 0.0 {
+            continue;
+        }
+        let e = by_citation.entry(l.citation.as_str()).or_insert((0.0, i));
+        e.0 += stats.lemma_count[i];
+        if stats.lemma_count[i] > stats.lemma_count[e.1] {
+            e.1 = i;
+        }
+    }
+    let mut ranked: Vec<(f64, usize)> = by_citation.into_values().filter(|&(_, i)| !st.lemmas.contains(&i)).collect();
+    ranked.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
+    let out: Vec<usize> = ranked.into_iter().take(n).map(|(_, i)| i).collect();
+    for &l in &out {
+        st.learn(l, morph);
+    }
+    out
+}
+
 fn greedy_words(
     n: usize,
     max_gl: usize,

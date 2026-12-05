@@ -10,7 +10,19 @@ cargo run --release -p sangiti-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
-The Dhammapada course uses the same engine and grammar order. Verse texts need `--verses`:
+Other Pāli texts reuse the Majjhima lesson sequence (`extends`) and read any folder of
+the canon with `--collection` (a path under `root/pli/ms`: `dn`, `sn`, `kn/snp`,
+`vinaya`, `abhidhamma/ds`). A bridge for Majjhima graduates is built the same way:
+
+```
+cargo run --release -p sangiti-ingest -- pali --curriculum curricula/pali-desilva-dn.toml \
+  --suttacentral data/bilara-data --collection dn --dpd data/dpd-db --out items/pali/desilva-dn
+cargo run --release -p sangiti-ingest -- pali --curriculum curricula/pali-bridge-mn-dn.toml \
+  --suttacentral data/bilara-data --collection dn --dpd data/dpd-db --out items/pali/bridge-mn-dn
+```
+
+
+The Dhammapada course has its own copy of the lesson sequence (with Dhammapada examples). Verse texts need `--verses`:
 bilara-data splits each verse into half-lines, and the engine joins them so one verse is one
 segment (the unit that is counted, checked for readability and offered as an extract).
 Chapter colophons ("Yamakavaggo paṭhamo.") and story titles are dropped. Any Khuddaka verse

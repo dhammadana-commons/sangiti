@@ -18,6 +18,9 @@ pub struct Curriculum {
     /// Where the lesson order comes from: required, shown in course credits.
     pub order_source: OrderSource,
     pub target_text: String,
+    /// How teaching text names the target text, e.g. "the Majjhima" (see `{text_name}`).
+    #[serde(default)]
+    pub text_name: Option<String>,
     #[serde(default)]
     pub items_per_direction: usize,
     pub lesson: Vec<Lesson>,
@@ -38,6 +41,10 @@ pub struct Curriculum {
     /// Reading extracts from the target text (phase one after each lesson, phase two stages).
     #[serde(default)]
     pub reading: Option<crate::reading::ReadingSpec>,
+    /// Makes this a bridge course for graduates of another course (see `BridgeSpec`):
+    /// its lessons only define the grammar they already know and are not taught again.
+    #[serde(default)]
+    pub bridge: Option<crate::reading::BridgeSpec>,
     /// Remaining lessons in sequence: topics only, not yet encoded.
     #[serde(default)]
     pub outline: Vec<OutlineEntry>,
@@ -214,8 +221,24 @@ pub const PERSON_VALUES: &[&str] = &["1st", "2nd", "3rd"];
 
 impl Curriculum {
     pub fn load(path: &Path) -> Result<Self> {
-        let text = std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
-        let c: Curriculum = toml::from_str(&text).with_context(|| format!("parsing {}", path.display()))?;
+        let mut value = load_value(path, 0)?;
+        // `text_name` (e.g. "the Majjhima") fills `{text_name}` / `{Text_name}` in teaching
+        // text, so a shared lesson sequence can name each course's own text.
+        if let Some(name) = value.get("text_name").and_then(|v| v.as_str()).map(str::to_string) {
+            let mut cap = name.clone();
+            if let Some(f) = cap.get(0..1) {
+                cap = f.to_uppercase() + &cap[1..];
+            }
+            fill(&mut value, &name, &cap);
+        }
+        let mut c: Curriculum = value.try_into().with_context(|| format!("parsing {}", path.display()))?;
+        if let Some(b) = c.bridge.as_mut() {
+            let dir = path.parent().unwrap_or(Path::new(".")).join(&b.prior_items);
+            b.load_known(&dir)?;
+            if c.reading.is_none() {
+                bail!("{}: a bridge needs a [reading] section", path.display());
+            }
+        }
         if c.order_source.title.trim().is_empty() || c.order_source.licence.trim().is_empty() {
             bail!("{}: order_source needs a title and a licence status", path.display());
         }
@@ -255,6 +278,55 @@ impl Curriculum {
             }
         }
         Ok(c)
+    }
+}
+
+/// Read a curriculum file as TOML, resolving `extends = "other.toml"` (a path relative to
+/// this file): the other file is loaded first and this file's keys are laid over it.
+/// Tables merge key by key (so `[glosses]` or `[reading]` can change single entries);
+/// anything else, arrays included, is replaced whole. Lets one lesson sequence serve
+/// many target texts without copying it.
+fn load_value(path: &Path, depth: usize) -> Result<toml::Value> {
+    if depth > 4 {
+        bail!("{}: extends nests too deep", path.display());
+    }
+    let text = std::fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
+    let mut v: toml::Value = toml::from_str(&text).with_context(|| format!("parsing {}", path.display()))?;
+    let parent = match v.as_table_mut().and_then(|t| t.remove("extends")) {
+        None => return Ok(v),
+        Some(toml::Value::String(p)) => p,
+        Some(_) => bail!("{}: extends must be a file name", path.display()),
+    };
+    let base_path = path.parent().unwrap_or(Path::new(".")).join(parent);
+    let mut base = load_value(&base_path, depth + 1)?;
+    merge(&mut base, v);
+    Ok(base)
+}
+
+fn fill(v: &mut toml::Value, name: &str, cap: &str) {
+    match v {
+        toml::Value::String(s) if s.contains("{text_name}") || s.contains("{Text_name}") => {
+            *s = s.replace("{text_name}", name).replace("{Text_name}", cap);
+        }
+        toml::Value::Table(t) => t.iter_mut().for_each(|(_, x)| fill(x, name, cap)),
+        toml::Value::Array(a) => a.iter_mut().for_each(|x| fill(x, name, cap)),
+        _ => {}
+    }
+}
+
+fn merge(base: &mut toml::Value, over: toml::Value) {
+    match (base, over) {
+        (toml::Value::Table(b), toml::Value::Table(o)) => {
+            for (k, v) in o {
+                match b.get_mut(&k) {
+                    Some(bv) if bv.is_table() && v.is_table() => merge(bv, v),
+                    _ => {
+                        b.insert(k, v);
+                    }
+                }
+            }
+        }
+        (b, o) => *b = o,
     }
 }
 

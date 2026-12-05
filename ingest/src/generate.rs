@@ -52,6 +52,13 @@ struct EnSlot {
 pub struct Verification {
     pub status: String, // pass | flag | reject
     pub checks: Vec<Check>,
+    /// Where a real sentence comes from ("MN 91", "mn10:3.1"). Set on exercises built on
+    /// quotations of the text; absent on practice sentences made from templates. The app
+    /// labels each exercise by it.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub citation: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub url: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -96,6 +103,10 @@ struct Sentence {
     attested_forms: bool,
     score: f64,
     lemmas: Vec<usize>,
+}
+
+pub(crate) fn fnv_pub(s: &str) -> u64 {
+    fnv(s)
 }
 
 fn fnv(s: &str) -> u64 {
@@ -272,6 +283,31 @@ impl<'a> Generator<'a> {
         }
         let n = self.stats.form_count.get(form).copied().unwrap_or(0);
         checks.push(Check { name: "form attested".into(), ok: n > 0, detail: format!("{form}: {n}× in target text") });
+        // An inflected form spelt like an unrelated indeclinable (Pāli optative "ve" and the
+        // particle ve "indeed"), or like a form of an unrelated word of the other part of
+        // speech (noun vs verb), may be attested only as that other word, as far as the
+        // counts can tell: a learner would read it as that word. Reject it.
+        let root = lemmas[lemma].meta.get("root");
+        let clash: Vec<String> = analyses
+            .iter()
+            .filter(|a| {
+                let (mine, theirs) = (lemmas[lemma].pos, lemmas[a.lemma].pos);
+                a.lemma != lemma
+                    && ((mine != Pos::Particle && theirs == Pos::Particle)
+                        // A verb form spelt like a noun form of another word, or the
+                        // reverse (pamāde: locative of pamāda, not an optative).
+                        || (mine == Pos::Verb && theirs == Pos::Noun)
+                        || (mine == Pos::Noun && theirs == Pos::Verb))
+            })
+            .filter(|a| lemmas[a.lemma].citation != lemmas[lemma].citation && !lemmas[a.lemma].meta.contains_key("not_a_word"))
+            // A particle built on the same root is the same word frozen (atthi "there is").
+            .filter(|a| lemmas[a.lemma].pos != Pos::Particle || root.is_none() || lemmas[a.lemma].meta.get("root") != root)
+            .map(|a| lemmas[a.lemma].headword.clone())
+            .collect();
+        if !clash.is_empty() {
+            checks.push(Check { name: "homograph".into(), ok: false, detail: format!("{form} is also a form of {}", clash.join(", ")) });
+            return false;
+        }
         intended
     }
 
@@ -529,6 +565,46 @@ impl<'a> Generator<'a> {
         })
     }
 
+    /// Selectional restrictions: a verb lemma may say what its subject or object must be,
+    /// as `select_subject` / `select_object` = "key=value" in its metadata (Pāli: a
+    /// transitive verb wants `animacy=animate` subject, from DPD). The roles come from the
+    /// template: the nominative (or vocative) noun is the subject of every active verb
+    /// slot; with a passive participle (`form` pp or ptp) the instrumental noun is the
+    /// doer and the noun it agrees with is the thing done. An accusative noun is the
+    /// object of its `object_of` verb (default: the first verb slot).
+    fn selection_ok(&self, t: &Template, combo: &[Option<usize>]) -> bool {
+        let lemmas = self.morph.lemmas();
+        let first_verb = t.slots.iter().position(|s| s.pos == Some(Pos::Verb));
+        let noun = |k: usize| -> Option<usize> { (t.slots[k].pos == Some(Pos::Noun)).then(|| combo[k]).flatten() };
+        let wants = |v: usize, role: &str, n: usize| -> bool {
+            match lemmas[v].meta.get(&format!("select_{role}")).and_then(|r| r.split_once('=')) {
+                Some((k, want)) => lemmas[n].meta.get(k).map(String::as_str) == Some(want),
+                None => true,
+            }
+        };
+        for (vi, vs) in t.slots.iter().enumerate() {
+            let Some(v) = combo[vi].filter(|_| vs.pos == Some(Pos::Verb)) else { continue };
+            let passive = matches!(vs.features.get("form").map(String::as_str), Some("pp" | "ptp"));
+            for (k, s) in t.slots.iter().enumerate() {
+                let Some(n) = noun(k) else { continue };
+                let case = s.features.get("case").map(String::as_str);
+                let role = if passive {
+                    if case == Some("instr") { "subject" } else if vs.agree.as_deref() == Some(s.name.as_str()) { "object" } else { continue }
+                } else if matches!(case, Some("nom" | "voc")) {
+                    "subject"
+                } else if case == Some("acc") && s.object_of.as_deref().map(|o| o == vs.name).unwrap_or(Some(vi) == first_verb) {
+                    "object"
+                } else {
+                    continue;
+                };
+                if !wants(v, role, n) {
+                    return false;
+                }
+            }
+        }
+        true
+    }
+
     fn candidates(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab) -> Vec<Sentence> {
         let lemmas = self.morph.lemmas();
         let new: HashSet<usize> = v.new.iter().copied().collect();
@@ -559,6 +635,13 @@ impl<'a> Generator<'a> {
                     old.sort_by(|&a, &b| {
                         uses.get(&a).unwrap_or(&0).cmp(uses.get(&b).unwrap_or(&0)).then(self.stats.lemma_count[b].total_cmp(&self.stats.lemma_count[a]))
                     });
+                    // Subjects: living beings first, so the capped pool still has subjects
+                    // that verbs with a `select_subject` restriction accept.
+                    let case = s.features.get("case").map(String::as_str);
+                    let passive = t.slots.iter().any(|v| v.pos == Some(Pos::Verb) && matches!(v.features.get("form").map(String::as_str), Some("pp" | "ptp")));
+                    if s.pos == Some(Pos::Noun) && (matches!(case, Some("nom" | "voc")) && !passive || case == Some("instr") && passive) {
+                        old.sort_by_key(|&l| lemmas[l].meta.get("animacy").map(String::as_str) == Some("inanimate"));
+                    }
                     (fresh, old)
                 })
                 .collect();
@@ -584,7 +667,7 @@ impl<'a> Generator<'a> {
             for combo in combos {
                 let ls: Vec<usize> = combo.iter().flatten().copied().collect();
                 let distinct: HashSet<usize> = ls.iter().copied().collect();
-                if distinct.len() != ls.len() || !ls.iter().any(|l| new.contains(l)) {
+                if distinct.len() != ls.len() || !ls.iter().any(|l| new.contains(l)) || !self.selection_ok(t, &combo) {
                     continue;
                 }
                 for b in bindings(&variables(t)) {
@@ -742,7 +825,7 @@ impl<'a> Generator<'a> {
                 accepted_answers: acc,
                 tiles,
                 slots: vec![sl.clone()],
-                verification: Verification { status: "pass".into(), checks: checks.clone() },
+                verification: Verification { status: "pass".into(), checks: checks.clone(), citation: None, url: None },
                 sources: self.sources.clone(),
                 licence: self.licence.clone(),
             };
@@ -856,7 +939,7 @@ impl<'a> Generator<'a> {
             accepted_answers: accepted,
             tiles,
             slots: s.slots.clone(),
-            verification: Verification { status: status.into(), checks },
+            verification: Verification { status: status.into(), checks, citation: None, url: None },
             sources: self.sources.clone(),
             licence: self.licence.clone(),
         }

@@ -84,6 +84,46 @@ pub struct ReadingSpec {
     /// Exercises on the real passages of each phase-two unit (see `units.rs`).
     #[serde(default = "d_true")]
     pub exercises: bool,
+    /// Dictionary example sentences (real quotations of the text, with their reference)
+    /// mixed into each phase-one lesson once every word in them is taught: at most this
+    /// many per lesson. 0 = none.
+    #[serde(default)]
+    pub examples_per_lesson: usize,
+    /// Exercises (gloss, parse, cloze) on each phase-one lesson's own extracts, so its
+    /// reading words are practised, not only shown. 0 = none.
+    #[serde(default)]
+    pub phase_one_exercises: usize,
+}
+
+/// A dictionary's example sentence quoted from the target text (Pāli: DPD's examples),
+/// with its reference. Phase-one lessons mix a few in once every word in them is taught.
+#[derive(Debug, Clone)]
+pub struct Example {
+    /// SuttaCentral collection and number within it (`mn`, `91`; `dhp`, `408`).
+    pub collection: String,
+    pub number: String,
+    /// Reference as learners see it ("MN 91", "Dhp 408").
+    pub citation: String,
+    /// The dictionary's name for the sutta or chapter, when it gives one.
+    pub work: String,
+    /// Normalised text, as the corpus is.
+    pub text: String,
+    /// The quotation as the dictionary prints it.
+    pub display: String,
+    /// The dictionary it was taken from.
+    pub source: String,
+}
+
+/// How a collection is cited ("mn" -> "MN", "dhp" -> "Dhp").
+pub fn collection_label(c: &str) -> String {
+    match c {
+        "mn" | "dn" | "sn" | "an" => c.to_uppercase(),
+        "iti" => "Iti".into(),
+        "snp" => "Snp".into(),
+        "thag" => "Thag".into(),
+        "thig" => "Thig".into(),
+        _ => crate::english::capitalise(c),
+    }
 }
 
 fn d_target() -> f64 { 0.9 }
@@ -400,6 +440,7 @@ pub fn build(
     morph: &dyn Morphology,
     stats: &CorpusStats,
     vocab: &[LessonVocab],
+    examples: &[Example],
 ) -> Option<Readings> {
     let spec = c.reading.as_ref()?;
     let lemmas = morph.lemmas();
@@ -435,6 +476,47 @@ pub fn build(
         segs.push(Seg { idx: i, toks, opaque });
     }
     let unique: Vec<usize> = { let mut u: Vec<usize> = first.values().copied().collect(); u.sort(); u };
+
+    // Dictionary examples from this text: only quotations every word of which the
+    // analyser reads and the text itself uses in that spelling (attested forms, as for
+    // every exercise), linked to the segment they come from (or the start of the work).
+    let mut ex_segs: Vec<Seg> = Vec::new();
+    let mut ex_info: Vec<(&Example, String, String)> = Vec::new(); // (example, segment id, url)
+    {
+        let by_words: HashMap<&Vec<String>, usize> = first.iter().map(|(w, &i)| (w, i)).collect();
+        let mut work_start: HashMap<String, usize> = HashMap::new();
+        for (i, sg) in segs_src.iter().enumerate() {
+            if let Some((t, _)) = sg.segment_id.split_once(':') {
+                work_start.entry(t.to_string()).or_insert(i);
+            }
+        }
+        for ex in examples {
+            let words = orth.tokenise(&ex.text);
+            if words.len() < spec.min_tokens || words.len() > spec.max_tokens.min(20) || words.iter().any(|w| !stats.form_count.contains_key(w)) {
+                continue;
+            }
+            let Some(&home) = by_words.get(&words).or_else(|| work_start.get(&format!("{}{}", ex.collection, ex.number))) else { continue };
+            let toks: Vec<Tok> = words
+                .iter()
+                .map(|w| {
+                    let analyses = analyse_token(w, orth, morph);
+                    let name = analyses.iter().max_by(|a, b| stats.lemma_count[a.lemma].total_cmp(&stats.lemma_count[b.lemma])).map(|a| lemmas[a.lemma].is_name).unwrap_or(false);
+                    Tok { form: w.clone(), analyses, name }
+                })
+                .collect();
+            if toks.iter().any(|t| t.analyses.is_empty()) {
+                continue;
+            }
+            let sid = segs_src[home].segment_id.clone();
+            let text_id = sid.split(':').next().unwrap_or(&sid).to_string();
+            let url = spec.url.replace("{text}", &text_id).replace("{segment}", &sid);
+            ex_segs.push(Seg { idx: usize::MAX, toks, opaque: false });
+            ex_info.push((ex, sid, url));
+        }
+        eprintln!("dictionary examples from this text: {} of {} usable", ex_segs.len(), examples.len());
+    }
+    let mut ex_used: HashSet<usize> = HashSet::new();
+    let mut ex_seen_text: HashSet<String> = HashSet::new();
 
     let mut groups: HashMap<String, Vec<usize>> = HashMap::new();
     for (i, l) in lemmas.iter().enumerate() {
@@ -591,6 +673,9 @@ pub fn build(
         out
     };
 
+    let mut exercises = Vec::new();
+    let forms = units::FormIndex::new(morph, stats);
+
     // ---------------------------------------------------------------- phase one
     let mut lesson_words: BTreeMap<u32, Vec<serde_json::Value>> = BTreeMap::new();
     let run_stages: Vec<ReadingStage> = match &c.bridge {
@@ -638,9 +723,29 @@ pub fn build(
         for m in &newly {
             assigned.insert(m[0]);
         }
+        let mut lesson_extracts = Vec::new();
         for (p, m) in choose(newly, spec.per_lesson, &fresh, &st, &[]).into_iter().enumerate() {
             let id = format!("{}-r1-l{}-{}", c.id, lesson.number, segs_src[segs[m[0]].idx].segment_id);
-            extracts.push(make(id, 1, lesson.number, p as u32 + 1, &m, &st, &fresh));
+            let e = make(id, 1, lesson.number, p as u32 + 1, &m, &st, &fresh);
+            lesson_extracts.push((e.clone(), m.clone()));
+            extracts.push(e);
+        }
+        // The lesson's reading words (ta "that", bhikkhu…) are drilled on the real
+        // sentences they were picked to open up, not only shown as flashcards: a few
+        // gloss / parse / cloze items on this lesson's extracts, its new words first.
+        if spec.phase_one_exercises > 0 && !lesson_extracts.is_empty() {
+            let ctx = units::Ctx { c, morph, stats, forms: &forms, st: &st, segs: &segs, fresh: &fresh };
+            let mut items = units::exercises(&ctx, lesson.number, &format!("l{}-read", lesson.number), &lesson_extracts);
+            items.retain(|it| matches!(it.template.as_str(), "passage:gloss" | "passage:parse" | "passage:cloze"));
+            // Reading words first, then other new words.
+            let extra_ids: HashSet<String> = extra.iter().map(|&i| lemmas[i].id.clone()).collect();
+            items.sort_by_key(|it| !it.slots.iter().any(|s| extra_ids.contains(&s.lemma_id)));
+            items.truncate(spec.phase_one_exercises);
+            exercises.extend(items);
+        }
+        if spec.examples_per_lesson > 0 {
+            let lesson_fresh: HashSet<usize> = v.new.iter().copied().collect();
+            exercises.extend(example_exercises(c, lesson.number, spec.examples_per_lesson, &ex_segs, &ex_info, &mut ex_used, &mut ex_seen_text, &st, &lesson_fresh, &forms, orth, morph, stats));
         }
         coverage.push(measure(&st, 1, lesson.number));
     }
@@ -649,8 +754,6 @@ pub fn build(
     // The configured stages (Gair & Karunatillake order for Pāli, or a bridge's units),
     // then generated passage units until the learner reads `target_coverage` of the text.
     let mut stages = Vec::new();
-    let mut exercises = Vec::new();
-    let forms = units::FormIndex::new(morph, stats);
     let mut share = coverage.last().map(|c: &Coverage| c.token_share).unwrap_or(0.0);
     let mut k = 0usize;
     loop {
@@ -739,7 +842,7 @@ pub fn build(
         }
         if spec.exercises {
             let ctx = units::Ctx { c, morph, stats, forms: &forms, st: &st, segs: &segs, fresh: &fresh };
-            exercises.extend(units::exercises(&ctx, stage.number, &unit_extracts));
+            exercises.extend(units::exercises(&ctx, UNIT_LESSON_BASE + stage.number, &format!("u{}", stage.number), &unit_extracts));
         }
         let cv = measure(&st, 2, stage.number);
         share = cv.token_share;
@@ -784,6 +887,140 @@ pub fn build(
         }
     }
     Some(Readings { extracts, coverage, stages, lesson_words, exercises })
+}
+
+/// Pieces of one chunked text as the reader shows it: each whitespace chunk of `display`
+/// with the tokens `orth` reads from the same chunk of `text`.
+#[allow(clippy::too_many_arguments)]
+fn example_pieces(text: &str, display: &str, toks: &[Tok], st: &State, fresh: &HashSet<usize>, orth: &dyn Orthography, morph: &dyn Morphology, stats: &CorpusStats) -> Option<(Vec<Piece>, usize, usize, usize)> {
+    let lemmas = morph.lemmas();
+    let shown: Vec<&str> = display.split_whitespace().collect();
+    let chunks: Vec<&str> = text.split_whitespace().collect();
+    if shown.len() != chunks.len() {
+        return None;
+    }
+    let (mut pieces, mut n, mut known, mut gl, mut k) = (Vec::new(), 0, 0, 0, 0);
+    for (ci, chunk) in chunks.iter().enumerate() {
+        let words = orth.tokenise(chunk);
+        if words.is_empty() {
+            pieces.push(Piece { text: shown[ci].to_string(), form: String::new(), status: "none".into(), lemma: None, headword: None, gloss: None, grammar: String::new(), senses: Vec::new(), new: false });
+            continue;
+        }
+        for (wi, w) in words.iter().enumerate() {
+            let t = toks.get(k)?;
+            k += 1;
+            n += 1;
+            let a = best(t, st, morph, stats);
+            let label = match status(t, st, morph) {
+                3 => { n -= 1; "name" }
+                0 => { known += 1; "known" }
+                _ => { gl += 1; "gloss" }
+            };
+            pieces.push(Piece {
+                text: if wi == 0 { shown[ci].to_string() } else { String::new() },
+                form: w.clone(),
+                status: label.into(),
+                lemma: a.map(|a| lemmas[a.lemma].id.clone()),
+                headword: a.map(|a| lemmas[a.lemma].citation.clone()),
+                gloss: a.and_then(|a| lemmas[a.lemma].glosses.first().cloned()),
+                grammar: a.and_then(|a| a.features.as_ref()).map(|f| describe(f, &lemmas[a.unwrap().lemma].inherent)).unwrap_or_default(),
+                senses: { let v = senses(t, a, lemmas, false); if v.len() > 1 { v } else { Vec::new() } },
+                new: a.map(|a| fresh.contains(&a.lemma)).unwrap_or(false),
+            });
+        }
+    }
+    (k == toks.len()).then_some((pieces, n, known, gl))
+}
+
+/// A phase-one lesson's real sentences: dictionary examples from the text that have just
+/// become readable (every word taught but at most one, which is glossed; only taught
+/// grammar), the ones using most of this lesson's new words first. Exercises on them are
+/// the passage kinds (decode, parse, gloss, cloze), labelled with their reference.
+#[allow(clippy::too_many_arguments)]
+fn example_exercises(
+    c: &Curriculum,
+    lesson: u32,
+    per_lesson: usize,
+    ex_segs: &[Seg],
+    ex_info: &[(&Example, String, String)],
+    used: &mut HashSet<usize>,
+    seen_text: &mut HashSet<String>,
+    st: &State,
+    fresh: &HashSet<usize>,
+    forms: &units::FormIndex,
+    orth: &dyn Orthography,
+    morph: &dyn Morphology,
+    stats: &CorpusStats,
+) -> Vec<crate::generate::Item> {
+    let mut cands: Vec<(i64, u64, usize)> = Vec::new();
+    for (i, sg) in ex_segs.iter().enumerate() {
+        if used.contains(&i) {
+            continue;
+        }
+        let (mut known, mut gl, mut names) = (0, 0, 0);
+        for t in &sg.toks {
+            match status(t, st, morph) {
+                0 => known += 1,
+                1 => gl += 1,
+                3 => names += 1,
+                _ => {}
+            }
+        }
+        if gl > 1 || known < 3 || names > 1 {
+            continue;
+        }
+        // Once readable, a sentence is this lesson's or never: later lessons get theirs.
+        used.insert(i);
+        let hits = sg.toks.iter().filter(|t| best(t, st, morph, stats).map(|a| fresh.contains(&a.lemma)).unwrap_or(false)).count() as i64;
+        if hits == 0 {
+            continue;
+        }
+        let len = sg.toks.len() as i64;
+        cands.push((-(hits * 4 + len.min(10) - gl as i64 * 3), super::generate::fnv_pub(&ex_info[i].0.text), i));
+    }
+    cands.sort();
+    let mut out = Vec::new();
+    let mut per_work: HashSet<String> = HashSet::new();
+    let mut passages = Vec::new();
+    for (_, _, i) in cands {
+        let (ex, sid, url) = &ex_info[i];
+        if passages.len() >= per_lesson || !seen_text.insert(ex.text.clone()) || !per_work.insert(format!("{}{}", ex.collection, ex.number)) {
+            continue;
+        }
+        let Some((pieces, n, known, gl)) = example_pieces(&ex.text, &ex.display, &ex_segs[i].toks, st, fresh, orth, morph, stats) else { continue };
+        let key = format!("{:x}", super::generate::fnv_pub(&ex.text) & 0xffff_ffff);
+        let citation = if ex.work.is_empty() { ex.citation.clone() } else { format!("{} ({})", ex.citation, ex.work) };
+        let e = Extract {
+            id: format!("{}-ex-l{lesson}-{key}", c.id),
+            phase: 1,
+            unit: lesson,
+            position: passages.len() as u32 + 1,
+            segments: vec![format!("{}{}-{key}", ex.collection, ex.number)],
+            citation,
+            url: url.clone(),
+            pieces,
+            tokens: n,
+            known,
+            glossed: gl,
+            occurrences: 1,
+        };
+        let _ = sid;
+        passages.push((e, vec![i]));
+    }
+    if passages.is_empty() {
+        return out;
+    }
+    let ctx = units::Ctx { c, morph, stats, forms, st, segs: ex_segs, fresh };
+    let mut items = units::exercises(&ctx, lesson, &format!("l{lesson}-real"), &passages);
+    // Phase one mixes a few in; the free translation and dictionary-form drills stay in
+    // phase two.
+    items.retain(|it| matches!(it.template.as_str(), "passage:decode" | "passage:parse" | "passage:gloss" | "passage:cloze"));
+    for it in &mut items {
+        // The DPD sentence's own reference, not the corpus segment's.
+        it.verification.checks.insert(1, crate::generate::Check { name: "source".into(), ok: true, detail: format!("example sentence from the {}, quoted from this text", ex_info.iter().find(|x| it.verification.citation.as_deref().map(|c| c.starts_with(&x.0.citation)).unwrap_or(false)).map(|x| x.0.source.as_str()).unwrap_or("dictionary")) });
+    }
+    out.extend(items);
+    out
 }
 
 fn word_json(i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> serde_json::Value {

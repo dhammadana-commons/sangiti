@@ -1,0 +1,11 @@
+# Pāli course for reading the Saṃyutta Nikāya.
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Saṃyutta's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-desilva-sn"
+title = "Pāli for the Saṃyutta Nikāya"
+target_text = "suttacentral:sn"
+text_name = "the Saṃyutta"

@@ -29,9 +29,9 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Text | Folder | Words | Lemmatised | Distinct unknown forms | Status |
 | --- | --- | ---: | ---: | ---: | --- |
 | Majjhima Nikāya | `mn` | 239,565 | 99.0% | 710 | Course live |
-| Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Ready to build |
-| Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Ready to build |
-| Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Ready to build |
+| Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Course built, plus bridge from MN |
+| Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Course built, plus bridge from MN |
+| Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN |
 | Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Ready; verse, uses the verse reader |
 | Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Ready; verse, uses the verse reader |
 | Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Ready to build |
@@ -73,6 +73,8 @@ used, restated in our own words. See [docs/course-spec.md](docs/course-spec.md).
 | `pli-desilva-mn` | Lily de Silva, *Pali Primer* (VRI, 2008 e-text) | All rights reserved: order only |
 | `pli-desilva-dn` | Same sequence as `pli-desilva-mn` (inherited with `extends`) | All rights reserved: order only |
 | `pli-bridge-mn-dn` | No lessons: a bridge for graduates of `pli-desilva-mn` | n/a |
+| `pli-desilva-sn`, `pli-desilva-an` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-bridge-mn-sn`, `pli-bridge-mn-an` | No lessons: bridges for graduates of `pli-desilva-mn` | n/a |
 | `lzh-kieschnick-heart` | John Kieschnick, *A Primer in Chinese Buddhist Writings*, vol. 1 (Stanford, 2019 PDF) | Free PDF, no licence stated: order only. Lesson 8 (者) swapped for 即是/亦, which the Heart Sūtra uses |
 | `xct-mdzangs-blun` | H. A. Jäschke, *Tibetan Grammar* (2nd ed., Trübner, 1883; [Project Gutenberg #69207](https://www.gutenberg.org/ebooks/69207)): phonology, article, substantive and cases, verb. The finished verb is brought forward to lesson 1 so every lesson has sentences | Public domain: order only |
 | `pli-desilva-dhp` | Lily de Silva, *Pali Primer* (VRI, 2008 e-text), same order as `pli-desilva-mn`; reading stages after Gair & Karunatillake | All rights reserved: order only |

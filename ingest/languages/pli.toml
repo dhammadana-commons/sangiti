@@ -47,6 +47,22 @@ source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/dn"
 
 [[text]]
+id = "suttacentral:sn"
+title = "Saṃyutta Nikāya"
+subtitle = "The Linked Discourses: 56 saṃyuttas"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/sn"
+
+[[text]]
+id = "suttacentral:an"
+title = "Aṅguttara Nikāya"
+subtitle = "The Numbered Discourses: eleven books"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/an"
+
+[[text]]
 id = "suttacentral:dhp"
 title = "Dhammapada"
 subtitle = "Verses on the Dhamma: 423 verses in 26 chapters"

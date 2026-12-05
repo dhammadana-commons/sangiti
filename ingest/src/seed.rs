@@ -181,6 +181,7 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
         if stages == 0 {
             err.push(format!("{}: bridge has no reading units in {}/readings.json (rebuild)", c.id, items_dir.display()));
         }
+        check_units(c, items_dir, &mut err);
         return (err, warn);
     }
     for l in &c.lesson {
@@ -211,7 +212,8 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
         if let Ok(v) = serde_json::from_str::<Value>(line) {
             let to_en = v["direction"].as_str().map(|d| d.ends_with("->en")).unwrap_or(false);
             *counts.entry((v["lesson"].as_u64().unwrap_or(0), to_en)).or_default() += 1;
-            if !v["template"].as_str().unwrap_or("").starts_with("grammar:") {
+            let t = v["template"].as_str().unwrap_or("");
+            if !t.starts_with("grammar:") && !t.starts_with("passage:") {
                 let slots = v["slots"].as_array().cloned().unwrap_or_default();
                 // Literals and articles are fixed words, not vocabulary.
                 // Items without a `fixed` flag predate it: there, empty features marked a fixed word.
@@ -247,7 +249,41 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
             }
         }
     }
+    check_units(c, items_dir, &mut err);
     (err, warn)
+}
+
+/// Phase two (course-spec §4): units continue to the coverage target, and every unit with
+/// passages has exercises on them, all attested.
+fn check_units(c: &Curriculum, items_dir: &Path, err: &mut Vec<String>) {
+    let Some(spec) = &c.reading else { return };
+    let Some(r) = fs::read_to_string(items_dir.join("readings.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok()) else { return };
+    let stages = r["stages"].as_array().cloned().unwrap_or_default();
+    let last = r["coverage"].as_array().and_then(|a| a.iter().rfind(|c| c["phase"] == 2).cloned());
+    if let Some(cv) = last {
+        let share = cv["token_share"].as_f64().unwrap_or(0.0);
+        if share + 1e-9 < spec.target_coverage && stages.len() < spec.max_units {
+            err.push(format!("{}: phase two stops at {:.1}% coverage after {} units, below target {:.0}% with units to spare (rebuild)", c.id, share * 100.0, stages.len(), spec.target_coverage * 100.0));
+        }
+    }
+    if !spec.exercises {
+        return;
+    }
+    let items = fs::read_to_string(items_dir.join("items.jsonl")).unwrap_or_default();
+    let mut per_unit: std::collections::BTreeMap<u64, usize> = Default::default();
+    for v in items.lines().filter_map(|l| serde_json::from_str::<Value>(l).ok()) {
+        if v["template"].as_str().unwrap_or("").starts_with("passage:") {
+            *per_unit.entry(v["lesson"].as_u64().unwrap_or(0)).or_default() += 1;
+        }
+    }
+    let extracts = r["extracts"].as_array().cloned().unwrap_or_default();
+    for st in &stages {
+        let n = st["number"].as_u64().unwrap_or(0);
+        let has_passages = extracts.iter().any(|e| e["phase"] == 2 && e["unit"].as_u64() == Some(n));
+        if has_passages && per_unit.get(&(crate::reading::UNIT_LESSON_BASE as u64 + n)).copied().unwrap_or(0) == 0 {
+            err.push(format!("{} unit {n}: has passages but no passage exercises (rebuild)", c.id));
+        }
+    }
 }
 
 pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result<String> {
@@ -258,8 +294,12 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
     if !errors.is_empty() {
         anyhow::bail!("course does not meet docs/course-spec.md:\n  {}", errors.join("\n  "));
     }
-    // A bridge has no items of its own; its readings carry the prior course's licence.
-    let jsonl_dir = c.bridge.as_ref().map(|b| b.prior_dir.as_path()).unwrap_or(items_dir);
+    // A bridge's only items are its passage exercises; built before those existed, it
+    // carries the prior course's licence.
+    let jsonl_dir = match &c.bridge {
+        Some(b) if !items_dir.join("items.jsonl").exists() => b.prior_dir.as_path(),
+        _ => items_dir,
+    };
     let jsonl = fs::read_to_string(jsonl_dir.join("items.jsonl"))?;
     // A curriculum's licence follows its items' (which follow their sources).
     let licence = jsonl
@@ -305,7 +345,16 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
         "insert into public.curricula (id, language_id, text_id, title, credit, licence, order_source) values ({}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set title = excluded.title, credit = excluded.credit, licence = excluded.licence, order_source = excluded.order_source, updated_at = now();",
         q(&c.id), q(&c.language), q(&c.target_text), q(&c.title), q(&c.sequence_credit), q(licence), qj(&order)
     )?;
+    // Phase-two units are lessons of kind 'reading' (numbered from UNIT_LESSON_BASE), so
+    // their passage exercises are items like any other: reviewed in the studio, drilled
+    // and reviewed in the app.
+    reading_lessons_sql(&mut s, c, items_dir)?;
     if c.bridge.is_some() {
+        let mut ids = Vec::new();
+        if jsonl_dir == items_dir {
+            items_sql(&mut s, c, &jsonl, &mut ids)?;
+        }
+        stale_items_sql(&mut s, c, &ids)?;
         reading_sql(&mut s, c, items_dir)?;
         writeln!(s, "commit;")?;
         return Ok(s);
@@ -343,18 +392,7 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
     }
 
     let mut ids = Vec::new();
-    for line in jsonl.lines().filter(|l| !l.trim().is_empty()) {
-        let v: Value = serde_json::from_str(line)?;
-        let get = |k: &str| v.get(k).cloned().unwrap_or(Value::Null);
-        let text = |k: &str| get(k).as_str().unwrap_or_default().to_string();
-        ids.push(q(&text("id")));
-        writeln!(
-            s,
-            "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, slots = excluded.slots, verification = excluded.verification, sources = excluded.sources, licence = excluded.licence,\n    status = case when (items.prompt, items.answer, items.accepted_answers) is distinct from (excluded.prompt, excluded.answer, excluded.accepted_answers) then 'proposed' else items.status end\n    where items.status not in ('corrected', 'rejected');",
-            q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
-            qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(&text("licence"))
-        )?;
-    }
+    items_sql(&mut s, c, &jsonl, &mut ids)?;
     for sl in script_lessons(lang, c) {
         for v in &sl.items {
             let get = |k: &str| v.get(k).cloned().unwrap_or(Value::Null);
@@ -368,16 +406,63 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
             )?;
         }
     }
-    // Items the engine no longer proposes go, unless a scholar has already acted on them.
+    stale_items_sql(&mut s, c, &ids)?;
+    reading_sql(&mut s, c, items_dir)?;
+    writeln!(s, "commit;")?;
+    Ok(s)
+}
+
+/// Upsert the items of an items.jsonl, collecting their quoted ids.
+fn items_sql(s: &mut String, c: &Curriculum, jsonl: &str, ids: &mut Vec<String>) -> Result<()> {
+    for line in jsonl.lines().filter(|l| !l.trim().is_empty()) {
+        let v: Value = serde_json::from_str(line)?;
+        let get = |k: &str| v.get(k).cloned().unwrap_or(Value::Null);
+        let text = |k: &str| get(k).as_str().unwrap_or_default().to_string();
+        ids.push(q(&text("id")));
+        writeln!(
+            s,
+            "insert into public.items (id, curriculum_id, lesson, direction, template, prompt, answer, accepted_answers, tiles, slots, verification, sources, licence)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set prompt = excluded.prompt, answer = excluded.answer, accepted_answers = excluded.accepted_answers, tiles = excluded.tiles, slots = excluded.slots, verification = excluded.verification, sources = excluded.sources, licence = excluded.licence,\n    status = case when (items.prompt, items.answer, items.accepted_answers) is distinct from (excluded.prompt, excluded.answer, excluded.accepted_answers) then 'proposed' else items.status end\n    where items.status not in ('corrected', 'rejected');",
+            q(&text("id")), q(&c.id), get("lesson"), q(&text("direction")), q(&text("template")), q(&text("prompt")), q(&text("answer")),
+            qj(&get("accepted_answers")), qj(&get("tiles")), qj(&get("slots")), qj(&get("verification")), qj(&get("sources")), q(&text("licence"))
+        )?;
+    }
+    Ok(())
+}
+
+/// Items the engine no longer proposes go, unless a scholar has already acted on them.
+fn stale_items_sql(s: &mut String, c: &Curriculum, ids: &[String]) -> Result<()> {
     writeln!(
         s,
         "delete from public.items where curriculum_id = {} and status = 'proposed' and not exists (select 1 from public.reviews r where r.item_id = items.id) and id not in ({});",
         q(&c.id),
         if ids.is_empty() { "''".to_string() } else { ids.join(", ") }
     )?;
-    reading_sql(&mut s, c, items_dir)?;
-    writeln!(s, "commit;")?;
-    Ok(s)
+    Ok(())
+}
+
+/// One lesson of kind 'reading' per phase-two unit (db/migrations/0009_reading_units.sql),
+/// numbered UNIT_LESSON_BASE + unit, to hold the unit's passage exercises. The unit's
+/// teaching text and words stay in reading_stages.
+fn reading_lessons_sql(s: &mut String, c: &Curriculum, items_dir: &Path) -> Result<()> {
+    let Ok(text) = fs::read_to_string(items_dir.join("readings.json")) else { return Ok(()) };
+    let r: Value = serde_json::from_str(&text).context("readings.json")?;
+    let base = crate::reading::UNIT_LESSON_BASE;
+    let stages = r["stages"].as_array().cloned().unwrap_or_default();
+    if !stages.is_empty() {
+        // Migration 0009, idempotent, so a seed loads into a database that predates it.
+        s.push_str(include_str!("../../db/migrations/0009_reading_units.sql").lines().filter(|l| !l.starts_with("--") && !l.trim().is_empty()).collect::<Vec<_>>().join("\n").as_str());
+        s.push('\n');
+    }
+    for st in &stages {
+        let n = st["number"].as_u64().unwrap_or(0) as u32;
+        writeln!(
+            s,
+            "insert into public.lessons (curriculum_id, number, topic, kind, sort, intro) values ({}, {}, {}, 'reading', {}, '{{}}')\n  on conflict (curriculum_id, number) do update set topic = excluded.topic, kind = excluded.kind, sort = excluded.sort;",
+            q(&c.id), base + n, q(st["title"].as_str().unwrap_or("")), base + n
+        )?;
+    }
+    writeln!(s, "delete from public.lessons where curriculum_id = {} and kind = 'reading' and number > {};", q(&c.id), base + stages.len() as u32)?;
+    Ok(())
 }
 
 /// Reading phase (db/migrations/0005_readings.sql): stages, extracts and coverage from

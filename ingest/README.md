@@ -82,7 +82,7 @@ cargo run --release -p sangiti-ingest -- chinese --curriculum curricula/lzh-kies
 - `src/freq.rs`: lemmatisation, frequency (EM over ambiguous tokens), noun–verb co-occurrence.
 - `src/vocab.rs`: per-lesson vocabulary by frequency, limited to taught classes.
 - `src/generate.rs`: template filling, verification, items in both directions.
-- `src/reading.rs`: reading extracts the learner can read after each lesson and stage, and coverage.
+- `src/reading/`: reading extracts the learner can read after each lesson, phase-two passage units until the coverage target (`mod.rs`), the exercises on their passages (`units.rs`), and coverage.
 - `src/english.rs`: minimal English inflection for glosses.
 - `src/lang/<lang>.rs`: one adapter per language (sources, orthography, lexicon).
 - `curricula/`: one TOML per course.

@@ -67,7 +67,7 @@ Use this list when adding a language or a text. Items marked **enforced** make
 ## 4. Reading the text (phase two)
 
 Exercises use sentences we build; the reading phase shows the target text itself. Set it
-up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
+up in the curriculum's `[reading]` table (`ingest/src/reading/`, rationale in
 [pedagogy.md](pedagogy.md)):
 
 - [ ] **Extracts after each lesson**: the engine offers the text's segments that have
@@ -75,14 +75,38 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
       `known_share` (default 90%) of its words are known (lemma taught **and** only taught
       grammar in its form), and at most `max_glossed` (default 2) are glossed. Repeated
       wordings are offered once, with their count.
-- [ ] **Reading stages** after the last lesson (`[[reading.stage]]`): each adds reading
-      vocabulary chosen to unlock the most passages, newly unlocked grammar
-      (`unlock = ["tense=cond"]`), longer passages (`segments`), and prefers passages
-      showing its theme (`prefer`). Stage order follows a graded reader where one exists
-      (`[reading.order_source]`, order only, derived with `pali-profile` or equivalent).
+- [ ] **Phase two is passage units, not a fixed number of stages.** After the last lesson,
+      units continue until the learner can read `target_coverage` (default 0.9) of the
+      text's running words, or `max_units` (default 150) is reached. **Enforced**: a course
+      or bridge whose last unit is below its target must have used every allowed unit.
+      - The first units may be configured stages (`[[reading.stage]]`), in the order of a
+        graded reader where one exists (`[reading.order_source]`, order only, derived with
+        `pali-profile` or equivalent): reading vocabulary that unlocks the most passages,
+        newly unlocked grammar (`unlock = ["tense=cond"]`), longer passages (`segments`),
+        and passages showing the stage's theme (`prefer`).
+      - Generated units follow: each picks real passages that are nearly readable, where
+        the missing words are the commonest in the text, and pre-teaches exactly those words
+        (`unit_words`, default 25, of which `frequency_share_pct`, default 34%, are simply
+        the commonest words still unknown). The passages are the unit's anchors.
+- [ ] **Every unit teaches, then reads, then drills the passages.** Its notes and new
+      words come first (flashcards and matching), then its passages in the reader, then
+      exercises built on those passages (lesson `1000 + unit`, kind `reading`):
+      `passage:decode` (the words' glosses in passage order, tiles), `passage:translate`
+      (free translation, self-graded against the word-by-word decoding),
+      `passage:parse`, `passage:gloss`, `passage:lemma` and `passage:cloze` (multiple
+      choice). **Enforced**: each unit with passages has passage exercises, and every form
+      in them is attested (the passage is the text itself; cloze distractors are other
+      attested forms of the same word). Where a form is ambiguous out of context, the
+      options hold only one of its readings and no other reading is a distractor.
+      Earlier words keep coming back through spaced review, as in the lessons.
+- [ ] **No AI on the source text.** Passage exercises are built deterministically from the
+      analyser and the dictionary. Where a publisher asks that its text not be used for AI
+      (SuttaCentral), no passage is ever sent to a language model, and its translations are
+      only linked, never used as answers.
 - [ ] **Coverage**: `report.md` and the `coverage` table record, after each lesson and
-      stage, the share of the text's running words the learner can read and the number of
-      readable segments. The app shows it on the path.
+      unit, the share of the text's running words the learner can read (proper names count
+      as known, as in lexical coverage research) and the number of readable segments. The
+      app shows it on the path.
 - [ ] **Verse texts**: a segment is one whole verse (`--verses` for bilara-data), not a
       half-line. Keep `known_share` at 0.9: a verse is short, so this already allows only
       one or two unknown words, and verse is harder than prose at the same coverage
@@ -107,7 +131,8 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
       and build directory) has no lessons of its own: it starts from everything the prior
       course taught and adds units of the new text's commonest unknown words (frequency
       first, homonyms counted together, no names or sandhi entries), each followed by
-      readings. It is built and seeded like a course and shown in the app as a second
+      readings and passage exercises, then generated passage units up to the coverage
+      target like a full course. It is built and seeded like a course and shown in the app as a second
       choice for the text. **Enforced**: a bridge must have reading units.
 - [ ] **Coverage first**: check the new text's lemmatisation share before building
       (`SOURCES.md`, "Pāli canon coverage"); below about 95%, fix the unknown forms first.

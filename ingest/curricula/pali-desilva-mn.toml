@@ -1885,6 +1885,13 @@ max_tokens = 30
 per_lesson = 6
 lesson_words = 3
 url = "https://suttacentral.net/{text}/en/sujato#{segment}"
+# Phase two: after the stages below, generated passage units continue until the learner
+# reads this share of the text's running words (docs/pedagogy.md). Every course that
+# extends this file inherits these, bridges included.
+target_coverage = 0.9
+max_units = 150
+unit_words = 25
+unit_passages = 6
 
 [reading.order_source]
 title = "A New Course in Reading Pali: Entering the Word of the Buddha"

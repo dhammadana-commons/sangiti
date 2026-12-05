@@ -86,6 +86,15 @@ icon = "☸"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/pitaka/vinaya"
 
+[[text]]
+id = "suttacentral:dhp"
+title = "Dhammapada"
+subtitle = "Verses on the Dhamma: 423 verses in 26 chapters"
+# Lotus.
+icon = "🪷"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/dhp"
+
 # ---------------------------------------------------------------- script lessons
 # Pāli has been written in many scripts; this course uses the standard romanisation.
 # These lessons teach what its letters and marks sound like. Descriptions are our own

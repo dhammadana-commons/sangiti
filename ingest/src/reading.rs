@@ -577,7 +577,7 @@ pub fn build(
         // and reading, not exercises), picked for the sentences they open up. This is how
         // the commonest words of the text (pronouns, "to be", bhikkhu…) arrive before the
         // grammar lesson that treats them in full.
-        let extra = greedy_words(spec.lesson_words, spec.max_glossed, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats);
+        let extra = greedy_words(spec.lesson_words, spec.max_glossed, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary);
         fresh.extend(extra.iter().copied());
         lesson_words.insert(lesson.number, extra.iter().map(|&i| word_json(i, morph, stats)).collect());
         let newly: Vec<Vec<usize>> = unique
@@ -609,9 +609,9 @@ pub fn build(
         // Reading vocabulary, greedily: the word that would make the most near-readable
         // passages readable, ties to the more frequent; recomputed after each pick.
         let fresh = if stage.pick.as_deref() == Some("frequency") {
-            frequent_words(stage.new_words, &mut st, morph, stats)
+            frequent_words(stage.new_words, &mut st, morph, stats, &c.vocabulary)
         } else {
-            greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats)
+            greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary)
         };
         let words = fresh.clone();
         stages.push(StageOut {
@@ -666,11 +666,17 @@ fn word_json(i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> serde_jso
 /// The `n` commonest words of the text the learner doesn't know yet: frequency over all
 /// homonyms of a headword, real words only (no names, no sandhi or idiom entries, no
 /// derived forms that belong to another headword, nothing without a gloss).
-fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &CorpusStats) -> Vec<usize> {
+fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &CorpusStats, ov: &crate::curriculum::VocabularyOverrides) -> Vec<usize> {
     let lemmas = morph.lemmas();
-    let names: HashSet<&str> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.as_str()).collect();
+    // A curriculum's reviewed overrides: name homonyms it allows, lemmas it excludes.
+    let is_name = |l: &crate::model::Lemma| l.is_name && !ov.allow_name_homonyms.contains(&l.citation);
+    let names: HashSet<&str> = lemmas
+        .iter()
+        .filter(|l| is_name(l) || ov.exclude.iter().any(|x| *x == l.headword || *x == l.citation))
+        .map(|l| l.citation.as_str())
+        .collect();
     let word = |l: &crate::model::Lemma| {
-        !(l.is_name
+        !(is_name(l)
             || names.contains(l.citation.as_str())
             || l.glosses.is_empty()
             || l.meta.contains_key("not_a_word")
@@ -693,7 +699,7 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
     let borrowed = |i: usize| -> bool {
         let Some(&(_, f)) = top_form.get(&i) else { return true };
         let own = lemmas[i].citation.as_str();
-        (f != own && citations.contains(f)) || morph.analyse(f).iter().any(|a| lemmas[a.lemma].is_name || names.contains(lemmas[a.lemma].citation.as_str()))
+        (f != own && citations.contains(f)) || morph.analyse(f).iter().any(|a| is_name(&lemmas[a.lemma]) || names.contains(lemmas[a.lemma].citation.as_str()))
     };
     // Frequency over all homonyms of a headword; the commonest homonym stands for it.
     let mut by_citation: HashMap<&str, (f64, usize)> = HashMap::new();
@@ -728,10 +734,16 @@ fn greedy_words(
     spec: &ReadingSpec,
     morph: &dyn Morphology,
     stats: &CorpusStats,
+    ov: &crate::curriculum::VocabularyOverrides,
 ) -> Vec<usize> {
     let lemmas = morph.lemmas();
-    // A word spelt like a proper name (ānanda "joy" / Ānanda) is nearly always the name.
-    let names: HashSet<&str> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.as_str()).collect();
+    // A word spelt like a proper name (ānanda "joy" / Ānanda) is nearly always the name,
+    // unless the curriculum's reviewed overrides say otherwise.
+    let names: HashSet<&str> = lemmas
+        .iter()
+        .filter(|l| (l.is_name && !ov.allow_name_homonyms.contains(&l.citation)) || ov.exclude.iter().any(|x| *x == l.headword || *x == l.citation))
+        .map(|l| l.citation.as_str())
+        .collect();
     let mut out = Vec::new();
     for _ in 0..n {
         let mut credit: HashMap<usize, f64> = HashMap::new();

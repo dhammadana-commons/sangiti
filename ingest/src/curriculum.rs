@@ -35,6 +35,9 @@ pub struct Curriculum {
     /// "the gem offered the king".
     #[serde(default)]
     pub meta: BTreeMap<String, BTreeMap<String, String>>,
+    /// Reviewed vocabulary corrections (see `VocabularyOverrides`).
+    #[serde(default)]
+    pub vocabulary: VocabularyOverrides,
     /// Reading extracts from the target text (phase one after each lesson, phase two stages).
     #[serde(default)]
     pub reading: Option<crate::reading::ReadingSpec>,
@@ -45,6 +48,20 @@ pub struct Curriculum {
     /// Remaining lessons in sequence: topics only, not yet encoded.
     #[serde(default)]
     pub outline: Vec<OutlineEntry>,
+}
+
+/// Reviewed corrections to automatic vocabulary choice, for a text where the counts mislead.
+#[derive(Debug, Default, Deserialize)]
+pub struct VocabularyOverrides {
+    /// Citation forms to teach even though a proper name shares them (by default the
+    /// engine skips those, e.g. *citta* "mind" vs Citta the householder, because counts
+    /// can't tell them apart). Only for words the text clearly uses as common nouns.
+    #[serde(default)]
+    pub allow_name_homonyms: Vec<String>,
+    /// Headwords (`atta 2.1`) or citation forms (`vāti`) never to teach: lemmas that the
+    /// frequency count credits with another word's tokens (e.g. *vā* "or" counted as *vāti* "blow").
+    #[serde(default)]
+    pub exclude: Vec<String>,
 }
 
 /// The grammar a curriculum's lesson order follows. Only the order is used, restated in

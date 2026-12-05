@@ -105,7 +105,8 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
     let mut chosen: Vec<usize> = Vec::new();
     // A citation form shared with a proper name (ānanda "joy" / Ānanda) is excluded: the
     // corpus counts can't tell the homonyms apart, and the name usually dominates.
-    let mut citations: HashSet<String> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.clone()).collect();
+    let mut citations: HashSet<String> = lemmas.iter().filter(|l| l.is_name && !c.vocabulary.allow_name_homonyms.contains(&l.citation)).map(|l| l.citation.clone()).collect();
+    let excluded = |l: &Lemma| c.vocabulary.exclude.iter().any(|x| *x == l.headword || *x == l.citation);
     // Surface forms of words already chosen: a second lemma that shares them (DCS has both
     // dṛś and paś for paśyati) would teach the same word twice.
     let mut taken_forms: HashSet<String> = HashSet::new();
@@ -133,7 +134,7 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
                 }
                 let l = &lemmas[i];
                 // Homonyms share every form, so a learner can't tell them apart: one per citation form.
-                if chosen.contains(&i) || citations.contains(&l.citation) || exclusion(l, rule).is_some() {
+                if chosen.contains(&i) || citations.contains(&l.citation) || excluded(l) || exclusion(l, rule).is_some() {
                     continue;
                 }
                 let forms = taught_forms(lesson, l, i, morph);

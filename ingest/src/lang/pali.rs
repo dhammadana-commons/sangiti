@@ -66,6 +66,15 @@ impl BilaraCorpus {
     /// `sutta/dn`, `sutta/kn/snp`, `vinaya` or `abhidhamma/ds`. A bare sutta collection
     /// (`mn`) is read as `sutta/mn`. Sub-folders (SN and AN vaggas, KN books) are read too.
     pub fn load(root: &Path, collection: &str, orth: &dyn Orthography) -> Result<Self> {
+        Self::load_with(root, collection, orth, false)
+    }
+
+    /// As `load`; with `verses`, each verse is one segment. Bilara splits verse texts such as
+    /// the Dhammapada into half-lines (`dhp1:1` … `dhp1:6`); a half-line is rarely a sentence,
+    /// so the half-lines of one verse (same id before the `:`) are joined, keeping the first
+    /// segment id. The work (`text_id`) is then the file, e.g. the chapter `dhp1-20`, which is
+    /// also SuttaCentral's page for it.
+    pub fn load_with(root: &Path, collection: &str, orth: &dyn Orthography, verses: bool) -> Result<Self> {
         let base = root.join("root/pli/ms");
         let dir = if base.join("sutta").join(collection).is_dir() { base.join("sutta").join(collection) } else { base.join(collection) };
         let mut files = Vec::new();
@@ -78,8 +87,10 @@ impl BilaraCorpus {
             let rel = p.strip_prefix(&dir).unwrap_or(p).to_string_lossy().to_string();
             (segment_key(&rel), rel)
         });
-        let mut segments = Vec::new();
+        let mut segments: Vec<Segment> = Vec::new();
         for f in files {
+            let file_work = f.file_name().unwrap().to_string_lossy().trim_end_matches("_root-pli-ms.json").to_string();
+            let mut last_verse = String::new();
             let raw = fs::read(&f)?;
             let text = String::from_utf8(raw).with_context(|| format!("{} is not UTF-8", f.display()))?;
             // serde_json preserves file order only with an ordered map; sort by segment id instead.
@@ -92,8 +103,26 @@ impl BilaraCorpus {
                 // inline <b>…</b>; the tags are markup, not text.
                 let t = strip_tags(&t);
                 let (text_id, _) = id.split_once(':').with_context(|| format!("segment id without ':' : {id}"))?;
-                // Segment x:0.n are titles and headings, not running text.
-                if id.split_once(':').map(|(_, n)| n.starts_with("0.")).unwrap_or(false) {
+                // Segments x:0 and x:0.n are titles and headings, not running text.
+                if id.split_once(':').map(|(_, n)| n == "0" || n.starts_with("0.")).unwrap_or(false) {
+                    continue;
+                }
+                if verses {
+                    // A chapter's last verse ends with its colophon ("Yamakavaggo paṭhamo."),
+                    // which is not part of the verse.
+                    let words: Vec<&str> = t.split_whitespace().collect();
+                    if words.len() == 2 && words[0].ends_with("vaggo") {
+                        continue;
+                    }
+                    let display = t.nfc().collect::<String>().replace('ṁ', "ṃ").trim().to_string();
+                    if text_id == last_verse {
+                        let s = segments.last_mut().unwrap();
+                        s.text = format!("{} {}", s.text, orth.normalise(&t));
+                        s.display = Some(format!("{} {}", s.display.take().unwrap_or_default(), display));
+                    } else {
+                        last_verse = text_id.to_string();
+                        segments.push(Segment { text_id: file_work.clone(), segment_id: id.clone(), text: orth.normalise(&t), display: Some(display) });
+                    }
                     continue;
                 }
                 segments.push(Segment { text_id: text_id.to_string(), segment_id: id.clone(), text: orth.normalise(&t), display: Some(t.nfc().collect::<String>().replace('ṁ', "ṃ").trim().to_string()) });

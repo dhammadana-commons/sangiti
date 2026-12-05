@@ -1877,6 +1877,8 @@ jana = "people"
 me = "me; my"
 "mayhaṃ" = "to me; my"
 ka = "who?; what?"
+"saṅkhāra" = "formation"
+pabbata = "mountain"
 
 # Reviewed against the Dhammapada's counts (see report.md and lemma_frequency.csv).
 [vocabulary]

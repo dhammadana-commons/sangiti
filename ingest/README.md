@@ -10,6 +10,24 @@ cargo run --release -p sangiti-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
+The Dhammapada course uses the same engine and grammar order. Verse texts need `--verses`:
+bilara-data splits each verse into half-lines, and the engine joins them so one verse is one
+segment (the unit that is counted, checked for readability and offered as an extract).
+Chapter colophons ("Yamakavaggo paṭhamo.") and story titles are dropped. Any Khuddaka verse
+text (`kn/thag`, `kn/thig`, `kn/snp`…) can use the same flag.
+
+```
+cargo run --release -p sangiti-ingest -- pali \
+  --curriculum curricula/pali-desilva-dhp.toml \
+  --suttacentral data/bilara-data --collection kn/dhp --verses --dpd data/dpd-db \
+  --out items/pali/desilva-dhp
+```
+
+A curriculum's `[vocabulary]` table records reviewed corrections where a small text's
+counts mislead: `allow_name_homonyms` (common nouns DPD also lists as proper names, such as
+*dhamma* and *citta*, which are otherwise skipped) and `exclude` (lemmas credited with
+another word's tokens, such as *vāti* "blow" for *vā* "or").
+
 Sanskrit (Buddhist texts; the Bodhicaryāvatāra demo course, 11 lessons and 3 reading stages; sources from `scripts/fetch-sanskrit.sh`):
 
 ```

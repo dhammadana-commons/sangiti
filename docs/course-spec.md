@@ -83,6 +83,11 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
 - [ ] **Coverage**: `report.md` and the `coverage` table record, after each lesson and
       stage, the share of the text's running words the learner can read and the number of
       readable segments. The app shows it on the path.
+- [ ] **Verse texts**: a segment is one whole verse (`--verses` for bilara-data), not a
+      half-line. Keep `known_share` at 0.9: a verse is short, so this already allows only
+      one or two unknown words, and verse is harder than prose at the same coverage
+      (metrical lengthening, elision, compressed syntax). A lexically dense text may need
+      more reading words per lesson (`lesson_words`) and per stage (`new_words`) instead.
 - [ ] **Link to a translation**: `url` with `{text}` and `{segment}` placeholders, so the
       learner can check their reading.
 - [ ] **Source text in extracts**: extracts store the words of the passages they show.

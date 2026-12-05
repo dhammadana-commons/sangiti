@@ -748,9 +748,9 @@
 747,pañcabhi,dpd:39837,other,a1 card,by five,1.33,1
 748,pihayati 1,dpd:46306,verb,ati pr,envy,1.33,3
 749,pihayati 2,dpd:46307,verb,ati pr,,1.33,3
-750,saṅkhāra 1,dpd:56768,noun,a masc,intention,1.33,4
-751,saṅkhāra 3,dpd:56770,noun,a masc,mental formation,1.33,4
-752,saṅkhāra 4,dpd:56771,noun,a masc,condition,1.33,4
+750,saṅkhāra 1,dpd:56768,noun,a masc,formation,1.33,4
+751,saṅkhāra 3,dpd:56770,noun,a masc,formation,1.33,4
+752,saṅkhāra 4,dpd:56771,noun,a masc,formation,1.33,4
 753,tādī 2,dpd:71826,adjective,ī adj,the same,1.33,3
 754,pihayati 3,dpd:88644,verb,ati pr,admire,1.33,3
 755,eti 1,dpd:17914,verb,eti pr 2,come,1.32,13
@@ -1842,9 +1842,9 @@
 1841,gocara 4,dpd:25241,noun,a masc,sphere,0.80,4
 1842,gocara 5,dpd:25242,noun,a masc,object of the senses,0.80,4
 1843,gocara 2,dpd:89648,noun,a masc,hunting ground,0.80,4
-1844,pabbata 1,dpd:42495,noun,a masc,rock,0.80,4
+1844,pabbata 1,dpd:42495,noun,a masc,mountain,0.80,4
 1845,pabbata 2,dpd:42496,noun,a masc,mountain,0.80,4
-1846,pabbata 4,dpd:42498,noun,a masc,name of a privately awakened Buddha,0.80,4
+1846,pabbata 4,dpd:42498,noun,a masc,mountain,0.80,4
 1847,pacchā 1,dpd:39600,particle,,afterwards,0.79,3
 1848,pacchā 2,dpd:39601,particle,,behind,0.79,3
 1849,vadati 1,dpd:66122,verb,ati pr,say,0.79,5

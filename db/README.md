@@ -15,7 +15,7 @@ cargo run --release -p sangiti-ingest -- seed-sql \
   --out db/seed/pli-desilva-mn.sql
 ```
 
-Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-desilva-mn.sql`, or paste into the Supabase SQL editor.
+Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-desilva-mn.sql`, or paste into the Supabase SQL editor. The Dhammapada course is `db/seed/pli-desilva-dhp.sql` (same command with `pali-desilva-dhp` and `desilva-dhp`).
 
 ## Tables
 

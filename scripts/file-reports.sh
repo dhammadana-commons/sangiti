@@ -27,10 +27,19 @@ LIMIT="${LIMIT:-50}"
 STUDIO_URL="${STUDIO_URL:-https://dhammadana-commons.github.io/sangiti-studio/}"
 DRY="${DRY_RUN:-0}"
 
+# New-style keys (sb_secret_...) go in the apikey header only; a legacy service_role JWT
+# (eyJ...) also needs to be the bearer token.
 supabase() { # method path [body]
-  curl -sS --fail-with-body -X "$1" "$SUPABASE_URL/rest/v1/$2" \
-    -H "apikey: $SUPABASE_SECRET_KEY" -H "Authorization: Bearer $SUPABASE_SECRET_KEY" \
-    -H "Content-Type: application/json" -H "Prefer: return=minimal" ${3:+--data "$3"}
+  local auth=()
+  [[ "$SUPABASE_SECRET_KEY" == eyJ* ]] && auth=(-H "Authorization: Bearer $SUPABASE_SECRET_KEY")
+  local out
+  if ! out=$(curl -sS --fail-with-body -X "$1" "$SUPABASE_URL/rest/v1/$2" \
+      -H "apikey: $SUPABASE_SECRET_KEY" "${auth[@]}" \
+      -H "Content-Type: application/json" -H "Prefer: return=minimal" ${3:+--data "$3"}); then
+    echo "Supabase $1 $2 failed: $out" >&2
+    return 1
+  fi
+  printf '%s' "$out"
 }
 
 if [[ -n "${REPORTS_FILE:-}" ]]; then

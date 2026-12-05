@@ -1,10 +1,10 @@
 # Ingestion engine
 
-Turns a target text and a lexicon into verified lesson items for Colophon. Build time only; no AI.
+Turns a target text and a lexicon into verified lesson items for Saṅgīti. Build time only; no AI.
 
 ```
 scripts/fetch-pali.sh            # sources into data/ (never committed), pinned versions
-cargo run --release -p colophon-ingest -- pali \
+cargo run --release -p sangiti-ingest -- pali \
   --curriculum curricula/pali-desilva-mn.toml \
   --suttacentral data/bilara-data --dpd data/dpd-db \
   --out items/pali/desilva-mn
@@ -14,7 +14,7 @@ Sanskrit (Buddhist texts; next is the Bodhicaryāvatāra, not built yet; see `sc
 
 ```
 D=data/sanskrit/dcs/dcs/data/conllu/files
-cargo run --release -p colophon-ingest -- sanskrit --curriculum curricula/sanskrit-bodhicaryavatara.toml \
+cargo run --release -p sangiti-ingest -- sanskrit --curriculum curricula/sanskrit-bodhicaryavatara.toml \
   --target "$D/Bodhicaryāvatāra" --text-id boca \
   --lexicon-dir "$D/Śikṣāsamuccaya" \
   --md data/sanskrit/csl-orig/v02/md/md.txt --out items/sanskrit/bodhicaryavatara
@@ -30,7 +30,7 @@ Outputs (committed, CC BY-NC-SA 4.0 for Pāli): `items.jsonl` (one item per line
 The Pāli reading stages follow the New Pali Course's order, profiled from its readings (kept outside the repo):
 
 ```
-cargo run --release -p colophon-ingest -- pali-profile --text npc-readings.txt --dpd data/dpd-db
+cargo run --release -p sangiti-ingest -- pali-profile --text npc-readings.txt --dpd data/dpd-db
 ```
 
 Assumptions about inputs and what the engine guarantees: [docs/ingestion-contract.md](docs/ingestion-contract.md).

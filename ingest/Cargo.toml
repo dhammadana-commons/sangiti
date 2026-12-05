@@ -1,9 +1,9 @@
 [package]
-name = "colophon-ingest"
+name = "sangiti-ingest"
 version = "0.1.0"
 edition.workspace = true
 publish.workspace = true
-description = "Colophon ingestion engine: source texts and lexicons to verified lesson items"
+description = "Saṅgīti ingestion engine: source texts and lexicons to verified lesson items"
 
 [dependencies]
 anyhow = "1"

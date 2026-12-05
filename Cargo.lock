@@ -108,20 +108,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
-name = "colophon-ingest"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "clap",
- "csv",
- "regex",
- "serde",
- "serde_json",
- "toml",
- "unicode-normalization",
-]
-
-[[package]]
 name = "colorchoice"
 version = "1.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -252,6 +238,20 @@ name = "ryu"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
+
+[[package]]
+name = "sangiti-ingest"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "csv",
+ "regex",
+ "serde",
+ "serde_json",
+ "toml",
+ "unicode-normalization",
+]
 
 [[package]]
 name = "serde"

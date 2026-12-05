@@ -1,18 +1,20 @@
-# Colophon
+# Saṅgīti
 
-Colophon is the course design studio behind Stylus. It holds the course database, runs the ingestion engine that builds candidate lessons from source texts, and gives scholars a small web and mobile UI to review, correct and extend them. Every change is made by a signed-in reviewer and attributed to them.
+*Saṅgīti* (Pāli: "reciting together") is the name of the councils where the Buddha's disciples recited the teaching together and checked it, so that it was handed down intact. This repo does the same job for courses: it holds the course database, runs the ingestion engine that builds candidate lessons from the Buddhist texts, and gives scholars a small web UI to review, correct and extend them. Every change is made by a signed-in reviewer and attributed to them.
 
-Stylus, the learner app, only downloads the approved, published lesson packs.
+It is part of **Dhammadāna**, the gift of the Dhamma: all content is free. Pāli comes first (the Majjhima Nikāya, then the other Nikāyas one by one). The engine stays multilingual so Buddhist texts in Sanskrit, Classical Chinese and Tibetan can follow. Non-Buddhist courses built earlier are archived: [docs/archive.md](docs/archive.md).
+
+[Bahussuta](https://github.com/dhammadana-commons/bahussuta), the learner app, only downloads the approved, published lesson packs.
 
 ## Parts
 
 | Path | What it does | Status |
 | --- | --- | --- |
 | `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase. Sanskrit engine kept for Buddhist Sanskrit (Bodhicaryāvatāra next) |
-| `db/` | Database schema, access policies, migrations; academic sign-in and roles | Later |
-| `studio/` | Web/mobile UI for scholars to accept, reject, correct and author items | Later; spreadsheet review for now |
+| `db/` | Database schema, access policies, migrations; academic sign-in and roles | Live on Supabase |
+| `studio/` | Older copy of the scholar web UI | Superseded by [sangiti-studio](https://github.com/dhammadana-commons/sangiti-studio) |
 
-Publishing approved items as versioned lesson packs for Stylus comes after the studio.
+Publishing approved items as versioned lesson packs for Bahussuta comes after the studio.
 
 ## Design rules
 

@@ -1,4 +1,4 @@
-//! Colophon ingestion engine.
+//! Saṅgīti ingestion engine.
 //!
 //! Pipeline: a language adapter loads a corpus and a lexicon into the neutral model
 //! (`model`, `text`, `morph`); `freq` lemmatises the corpus; `vocab` picks each lesson's

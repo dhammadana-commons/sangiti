@@ -136,7 +136,7 @@ impl Corpus for ConlluCorpus {
     }
 }
 
-/// UD features in Colophon's vocabulary (the same values `agdt_features` produces).
+/// UD features in Saṅgīti's vocabulary (the same values `agdt_features` produces).
 /// Unknown keys and values pass through lowercased.
 pub fn ud_features(feats: &BTreeMap<String, String>) -> Features {
     let mut f = Features::new();

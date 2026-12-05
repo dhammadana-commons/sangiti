@@ -2,6 +2,8 @@
 
 # Saṅgīti
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 *Saṅgīti* (Pāli: "reciting together") is the name of the councils where the Buddha's disciples recited the teaching together and checked it, so that it was handed down intact. This repo does the same job for courses: it holds the course database, runs the ingestion engine that builds candidate lessons from the Buddhist texts, and gives scholars a small web UI to review, correct and extend them. Every change is made by a signed-in reviewer and attributed to them.
 
 It is part of **Dhammadāna**, the gift of the Dhamma: all content is free. Pāli comes first (the Majjhima Nikāya, then the other Nikāyas one by one). The engine stays multilingual so Buddhist texts in Sanskrit, Classical Chinese and Tibetan can follow. Non-Buddhist courses built earlier are archived: [docs/archive.md](docs/archive.md).
@@ -30,13 +32,23 @@ Logo, colours and icons for every Dhammadāna product: [docs/brand.md](docs/bran
 
 How a course is meant to teach someone to read a text, and how we will know it works: [docs/pedagogy.md](docs/pedagogy.md).
 
-## Licences
+## Licence
+
+Copyright © 2026 Dhammadāna Commons contributors. Code and content are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE) (CC BY-NC-SA 4.0), unless `REUSE.toml` declares otherwise for a path. That means anyone may use, share and adapt this work for non-commercial purposes, with attribution, under the same licence. CC BY-NC-SA is not an OSI open-source licence; that is deliberate.
+
+**Dhammadāna.** These tools and courses are a gift of the Dhamma, and the Dhamma is not for sale. Please do not clone them into a paid product: the licence forbids it, and so does the spirit in which they are given.
+
+**Attribution.** Credit "Dhammadāna Commons contributors" with a link to this repository, plus the upstream sources listed in [SOURCES.md](SOURCES.md) where you reuse course content.
+
+Contributions are welcome under the same licence, with a DCO sign-off: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Path | Licence |
 | --- | --- |
-| Code | Undecided (AGPL-3.0 or MIT), set before going public |
-| `ingest/items/pali/` | CC BY-NC-SA 4.0, inherited from DPD |
-| Scholar contributions | CC BY or CC BY-SA, except where an upstream source forces NC |
+| Everything, including code (default) | CC BY-NC-SA 4.0 |
+| `ingest/items/pali/` | CC BY-NC-SA 4.0, also required by DPD |
+| `ingest/items/sanskrit/`, `ingest/items/chinese/` | CC BY-NC-SA 4.0, also required by the Cologne dictionaries and CBETA |
+| `ingest/items/tibetan/` | CC BY 4.0 (declared before this decision; the Classical Tibetan Corpus is CC BY 4.0) |
+| Archived Latin and Greek items (git history only, see [docs/archive.md](docs/archive.md)) | CC BY-SA 4.0, required by Perseus and GLAUx |
 
 Declared per path in `REUSE.toml`. Upstream sources and their conditions are in `SOURCES.md`.
 

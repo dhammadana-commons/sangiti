@@ -32,6 +32,9 @@ enum Cmd {
         /// Collection under root/pli/ms/sutta, e.g. mn
         #[arg(long, default_value = "mn")]
         collection: String,
+        /// Join each verse's half-lines into one segment (verse texts such as kn/dhp).
+        #[arg(long)]
+        verses: bool,
         /// dpd-db checkout
         #[arg(long)]
         dpd: PathBuf,
@@ -138,9 +141,9 @@ enum Cmd {
 
 fn main() -> Result<()> {
     match Cli::parse().cmd {
-        Cmd::Pali { curriculum, suttacentral, collection, dpd, out, reading_only } => {
+        Cmd::Pali { curriculum, suttacentral, collection, verses, dpd, out, reading_only } => {
             READING_ONLY.store(reading_only, std::sync::atomic::Ordering::Relaxed);
-            pali(curriculum, suttacentral, collection, dpd, out)
+            pali(curriculum, suttacentral, collection, verses, dpd, out)
         }
         Cmd::Sanskrit { curriculum, target, target_filter, text_id, lexicon_dir, md, out } => {
             use sangiti_ingest::conllu::ConlluCorpus;
@@ -289,14 +292,14 @@ fn main() -> Result<()> {
 
 static READING_ONLY: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
 
-fn pali(curriculum: PathBuf, suttacentral: PathBuf, collection: String, dpd: PathBuf, out: PathBuf) -> Result<()> {
+fn pali(curriculum: PathBuf, suttacentral: PathBuf, collection: String, verses: bool, dpd: PathBuf, out: PathBuf) -> Result<()> {
     let c = Curriculum::load(&curriculum)?;
     if c.language != "pli" {
         bail!("curriculum language is {}, this command builds Pāli", c.language);
     }
     let orth = PaliOrthography;
     eprintln!("loading corpus…");
-    let corpus = BilaraCorpus::load(&suttacentral, &collection, &orth)?;
+    let corpus = BilaraCorpus::load_with(&suttacentral, &collection, &orth, verses)?;
     eprintln!("loading DPD…");
     let mut dpd = DpdLexicon::load(&dpd, &orth)?;
 

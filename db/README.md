@@ -1,6 +1,6 @@
 # Saṅgīti database
 
-Postgres on Supabase (project `colophon`). Everyone can read content; only signed-in scholars write, by role (`pending` → `scholar` → `editor` → `admin`), enforced with row-level security. Every update or delete of an item keeps the previous version in `item_history` with who and when.
+Postgres on Supabase (project `colophon`). Everyone can read content; only signed-in scholars write, by role (`pending` → `scholar` → `editor` → `admin`, plus `blocked`), enforced with row-level security. Every update or delete of an item keeps the previous version in `item_history` with who and when.
 
 During the preview, the public key reads all items that aren't rejected, so work in progress shows in Bahussuta. Before a public release, learner reads narrow to `approved`/`corrected` items of `published` curricula.
 
@@ -36,6 +36,7 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 | `reading_stages` | phase-two stages: title, explanation, reading vocabulary |
 | `reports` | problem reports from the apps: insert-only for everyone, read by the filing job (docs/reports.md) |
 | `coverage` | per lesson and stage: share of the text's running words readable, readable segments |
+| `known_forms` (view), `check_forms()` | forms Saṅgīti has verified for a course (from engine-verified exercises, paradigm tables and vocabulary); the studio's lesson builder checks scholars' target-language text against them, as a warning |
 
 A review takes effect when it is inserted: triggers (`apply_item_review`, `apply_lesson_review`) set the status, or apply the correction, as the table owner. So scholars can review without being able to edit content directly, and the change still lands in the history under their id. Re-seeding never overwrites a corrected or rejected item, or a corrected explanation.
 
@@ -50,3 +51,27 @@ A review takes effect when it is inserted: triggers (`apply_item_review`, `apply
 `course_readiness` (view) gives each course's review coverage: live items and how many are approved or corrected, lessons and how many have reviewed teaching notes, readings and how many are reviewed. It informs the admin's decision and does not gate it. Suggested bar before flagging: every live item, lesson note and reading reviewed (no `proposed` left), and the course `published`.
 
 Tests: `psql -f db/tests/supabase_stub.sql -f db/migrations/000*.sql -f db/tests/store_ready.sql` on a scratch local Postgres.
+
+## Lesson builder (0009)
+
+Scholars edit lessons directly in the studio. A lesson's teaching material is `lessons.intro.sections`, a list of typed sections (`explain` with Markdown and paradigm `tables`, `words`, `letters`); its exercises follow. A trigger keeps the older flat fields (`explain`, `tables`, `words`, `letters`) in step with the sections, so seed SQL that writes the flat fields still fills the sections and older Bahussuta builds keep working.
+
+- **Attribution and versions**: every change by a signed-in scholar sets `edited_by`/`edited_at` (lessons and items) and keeps the version it replaced in `content_history` / `item_history`. The studio shows each version's before and after and can restore one.
+- **Re-seeding keeps scholars' work**: when seed SQL (no signed-in user) updates a lesson or item a scholar has edited, the scholar's version stays; the engine's newest lesson goes into `lessons.generated` so the studio can show the difference. To hand a lesson back to the engine, set `edited_by = null` in the same statement.
+- **Removing** is a flag: `lessons.removed`, or an item's status `rejected`. Nothing is deleted, so re-seeding can't bring a removed lesson back.
+- **What learners see**: lessons that aren't removed and have at least one non-rejected exercise, and those exercises. A lesson being built stays out of Bahussuta until it has an exercise.
+- Scholars (not only editors) may insert and update lessons and items; deleting rows stays with editors.
+
+## Roles (0010)
+
+| Role | Can |
+| --- | --- |
+| `blocked` | sign in and read what any signed-in reader can; write nothing, not even their own profile |
+| `pending` | (new accounts) read like a learner; edit their own profile |
+| `scholar` | review items and lesson notes; build lessons and exercises in the lesson builder |
+| `editor` | also edit languages, texts, curricula, vocabulary and readings, delete rows, set a course's status, see archived courses |
+| `admin` | also approve, promote or block accounts and mark courses store-ready; can't change their own role |
+
+`blocked` is enforced by restrictive policies ("not blocked") on insert, update and delete for every public table. **A new table needs the same three policies**; copy the loop in `0010_blocked_role.sql`.
+
+Tests: `db/tests/lesson_builder.sql` and `db/tests/blocked_role.sql`, after `supabase_stub.sql`, all migrations and `seed/pli-desilva-mn.sql`.

@@ -1,4 +1,4 @@
--- 0007: mark courses ready for the app stores.
+-- 0008: mark courses ready for the app stores.
 -- Bahussuta ships in two channels. Preview builds (the APKs on GitHub releases) show the
 -- whole library, work in progress included. Store builds (Play Store, App Store) ask only
 -- for courses an admin has marked store_ready, so store users download finished courses

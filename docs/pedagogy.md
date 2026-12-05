@@ -1,4 +1,4 @@
-# How a Stylus course teaches someone to read a text
+# How a Bahussuta course teaches someone to read a text
 
 This is the reasoning behind the course design, using the Pāli course for the Majjhima
 Nikāya (MN) as the worked example. The mechanisms are generic: every language course is
@@ -108,7 +108,7 @@ hand, is an open question (see below). They are curriculum settings
 
 After lesson 32 come twelve reading stages. Their order follows Gair and Karunatillake's
 *New Pali Course*: we computed which grammar each chapter's readings first use
-(`colophon-ingest pali-profile`), and unlock it at the matching stage (for example the
+(`sangiti-ingest pali-profile`), and unlock it at the matching stage (for example the
 imperfect at stage 9, the conditional at stage 11). Each stage:
 
 - adds about 15 **reading words** chosen greedily for what they unlock: the word that

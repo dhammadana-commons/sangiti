@@ -1864,7 +1864,7 @@ ka = "who?; what?"
 # Phase one: after each lesson, MN sentences the learner can already read (every word
 # taught or at most `max_glossed` glossed, and at least `known_share` of words known).
 # Phase two: reading stages after lesson 32. Their order follows the New Pali Course:
-# the grammar each chapter's readings first use was computed with `colophon-ingest
+# the grammar each chapter's readings first use was computed with `sangiti-ingest
 # pali-profile` (see SOURCES.md). Only that order is used; the stage texts are our own.
 [reading]
 known_share = 0.9

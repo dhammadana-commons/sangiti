@@ -3,7 +3,7 @@
 A course is a language pack (`ingest/languages/<id>.toml`) plus one curriculum per target
 text (`ingest/curricula/*.toml`) and its build output (`ingest/items/<lang>/<course>/`).
 Use this list when adding a language or a text. Items marked **enforced** make
-`colophon-ingest check` (and `seed-sql`, which runs the same checks) fail; items marked
+`sangiti-ingest check` (and `seed-sql`, which runs the same checks) fail; items marked
 **warned** are printed but don't stop the build; the rest are checked by a person.
 
 ## 1. Sources
@@ -113,7 +113,7 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
 - [ ] **Deterministic verification**: every generated form must re-analyse to the
       intended lemma and features; failures never become items. No AI at runtime; any
       AI-drafted text is a proposal, verified and scholar-reviewed at build time.
-- [ ] **Scholar review** in Colophon for everything generated: items, glosses and
+- [ ] **Scholar review** in Saṅgīti for everything generated: items, glosses and
       explanations.
 - [ ] **Generic app features need no per-language code**: the path with unlocks,
       spaced repetition, offline caching, teaching screens and script drills all run

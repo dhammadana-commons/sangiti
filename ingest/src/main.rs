@@ -1,20 +1,20 @@
 use anyhow::{bail, Result};
 use clap::{Parser, Subcommand};
-use colophon_ingest::curriculum::Curriculum;
-use colophon_ingest::freq::{analyse_corpus, vocabulary};
-use colophon_ingest::generate::Generator;
-use colophon_ingest::lang::pali::{BilaraCorpus, DpdLexicon, PaliOrthography};
-use colophon_ingest::model::SourceInfo;
-use colophon_ingest::morph::{Morphology, ParadigmMorphology};
-use colophon_ingest::text::Orthography;
-use colophon_ingest::output::{self, LessonSummary};
-use colophon_ingest::text::Corpus;
-use colophon_ingest::vocab;
+use sangiti_ingest::curriculum::Curriculum;
+use sangiti_ingest::freq::{analyse_corpus, vocabulary};
+use sangiti_ingest::generate::Generator;
+use sangiti_ingest::lang::pali::{BilaraCorpus, DpdLexicon, PaliOrthography};
+use sangiti_ingest::model::SourceInfo;
+use sangiti_ingest::morph::{Morphology, ParadigmMorphology};
+use sangiti_ingest::text::Orthography;
+use sangiti_ingest::output::{self, LessonSummary};
+use sangiti_ingest::text::Corpus;
+use sangiti_ingest::vocab;
 use std::collections::HashSet;
 use std::path::PathBuf;
 
 #[derive(Parser)]
-#[command(about = "Colophon ingestion engine")]
+#[command(about = "Saṅgīti ingestion engine")]
 struct Cli {
     #[command(subcommand)]
     cmd: Cmd,
@@ -84,7 +84,7 @@ enum Cmd {
         items: PathBuf,
     },
     /// Write an idempotent SQL script loading a language, its texts, a curriculum and its
-    /// committed ingestion outputs into Colophon's database.
+    /// committed ingestion outputs into Saṅgīti's database.
     SeedSql {
         #[arg(long)]
         language: PathBuf,
@@ -105,14 +105,14 @@ fn main() -> Result<()> {
             pali(curriculum, suttacentral, collection, dpd, out)
         }
         Cmd::Sanskrit { curriculum, target, target_filter, text_id, lexicon_dir, md, out } => {
-            use colophon_ingest::conllu::ConlluCorpus;
+            use sangiti_ingest::conllu::ConlluCorpus;
             let c = Curriculum::load(&curriculum)?;
             if c.language != "san" {
                 bail!("curriculum language is {}, this command builds Sanskrit", c.language);
             }
-            let orth = colophon_ingest::lang::sanskrit::SanskritOrthography;
+            let orth = sangiti_ingest::lang::sanskrit::SanskritOrthography;
             let repo = target.ancestors().find(|p| p.join(".git").exists()).unwrap_or(std::path::Path::new("."));
-            let version = colophon_ingest::lang::pali::git_head(repo).unwrap_or_else(|| "unknown".into());
+            let version = sangiti_ingest::lang::pali::git_head(repo).unwrap_or_else(|| "unknown".into());
             let info = |id: &str| SourceInfo {
                 id: format!("dcs:{id}"),
                 name: format!("Digital Corpus of Sanskrit (Hellwig), {id}"),
@@ -135,7 +135,7 @@ fn main() -> Result<()> {
                 }));
             }
             eprintln!("building lexicon from {} words…", words.len());
-            let mut lex = colophon_ingest::lang::sanskrit::SanskritLexicon::from_words(&words, &md)?;
+            let mut lex = sangiti_ingest::lang::sanskrit::SanskritLexicon::from_words(&words, &md)?;
             let untagged = std::mem::take(&mut lex.token_forms);
             let sources = vec![corpus.info(), lex.info.clone()];
             build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
@@ -152,13 +152,13 @@ fn main() -> Result<()> {
                 }
             }
             lex.morphology.build_index(&words);
-            print!("{}", colophon_ingest::reading::profile(&raw, &orth, &lex.morphology, min));
+            print!("{}", sangiti_ingest::reading::profile(&raw, &orth, &lex.morphology, min));
             Ok(())
         }
         Cmd::Check { language, curriculum, items } => {
-            let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
+            let lang = sangiti_ingest::seed::LanguageFile::load(&language)?;
             let c = Curriculum::load(&curriculum)?;
-            let (errors, warnings) = colophon_ingest::seed::check_course(&lang, &c, &items);
+            let (errors, warnings) = sangiti_ingest::seed::check_course(&lang, &c, &items);
             for w in &warnings {
                 println!("warning: {w}");
             }
@@ -172,12 +172,12 @@ fn main() -> Result<()> {
             Ok(())
         }
         Cmd::SeedSql { language, curriculum, items, out } => {
-            let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
+            let lang = sangiti_ingest::seed::LanguageFile::load(&language)?;
             let c = Curriculum::load(&curriculum)?;
             if c.language != lang.id {
                 bail!("curriculum is for {}, language file is {}", c.language, lang.id);
             }
-            std::fs::write(&out, colophon_ingest::seed::seed_sql(&lang, &c, &items)?)?;
+            std::fs::write(&out, sangiti_ingest::seed::seed_sql(&lang, &c, &items)?)?;
             eprintln!("wrote {}", out.display());
             Ok(())
         }
@@ -242,7 +242,7 @@ fn build(
     let vocab = vocab::select(c, morph, &stats);
     if READING_ONLY.load(std::sync::atomic::Ordering::Relaxed) {
         std::fs::create_dir_all(out)?;
-        if let Some(r) = colophon_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
+        if let Some(r) = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
             std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
             for cv in &r.coverage {
                 let n = r.extracts.iter().filter(|e| e.phase == cv.phase && e.unit == cv.unit).count();
@@ -277,8 +277,8 @@ fn build(
     std::fs::create_dir_all(out)?;
     output::write_items(out, &all)?;
     output::write_vocab(out, &vocab, morph, &stats)?;
-    let readings = colophon_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
-    let mut intros = colophon_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
+    let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
+    let mut intros = sangiti_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
     if let (Some(r), Some(list)) = (&readings, intros.as_array_mut()) {
         // Reading words join the lesson's new words (flashcards and matching), marked as
         // for reading so the app and reviewers can tell them from drilled vocabulary.

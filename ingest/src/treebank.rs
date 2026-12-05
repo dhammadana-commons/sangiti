@@ -95,7 +95,7 @@ impl Corpus for TreebankCorpus {
 }
 
 /// Decode an AGDT postag (pos, person, number, tense, mood, voice, gender, case, degree)
-/// into Colophon's feature vocabulary. Position 0 (part of speech) is not included.
+/// into Saṅgīti's feature vocabulary. Position 0 (part of speech) is not included.
 pub fn agdt_features(postag: &str) -> crate::model::Features {
     let p: Vec<char> = postag.chars().collect();
     let get = |i: usize| p.get(i).copied().unwrap_or('-');

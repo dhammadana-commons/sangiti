@@ -127,9 +127,10 @@ fn grammar_keys(f: &Features) -> bool {
     f.keys().any(|k| super::GRAMMAR_KEYS.contains(&k.as_str()))
 }
 
-pub fn exercises(x: &Ctx, unit: u32, passages: &[(Extract, Vec<usize>)]) -> Vec<Item> {
+/// Exercises on real passages, in `lesson` (a phase-two unit's `UNIT_LESSON_BASE + n`, or
+/// a grammar lesson for quotations mixed into phase one); `tag` keeps item ids distinct.
+pub fn exercises(x: &Ctx, lesson: u32, tag: &str, passages: &[(Extract, Vec<usize>)]) -> Vec<Item> {
     let lemmas = x.morph.lemmas();
-    let lesson = UNIT_LESSON_BASE + unit;
     let mut out: Vec<Item> = Vec::new();
     let mut counts: HashMap<&'static str, usize> = HashMap::new();
     // Distractor pools: what the learner knows, by part of speech, with a usable gloss.
@@ -206,7 +207,7 @@ pub fn exercises(x: &Ctx, unit: u32, passages: &[(Extract, Vec<usize>)]) -> Vec<
             checks.insert(0, source.clone());
             let ok = checks.iter().all(|c| c.ok);
             out.push(Item {
-                id: format!("{}-u{}-{}-{}-{}", x.c.id, unit, kind, e.segments[0], key),
+                id: format!("{}-{}-{}-{}-{}", x.c.id, tag, kind, e.segments[0], key),
                 curriculum: x.c.id.clone(),
                 lesson,
                 direction: format!("{}->en", x.c.language),
@@ -216,7 +217,7 @@ pub fn exercises(x: &Ctx, unit: u32, passages: &[(Extract, Vec<usize>)]) -> Vec<
                 answer,
                 tiles,
                 slots,
-                verification: Verification { status: if ok { "pass".into() } else { "flag".into() }, checks },
+                verification: Verification { status: if ok { "pass".into() } else { "flag".into() }, checks, citation: Some(e.citation.clone()), url: (!e.url.is_empty()).then(|| e.url.clone()) },
                 sources: Vec::new(),
                 licence: String::new(),
             });

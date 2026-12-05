@@ -440,7 +440,7 @@ id = "Voc-S-O-V"
 target_order = ["N", "S", "O", "V"]
 english = "{N}, {S} {V} {O}."
 slots = [
-  { name = "N", pos = "noun", features = { case = "voc", number = "$v" } },
+  { name = "N", pos = "noun", features = { case = "voc", number = "$v" }, require_meta = { animacy = "animate" } },
   { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
   { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
   { name = "V", pos = "verb", features = { tense = "pr", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
@@ -893,7 +893,7 @@ id = "Voc-O-Imp"
 target_order = ["N", "O", "V"]
 english = "{N}, {V} {O}!"
 slots = [
-  { name = "N", pos = "noun", features = { case = "voc", number = "$n" } },
+  { name = "N", pos = "noun", features = { case = "voc", number = "$n" }, require_meta = { animacy = "animate" } },
   { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
   { name = "V", pos = "verb", features = { tense = "imp", person = "2nd", number = "$n" }, require_meta = { trans = "trans" } },
 ]
@@ -903,7 +903,7 @@ id = "Voc-Imp"
 target_order = ["N", "V"]
 english = "{N}, {V}!"
 slots = [
-  { name = "N", pos = "noun", features = { case = "voc", number = "$n" } },
+  { name = "N", pos = "noun", features = { case = "voc", number = "$n" }, require_meta = { animacy = "animate" } },
   { name = "V", pos = "verb", features = { tense = "imp", person = "2nd", number = "$n" } },
 ]
 
@@ -1910,6 +1910,12 @@ max_tokens = 40
 per_lesson = 6
 lesson_words = 5
 url = "https://suttacentral.net/{text}/en/sujato#{segment}"
+# Real sentences in phase one: DPD example sentences quoted from this text, mixed into
+# the first lesson after which every word in them is taught (at most this many a lesson).
+examples_per_lesson = 2
+# Gloss/parse/cloze items on each lesson's own extracts, so its reading words (ta "that",
+# bhikkhu…) are drilled as soon as they are introduced, not only shown as flashcards.
+phase_one_exercises = 6
 
 [reading.order_source]
 title = "A New Course in Reading Pali: Entering the Word of the Buddha"

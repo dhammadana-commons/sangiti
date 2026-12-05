@@ -205,6 +205,150 @@ pub struct DpdLexicon {
     /// Forms with enclitics attached, from DPD's `inflections_api_ca_eva_iti` column.
     pub enclitic_forms: Vec<(String, usize)>,
     pub info: SourceInfo,
+    /// DPD's example sentences (`example_1/2` with `source_1/2`, `sutta_1/2`): canonical
+    /// quotations with a reference, raw as DPD gives them.
+    pub examples: Vec<DpdExample>,
+}
+
+#[derive(Debug, Clone)]
+pub struct DpdExample {
+    /// DPD's reference, e.g. `MN91`, `DHP408`, `SN48.50`.
+    pub source: String,
+    /// DPD's sutta or chapter name, e.g. `brahmāyusuttaṃ`.
+    pub sutta: String,
+    /// The quotation, with DPD's `<b>` marks and apostrophes for elision.
+    pub text: String,
+}
+
+/// DPD `family_set` values whose members are living beings (people, gods, animals).
+const ANIMATE_SETS: &[&str] = &[
+    "agent nouns", "occupations", "people", "family members", "animals", "names of animals", "types of ascetics",
+    "types of monastics", "types of ariyas", "types of supernatural beings", "castes", "epithets of the Buddha",
+    "epithets of arahants", "great disciples", "types of elephants", "epithets of devas", "epithets of Sakka",
+    "previous Buddhas", "ten kinds of wives", "names of monks", "names of nuns", "names of arahants", "names of deities",
+    "names of laypeople", "names of Brahmans", "names of royalty", "names of ascetics", "names of paccekabuddhas",
+    "six ascetic teachers", "pureland deities",
+];
+
+/// Head nouns of English glosses that name a living being ("wise *man*", "lay *disciple*").
+const ANIMATE_HEADS: &[&str] = &[
+    "man", "men", "woman", "women", "person", "people", "creature", "human", "mortal", "monk", "nun", "ascetic",
+    "recluse", "renunciant", "renunciate", "monastic", "mendicant", "brahman", "priest", "king", "queen", "prince",
+    "princess", "god", "goddess", "deity", "disciple", "pupil", "follower", "student", "son", "daughter", "child",
+    "mother", "father", "brother", "sister", "wife", "husband", "friend", "companion", "teacher", "master", "enemy",
+    "foe", "adversary", "opponent", "sage", "seer", "householder", "layperson", "layman", "laywoman", "devotee",
+    "elephant", "horse", "cow", "bull", "ox", "bird", "animal", "dog", "deer", "lion", "tiger", "snake", "serpent",
+    "fish", "monkey", "crow", "jackal", "servant", "slave", "minister", "merchant", "trader", "farmer", "hunter",
+    "thief", "robber", "warrior", "soldier", "leader", "chief", "lord", "guest", "doctor", "physician", "carpenter",
+    "barber", "fool", "idiot", "buddha", "arahant", "spirit", "ghost", "demon", "yakkha", "relative", "kinsman",
+    "partner", "lover", "guy", "fellow", "doer", "giver", "speaker", "maker",
+];
+
+/// Whether a DPD noun names a living being, from DPD's own data: its semantic set
+/// (`family_set`), else the head word of its first three English glosses. Deterministic;
+/// a curriculum's reviewed `[meta]` overrides it.
+pub fn dpd_animacy(family_set: &str, meaning_1: &str, meaning_2: &str) -> &'static str {
+    let sets: Vec<&str> = family_set.split(';').map(str::trim).collect();
+    if sets.iter().any(|s| ANIMATE_SETS.contains(s)) {
+        return "animate";
+    }
+    for g in glosses(meaning_1, meaning_2).iter().take(3) {
+        let g = g.to_lowercase();
+        let w: Vec<&str> = g.split_whitespace().collect();
+        // A gerund-led gloss names an act, not its doer ("becoming a monastic").
+        if w.is_empty() || w[0].ends_with("ing") {
+            continue;
+        }
+        let tail2 = if w.len() >= 2 { format!("{} {}", w[w.len() - 2], w[w.len() - 1]) } else { String::new() };
+        if ANIMATE_HEADS.contains(w.last().unwrap()) || tail2 == "living being" || tail2 == "human being" || g.starts_with("one who") || g.starts_with("who ") {
+            return "animate";
+        }
+    }
+    "inanimate"
+}
+
+/// DPD reference prefix (`MN`, `DHP`, `TH`…) for a SuttaCentral collection (`mn`, `kn/dhp`).
+pub fn dpd_prefix(collection: &str) -> Option<&'static str> {
+    Some(match collection.rsplit('/').next()? {
+        "mn" => "MN",
+        "dn" => "DN",
+        "sn" => "SN",
+        "an" => "AN",
+        "dhp" => "DHP",
+        "ud" => "UD",
+        "iti" => "ITI",
+        "snp" => "SNP",
+        "thag" => "TH",
+        "thig" => "THI",
+        _ => return None,
+    })
+}
+
+impl DpdLexicon {
+    /// Every DPD example from the canon (not commentaries or grammars), normalised and
+    /// joined as SuttaCentral writes it: a usage sample for deterministic counts only.
+    pub fn example_texts(&self, orth: &dyn Orthography) -> Vec<String> {
+        let canon = ["MN", "DN", "SN", "AN", "DHP", "UD", "ITI", "SNP", "TH", "THI", "VIN", "JA", "KHP"];
+        let mut seen = std::collections::HashSet::new();
+        self.examples
+            .iter()
+            .filter(|e| canon.iter().any(|p| e.source.strip_prefix(p).map(|r| r.starts_with(|c: char| c.is_ascii_digit())).unwrap_or(false)))
+            .map(|e| orth.normalise(&e.text.replace("<b>", "").replace("</b>", "").replace(['\'', '’'], "")))
+            .filter(|t| seen.insert(t.clone()))
+            .collect()
+    }
+
+    /// DPD example sentences quoted from one SuttaCentral collection, split into
+    /// sentences (prose) or kept whole (verse), cleaned of DPD's markup. Each comes with
+    /// its DPD reference turned into a SuttaCentral text number (`MN91` -> `mn`, `91`).
+    pub fn examples_from(&self, collection: &str, orth: &dyn Orthography) -> Vec<crate::reading::Example> {
+        let Some(prefix) = dpd_prefix(collection) else { return Vec::new() };
+        let sc = collection.rsplit('/').next().unwrap_or(collection).to_string();
+        let mut seen = std::collections::HashSet::new();
+        let mut out = Vec::new();
+        for e in &self.examples {
+            // "MN91" but not "MNa91" (commentary) or "THI71" for prefix "TH".
+            let Some(num) = e.source.strip_prefix(prefix) else { continue };
+            if !num.chars().next().map(|c| c.is_ascii_digit()).unwrap_or(false) {
+                continue;
+            }
+            let clean = e.text.replace("<b>", "").replace("</b>", "");
+            // Prose: one sentence at a time. Verse: the whole quotation (one verse).
+            let parts: Vec<String> = if clean.contains('\n') {
+                vec![clean.split('\n').map(str::trim).collect::<Vec<_>>().join(" ")]
+            } else {
+                let mut v = Vec::new();
+                let mut cur = String::new();
+                for ch in clean.chars() {
+                    cur.push(ch);
+                    if matches!(ch, '.' | '?' | '!') {
+                        v.push(std::mem::take(&mut cur));
+                    }
+                }
+                v.push(cur);
+                v.into_iter().map(|x| x.trim().to_string()).filter(|x| !x.is_empty()).collect()
+            };
+            for p in parts {
+                // DPD marks elision with an apostrophe (n'atthi); SuttaCentral writes the
+                // word joined (natthi). Read it joined, show it as DPD prints it.
+                let text = orth.normalise(&p.replace(['\'', '’'], ""));
+                if !seen.insert(text.clone()) {
+                    continue;
+                }
+                let display = crate::english::capitalise(p.trim());
+                out.push(crate::reading::Example {
+                    collection: sc.clone(),
+                    number: num.to_string(),
+                    citation: format!("{} {}", crate::reading::collection_label(&sc), num),
+                    work: e.sutta.split(',').last().unwrap_or("").trim().to_string(),
+                    text,
+                    display,
+                    source: "Digital Pāḷi Dictionary".into(),
+                });
+            }
+        }
+        out
+    }
 }
 
 /// Map one DPD grammar tag (e.g. `masc nom sg`, `reflx pr 3rd pl`) to features.
@@ -276,6 +420,7 @@ impl DpdLexicon {
         let mut lemmas = Vec::new();
         let mut stems = Vec::new();
         let mut enclitic_forms = Vec::new();
+        let mut examples = Vec::new();
         for p in parts {
             let mut rdr = csv::ReaderBuilder::new().delimiter(b'\t').flexible(true).from_path(&p)?;
             let headers = rdr.headers()?.clone();
@@ -285,6 +430,9 @@ impl DpdLexicon {
                 col("pattern")?, col("trans")?, col("plus_case")?, col("inflections_api_ca_eva_iti")?,
             );
             let (c_grammar, c_compound, c_root) = (col("grammar")?, col("compound_type")?, col("root_key")?);
+            let c_set = col("family_set")?;
+            let c_ex: Vec<(usize, usize, usize)> =
+                vec![(col("source_1")?, col("sutta_1")?, col("example_1")?), (col("source_2")?, col("sutta_2")?, col("example_2")?)];
             for rec in rdr.records() {
                 let rec = rec?;
                 let g = |i: usize| rec.get(i).unwrap_or("");
@@ -300,7 +448,11 @@ impl DpdLexicon {
                 // Entries that are not independent inflecting words: letters, roots, affixes;
                 // compound-initial forms ("in comps"); and headwords that are themselves an
                 // inflected form of another lemma ("masc, nom pl of bhikkhu").
+                // Grammarians' senses ("(gram) next letter", "second consonant of each vagga")
+                // are metalanguage, not words a learner meets in the suttas.
+                let gram_term = g(c_set).split(';').any(|x| x.trim() == "grammatical terms") || m1.trim_start().starts_with("(gram)");
                 let not_a_word = matches!(dpd_pos, "letter" | "root" | "suffix" | "prefix" | "cs" | "ve")
+                    || gram_term
                     || grammar.contains("in comps")
                     || grammar.split(',').any(|p| p.trim() == "prefix")
                     || is_form_entry(grammar);
@@ -312,6 +464,14 @@ impl DpdLexicon {
                 let mut meta = BTreeMap::new();
                 meta.insert("dpd_pos".into(), g(c_pos).to_string());
                 if !g(c_trans).is_empty() { meta.insert("trans".into(), g(c_trans).to_string()); }
+                // Semantic tags for sentence templates (generate.rs `select_*`): nouns are
+                // animate or inanimate; a transitive verb wants a living being as its subject.
+                if matches!(dpd_pos, "masc" | "fem" | "nt") {
+                    meta.insert("animacy".into(), dpd_animacy(g(c_set), m1, g(c_m2)).into());
+                }
+                if matches!(g(c_trans), "trans" | "ditrans") {
+                    meta.insert("select_subject".into(), "animacy=animate".into());
+                }
                 if !g(c_plus).is_empty() { meta.insert("plus_case".into(), g(c_plus).to_string()); }
                 if !g(c_compound).is_empty() || grammar.split(',').any(|p| p.trim() == "comp") {
                     meta.insert("compound".into(), "yes".into());
@@ -321,6 +481,11 @@ impl DpdLexicon {
                 if !grammar.is_empty() { meta.insert("grammar".into(), grammar.to_string()); }
                 if grammar.split(|c: char| c == ',' || c.is_whitespace()).any(|w| w == "caus") {
                     meta.insert("causative".into(), "yes".into());
+                }
+                for &(cs, cu, ce) in &c_ex {
+                    if !g(ce).trim().is_empty() && !g(cs).is_empty() {
+                        examples.push(DpdExample { source: g(cs).to_string(), sutta: g(cu).to_string(), text: g(ce).to_string() });
+                    }
                 }
                 let idx = lemmas.len();
                 for f in g(c_api).split(',').filter(|f| !f.is_empty()) {
@@ -365,6 +530,7 @@ impl DpdLexicon {
         Ok(Self {
             morphology: ParadigmMorphology::new(lemmas, stems, paradigms),
             enclitic_forms,
+            examples,
             info: SourceInfo {
                 id: "dpd".into(),
                 name: "Digital Pāḷi Dictionary (Bodhirasa Bhikkhu)".into(),
@@ -506,4 +672,21 @@ fn load_templates(dir: &Path, orth: &dyn Orthography) -> Result<HashMap<String, 
         bail!("no inflection templates in {}", dir.display());
     }
     Ok(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::dpd_animacy;
+
+    #[test]
+    fn animacy_from_dpd_fields() {
+        assert_eq!(dpd_animacy("", "monk; monastic; mendicant", ""), "animate");
+        assert_eq!(dpd_animacy("agent nouns", "speaker; preacher", ""), "animate");
+        assert_eq!(dpd_animacy("", "being; becoming; existence", ""), "inanimate"); // bhava
+        assert_eq!(dpd_animacy("", "being; living being; creature", ""), "animate"); // satta
+        assert_eq!(dpd_animacy("", "(vinaya) novice ordination; renunciation; becoming a monastic", ""), "inanimate");
+        assert_eq!(dpd_animacy("", "wise man; sage", ""), "animate");
+        assert_eq!(dpd_animacy("", "village; hamlet", ""), "inanimate");
+        assert_eq!(dpd_animacy("bodyparts", "nose", ""), "inanimate");
+    }
 }

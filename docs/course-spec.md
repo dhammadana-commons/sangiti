@@ -46,6 +46,34 @@ Use this list when adding a language or a text. Items marked **enforced** make
       **Warned** below 20 in either direction.
 - [ ] **Attested forms only**: every word form in an exercise occurs in the target
       text. **Enforced** (a "form attested" check that fails stops `seed-sql`).
+- [ ] **No form that is really another word**: a generated form also spelt like an
+      unrelated indeclinable (Pāli optative *ve* / particle *ve* "indeed") or like a
+      form of an unrelated noun or verb (*munī*: aorist of *munāti*, or plural of *muni*
+      "sage") is rejected, since a learner would read it as the other word.
+      **Enforced** (the sentence is never proposed).
+- [ ] **Sentences that make sense**: templates are filled only with words that fit
+      their roles. Nouns carry `animacy` (animate / inanimate) and verbs may carry
+      `select_subject` / `select_object` (`"animacy=animate"`); the engine reads subject
+      and object roles off the template (nominative or vocative = subject of an active
+      verb; with a passive participle the instrumental is the doer, the agreeing noun
+      the thing done; accusative = object of its `object_of` verb). Vocatives require
+      `animacy = "animate"`. Pāli tags are derived from DPD, never hand-drawn by a
+      model: `family_set` (people, animals, gods, agent nouns…) or the head noun of the
+      first English glosses; transitive verbs (DPD `trans`) want living subjects, and so
+      does any verb whose nominative companions in the text plus DPD's canon-wide
+      example sentences are at least 70% animate (4+ cases). A curriculum's reviewed
+      `[meta]` overrides any tag. **Enforced** in generation.
+- [ ] **Practice sentences are labelled**: a sentence made from a template is shown as a
+      "Practice sentence"; an exercise on a quotation of the text carries its reference
+      (`verification.citation`, e.g. "Dhp 120 (pāpavaggo)" or "mn10:3.1") and the app
+      shows it as real Pāli with a link. Learners always know which is which.
+- [ ] **Real sentences in phase one**: `[reading] examples_per_lesson` mixes a
+      dictionary's example sentences from the target text (Pāli: DPD's examples) into
+      the first lesson after which every word in them is taught (at most one glossed),
+      as gloss / parse / cloze / decode items; every form must occur in the target text.
+      `phase_one_exercises` adds gloss / parse / cloze items on each lesson's own
+      extracts, so its reading words (*ta* "that", *bhikkhu*…) are drilled when they are
+      introduced, not only shown as flashcards.
 - [ ] **Cumulative vocabulary**: from lesson 2 on, every sentence exercise uses at
       least one new word and at least one word from an earlier lesson, so all vocabulary
       learnt keeps being practised. Earlier words are drawn least-practised first across

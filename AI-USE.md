@@ -64,6 +64,20 @@ a scholar. See [ingest/docs/ingestion-contract.md](ingest/docs/ingestion-contrac
 parse, gloss, cloze, translate) are built from the analyser and DPD only. No model reads or
 rewrites the passages, and translations are self-checked against the word-by-word decoding.
 
+**Semantic tags.** Whether a Pāli noun names a living being (`animacy`) and whether a
+verb wants a living subject are computed from DPD by fixed rules: DPD's own semantic sets
+(people, animals, gods, agent nouns…), the head noun of DPD's English glosses, DPD's
+transitivity field, and counts of which nouns appear as subjects of each verb in the text
+and in DPD's example sentences. No model tagged any word. The lists of DPD sets and
+English head nouns that these rules use (in `ingest/src/lang/pali.rs`) were written with
+the coding assistant, like the rest of the code; they are short and open to review, and a
+curriculum's reviewed `[meta]` overrides any tag.
+
+**Real sentences in lessons.** The quotations mixed into phase-one lessons are DPD's own
+example sentences (and the text's own segments), shown as published with their reference.
+They were selected by the same fixed readability rules; no model chose, edited or
+translated them.
+
 **SuttaCentral.** SuttaCentral asks that its work not be used for AI projects. We use its
 Pāli root texts (CC0) only for counting words and selecting passages by fixed rules, and we
 hold to this line: no SuttaCentral text is sent to a language model to generate glosses,

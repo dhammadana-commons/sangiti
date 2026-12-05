@@ -179,7 +179,7 @@ fn main() -> Result<()> {
             let mut lex = sangiti_ingest::lang::sanskrit::SanskritLexicon::from_words(&words, &md)?;
             let untagged = std::mem::take(&mut lex.token_forms);
             let sources = vec![corpus.info(), lex.info.clone()];
-            build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
+            build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out, Vec::new(), Vec::new())
         }
         Cmd::Chinese { curriculum, conllu, terms, text_id, cbeta_id, source_version, out } => {
             use sangiti_ingest::lang::chinese::{ChineseCorpus, ChineseLexicon, ChineseOrthography, TermsFile};
@@ -208,7 +208,7 @@ fn main() -> Result<()> {
                 eprintln!("no gloss (not taught): {}", lex.unglossed.join(" "));
             }
             let sources = vec![corpus.info(), lex.info.clone()];
-            build(&c, &corpus, &ChineseOrthography, &mut lex.morphology, Vec::new(), sources, "CC-BY-NC-SA-4.0", &out)
+            build(&c, &corpus, &ChineseOrthography, &mut lex.morphology, Vec::new(), sources, "CC-BY-NC-SA-4.0", &out, Vec::new(), Vec::new())
         }
         Cmd::Tibetan { curriculum, conllu, text_id, out } => {
             use sangiti_ingest::lang::tibetan::{ctc_info, TibetanCorpus, TibetanLexicon, TibetanOrthography};
@@ -234,7 +234,7 @@ fn main() -> Result<()> {
             let mut lex = TibetanLexicon::from_words(&corpus.words)?;
             let untagged = std::mem::take(&mut lex.token_forms);
             let sources = vec![corpus.info(), lex.info.clone()];
-            build(&c, &corpus, &TibetanOrthography, &mut lex.morphology, untagged, sources, "CC-BY-4.0", &out)?;
+            build(&c, &corpus, &TibetanOrthography, &mut lex.morphology, untagged, sources, "CC-BY-4.0", &out, Vec::new(), Vec::new())?;
             // The Wylie reading aid for every syllable the course shows (seed-sql merges it
             // into the language's `input.romanise`).
             let mut all = String::new();
@@ -305,7 +305,9 @@ fn pali(curriculum: PathBuf, suttacentral: PathBuf, collection: String, verses: 
 
     let untagged = std::mem::take(&mut dpd.enclitic_forms);
     let sources = vec![corpus.info(), dpd.info.clone()];
-    build(&c, &corpus, &orth, &mut dpd.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
+    let examples = dpd.examples_from(&collection, &orth);
+    let usage = dpd.example_texts(&orth);
+    build(&c, &corpus, &orth, &mut dpd.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out, examples, usage)
 }
 
 /// Language-neutral pipeline: index, count, pick vocabulary, generate, verify, write.
@@ -319,6 +321,8 @@ fn build(
     sources: Vec<SourceInfo>,
     licence: &str,
     out: &std::path::Path,
+    examples: Vec<sangiti_ingest::reading::Example>,
+    usage: Vec<String>,
 ) -> Result<()> {
     // Index the corpus vocabulary plus every form of every lemma a curriculum slot could use,
     // so generated forms can be re-analysed against the whole lexicon.
@@ -334,6 +338,9 @@ fn build(
         }
     }
     let mut vocab_set = vocabulary(corpus, orth);
+    // Canon-wide usage sentences (DPD's examples) are analysed too, for verb subjects.
+    let usage_toks: Vec<Vec<String>> = usage.iter().map(|u| orth.tokenise(u)).collect();
+    vocab_set.extend(usage_toks.iter().flatten().cloned());
     let classes: HashSet<&String> = c.lesson.iter().flat_map(|l| l.vocab.iter().flat_map(|v| v.classes.iter())).collect();
     let extra: Vec<String> = {
         let m = &*morphology;
@@ -353,6 +360,18 @@ fn build(
     if let Some(b) = &c.bridge {
         return write_bridge(c, b, corpus, orth, morph, &stats, &sources, licence, out);
     }
+    // Verbs the text uses with living subjects: an intransitive verb whose subjects in the
+    // text are mostly animate (go, sit, stand, hate…) wants an animate subject in practice
+    // sentences too. Counted from the text's own sentences, so no tagging by hand.
+    let picks = animate_subject_verbs(morph, &stats, &usage_toks);
+    if !picks.is_empty() {
+        eprintln!("{} verbs take animate subjects by usage in the text", picks.len());
+        for (i, why) in picks {
+            morphology.lemmas[i].meta.insert("select_subject".into(), "animacy=animate".into());
+            morphology.lemmas[i].meta.insert("subject_evidence".into(), why);
+        }
+    }
+    let morph = &*morphology;
     let vocab = vocab::select(c, morph, &stats);
     if READING_ONLY.load(std::sync::atomic::Ordering::Relaxed) {
         eprintln!(
@@ -368,7 +387,7 @@ fn build(
         unk.sort_by(|a, b| b.1.cmp(a.1).then(a.0.cmp(b.0)));
         let csv: String = std::iter::once("form,count\n".to_string()).chain(unk.iter().map(|(f, n)| format!("{f},{n}\n"))).collect();
         std::fs::write(out.join("unknown_tokens.csv"), csv)?;
-        if let Some(r) = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
+        if let Some(r) = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab, &examples) {
             std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
             for cv in &r.coverage {
                 let n = r.extracts.iter().filter(|e| e.phase == cv.phase && e.unit == cv.unit).count();
@@ -402,7 +421,7 @@ fn build(
     }
 
     std::fs::create_dir_all(out)?;
-    let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
+    let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab, &examples);
     if let Some(r) = &readings {
         all.extend(unit_items(r, &gen.sources, &gen.licence));
     }
@@ -434,6 +453,51 @@ fn build(
 }
 
 /// Exercises on phase-two passages, with the build's sources and licence.
+/// Verbs without a subject restriction whose nominative companions in the text are at
+/// least 70% animate, over at least 4 segments (nouns with an `animacy` tag only).
+fn animate_subject_verbs(morph: &dyn sangiti_ingest::morph::Morphology, stats: &sangiti_ingest::freq::CorpusStats, usage: &[Vec<String>]) -> Vec<(usize, String)> {
+    use sangiti_ingest::model::Pos;
+    let lemmas = morph.lemmas();
+    let mut tally: std::collections::HashMap<usize, (u32, u32)> = std::collections::HashMap::new();
+    // Usage sentences from across the canon: each sentence pairs its nominative nouns with
+    // its third-person verbs, as the corpus counts do.
+    let mut cooc: std::collections::HashMap<(usize, String, usize), u32> = stats.cooc.clone();
+    for toks in usage {
+        let mut nouns = std::collections::HashSet::new();
+        let mut verbs = std::collections::HashSet::new();
+        for t in toks {
+            for a in morph.analyse(t) {
+                let Some(f) = &a.features else { continue };
+                match lemmas[a.lemma].pos {
+                    Pos::Noun if f.get("case").map(|c| c == "nom").unwrap_or(false) => { nouns.insert(a.lemma); }
+                    Pos::Verb if f.get("person").map(|p| p == "3rd").unwrap_or(false) => { verbs.insert(a.lemma); }
+                    _ => {}
+                }
+            }
+        }
+        for &n in &nouns {
+            for &v in &verbs {
+                *cooc.entry((n, "nom".into(), v)).or_default() += 1;
+            }
+        }
+    }
+    for ((noun, role, verb), n) in &cooc {
+        if role != "nom" || lemmas[*verb].meta.contains_key("select_subject") || lemmas[*noun].is_name {
+            continue;
+        }
+        let Some(a) = lemmas[*noun].meta.get("animacy") else { continue };
+        let e = tally.entry(*verb).or_default();
+        if a == "animate" { e.0 += n } else { e.1 += n }
+    }
+    let mut out: Vec<(usize, String)> = tally
+        .into_iter()
+        .filter(|(_, (a, i))| a + i >= 4 && *a as f64 >= 0.7 * (a + i) as f64)
+        .map(|(v, (a, i))| (v, format!("{a} of {} nominative companions animate (text + DPD examples)", a + i)))
+        .collect();
+    out.sort();
+    out
+}
+
 fn unit_items(r: &sangiti_ingest::reading::Readings, sources: &[String], licence: &str) -> Vec<sangiti_ingest::generate::Item> {
     let mut v = r.exercises.clone();
     for i in &mut v {
@@ -458,7 +522,7 @@ fn write_bridge(
     out: &std::path::Path,
 ) -> Result<()> {
     use std::fmt::Write as _;
-    let r = sangiti_ingest::reading::build(c, corpus, orth, morph, stats, &[]).context("bridge needs [reading]")?;
+    let r = sangiti_ingest::reading::build(c, corpus, orth, morph, stats, &[], &[]).context("bridge needs [reading]")?;
     std::fs::create_dir_all(out)?;
     std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
     let srcs: Vec<String> = sources.iter().map(|s| format!("{}@{}", s.id, &s.version[..s.version.len().min(12)])).collect();

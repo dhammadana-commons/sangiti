@@ -1,0 +1,1140 @@
+[
+  {
+    "explain": "A Classical Chinese sentence is a **topic or subject** followed by what is said about it, the **predicate**. Nothing changes form: no endings for case, number, tense or person. Order and a few small words do all the work.\n\n- 色生 *sè shēng*: \"form arises\". Subject 色, predicate 生.\n- The same word can be a noun or a verb by its place in the sentence (lesson 9 comes back to this).\n\nBuddhist Chinese often links two nouns with **是** *shì* \"is\": 色是空 \"form is emptiness\". In older classical prose 是 means \"this\", and the Heart Sūtra uses it both ways (是諸法 \"these dharmas\").\n\nThere's no \"the\" or \"a\", and no singular or plural: 法 is \"a dharma\", \"the dharma\" or \"dharmas\".\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "即是空"
+          ],
+          [
+            "即是色"
+          ],
+          [
+            "波羅蜜多是大"
+          ],
+          [
+            "咒是大"
+          ],
+          [
+            "咒是無上"
+          ],
+          [
+            "咒是無等等"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "this",
+        "headword": "是",
+        "kind": "usage",
+        "lemma": "lzh:是",
+        "row_feature": "gloss",
+        "rows": [
+          "precisely + this + emptiness",
+          "precisely + this + form",
+          "perfection + this + great",
+          "mantra + this + great",
+          "mantra + this + unsurpassed",
+          "mantra + this + unequalled"
+        ],
+        "title": "是 in the Heart Sūtra"
+      }
+    ],
+    "topic": "Subject and predicate; 是 \"is\"",
+    "words": [
+      {
+        "count": 9.0,
+        "gloss": "this",
+        "headword": "是",
+        "lemma": "lzh:是",
+        "pos": "pronoun",
+        "reading": "shì"
+      },
+      {
+        "count": 7.0,
+        "gloss": "emptiness",
+        "headword": "空",
+        "lemma": "lzh:空",
+        "pos": "noun",
+        "reading": "kōng"
+      },
+      {
+        "count": 6.0,
+        "gloss": "form",
+        "headword": "色",
+        "lemma": "lzh:色",
+        "pos": "noun",
+        "reading": "sè"
+      },
+      {
+        "count": 6.0,
+        "gloss": "mantra",
+        "headword": "咒",
+        "lemma": "lzh:咒",
+        "pos": "noun",
+        "reading": "zhòu"
+      },
+      {
+        "count": 5.0,
+        "gloss": "wisdom",
+        "headword": "般若",
+        "lemma": "lzh:般若",
+        "pos": "noun",
+        "reading": "bōrě"
+      },
+      {
+        "count": 5.0,
+        "gloss": "perfection",
+        "headword": "波羅蜜多",
+        "lemma": "lzh:波羅蜜多",
+        "pos": "noun",
+        "reading": "bōluómìduō"
+      },
+      {
+        "count": 3.0,
+        "gloss": "volition",
+        "headword": "行",
+        "lemma": "lzh:行",
+        "pos": "noun",
+        "reading": "xíng"
+      },
+      {
+        "count": 3.0,
+        "gloss": "attain",
+        "headword": "得",
+        "lemma": "lzh:得",
+        "pos": "verb",
+        "reading": "dé"
+      },
+      {
+        "count": 2.0,
+        "gloss": "cease",
+        "headword": "滅",
+        "lemma": "lzh:滅",
+        "pos": "verb",
+        "reading": "miè"
+      },
+      {
+        "count": 2.0,
+        "gloss": "speak",
+        "headword": "說",
+        "lemma": "lzh:說",
+        "pos": "verb",
+        "reading": "shuō"
+      }
+    ]
+  },
+  {
+    "explain": "Classical Chinese leaves the subject out whenever it's clear from context, which is most of the time. 得涅槃 *dé nièpán* is \"(one) attains nirvāṇa\", \"(he) attains nirvāṇa\" or \"(they) attain nirvāṇa\": the reader supplies whoever the passage is about.\n\nThe **object follows its verb**: 度苦 \"crosses over suffering\", 除苦 \"removes suffering\". In these exercises we translate the missing subject as \"one\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "得故"
+          ],
+          [
+            "得阿耨多羅三藐三菩提"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "attain",
+        "headword": "得",
+        "kind": "usage",
+        "lemma": "lzh:得",
+        "row_feature": "gloss",
+        "rows": [
+          "attain + because",
+          "attain + supreme perfect awakening"
+        ],
+        "title": "得 \"attain\" and its objects"
+      }
+    ],
+    "topic": "The implicit subject; verb and object",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "reach at last",
+        "headword": "究竟",
+        "lemma": "lzh:究竟",
+        "pos": "verb",
+        "reading": "jiūjìng"
+      },
+      {
+        "count": 3.0,
+        "gloss": "consciousness",
+        "headword": "識",
+        "lemma": "lzh:識",
+        "pos": "noun",
+        "reading": "shí"
+      },
+      {
+        "count": 2.0,
+        "gloss": "feeling",
+        "headword": "受",
+        "lemma": "lzh:受",
+        "pos": "noun",
+        "reading": "shòu"
+      },
+      {
+        "count": 2.0,
+        "gloss": "perception",
+        "headword": "想",
+        "lemma": "lzh:想",
+        "pos": "noun",
+        "reading": "xiǎng"
+      },
+      {
+        "count": 2.0,
+        "gloss": "dharma",
+        "headword": "法",
+        "lemma": "lzh:法",
+        "pos": "noun",
+        "reading": "fǎ"
+      },
+      {
+        "count": 2.0,
+        "gloss": "eye",
+        "headword": "眼",
+        "lemma": "lzh:眼",
+        "pos": "noun",
+        "reading": "yǎn"
+      }
+    ]
+  },
+  {
+    "explain": "Time is shown by words, not by verb forms. A clause followed by **時** *shí* \"time\" means \"at the time when …\": 行深般若波羅蜜多時 \"when (he) was practising the deep perfection of wisdom\". Whether it was, is or will be depends on context; Chinese doesn't mark it.\n\nA time word can also stand before the subject: 三世諸佛 \"the buddhas of the three ages\" (past, present and future).\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "深般若波羅蜜多時"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "time",
+        "headword": "時",
+        "kind": "usage",
+        "lemma": "lzh:時",
+        "row_feature": "gloss",
+        "rows": [
+          "deep + wisdom + perfection + time"
+        ],
+        "title": "時 \"when\""
+      }
+    ],
+    "topic": "Time words: 時 \"when\" and 三世 \"the three ages\"",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "time",
+        "headword": "時",
+        "lemma": "lzh:時",
+        "pos": "noun",
+        "reading": "shí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "five",
+        "headword": "五",
+        "lemma": "lzh:五",
+        "pos": "other",
+        "reading": "wǔ"
+      },
+      {
+        "count": 1.0,
+        "gloss": "three",
+        "headword": "三",
+        "lemma": "lzh:三",
+        "pos": "other",
+        "reading": "sān"
+      },
+      {
+        "count": 2.0,
+        "gloss": "intellect",
+        "headword": "意",
+        "lemma": "lzh:意",
+        "pos": "noun",
+        "reading": "yì"
+      },
+      {
+        "count": 2.0,
+        "gloss": "realm",
+        "headword": "界",
+        "lemma": "lzh:界",
+        "pos": "noun",
+        "reading": "jiè"
+      },
+      {
+        "count": 2.0,
+        "gloss": "ignorance",
+        "headword": "無明",
+        "lemma": "lzh:無明",
+        "pos": "noun",
+        "reading": "wúmíng"
+      },
+      {
+        "count": 2.0,
+        "gloss": "ending",
+        "headword": "盡",
+        "lemma": "lzh:盡",
+        "pos": "noun",
+        "reading": "jìn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "see into",
+        "headword": "照見",
+        "lemma": "lzh:照見",
+        "pos": "verb",
+        "reading": "zhàojiàn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "cross over",
+        "headword": "度",
+        "lemma": "lzh:度",
+        "pos": "verb",
+        "reading": "dù"
+      },
+      {
+        "count": 1.0,
+        "gloss": "resemble",
+        "headword": "如",
+        "lemma": "lzh:如",
+        "pos": "verb",
+        "reading": "rú"
+      }
+    ]
+  },
+  {
+    "explain": "The Heart Sūtra is built on two negatives.\n\n- **不** *bù* \"not\" negates a verb: 不生 \"does not arise\", 不滅 \"does not cease\". In pairs it makes the sūtra's four-character rhythm: 不生不滅 \"neither arises nor ceases\".\n- **無** *wú* \"there is no; not have\" is itself a verb of non-existence and takes a noun: 無色 \"there is no form\", 心無罣礙 \"the mind has no hindrance\".\n\nSo 不 goes with what something *does*, 無 with what *there is*. (Classical Chinese has other negatives, such as 非 \"is not\" and 未 \"not yet\", which the Heart Sūtra doesn't use.)\n",
+    "number": 4,
+    "tables": [
+      {
+        "cells": [
+          [
+            "無色"
+          ],
+          [
+            "無眼"
+          ],
+          [
+            "無無明"
+          ],
+          [
+            "無老死"
+          ],
+          [
+            "無罣礙"
+          ],
+          [
+            "無受"
+          ],
+          [
+            "無意"
+          ],
+          [
+            "無苦"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "there is no",
+        "headword": "無",
+        "kind": "usage",
+        "lemma": "lzh:無",
+        "row_feature": "gloss",
+        "rows": [
+          "there is no + form",
+          "there is no + eye",
+          "there is no + ignorance",
+          "there is no + old age and death",
+          "there is no + hindrance",
+          "there is no + feeling",
+          "there is no + intellect",
+          "there is no + suffering"
+        ],
+        "title": "無 \"there is no\""
+      },
+      {
+        "cells": [
+          [
+            "不異"
+          ],
+          [
+            "不生"
+          ],
+          [
+            "不滅"
+          ],
+          [
+            "不垢"
+          ],
+          [
+            "不淨"
+          ],
+          [
+            "不增"
+          ],
+          [
+            "不減"
+          ],
+          [
+            "不虛"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "not",
+        "headword": "不",
+        "kind": "usage",
+        "lemma": "lzh:不",
+        "row_feature": "gloss",
+        "rows": [
+          "not + differ from",
+          "not + arise",
+          "not + cease",
+          "not + become defiled",
+          "not + become pure",
+          "not + increase",
+          "not + decrease",
+          "not + false"
+        ],
+        "title": "不 \"not\""
+      }
+    ],
+    "topic": "Negation: 不 and 無",
+    "words": [
+      {
+        "count": 17.0,
+        "gloss": "there is no",
+        "headword": "無",
+        "lemma": "lzh:無",
+        "pos": "particle",
+        "reading": "wú"
+      },
+      {
+        "count": 9.0,
+        "gloss": "not",
+        "headword": "不",
+        "lemma": "lzh:不",
+        "pos": "particle",
+        "reading": "bù"
+      },
+      {
+        "count": 2.0,
+        "gloss": "old age and death",
+        "headword": "老死",
+        "lemma": "lzh:老死",
+        "pos": "noun",
+        "reading": "lǎosǐ"
+      },
+      {
+        "count": 2.0,
+        "gloss": "suffering",
+        "headword": "苦",
+        "lemma": "lzh:苦",
+        "pos": "noun",
+        "reading": "kǔ"
+      },
+      {
+        "count": 2.0,
+        "gloss": "hindrance",
+        "headword": "罣礙",
+        "lemma": "lzh:罣礙",
+        "pos": "noun",
+        "reading": "guà'ài"
+      },
+      {
+        "count": 1.0,
+        "gloss": "bodhisattva",
+        "headword": "菩薩",
+        "lemma": "lzh:菩薩",
+        "pos": "noun",
+        "reading": "púsà"
+      },
+      {
+        "count": 1.0,
+        "gloss": "arise",
+        "headword": "生",
+        "lemma": "lzh:生",
+        "pos": "verb",
+        "reading": "shēng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "become defiled",
+        "headword": "垢",
+        "lemma": "lzh:垢",
+        "pos": "verb",
+        "reading": "gòu"
+      },
+      {
+        "count": 1.0,
+        "gloss": "become pure",
+        "headword": "淨",
+        "lemma": "lzh:淨",
+        "pos": "verb",
+        "reading": "jìng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "increase",
+        "headword": "增",
+        "lemma": "lzh:增",
+        "pos": "verb",
+        "reading": "zēng"
+      }
+    ]
+  },
+  {
+    "explain": "Chinese has no case endings for \"by\", \"with\" or \"on\", so it uses **co-verbs**: verbs that set the scene for the main verb that follows.\n\n- **以** *yǐ* \"taking, using; by means of\": 以般若得涅槃 \"by means of wisdom (one) attains nirvāṇa\". With 故 (lesson 7) it gives a reason: 以無所得故 \"because there is nothing to attain\".\n- **依** *yī* \"rely on\" works the same way: 依般若波羅蜜多 \"relying on the perfection of wisdom\".\n\nThe co-verb phrase comes first, then the main verb and its object.\n",
+    "number": 5,
+    "tables": [
+      {
+        "cells": [
+          [
+            "依般若波羅蜜多"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "rely on",
+        "headword": "依",
+        "kind": "usage",
+        "lemma": "lzh:依",
+        "row_feature": "gloss",
+        "rows": [
+          "rely on + wisdom + perfection"
+        ],
+        "title": "依 \"relying on\""
+      }
+    ],
+    "topic": "以 \"by means of\" and 依 \"relying on\"",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "by means of",
+        "headword": "以",
+        "lemma": "lzh:以",
+        "pos": "particle",
+        "reading": "yǐ"
+      },
+      {
+        "count": 2.0,
+        "gloss": "rely on",
+        "headword": "依",
+        "lemma": "lzh:依",
+        "pos": "verb",
+        "reading": "yī"
+      },
+      {
+        "count": 1.0,
+        "gloss": "aggregate",
+        "headword": "蘊",
+        "lemma": "lzh:蘊",
+        "pos": "noun",
+        "reading": "yùn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "distress",
+        "headword": "苦厄",
+        "lemma": "lzh:苦厄",
+        "pos": "noun",
+        "reading": "kǔ'è"
+      },
+      {
+        "count": 1.0,
+        "gloss": "mark",
+        "headword": "相",
+        "lemma": "lzh:相",
+        "pos": "noun",
+        "reading": "xiàng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "ear",
+        "headword": "耳",
+        "lemma": "lzh:耳",
+        "pos": "noun",
+        "reading": "ěr"
+      }
+    ]
+  },
+  {
+    "explain": "**所** *suǒ* before a verb turns it into a noun phrase for the verb's object: 所得 \"what is attained\", 所知 \"what is known\".\n\nWith 無 it makes one of the sūtra's key phrases: 無所得 *wú suǒ dé* \"there is nothing that is attained\", or more smoothly \"there is nothing to attain\".\n",
+    "number": 6,
+    "tables": [
+      {
+        "cells": [
+          [
+            "無所得"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "that which",
+        "headword": "所",
+        "kind": "usage",
+        "lemma": "lzh:所",
+        "row_feature": "gloss",
+        "rows": [
+          "there is no + that which + attain"
+        ],
+        "title": "所 \"that which\""
+      }
+    ],
+    "topic": "所 \"that which\"",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "that which",
+        "headword": "所",
+        "lemma": "lzh:所",
+        "pos": "particle",
+        "reading": "suǒ"
+      },
+      {
+        "count": 2.0,
+        "gloss": "all",
+        "headword": "一切",
+        "lemma": "lzh:一切",
+        "pos": "adjective",
+        "reading": "yīqiè"
+      },
+      {
+        "count": 2.0,
+        "gloss": "the various",
+        "headword": "諸",
+        "lemma": "lzh:諸",
+        "pos": "adjective",
+        "reading": "zhū"
+      },
+      {
+        "count": 2.0,
+        "gloss": "great",
+        "headword": "大",
+        "lemma": "lzh:大",
+        "pos": "adjective",
+        "reading": "dà"
+      },
+      {
+        "count": 1.0,
+        "gloss": "nose",
+        "headword": "鼻",
+        "lemma": "lzh:鼻",
+        "pos": "noun",
+        "reading": "bí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "tongue",
+        "headword": "舌",
+        "lemma": "lzh:舌",
+        "pos": "noun",
+        "reading": "shé"
+      },
+      {
+        "count": 1.0,
+        "gloss": "body",
+        "headword": "身",
+        "lemma": "lzh:身",
+        "pos": "noun",
+        "reading": "shēn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "sound",
+        "headword": "聲",
+        "lemma": "lzh:聲",
+        "pos": "noun",
+        "reading": "shēng"
+      }
+    ]
+  },
+  {
+    "explain": "**故** *gù* means \"reason, cause\". It works in two places:\n\n- **After** a clause it marks that clause as the reason: 無罣礙故 \"because there is no hindrance\", 依般若波羅蜜多故 \"because (they) rely on the perfection of wisdom\". With 以 in front, 以 … 故, the clause is framed on both sides.\n- **At the start** of a sentence it means \"therefore\": 故知 \"therefore know …\", and 是故 \"for this reason\".\n\nThe reason always comes first, then what follows from it.\n",
+    "number": 7,
+    "tables": [
+      {
+        "cells": [
+          [
+            "般若波羅蜜多故"
+          ],
+          [
+            "所得故"
+          ],
+          [
+            "無罣礙故"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "because",
+        "headword": "故",
+        "kind": "usage",
+        "lemma": "lzh:故",
+        "row_feature": "gloss",
+        "rows": [
+          "wisdom + perfection + because",
+          "that which + attain + because",
+          "there is no + hindrance + because"
+        ],
+        "title": "故 \"because, therefore\""
+      }
+    ],
+    "topic": "故 \"reason; therefore\"",
+    "words": [
+      {
+        "count": 7.0,
+        "gloss": "because",
+        "headword": "故",
+        "lemma": "lzh:故",
+        "pos": "particle",
+        "reading": "gù"
+      },
+      {
+        "count": 1.0,
+        "gloss": "deep",
+        "headword": "深",
+        "lemma": "lzh:深",
+        "pos": "adjective",
+        "reading": "shēn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "divine",
+        "headword": "神",
+        "lemma": "lzh:神",
+        "pos": "adjective",
+        "reading": "shén"
+      },
+      {
+        "count": 1.0,
+        "gloss": "bright",
+        "headword": "明",
+        "lemma": "lzh:明",
+        "pos": "adjective",
+        "reading": "míng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "smell",
+        "headword": "香",
+        "lemma": "lzh:香",
+        "pos": "noun",
+        "reading": "xiāng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "taste",
+        "headword": "味",
+        "lemma": "lzh:味",
+        "pos": "noun",
+        "reading": "wèi"
+      },
+      {
+        "count": 1.0,
+        "gloss": "touch",
+        "headword": "觸",
+        "lemma": "lzh:觸",
+        "pos": "noun",
+        "reading": "chù"
+      },
+      {
+        "count": 1.0,
+        "gloss": "origin",
+        "headword": "集",
+        "lemma": "lzh:集",
+        "pos": "noun",
+        "reading": "jí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "decrease",
+        "headword": "減",
+        "lemma": "lzh:減",
+        "pos": "verb",
+        "reading": "jiǎn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "have",
+        "headword": "有",
+        "lemma": "lzh:有",
+        "pos": "verb",
+        "reading": "yǒu"
+      },
+      {
+        "count": 1.0,
+        "gloss": "leave behind",
+        "headword": "遠離",
+        "lemma": "lzh:遠離",
+        "pos": "verb",
+        "reading": "yuǎnlí"
+      }
+    ]
+  },
+  {
+    "explain": "Two small adverbs carry the Heart Sūtra's most famous lines.\n\n- **即** *jí* \"precisely, just\" strengthens 是: 色即是空，空即是色 \"form is precisely emptiness, emptiness is precisely form\". Next to it, 色不異空 \"form does not differ from emptiness\" says the same thing from the other side.\n- **亦** *yì* \"also\" goes before the verb or 無: 亦無得 \"and there is also no attaining\". 亦復如是 \"(they) are also just like this\".\n\nAdverbs in Classical Chinese stand right before the verb they modify.\n",
+    "number": 8,
+    "tables": [
+      {
+        "cells": [
+          [
+            "色即是空"
+          ],
+          [
+            "空即是色"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "precisely",
+        "headword": "即",
+        "kind": "usage",
+        "lemma": "lzh:即",
+        "row_feature": "gloss",
+        "rows": [
+          "form + precisely + this + emptiness",
+          "emptiness + precisely + this + form"
+        ],
+        "title": "即 \"precisely\""
+      },
+      {
+        "cells": [
+          [
+            "亦無"
+          ],
+          [
+            "亦復"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "also",
+        "headword": "亦",
+        "kind": "usage",
+        "lemma": "lzh:亦",
+        "row_feature": "gloss",
+        "rows": [
+          "also + there is no",
+          "also + again"
+        ],
+        "title": "亦 \"also\""
+      }
+    ],
+    "topic": "即是 \"is precisely\" and 亦 \"also\"",
+    "words": [
+      {
+        "count": 4.0,
+        "gloss": "also",
+        "headword": "亦",
+        "lemma": "lzh:亦",
+        "pos": "particle",
+        "reading": "yì"
+      },
+      {
+        "count": 3.0,
+        "gloss": "precisely",
+        "headword": "即",
+        "lemma": "lzh:即",
+        "pos": "particle",
+        "reading": "jí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "again",
+        "headword": "復",
+        "lemma": "lzh:復",
+        "pos": "particle",
+        "reading": "fù"
+      },
+      {
+        "count": 2.0,
+        "gloss": "differ from",
+        "headword": "異",
+        "lemma": "lzh:異",
+        "pos": "verb",
+        "reading": "yì"
+      },
+      {
+        "count": 1.0,
+        "gloss": "path",
+        "headword": "道",
+        "lemma": "lzh:道",
+        "pos": "noun",
+        "reading": "dào"
+      },
+      {
+        "count": 1.0,
+        "gloss": "knowledge",
+        "headword": "智",
+        "lemma": "lzh:智",
+        "pos": "noun",
+        "reading": "zhì"
+      },
+      {
+        "count": 1.0,
+        "gloss": "bodhisattva",
+        "headword": "菩提薩埵",
+        "lemma": "lzh:菩提薩埵",
+        "pos": "noun",
+        "reading": "pútísàduǒ"
+      },
+      {
+        "count": 1.0,
+        "gloss": "mind",
+        "headword": "心",
+        "lemma": "lzh:心",
+        "pos": "noun",
+        "reading": "xīn"
+      },
+      {
+        "count": 1.0,
+        "gloss": "know",
+        "headword": "知",
+        "lemma": "lzh:知",
+        "pos": "verb",
+        "reading": "zhī"
+      },
+      {
+        "count": 1.0,
+        "gloss": "remove",
+        "headword": "除",
+        "lemma": "lzh:除",
+        "pos": "verb",
+        "reading": "chú"
+      }
+    ]
+  },
+  {
+    "explain": "Because nothing inflects, a word's role comes from its position. 空 *kōng* is \"empty\" in 五蘊皆空 \"the five aggregates are all empty\", but \"emptiness\" in 空中 \"in emptiness\" and 色即是空 \"form is emptiness\". 滅 is \"cease\" in 不生不滅 but \"cessation\" in 苦集滅道, the four truths.\n\nTwo more words help here:\n\n- **皆** *jiē* \"all, every one\" stands before the predicate and refers back to the subject: 五蘊皆空 \"the five aggregates are all empty\".\n- **中** *zhōng* \"in, within\" follows its noun: 空中 \"in emptiness\".\n",
+    "number": 9,
+    "tables": [
+      {
+        "cells": [
+          [
+            "法空相"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "emptiness",
+        "headword": "空",
+        "kind": "usage",
+        "lemma": "lzh:空",
+        "row_feature": "gloss",
+        "rows": [
+          "dharma + emptiness + mark"
+        ],
+        "title": "空 as noun and as verb"
+      }
+    ],
+    "topic": "Grammatical flexibility: one word, several roles",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "all alike",
+        "headword": "皆",
+        "lemma": "lzh:皆",
+        "pos": "particle",
+        "reading": "jiē"
+      },
+      {
+        "count": 1.0,
+        "gloss": "in",
+        "headword": "中",
+        "lemma": "lzh:中",
+        "pos": "particle",
+        "reading": "zhōng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "fear",
+        "headword": "恐怖",
+        "lemma": "lzh:恐怖",
+        "pos": "noun",
+        "reading": "kǒngbù"
+      },
+      {
+        "count": 1.0,
+        "gloss": "delusion",
+        "headword": "顛倒",
+        "lemma": "lzh:顛倒",
+        "pos": "noun",
+        "reading": "diāndǎo"
+      },
+      {
+        "count": 1.0,
+        "gloss": "fantasy",
+        "headword": "夢想",
+        "lemma": "lzh:夢想",
+        "pos": "noun",
+        "reading": "mèngxiǎng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "nirvana",
+        "headword": "涅槃",
+        "lemma": "lzh:涅槃",
+        "pos": "noun",
+        "reading": "nièpán"
+      },
+      {
+        "count": 1.0,
+        "gloss": "say",
+        "headword": "曰",
+        "lemma": "lzh:曰",
+        "pos": "verb",
+        "reading": "yuē"
+      }
+    ]
+  },
+  {
+    "explain": "Buddhist Chinese loves **parallel phrases** in groups of four characters: 不生不滅，不垢不淨，不增不減. Lists are made by repeating the frame: 無眼耳鼻舌身意 \"no eye, ear, nose, tongue, body, intellect\", where one 無 governs the whole list, and 無苦集滅道 \"no suffering, origin, cessation, path\".\n\nParallelism is a reading aid: when you know one half, the other half has the same grammar. **乃至** *nǎizhì* \"and so on up to\" skips the middle of a long list: 無眼界，乃至無意識界 \"no eye-element, and so on up to no mind-consciousness-element\".\n",
+    "number": 10,
+    "tables": [
+      {
+        "cells": [
+          [
+            "不生不滅"
+          ],
+          [
+            "不垢不淨"
+          ],
+          [
+            "不增不減"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "not",
+        "headword": "不",
+        "kind": "usage",
+        "lemma": "lzh:不",
+        "row_feature": "gloss",
+        "rows": [
+          "not + arise + not + cease",
+          "not + become defiled + not + become pure",
+          "not + increase + not + decrease"
+        ],
+        "title": "不 … 不 … in pairs"
+      }
+    ],
+    "topic": "Parallelism and four-character rhythm",
+    "words": [
+      {
+        "count": 2.0,
+        "gloss": "and so on up to",
+        "headword": "乃至",
+        "lemma": "lzh:乃至",
+        "pos": "particle",
+        "reading": "nǎizhì"
+      },
+      {
+        "count": 1.0,
+        "gloss": "can",
+        "headword": "能",
+        "lemma": "lzh:能",
+        "pos": "particle",
+        "reading": "néng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "unsurpassed",
+        "headword": "無上",
+        "lemma": "lzh:無上",
+        "pos": "adjective",
+        "reading": "wúshàng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "unequalled",
+        "headword": "無等等",
+        "lemma": "lzh:無等等",
+        "pos": "adjective",
+        "reading": "wúděngděng"
+      },
+      {
+        "count": 1.0,
+        "gloss": "true",
+        "headword": "真實",
+        "lemma": "lzh:真實",
+        "pos": "adjective",
+        "reading": "zhēnshí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "false",
+        "headword": "虛",
+        "lemma": "lzh:虛",
+        "pos": "adjective",
+        "reading": "xū"
+      },
+      {
+        "count": 1.0,
+        "gloss": "age",
+        "headword": "世",
+        "lemma": "lzh:世",
+        "pos": "noun",
+        "reading": "shì"
+      },
+      {
+        "count": 1.0,
+        "gloss": "buddha",
+        "headword": "佛",
+        "lemma": "lzh:佛",
+        "pos": "noun",
+        "reading": "fó"
+      },
+      {
+        "count": 1.0,
+        "gloss": "supreme perfect awakening",
+        "headword": "阿耨多羅三藐三菩提",
+        "lemma": "lzh:阿耨多羅三藐三菩提",
+        "pos": "noun",
+        "reading": "ānòuduōluó sānmiǎo sānpútí"
+      },
+      {
+        "count": 1.0,
+        "gloss": "awakening",
+        "headword": "菩提",
+        "lemma": "lzh:菩提",
+        "pos": "noun",
+        "reading": "pútí"
+      }
+    ]
+  }
+]

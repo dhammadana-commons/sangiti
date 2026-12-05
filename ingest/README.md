@@ -35,6 +35,17 @@ cargo run --release -p sangiti-ingest -- pali-profile --text npc-readings.txt --
 
 Assumptions about inputs and what the engine guarantees: [docs/ingestion-contract.md](docs/ingestion-contract.md).
 
+Classical Chinese (Heart Sūtra, T251). `scripts/fetch-chinese.sh` fetches the pinned CBETA
+text and runs the build-time annotator (UD-Kanbun + pypinyin, Python) to make CoNLL-U:
+
+```sh
+scripts/fetch-chinese.sh
+cargo run --release -p sangiti-ingest -- chinese --curriculum curricula/lzh-kieschnick-heart.toml \
+  --conllu data/chinese/t251.conllu --terms languages/lzh-terms.toml --text-id t251 \
+  --cbeta-id T08n0251 --source-version 7a838f655fbcc8232caccf9c155857e658452779 \
+  --out items/chinese/heart-sutra
+```
+
 ## Layout
 
 - `src/model.rs`, `text.rs`, `morph.rs`: language-neutral model, corpus/orthography and morphology traits.

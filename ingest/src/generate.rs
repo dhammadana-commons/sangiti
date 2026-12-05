@@ -392,7 +392,11 @@ impl<'a> Generator<'a> {
                 }],
                 (Pos::Verb, _) => {
                     verb_bases.insert(slot.name.clone(), gloss.clone());
-                    render_verb(&gloss, &want)
+                    match slot.english_form.as_deref() {
+                        Some("base") => vec![gloss.clone()],
+                        Some("ing") => vec![crate::english::present_participle(&gloss)],
+                        _ => render_verb(&gloss, &want),
+                    }
                 }
                 _ => vec![gloss.clone()],
             };

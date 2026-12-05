@@ -1,0 +1,95 @@
+﻿rank,headword,lemma id,pos,class,gloss,count,segments
+1,無,lzh:無,particle,particle,there is no,17.00,15
+2,不,lzh:不,particle,particle,not,9.00,6
+3,是,lzh:是,pronoun,pronoun,this,9.00,6
+4,空,lzh:空,noun,noun,emptiness,7.00,7
+5,故,lzh:故,particle,particle,because,7.00,7
+6,色,lzh:色,noun,noun,form,6.00,6
+7,咒,lzh:咒,noun,noun,mantra,6.00,3
+8,般若,lzh:般若,noun,noun,wisdom,5.00,5
+9,波羅蜜多,lzh:波羅蜜多,noun,noun,perfection,5.00,5
+10,亦,lzh:亦,particle,particle,also,4.00,4
+11,行,lzh:行,noun,noun,volition,3.00,3
+12,即,lzh:即,particle,particle,precisely,3.00,3
+13,識,lzh:識,noun,noun,consciousness,3.00,3
+14,得,lzh:得,verb,verb,attain,3.00,3
+15,一切,lzh:一切,adjective,adjective,all,2.00,2
+16,舍利子,lzh:舍利子,noun,noun,Śāriputra,2.00,2
+17,異,lzh:異,verb,verb,differ from,2.00,2
+18,受,lzh:受,noun,noun,feeling,2.00,2
+19,想,lzh:想,noun,noun,perception,2.00,2
+20,諸,lzh:諸,adjective,adjective,the various,2.00,2
+21,法,lzh:法,noun,noun,dharma,2.00,2
+22,滅,lzh:滅,verb,verb,cease,2.00,2
+23,眼,lzh:眼,noun,noun,eye,2.00,2
+24,意,lzh:意,noun,noun,intellect,2.00,2
+25,界,lzh:界,noun,noun,realm,2.00,2
+26,乃至,lzh:乃至,particle,particle,and so on up to,2.00,2
+27,無明,lzh:無明,noun,noun,ignorance,2.00,1
+28,盡,lzh:盡,noun,noun,ending,2.00,2
+29,老死,lzh:老死,noun,noun,old age and death,2.00,1
+30,苦,lzh:苦,noun,noun,suffering,2.00,2
+31,依,lzh:依,verb,verb,rely on,2.00,2
+32,罣礙,lzh:罣礙,noun,noun,hindrance,2.00,2
+33,大,lzh:大,adjective,adjective,great,2.00,1
+34,說,lzh:說,verb,verb,speak,2.00,2
+35,揭帝,lzh:揭帝,other,other,gone (mantra: gate),2.00,1
+36,觀自在,lzh:觀自在,noun,noun,Avalokiteśvara,1.00,1
+37,菩薩,lzh:菩薩,noun,noun,bodhisattva,1.00,1
+38,深,lzh:深,adjective,adjective,deep,1.00,1
+39,時,lzh:時,noun,noun,time,1.00,1
+40,照見,lzh:照見,verb,verb,see into,1.00,1
+41,五,lzh:五,other,other,five,1.00,1
+42,蘊,lzh:蘊,noun,noun,aggregate,1.00,1
+43,皆,lzh:皆,particle,particle,all alike,1.00,1
+44,度,lzh:度,verb,verb,cross over,1.00,1
+45,苦厄,lzh:苦厄,noun,noun,distress,1.00,1
+46,復,lzh:復,particle,particle,again,1.00,1
+47,如,lzh:如,verb,verb,resemble,1.00,1
+48,相,lzh:相,noun,noun,mark,1.00,1
+49,生,lzh:生,verb,verb,arise,1.00,1
+50,垢,lzh:垢,verb,verb,become defiled,1.00,1
+51,淨,lzh:淨,verb,verb,become pure,1.00,1
+52,增,lzh:增,verb,verb,increase,1.00,1
+53,減,lzh:減,verb,verb,decrease,1.00,1
+54,中,lzh:中,particle,particle,in,1.00,1
+55,耳,lzh:耳,noun,noun,ear,1.00,1
+56,鼻,lzh:鼻,noun,noun,nose,1.00,1
+57,舌,lzh:舌,noun,noun,tongue,1.00,1
+58,身,lzh:身,noun,noun,body,1.00,1
+59,聲,lzh:聲,noun,noun,sound,1.00,1
+60,香,lzh:香,noun,noun,smell,1.00,1
+61,味,lzh:味,noun,noun,taste,1.00,1
+62,觸,lzh:觸,noun,noun,touch,1.00,1
+63,集,lzh:集,noun,noun,origin,1.00,1
+64,道,lzh:道,noun,noun,path,1.00,1
+65,智,lzh:智,noun,noun,knowledge,1.00,1
+66,以,lzh:以,particle,particle,by means of,1.00,1
+67,所,lzh:所,particle,particle,that which,1.00,1
+68,菩提薩埵,lzh:菩提薩埵,noun,noun,bodhisattva,1.00,1
+69,心,lzh:心,noun,noun,mind,1.00,1
+70,有,lzh:有,verb,verb,have,1.00,1
+71,恐怖,lzh:恐怖,noun,noun,fear,1.00,1
+72,遠離,lzh:遠離,verb,verb,leave behind,1.00,1
+73,顛倒,lzh:顛倒,noun,noun,delusion,1.00,1
+74,夢想,lzh:夢想,noun,noun,fantasy,1.00,1
+75,究竟,lzh:究竟,verb,verb,reach at last,1.00,1
+76,涅槃,lzh:涅槃,noun,noun,nirvana,1.00,1
+77,三,lzh:三,other,other,three,1.00,1
+78,世,lzh:世,noun,noun,age,1.00,1
+79,佛,lzh:佛,noun,noun,buddha,1.00,1
+80,阿耨多羅三藐三菩提,lzh:阿耨多羅三藐三菩提,noun,noun,supreme perfect awakening,1.00,1
+81,知,lzh:知,verb,verb,know,1.00,1
+82,神,lzh:神,adjective,adjective,divine,1.00,1
+83,明,lzh:明,adjective,adjective,bright,1.00,1
+84,無上,lzh:無上,adjective,adjective,unsurpassed,1.00,1
+85,無等等,lzh:無等等,adjective,adjective,unequalled,1.00,1
+86,能,lzh:能,particle,particle,can,1.00,1
+87,除,lzh:除,verb,verb,remove,1.00,1
+88,真實,lzh:真實,adjective,adjective,true,1.00,1
+89,虛,lzh:虛,adjective,adjective,false,1.00,1
+90,曰,lzh:曰,verb,verb,say,1.00,1
+91,般羅揭帝,lzh:般羅揭帝,other,other,gone beyond (mantra: pāragate),1.00,1
+92,般羅僧揭帝,lzh:般羅僧揭帝,other,other,gone completely beyond (mantra: pārasaṃgate),1.00,1
+93,菩提,lzh:菩提,noun,noun,awakening,1.00,1
+94,莎婆訶,lzh:莎婆訶,other,other,svāhā (mantra ending),1.00,1

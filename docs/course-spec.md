@@ -132,6 +132,19 @@ languages whose words don't change form; use them rather than per-language code:
       **distractor tiles** fall back to other taught words of the same part of speech.
 - [ ] **Pairing checks** count noun and verb in the same segment when nouns have no case.
 - [ ] **Reading aid**: a lemma's `meta.reading` (pinyin, Wylie) is shown with new words.
+- [ ] **Sentences that make sense**: with no case or agreement to filter combinations,
+      give words semantic classes in the lexicon (`meta`, e.g. `affliction = "yes"`, verbs
+      `takes = "goal"`) and select them in slots with `require_meta`. Without this, small
+      vocabularies produce nonsense such as "the ear is precisely the path".
+- [ ] **English verb form**: `english_form = "base"` or `"ing"` on a verb slot when the
+      template supplies the auxiliary ("does not {V}").
+- [ ] **Named function words are reserved**: a word listed in any lesson's `words` is never
+      picked earlier by frequency.
+- [ ] **Signs that carry meaning**: script letters may have a `meaning`, drilled with
+      `drill = ["glyph->meaning", "meaning->glyph"]` (Chinese radicals and characters).
+- [ ] **Small texts give few exercises**: a 260-character text can't yield 30 sensible
+      sentences per direction in its first lessons. Accept the warning rather than widen
+      the templates into nonsense.
 
 ## 6. Checks and review
 

@@ -167,6 +167,11 @@ pub struct Slot {
     /// emptiness"), for constructions where "the" would be wrong.
     #[serde(default)]
     pub bare: bool,
+    /// English form of a verb slot when the language marks no tense or person:
+    /// "base" ("does not {V}" → "does not arise") or "ing" ("relying on"). Default: 3rd
+    /// person singular present ("arises").
+    #[serde(default)]
+    pub english_form: Option<String>,
 }
 
 #[derive(Debug, Deserialize, Clone)]

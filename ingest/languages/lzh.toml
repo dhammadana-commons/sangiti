@@ -1,0 +1,219 @@
+# Language pack metadata for Literary (Classical and Buddhist) Chinese. See pli.toml for
+# the fields. ISO 639-3 `lzh`.
+
+id = "lzh"
+name = "Classical Chinese"
+native_name = "文言"
+# An ensō, the brush-drawn circle of Chan/Zen (drawn for Saṅgīti; currentColor takes the
+# app's accent).
+icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1em" height="1em" fill="currentColor"><path d="M36.5 6.2c-9.8-1.3-20.4 3.3-26 11.9C4.2 27.6 5.3 41 13.6 48.9c7.6 7.3 19.7 9.2 29.2 4.6 7.6-3.7 12.9-11.4 13.6-19.8.4-4.9-.6-10-3-14.3-.6-1-1.9-.6-1.7.5.8 4.5.8 9.2-.6 13.6-2.5 8.1-9.6 14.5-18 15.6-8.4 1.3-17.3-3-21.2-10.6-4-7.5-2.9-17.4 2.8-23.7 4.6-5.3 11.8-8.1 18.8-7.4 1.9.2 3.2-2.1 1.5-3.1-.2-.2-.3-.3.5-.5z"/><path d="M52.6 14.8c-1.8-2.4-4-4.5-6.6-6-.9-.5-1.8.6-1.1 1.4 1.9 1.9 3.6 4 4.9 6.4.9 1.5 3.6.3 2.8-1.8z"/></svg>'
+sort = 6
+
+[input]
+default_mode = "tiles"
+# Items are stored in Chinese characters, taught in characters; the romanise table below
+# gives the Mandarin pinyin shown beneath as a help (longest match, so whole words win:
+# 般若 bōrě, not bān ruò).
+native_items = true
+# Word order carries the grammar (there is no inflection), so answers are graded in order.
+word_order = "fixed"
+
+# Typing Chinese: the learner types pinyin without tones and picks the character or word
+# from a candidate bar drawn from the romanise table (only words this language pack
+# knows, so the candidates stay few). Tiles stay the default.
+[input.keyboard]
+name = "Pinyin"
+picker = true
+rows = [
+  "q w e r t y u i o p",
+  "a s d f g h j k l",
+  "z x c v b n m ü",
+]
+
+[[text]]
+id = "cbeta:T0251"
+title = "Heart Sūtra 般若波羅蜜多心經"
+subtitle = "Xuanzang's translation (T251), the most recited Buddhist text in East Asia"
+icon = "☸"
+source = "CBETA, Taishō vol. 8 no. 251 (TEI P5, cbeta-org/xml-p5)"
+url = "https://cbetaonline.dila.edu.tw/zh/T0251_001"
+
+# ---------------------------------------------------------------- script lessons
+# Our own wording. Chinese characters write meanings as well as sounds, so these lessons
+# drill each sign both ways between the sign and its meaning (pinyin shown as a help).
+
+[[script]]
+title = "Reading Chinese: characters and direction"
+before_lesson = 1
+drill = ["glyph->meaning", "meaning->glyph"]
+explain = """
+Classical Chinese is written in **characters** (漢字). Each character is one syllable, and in the classical language most words are a single character: 心 *xīn* "mind", 空 *kōng* "empty". A few Buddhist words are longer, usually because they render a Sanskrit sound: 般若 *bōrě* is *prajñā*, "wisdom".
+
+Buddhist texts are printed in **traditional** characters (觀, not the simplified 观), and this course uses them.
+
+There are **no spaces between words**, so part of learning to read is seeing where one word ends. Old editions run in columns from top to bottom, the columns read from right to left; modern editions such as CBETA's print left to right with added punctuation (，。；). The punctuation is the editors', not the translator's.
+
+Under each word you'll see its **pinyin**, the modern Mandarin pronunciation, as a help only. Xuanzang read the text aloud in the Middle Chinese of the 7th century, and Japanese, Korean and Vietnamese readers pronounce the same characters their own way: the characters, not the sounds, carry the text.
+
+Start with characters drawn as pictures or counting strokes.
+"""
+letters = [
+  { glyph = "一", roman = "yī", meaning = "one", sound = "one stroke" },
+  { glyph = "三", roman = "sān", meaning = "three", sound = "three strokes" },
+  { glyph = "五", roman = "wǔ", meaning = "five", sound = "used in 五蘊, the five aggregates" },
+  { glyph = "人", roman = "rén", meaning = "person", sound = "a person walking" },
+  { glyph = "口", roman = "kǒu", meaning = "mouth", sound = "an open mouth" },
+  { glyph = "目", roman = "mù", meaning = "eye (picture)", sound = "an eye turned upright" },
+  { glyph = "木", roman = "mù", meaning = "tree", sound = "a tree with roots and branches" },
+  { glyph = "日", roman = "rì", meaning = "sun; day", sound = "the sun" },
+  { glyph = "大", roman = "dà", meaning = "great", sound = "a person with arms spread wide" },
+  { glyph = "心", roman = "xīn", meaning = "heart; mind", sound = "a heart" },
+]
+
+[[script]]
+title = "Radicals: the parts that hint at meaning"
+before_lesson = 1
+drill = ["glyph->meaning", "meaning->glyph"]
+explain = """
+Most characters are built from two parts: a **radical** that hints at the meaning and a part that hinted at the sound when the character was made. The radical often shrinks to a narrow form on the left or on top.
+
+- 亻 is 人 "person" on the left: 佛 *fó* "buddha".
+- 氵 is 水 "water": 法 *fǎ* "dharma", 淨 *jìng* "pure", 涅 in 涅槃 "nirvāṇa".
+- 言 "speech" (訁 on the left): 說 *shuō* "speak", 識 *shí* "consciousness", 諸 *zhū* "all the".
+- 艹 "plants" on top: 菩 and 薩 in 菩薩 "bodhisattva".
+- 心 "heart" (忄 on the left): 想 "perception", 意 "intellect", 恐怖 "fear".
+
+The radical is a hint, not a definition: 法 is not about water. Recognising radicals makes characters easier to remember and to look up.
+"""
+letters = [
+  { glyph = "亻", roman = "rén", meaning = "person (radical)", sound = "the left side of 佛 buddha" },
+  { glyph = "氵", roman = "shuǐ", meaning = "water (radical)", sound = "the left side of 法 dharma and 淨 pure" },
+  { glyph = "訁", roman = "yán", meaning = "speech (radical)", sound = "the left side of 說 speak and 識 consciousness" },
+  { glyph = "艹", roman = "cǎo", meaning = "plant (radical)", sound = "the top of 菩 and 薩, in 菩薩 bodhisattva" },
+  { glyph = "忄", roman = "xīn", meaning = "heart (radical, left side)", sound = "the left side of 恐 and 怖, fear" },
+  { glyph = "辶", roman = "chuò", meaning = "movement (radical)", sound = "under 遠 far and 道 path" },
+  { glyph = "阝", roman = "fù", meaning = "mound (radical, left side)", sound = "the left side of 除 remove and 阿" },
+  { glyph = "礻", roman = "shì", meaning = "spirit (radical)", sound = "the left side of 神 divine" },
+  { glyph = "土", roman = "tǔ", meaning = "earth", sound = "the left side of 垢 defiled and 增 increase" },
+  { glyph = "灬", roman = "huǒ", meaning = "fire (radical, below)", sound = "under 照 illuminate" },
+]
+
+[[script]]
+title = "The senses and their characters"
+before_lesson = 1
+drill = ["glyph->meaning", "meaning->glyph"]
+explain = """
+The Heart Sūtra lists the six senses and their objects, so their characters come up again and again. Several of them are still close to the pictures they began as: 耳 is an ear, 舌 a tongue coming out of a mouth (口), 鼻 a nose (自, once a picture of a nose, over a sound part).
+
+Read them in the sūtra's order: 眼 eye, 耳 ear, 鼻 nose, 舌 tongue, 身 body, 意 intellect; and their objects 色 form, 聲 sound, 香 smell, 味 taste, 觸 touch, 法 mental objects. These are full words too: you'll meet them again as vocabulary.
+"""
+letters = [
+  { glyph = "眼", roman = "yǎn", meaning = "eye", sound = "目 eye + a sound part" },
+  { glyph = "耳", roman = "ěr", meaning = "ear", sound = "a picture of an ear" },
+  { glyph = "鼻", roman = "bí", meaning = "nose", sound = "自 (nose) over a sound part" },
+  { glyph = "舌", roman = "shé", meaning = "tongue", sound = "a tongue out of a mouth 口" },
+  { glyph = "身", roman = "shēn", meaning = "body", sound = "a body in profile" },
+  { glyph = "聲", roman = "shēng", meaning = "sound", sound = "耳 ear at the bottom" },
+  { glyph = "香", roman = "xiāng", meaning = "smell; fragrance", sound = "grain 禾 over sun 日" },
+  { glyph = "味", roman = "wèi", meaning = "taste", sound = "口 mouth + 未 (sound)" },
+  { glyph = "觸", roman = "chù", meaning = "touch", sound = "角 horn + a sound part" },
+  { glyph = "色", roman = "sè", meaning = "form; colour", sound = "in Buddhist texts, material form (rūpa)" },
+]
+
+# Pinyin for every word and character this pack knows (generated from lzh-terms.toml;
+# keep in step). Longest match first, so whole words win over single characters.
+[input.romanise]
+"觀自在" = "Guānzìzài"
+"舍利子" = "Shèlìzǐ"
+"揭帝" = "jiēdì"
+"般羅揭帝" = "bōluójiēdì"
+"般羅僧揭帝" = "bōluósēngjiēdì"
+"莎婆訶" = "suōpóhē"
+"菩薩" = "púsà"
+"菩提薩埵" = "pútísàduǒ"
+"般若" = "bōrě"
+"波羅蜜多" = "bōluómìduō"
+"阿耨多羅三藐三菩提" = "ānòuduōluó sānmiǎo sānpútí"
+"菩提" = "pútí"
+"涅槃" = "nièpán"
+"無明" = "wúmíng"
+"老死" = "lǎosǐ"
+"苦厄" = "kǔ'è"
+"罣礙" = "guà'ài"
+"恐怖" = "kǒngbù"
+"顛倒" = "diāndǎo"
+"夢想" = "mèngxiǎng"
+"照見" = "zhàojiàn"
+"遠離" = "yuǎnlí"
+"究竟" = "jiūjìng"
+"一切" = "yīqiè"
+"乃至" = "nǎizhì"
+"無上" = "wúshàng"
+"無等等" = "wúděngděng"
+"真實" = "zhēnshí"
+"無" = "wú"
+"不" = "bù"
+"是" = "shì"
+"故" = "gù"
+"以" = "yǐ"
+"所" = "suǒ"
+"亦" = "yì"
+"復" = "fù"
+"即" = "jí"
+"皆" = "jiē"
+"中" = "zhōng"
+"能" = "néng"
+"諸" = "zhū"
+"色" = "sè"
+"空" = "kōng"
+"受" = "shòu"
+"想" = "xiǎng"
+"行" = "xíng"
+"識" = "shí"
+"蘊" = "yùn"
+"法" = "fǎ"
+"相" = "xiàng"
+"眼" = "yǎn"
+"耳" = "ěr"
+"鼻" = "bí"
+"舌" = "shé"
+"身" = "shēn"
+"意" = "yì"
+"聲" = "shēng"
+"香" = "xiāng"
+"味" = "wèi"
+"觸" = "chù"
+"界" = "jiè"
+"盡" = "jìn"
+"苦" = "kǔ"
+"集" = "jí"
+"道" = "dào"
+"智" = "zhì"
+"心" = "xīn"
+"世" = "shì"
+"佛" = "fó"
+"咒" = "zhòu"
+"時" = "shí"
+"生" = "shēng"
+"滅" = "miè"
+"垢" = "gòu"
+"淨" = "jìng"
+"增" = "zēng"
+"減" = "jiǎn"
+"異" = "yì"
+"度" = "dù"
+"得" = "dé"
+"依" = "yī"
+"有" = "yǒu"
+"如" = "rú"
+"知" = "zhī"
+"除" = "chú"
+"說" = "shuō"
+"曰" = "yuē"
+"深" = "shēn"
+"大" = "dà"
+"神" = "shén"
+"明" = "míng"
+"虛" = "xū"
+"五" = "wǔ"
+"三" = "sān"

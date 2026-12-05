@@ -1,0 +1,699 @@
+# Classical Chinese course for reading the Heart Sūtra (Xuanzang's translation, T251).
+#
+# Lesson ORDER follows the ten grammar lessons of John Kieschnick, "A Primer in Chinese
+# Buddhist Writings", vol. 1 "Foundations" (Stanford, 2019 PDF). Only the sequence of
+# topics is used, restated in our own words. No text, vocabulary lists or exercises are
+# taken from the book: vocabulary comes from frequency in the Heart Sūtra, sentences from
+# the templates below, explanations are our own. Kieschnick's lesson 8 (者) has no
+# example in the Heart Sūtra, so lesson 8 here teaches 即是 and 亦, which it does use.
+#
+# Chinese doesn't inflect, so templates are constructions: fixed function words
+# (`literal`) with content words slotted in, in fixed word order. Function words are
+# taught in the lesson of their construction (`words = [...]`); content words follow
+# frequency in the text. Every word an exercise uses occurs in the text.
+
+id = "lzh-kieschnick-heart"
+language = "lzh"
+title = "Classical Chinese for the Heart Sūtra"
+sequence_credit = "grammar sequence after John Kieschnick, A Primer in Chinese Buddhist Writings, vol. 1; order only, nothing copied."
+target_text = "cbeta:T0251"
+items_per_direction = 30
+
+[order_source]
+title = "A Primer in Chinese Buddhist Writings, Volume 1: Foundations"
+author = "John Kieschnick"
+edition = "Stanford University, 2019 PDF"
+licence = "no licence stated (all rights reserved assumed)"
+note = "Order of the ten grammar lessons only, restated in our own words; no text, vocabulary, example sentences or exercises copied. Lesson 8 (者) is replaced by 即是/亦 because the Heart Sūtra has no 者."
+url = "https://religiousstudies.stanford.edu/primer-chinese-buddhist-writings"
+
+# ------------------------------------------------------------------ lesson 1
+[[lesson]]
+number = 1
+topic = "Subject and predicate; 是 \"is\""
+explain = """
+A Classical Chinese sentence is a **topic or subject** followed by what is said about it, the **predicate**. Nothing changes form: no endings for case, number, tense or person. Order and a few small words do all the work.
+
+- 色生 *sè shēng*: "form arises". Subject 色, predicate 生.
+- The same word can be a noun or a verb by its place in the sentence (lesson 9 comes back to this).
+
+Buddhist Chinese often links two nouns with **是** *shì* "is": 色是空 "form is emptiness". In older classical prose 是 means "this", and the Heart Sūtra uses it both ways (是諸法 "these dharmas").
+
+There's no "the" or "a", and no singular or plural: 法 is "a dharma", "the dharma" or "dharmas".
+"""
+
+[[lesson.table]]
+title = "是 in the Heart Sūtra"
+kind = "usage"
+pos = "pronoun"
+example = "是"
+before = 1
+after = 1
+
+[[lesson.vocab]]
+pos = "pronoun"
+count = 1
+words = ["是"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+
+[[lesson.template]]
+id = "subj-pred"
+target_order = ["N", "V"]
+english = "{N} {V}"
+slots = [
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+  { name = "V", pos = "verb", require_meta = { process = "yes" } },
+]
+
+[[lesson.template]]
+id = "x-shi-kong"
+target_order = ["A", "COP", "B"]
+english = "{A} {COP} {B}"
+slots = [
+  { name = "A", pos = "noun", bare = true, require_meta = { aggregate = "yes" } },
+  { name = "COP", literal = { headword = "是", english = "is" } },
+  { name = "B", literal = { headword = "空", english = "emptiness" } },
+]
+
+[[lesson.template]]
+id = "kong-shi-x"
+target_order = ["A", "COP", "B"]
+english = "{A} {COP} {B}"
+slots = [
+  { name = "A", literal = { headword = "空", english = "emptiness" } },
+  { name = "COP", literal = { headword = "是", english = "is" } },
+  { name = "B", pos = "noun", bare = true, require_meta = { aggregate = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 2
+[[lesson]]
+number = 2
+topic = "The implicit subject; verb and object"
+explain = """
+Classical Chinese leaves the subject out whenever it's clear from context, which is most of the time. 得涅槃 *dé nièpán* is "(one) attains nirvāṇa", "(he) attains nirvāṇa" or "(they) attain nirvāṇa": the reader supplies whoever the passage is about.
+
+The **object follows its verb**: 度苦 "crosses over suffering", 除苦 "removes suffering". In these exercises we translate the missing subject as "one".
+"""
+
+[[lesson.table]]
+title = "得 \"attain\" and its objects"
+kind = "usage"
+pos = "verb"
+example = "得"
+after = 1
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+require_meta = { takes = "goal" }
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+
+[[lesson.template]]
+id = "verb-object-goal"
+target_order = ["V", "O"]
+english = "One {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "goal" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { goal = "yes" } },
+]
+
+[[lesson.template]]
+id = "verb-object-affliction"
+target_order = ["V", "O"]
+english = "One {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "affliction" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { affliction = "yes" } },
+]
+
+[[lesson.template]]
+id = "verb-object-support"
+target_order = ["V", "O"]
+english = "One {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "support" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { support = "yes" } },
+]
+
+[[lesson.template]]
+id = "verb-object-teaching"
+target_order = ["V", "O"]
+english = "One {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "teaching" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { teaching = "yes" } },
+]
+
+[[lesson.template]]
+id = "verb-object-phenomenon"
+target_order = ["V", "O"]
+english = "One {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "phenomenon" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 3
+[[lesson]]
+number = 3
+topic = "Time words: 時 \"when\" and 三世 \"the three ages\""
+explain = """
+Time is shown by words, not by verb forms. A clause followed by **時** *shí* "time" means "at the time when …": 行深般若波羅蜜多時 "when (he) was practising the deep perfection of wisdom". Whether it was, is or will be depends on context; Chinese doesn't mark it.
+
+A time word can also stand before the subject: 三世諸佛 "the buddhas of the three ages" (past, present and future).
+"""
+
+[[lesson.table]]
+title = "時 \"when\""
+kind = "usage"
+pos = "noun"
+example = "時"
+before = 3
+after = 0
+
+[[lesson.vocab]]
+pos = "noun"
+count = 1
+words = ["時"]
+
+[[lesson.vocab]]
+pos = "other"
+count = 2
+words = ["三", "五"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+
+[[lesson.template]]
+id = "when-clause"
+target_order = ["N", "V", "T"]
+english = "{T} {N} {V}"
+slots = [
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+  { name = "V", pos = "verb", require_meta = { process = "yes" } },
+  { name = "T", literal = { headword = "時", english = "When" } },
+]
+
+[[lesson.template]]
+id = "when-verb-object"
+target_order = ["V", "O", "T"]
+english = "{T} one {V} {O}"
+slots = [
+  { name = "V", pos = "verb", require_meta = { takes = "support" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { support = "yes" } },
+  { name = "T", literal = { headword = "時", english = "When" } },
+]
+
+# ------------------------------------------------------------------ lesson 4
+[[lesson]]
+number = 4
+topic = "Negation: 不 and 無"
+explain = """
+The Heart Sūtra is built on two negatives.
+
+- **不** *bù* "not" negates a verb: 不生 "does not arise", 不滅 "does not cease". In pairs it makes the sūtra's four-character rhythm: 不生不滅 "neither arises nor ceases".
+- **無** *wú* "there is no; not have" is itself a verb of non-existence and takes a noun: 無色 "there is no form", 心無罣礙 "the mind has no hindrance".
+
+So 不 goes with what something *does*, 無 with what *there is*. (Classical Chinese has other negatives, such as 非 "is not" and 未 "not yet", which the Heart Sūtra doesn't use.)
+"""
+
+[[lesson.table]]
+title = "無 \"there is no\""
+kind = "usage"
+pos = "particle"
+example = "無"
+after = 1
+
+[[lesson.table]]
+title = "不 \"not\""
+kind = "usage"
+pos = "particle"
+example = "不"
+after = 1
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+words = ["無", "不"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+
+[[lesson.template]]
+id = "n-bu-v"
+target_order = ["N", "NEG", "V"]
+english = "{N} {NEG} {V}"
+slots = [
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+  { name = "NEG", literal = { headword = "不", english = "does not" } },
+  { name = "V", pos = "verb", english_form = "base", require_meta = { process = "yes" } },
+]
+
+[[lesson.template]]
+id = "wu-n"
+target_order = ["NEG", "N"]
+english = "{NEG} {N}"
+slots = [
+  { name = "NEG", literal = { headword = "無", english = "there is no" } },
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+]
+
+[[lesson.template]]
+id = "wu-affliction"
+target_order = ["NEG", "N"]
+english = "{NEG} {N}"
+slots = [
+  { name = "NEG", literal = { headword = "無", english = "there is no" } },
+  { name = "N", pos = "noun", bare = true, require_meta = { affliction = "yes" } },
+]
+
+[[lesson.template]]
+id = "n-wu-n"
+target_order = ["A", "NEG", "B"]
+english = "{A} {NEG} {B}"
+slots = [
+  { name = "A", pos = "noun", require_meta = { being = "yes" } },
+  { name = "NEG", literal = { headword = "無", english = "has no" } },
+  { name = "B", pos = "noun", bare = true, require_meta = { affliction = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 5
+[[lesson]]
+number = 5
+topic = "以 \"by means of\" and 依 \"relying on\""
+explain = """
+Chinese has no case endings for "by", "with" or "on", so it uses **co-verbs**: verbs that set the scene for the main verb that follows.
+
+- **以** *yǐ* "taking, using; by means of": 以般若得涅槃 "by means of wisdom (one) attains nirvāṇa". With 故 (lesson 7) it gives a reason: 以無所得故 "because there is nothing to attain".
+- **依** *yī* "rely on" works the same way: 依般若波羅蜜多 "relying on the perfection of wisdom".
+
+The co-verb phrase comes first, then the main verb and its object.
+"""
+
+[[lesson.table]]
+title = "依 \"relying on\""
+kind = "usage"
+pos = "verb"
+example = "依"
+after = 2
+
+[[lesson.vocab]]
+pos = "particle"
+count = 1
+words = ["以"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 1
+words = ["依"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+require_meta = { takes = "goal" }
+
+[[lesson.template]]
+id = "yi-n-v-o"
+target_order = ["CO", "M", "V", "O"]
+english = "{CO} {M}, one {V} {O}"
+slots = [
+  { name = "CO", literal = { headword = "以", english = "by means of" } },
+  { name = "M", pos = "noun", bare = true, require_meta = { support = "yes" } },
+  { name = "V", pos = "verb", require_meta = { takes = "goal" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { goal = "yes" } },
+]
+
+[[lesson.template]]
+id = "yi-relying"
+target_order = ["CO", "M", "V", "O"]
+english = "{CO} {M}, one {V} {O}"
+slots = [
+  { name = "CO", literal = { headword = "依", english = "relying on" } },
+  { name = "M", pos = "noun", bare = true, require_meta = { support = "yes" } },
+  { name = "V", pos = "verb", require_meta = { takes = "goal" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { goal = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 6
+[[lesson]]
+number = 6
+topic = "所 \"that which\""
+explain = """
+**所** *suǒ* before a verb turns it into a noun phrase for the verb's object: 所得 "what is attained", 所知 "what is known".
+
+With 無 it makes one of the sūtra's key phrases: 無所得 *wú suǒ dé* "there is nothing that is attained", or more smoothly "there is nothing to attain".
+"""
+
+[[lesson.table]]
+title = "所 \"that which\""
+kind = "usage"
+pos = "particle"
+example = "所"
+before = 1
+after = 1
+
+[[lesson.vocab]]
+pos = "particle"
+count = 1
+words = ["所"]
+
+[[lesson.vocab]]
+pos = "adjective"
+count = 3
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+require_meta = { takes = "goal" }
+
+[[lesson.template]]
+id = "wu-suo-v"
+target_order = ["NEG", "SUO", "V"]
+english = "{NEG} {SUO} {V}"
+slots = [
+  { name = "NEG", literal = { headword = "無", english = "there is nothing" } },
+  { name = "SUO", literal = { headword = "所", english = "to" } },
+  { name = "V", pos = "verb", english_form = "base", require_meta = { takes = "goal" } },
+]
+
+[[lesson.template]]
+id = "wu-suo-remove"
+target_order = ["NEG", "SUO", "V"]
+english = "{NEG} {SUO} {V}"
+slots = [
+  { name = "NEG", literal = { headword = "無", english = "there is nothing" } },
+  { name = "SUO", literal = { headword = "所", english = "to" } },
+  { name = "V", pos = "verb", english_form = "base", require_meta = { takes = "affliction" } },
+]
+
+[[lesson.template]]
+id = "n-wu-suo-v"
+target_order = ["N", "NEG", "SUO", "V"]
+english = "{N} {NEG} {SUO} {V}"
+slots = [
+  { name = "N", pos = "noun", require_meta = { being = "yes" } },
+  { name = "NEG", literal = { headword = "無", english = "has nothing" } },
+  { name = "SUO", literal = { headword = "所", english = "to" } },
+  { name = "V", pos = "verb", english_form = "base", require_meta = { takes = "goal" } },
+]
+
+# ------------------------------------------------------------------ lesson 7
+[[lesson]]
+number = 7
+topic = "故 \"reason; therefore\""
+explain = """
+**故** *gù* means "reason, cause". It works in two places:
+
+- **After** a clause it marks that clause as the reason: 無罣礙故 "because there is no hindrance", 依般若波羅蜜多故 "because (they) rely on the perfection of wisdom". With 以 in front, 以 … 故, the clause is framed on both sides.
+- **At the start** of a sentence it means "therefore": 故知 "therefore know …", and 是故 "for this reason".
+
+The reason always comes first, then what follows from it.
+"""
+
+[[lesson.table]]
+title = "故 \"because, therefore\""
+kind = "usage"
+pos = "particle"
+example = "故"
+before = 2
+after = 0
+
+[[lesson.vocab]]
+pos = "particle"
+count = 1
+words = ["故"]
+
+[[lesson.vocab]]
+pos = "adjective"
+count = 3
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+
+[[lesson.template]]
+id = "wu-n-gu-wu-n"
+target_order = ["NEG1", "A", "GU", "NEG2", "B"]
+english = "{GU} {NEG1} {A}, {NEG2} {B}"
+slots = [
+  { name = "NEG1", literal = { headword = "無", english = "there is no" } },
+  { name = "A", pos = "noun", bare = true, require_meta = { affliction = "yes" } },
+  { name = "GU", literal = { headword = "故", english = "Because" } },
+  { name = "NEG2", literal = { headword = "無", english = "there is no" } },
+  { name = "B", pos = "noun", bare = true, require_meta = { affliction = "yes" } },
+]
+
+[[lesson.template]]
+id = "yi-n-gu-v-o"
+target_order = ["YI", "M", "GU", "V", "O"]
+english = "{GU} one {YI} {M}, one {V} {O}"
+slots = [
+  { name = "YI", literal = { headword = "依", english = "relies on" } },
+  { name = "M", pos = "noun", bare = true, require_meta = { support = "yes" } },
+  { name = "GU", literal = { headword = "故", english = "Because" } },
+  { name = "V", pos = "verb", require_meta = { takes = "goal" } },
+  { name = "O", pos = "noun", bare = true, require_meta = { goal = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 8
+[[lesson]]
+number = 8
+topic = "即是 \"is precisely\" and 亦 \"also\""
+explain = """
+Two small adverbs carry the Heart Sūtra's most famous lines.
+
+- **即** *jí* "precisely, just" strengthens 是: 色即是空，空即是色 "form is precisely emptiness, emptiness is precisely form". Next to it, 色不異空 "form does not differ from emptiness" says the same thing from the other side.
+- **亦** *yì* "also" goes before the verb or 無: 亦無得 "and there is also no attaining". 亦復如是 "(they) are also just like this".
+
+Adverbs in Classical Chinese stand right before the verb they modify.
+"""
+
+[[lesson.table]]
+title = "即 \"precisely\""
+kind = "usage"
+pos = "particle"
+example = "即"
+before = 1
+after = 2
+
+[[lesson.table]]
+title = "亦 \"also\""
+kind = "usage"
+pos = "particle"
+example = "亦"
+after = 1
+
+[[lesson.vocab]]
+pos = "particle"
+count = 3
+words = ["即", "亦", "復"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 1
+words = ["異"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 2
+
+[[lesson.template]]
+id = "ji-shi"
+target_order = ["A", "JI", "SHI", "B"]
+english = "{A} {SHI} {JI} {B}"
+slots = [
+  { name = "A", pos = "noun", bare = true, require_meta = { aggregate = "yes" } },
+  { name = "JI", literal = { headword = "即", english = "precisely" } },
+  { name = "SHI", literal = { headword = "是", english = "is" } },
+  { name = "B", literal = { headword = "空", english = "emptiness" } },
+]
+
+[[lesson.template]]
+id = "bu-yi"
+target_order = ["A", "NEG", "YI", "B"]
+english = "{A} {NEG} {YI} {B}"
+slots = [
+  { name = "A", pos = "noun", bare = true, require_meta = { aggregate = "yes" } },
+  { name = "NEG", literal = { headword = "不", english = "does not" } },
+  { name = "YI", literal = { headword = "異", english = "differ from" } },
+  { name = "B", literal = { headword = "空", english = "emptiness" } },
+]
+
+[[lesson.template]]
+id = "kong-bu-yi"
+target_order = ["A", "NEG", "YI", "B"]
+english = "{A} {NEG} {YI} {B}"
+slots = [
+  { name = "A", literal = { headword = "空", english = "emptiness" } },
+  { name = "NEG", literal = { headword = "不", english = "does not" } },
+  { name = "YI", literal = { headword = "異", english = "differ from" } },
+  { name = "B", pos = "noun", bare = true, require_meta = { aggregate = "yes" } },
+]
+
+[[lesson.template]]
+id = "yi-wu"
+target_order = ["ALSO", "NEG", "N"]
+english = "{NEG} {ALSO} no {N}"
+slots = [
+  { name = "ALSO", literal = { headword = "亦", english = "also" } },
+  { name = "NEG", literal = { headword = "無", english = "There is" } },
+  { name = "N", pos = "noun", bare = true, require_meta = { goal = "yes" } },
+]
+
+# ------------------------------------------------------------------ lesson 9
+[[lesson]]
+number = 9
+topic = "Grammatical flexibility: one word, several roles"
+explain = """
+Because nothing inflects, a word's role comes from its position. 空 *kōng* is "empty" in 五蘊皆空 "the five aggregates are all empty", but "emptiness" in 空中 "in emptiness" and 色即是空 "form is emptiness". 滅 is "cease" in 不生不滅 but "cessation" in 苦集滅道, the four truths.
+
+Two more words help here:
+
+- **皆** *jiē* "all, every one" stands before the predicate and refers back to the subject: 五蘊皆空 "the five aggregates are all empty".
+- **中** *zhōng* "in, within" follows its noun: 空中 "in emptiness".
+"""
+
+[[lesson.table]]
+title = "空 as noun and as verb"
+kind = "usage"
+pos = "noun"
+example = "空"
+before = 1
+after = 1
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+words = ["皆", "中"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+
+[[lesson.vocab]]
+pos = "verb"
+count = 2
+
+[[lesson.template]]
+id = "kong-zhong-wu"
+target_order = ["K", "IN", "NEG", "N"]
+english = "{IN} {K} {NEG} {N}"
+slots = [
+  { name = "K", literal = { headword = "空", english = "emptiness" } },
+  { name = "IN", literal = { headword = "中", english = "In" } },
+  { name = "NEG", literal = { headword = "無", english = "there is no" } },
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+]
+
+[[lesson.template]]
+id = "n-jie-kong"
+target_order = ["N", "ALL", "K"]
+english = "{N} {K} {ALL}"
+slots = [
+  { name = "N", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+  { name = "ALL", literal = { headword = "皆", english = "entirely empty" } },
+  { name = "K", literal = { headword = "空", english = "is" } },
+]
+
+# ------------------------------------------------------------------ lesson 10
+[[lesson]]
+number = 10
+topic = "Parallelism and four-character rhythm"
+explain = """
+Buddhist Chinese loves **parallel phrases** in groups of four characters: 不生不滅，不垢不淨，不增不減. Lists are made by repeating the frame: 無眼耳鼻舌身意 "no eye, ear, nose, tongue, body, intellect", where one 無 governs the whole list, and 無苦集滅道 "no suffering, origin, cessation, path".
+
+Parallelism is a reading aid: when you know one half, the other half has the same grammar. **乃至** *nǎizhì* "and so on up to" skips the middle of a long list: 無眼界，乃至無意識界 "no eye-element, and so on up to no mind-consciousness-element".
+"""
+
+[[lesson.table]]
+title = "不 … 不 … in pairs"
+kind = "usage"
+pos = "particle"
+example = "不"
+after = 3
+limit = 3
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+words = ["乃至", "能"]
+
+[[lesson.vocab]]
+pos = "adjective"
+count = 4
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+
+[[lesson.template]]
+id = "bu-v-bu-v"
+target_order = ["NEG1", "A", "NEG2", "B"]
+english = "It {NEG1} {A} {NEG2} {B}"
+slots = [
+  { name = "NEG1", literal = { headword = "不", english = "neither" } },
+  { name = "A", pos = "verb", require_meta = { process = "yes" } },
+  { name = "NEG2", literal = { headword = "不", english = "nor" } },
+  { name = "B", pos = "verb", require_meta = { process = "yes" } },
+]
+
+[[lesson.template]]
+id = "wu-a-yi-wu-b"
+target_order = ["NEG1", "A", "ALSO", "NEG2", "B"]
+english = "{NEG1} {A}, {ALSO} {NEG2} {B}"
+slots = [
+  { name = "NEG1", literal = { headword = "無", english = "There is no" } },
+  { name = "A", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+  { name = "ALSO", literal = { headword = "亦", english = "and also" } },
+  { name = "NEG2", literal = { headword = "無", english = "no" } },
+  { name = "B", pos = "noun", bare = true, require_meta = { phenomenon = "yes" } },
+]
+
+[reading]
+known_share = 0.9
+max_glossed = 2
+min_tokens = 2
+max_tokens = 40
+per_lesson = 6
+lesson_words = 0
+url = "https://cbetaonline.dila.edu.tw/zh/T0251_001"

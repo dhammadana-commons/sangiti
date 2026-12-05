@@ -53,6 +53,10 @@ pub struct Letter {
     pub roman: String,
     /// How it sounds, in plain English.
     pub sound: String,
+    /// What it means, for scripts whose signs carry meaning (Chinese radicals and
+    /// characters). Drilled with "glyph->meaning" and "meaning->glyph".
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub meaning: Option<String>,
 }
 
 pub struct ScriptLesson {
@@ -77,18 +81,23 @@ pub fn script_lessons(lang: &LanguageFile, c: &Curriculum) -> Vec<ScriptLesson> 
         let mut items = Vec::new();
         for (i, l) in g.letters.iter().enumerate() {
             // Distractors: the next letters in the group that aren't equivalent answers.
-            let same = |o: &Letter| o.roman == l.roman || o.glyph == l.glyph || o.sound == l.sound;
+            let same = |o: &Letter| o.roman == l.roman || o.glyph == l.glyph || o.sound == l.sound || (o.meaning.is_some() && o.meaning == l.meaning);
+            let meaning = |o: &Letter| o.meaning.clone().unwrap_or_default();
             let others: Vec<&Letter> = (1..g.letters.len()).map(|d| &g.letters[(i + d) % g.letters.len()]).filter(|o| !same(o)).take(3).collect();
             for dir in &g.drill {
                 // Every letter in the group with the same prompt is a right answer (σ and ς are both "s").
                 let accepted: Vec<String> = match dir.as_str() {
                     "glyph->roman" => g.letters.iter().filter(|o| o.glyph == l.glyph).map(|o| o.roman.clone()).collect(),
                     "roman->glyph" => g.letters.iter().filter(|o| o.roman == l.roman).map(|o| o.glyph.clone()).collect(),
+                    "glyph->meaning" => g.letters.iter().filter(|o| o.glyph == l.glyph).map(meaning).collect(),
+                    "meaning->glyph" => g.letters.iter().filter(|o| o.meaning == l.meaning).map(|o| o.glyph.clone()).collect(),
                     _ => g.letters.iter().filter(|o| o.sound == l.sound).map(|o| o.glyph.clone()).collect(),
                 };
                 let (prompt, answer, tiles): (String, String, Vec<String>) = match dir.as_str() {
                     "glyph->roman" => (l.glyph.clone(), l.roman.clone(), std::iter::once(&l.roman).chain(others.iter().map(|o| &o.roman)).cloned().collect()),
                     "roman->glyph" => (l.roman.clone(), l.glyph.clone(), std::iter::once(&l.glyph).chain(others.iter().map(|o| &o.glyph)).cloned().collect()),
+                    "glyph->meaning" if l.meaning.is_some() => (l.glyph.clone(), meaning(l), std::iter::once(l).chain(others.iter().copied()).map(meaning).collect()),
+                    "meaning->glyph" if l.meaning.is_some() => (meaning(l), l.glyph.clone(), std::iter::once(&l.glyph).chain(others.iter().map(|o| &o.glyph)).cloned().collect()),
                     "sound->glyph" => (l.sound.clone(), l.glyph.clone(), std::iter::once(&l.glyph).chain(others.iter().map(|o| &o.glyph)).cloned().collect()),
                     _ => continue,
                 };

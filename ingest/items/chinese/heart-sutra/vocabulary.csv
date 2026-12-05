@@ -1,0 +1,89 @@
+﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,pronoun,是,lzh:是,pronoun,this,9.0,6
+1,noun,空,lzh:空,noun,emptiness,7.0,7
+1,noun,色,lzh:色,noun,form,6.0,6
+1,noun,咒,lzh:咒,noun,mantra,6.0,3
+1,noun,般若,lzh:般若,noun,wisdom,5.0,5
+1,noun,波羅蜜多,lzh:波羅蜜多,noun,perfection,5.0,5
+1,noun,行,lzh:行,noun,volition,3.0,3
+1,verb,得,lzh:得,verb,attain,3.0,3
+1,verb,滅,lzh:滅,verb,cease,2.0,2
+1,verb,說,lzh:說,verb,speak,2.0,2
+2,verb,究竟,lzh:究竟,verb,reach at last,1.0,1
+2,noun,識,lzh:識,noun,consciousness,3.0,3
+2,noun,受,lzh:受,noun,feeling,2.0,2
+2,noun,想,lzh:想,noun,perception,2.0,2
+2,noun,法,lzh:法,noun,dharma,2.0,2
+2,noun,眼,lzh:眼,noun,eye,2.0,2
+3,noun,時,lzh:時,noun,time,1.0,1
+3,other,五,lzh:五,other,five,1.0,1
+3,other,三,lzh:三,other,three,1.0,1
+3,noun,意,lzh:意,noun,intellect,2.0,2
+3,noun,界,lzh:界,noun,realm,2.0,2
+3,noun,無明,lzh:無明,noun,ignorance,2.0,1
+3,noun,盡,lzh:盡,noun,ending,2.0,2
+3,verb,照見,lzh:照見,verb,see into,1.0,1
+3,verb,度,lzh:度,verb,cross over,1.0,1
+3,verb,如,lzh:如,verb,resemble,1.0,1
+4,particle,無,lzh:無,particle,there is no,17.0,15
+4,particle,不,lzh:不,particle,not,9.0,6
+4,noun,老死,lzh:老死,noun,old age and death,2.0,1
+4,noun,苦,lzh:苦,noun,suffering,2.0,2
+4,noun,罣礙,lzh:罣礙,noun,hindrance,2.0,2
+4,noun,菩薩,lzh:菩薩,noun,bodhisattva,1.0,1
+4,verb,生,lzh:生,verb,arise,1.0,1
+4,verb,垢,lzh:垢,verb,become defiled,1.0,1
+4,verb,淨,lzh:淨,verb,become pure,1.0,1
+4,verb,增,lzh:增,verb,increase,1.0,1
+5,particle,以,lzh:以,particle,by means of,1.0,1
+5,verb,依,lzh:依,verb,rely on,2.0,2
+5,noun,蘊,lzh:蘊,noun,aggregate,1.0,1
+5,noun,苦厄,lzh:苦厄,noun,distress,1.0,1
+5,noun,相,lzh:相,noun,mark,1.0,1
+5,noun,耳,lzh:耳,noun,ear,1.0,1
+6,particle,所,lzh:所,particle,that which,1.0,1
+6,adjective,一切,lzh:一切,adjective,all,2.0,2
+6,adjective,諸,lzh:諸,adjective,the various,2.0,2
+6,adjective,大,lzh:大,adjective,great,2.0,1
+6,noun,鼻,lzh:鼻,noun,nose,1.0,1
+6,noun,舌,lzh:舌,noun,tongue,1.0,1
+6,noun,身,lzh:身,noun,body,1.0,1
+6,noun,聲,lzh:聲,noun,sound,1.0,1
+7,particle,故,lzh:故,particle,because,7.0,7
+7,adjective,深,lzh:深,adjective,deep,1.0,1
+7,adjective,神,lzh:神,adjective,divine,1.0,1
+7,adjective,明,lzh:明,adjective,bright,1.0,1
+7,noun,香,lzh:香,noun,smell,1.0,1
+7,noun,味,lzh:味,noun,taste,1.0,1
+7,noun,觸,lzh:觸,noun,touch,1.0,1
+7,noun,集,lzh:集,noun,origin,1.0,1
+7,verb,減,lzh:減,verb,decrease,1.0,1
+7,verb,有,lzh:有,verb,have,1.0,1
+7,verb,遠離,lzh:遠離,verb,leave behind,1.0,1
+8,particle,亦,lzh:亦,particle,also,4.0,4
+8,particle,即,lzh:即,particle,precisely,3.0,3
+8,particle,復,lzh:復,particle,again,1.0,1
+8,verb,異,lzh:異,verb,differ from,2.0,2
+8,noun,道,lzh:道,noun,path,1.0,1
+8,noun,智,lzh:智,noun,knowledge,1.0,1
+8,noun,菩提薩埵,lzh:菩提薩埵,noun,bodhisattva,1.0,1
+8,noun,心,lzh:心,noun,mind,1.0,1
+8,verb,知,lzh:知,verb,know,1.0,1
+8,verb,除,lzh:除,verb,remove,1.0,1
+9,particle,皆,lzh:皆,particle,all alike,1.0,1
+9,particle,中,lzh:中,particle,in,1.0,1
+9,noun,恐怖,lzh:恐怖,noun,fear,1.0,1
+9,noun,顛倒,lzh:顛倒,noun,delusion,1.0,1
+9,noun,夢想,lzh:夢想,noun,fantasy,1.0,1
+9,noun,涅槃,lzh:涅槃,noun,nirvana,1.0,1
+9,verb,曰,lzh:曰,verb,say,1.0,1
+10,particle,乃至,lzh:乃至,particle,and so on up to,2.0,2
+10,particle,能,lzh:能,particle,can,1.0,1
+10,adjective,無上,lzh:無上,adjective,unsurpassed,1.0,1
+10,adjective,無等等,lzh:無等等,adjective,unequalled,1.0,1
+10,adjective,真實,lzh:真實,adjective,true,1.0,1
+10,adjective,虛,lzh:虛,adjective,false,1.0,1
+10,noun,世,lzh:世,noun,age,1.0,1
+10,noun,佛,lzh:佛,noun,buddha,1.0,1
+10,noun,阿耨多羅三藐三菩提,lzh:阿耨多羅三藐三菩提,noun,supreme perfect awakening,1.0,1
+10,noun,菩提,lzh:菩提,noun,awakening,1.0,1

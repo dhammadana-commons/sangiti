@@ -10,7 +10,7 @@ It is part of **Dhammadāna**, the gift of the Dhamma: all content is free. Pāl
 
 | Path | What it does | Status |
 | --- | --- | --- |
-| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase. Sanskrit engine kept for Buddhist Sanskrit (Bodhicaryāvatāra next) |
+| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase. Sanskrit: Bodhicaryāvatāra demo, 11 lessons plus 3 reading stages |
 | `db/` | Database schema, access policies, migrations; academic sign-in and roles | Live on Supabase |
 | `studio/` | Older copy of the scholar web UI | Superseded by [sangiti-studio](https://github.com/dhammadana-commons/sangiti-studio) |
 

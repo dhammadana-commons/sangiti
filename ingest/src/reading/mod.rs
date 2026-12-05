@@ -228,6 +228,10 @@ pub struct Piece {
     pub gloss: Option<String>,
     #[serde(skip_serializing_if = "String::is_empty")]
     pub grammar: String,
+    /// Every dictionary sense this spelling can have (all its readings' glosses, main
+    /// reading first), when there is more than one: the engine can't pick by context.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub senses: Vec<String>,
     /// Taught in the lesson or stage this extract belongs to.
     #[serde(skip_serializing_if = "std::ops::Not::not")]
     pub new: bool,
@@ -493,7 +497,7 @@ pub fn build(
             for (ci, chunk) in text.split_whitespace().enumerate() {
                 let words = orth.tokenise(chunk);
                 if words.is_empty() {
-                    pieces.push(Piece { text: shown_chunks[ci].clone(), form: String::new(), status: "none".into(), lemma: None, headword: None, gloss: None, grammar: String::new(), new: false });
+                    pieces.push(Piece { text: shown_chunks[ci].clone(), form: String::new(), status: "none".into(), lemma: None, headword: None, gloss: None, grammar: String::new(), senses: Vec::new(), new: false });
                     continue;
                 }
                 for (wi, w) in words.iter().enumerate() {
@@ -519,6 +523,10 @@ pub fn build(
                         headword: a.map(|a| lemmas[a.lemma].citation.clone()),
                         gloss: a.and_then(|a| lemmas[a.lemma].glosses.first().cloned()),
                         grammar: a.and_then(|a| a.features.as_ref()).map(|f| describe(f, &lemmas[a.unwrap().lemma].inherent)).unwrap_or_default(),
+                        senses: {
+                            let v = senses(t, a, lemmas, false);
+                            if v.len() > 1 { v } else { Vec::new() }
+                        },
                         new: a.map(|a| fresh.contains(&a.lemma)).unwrap_or(false),
                     });
                 }
@@ -852,6 +860,32 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
 /// to teach, and shown like a name.
 pub(crate) fn is_reference(l: &crate::model::Lemma) -> bool {
     l.glosses.first().map(|g| g.starts_with("in reference to")).unwrap_or(false)
+}
+
+/// Every sense a token's spelling can have: the glosses of all its readings that are
+/// words (not names or cross-references), the main reading `first` first, then by DPD
+/// headword (main senses before minor ones). `short` keeps each gloss's first sense only
+/// (before ";"), for tiles and gloss lines. Distinct, at most five.
+fn senses(t: &Tok, first: Option<&Analysis>, lemmas: &[crate::model::Lemma], short: bool) -> Vec<String> {
+    let mut ls: Vec<usize> = t.analyses.iter().map(|a| a.lemma).filter(|&l| !lemmas[l].is_name && !is_reference(&lemmas[l]) && !lemmas[l].glosses.is_empty()).collect();
+    ls.sort_by(|a, b| lemmas[*a].headword.cmp(&lemmas[*b].headword));
+    ls.dedup();
+    if let Some(f) = first {
+        if let Some(p) = ls.iter().position(|&l| l == f.lemma) {
+            let l = ls.remove(p);
+            ls.insert(0, l);
+        }
+    }
+    let mut out: Vec<String> = Vec::new();
+    for l in ls {
+        let g = &lemmas[l].glosses[0];
+        let g = if short { g.split(';').next().unwrap_or(g).trim().to_string() } else { g.trim().to_string() };
+        if !g.is_empty() && !out.contains(&g) {
+            out.push(g);
+        }
+    }
+    out.truncate(5);
+    out
 }
 
 /// The homonym that stands for a word when it is taught: DPD's first-numbered entry with

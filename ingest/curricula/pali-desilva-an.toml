@@ -1,0 +1,11 @@
+# Pāli course for reading the Aṅguttara Nikāya.
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Aṅguttara's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-desilva-an"
+title = "Pāli for the Aṅguttara Nikāya"
+target_text = "suttacentral:an"
+text_name = "the Aṅguttara"

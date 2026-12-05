@@ -669,15 +669,36 @@ fn word_json(i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> serde_jso
 fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &CorpusStats) -> Vec<usize> {
     let lemmas = morph.lemmas();
     let names: HashSet<&str> = lemmas.iter().filter(|l| l.is_name).map(|l| l.citation.as_str()).collect();
-    let mut by_citation: HashMap<&str, (f64, usize)> = HashMap::new();
-    for (i, l) in lemmas.iter().enumerate() {
-        let skip = l.is_name
+    let word = |l: &crate::model::Lemma| {
+        !(l.is_name
             || names.contains(l.citation.as_str())
             || l.glosses.is_empty()
             || l.meta.contains_key("not_a_word")
             || l.meta.contains_key("form_entry")
-            || matches!(l.meta.get("dpd_pos").map(String::as_str), Some("sandhi" | "idiom" | "prefix" | "suffix" | "root"));
-        if skip || stats.lemma_count[i] <= 0.0 {
+            || matches!(l.meta.get("dpd_pos").map(String::as_str), Some("sandhi" | "idiom" | "prefix" | "suffix" | "root")))
+    };
+    let citations: HashSet<&str> = lemmas.iter().map(|l| l.citation.as_str()).collect();
+    // Each lemma's commonest surface form in the text. A word whose commonest form is
+    // really another word (punāti's "puna" is the adverb "again"; ānandati's "ānando" is
+    // the name Ānanda) owes its count to that other word, so it is skipped.
+    let mut top_form: HashMap<usize, (u32, &str)> = HashMap::new();
+    for (form, &c) in &stats.form_count {
+        for a in morph.analyse(form) {
+            let e = top_form.entry(a.lemma).or_insert((0, form.as_str()));
+            if c > e.0 {
+                *e = (c, form.as_str());
+            }
+        }
+    }
+    let borrowed = |i: usize| -> bool {
+        let Some(&(_, f)) = top_form.get(&i) else { return true };
+        let own = lemmas[i].citation.as_str();
+        (f != own && citations.contains(f)) || morph.analyse(f).iter().any(|a| lemmas[a.lemma].is_name || names.contains(lemmas[a.lemma].citation.as_str()))
+    };
+    // Frequency over all homonyms of a headword; the commonest homonym stands for it.
+    let mut by_citation: HashMap<&str, (f64, usize)> = HashMap::new();
+    for (i, l) in lemmas.iter().enumerate() {
+        if !word(l) || stats.lemma_count[i] <= 0.0 {
             continue;
         }
         let e = by_citation.entry(l.citation.as_str()).or_insert((0.0, i));
@@ -686,9 +707,10 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
             e.1 = i;
         }
     }
-    let mut ranked: Vec<(f64, usize)> = by_citation.into_values().filter(|&(_, i)| !st.lemmas.contains(&i)).collect();
+    let known: HashSet<&str> = st.lemmas.iter().map(|&l| lemmas[l].citation.as_str()).collect();
+    let mut ranked: Vec<(f64, usize)> = by_citation.into_iter().filter(|(cit, _)| !known.contains(cit)).map(|(_, v)| v).collect();
     ranked.sort_by(|a, b| b.0.total_cmp(&a.0).then(a.1.cmp(&b.1)));
-    let out: Vec<usize> = ranked.into_iter().take(n).map(|(_, i)| i).collect();
+    let out: Vec<usize> = ranked.into_iter().filter(|&(_, i)| !borrowed(i)).take(n).map(|(_, i)| i).collect();
     for &l in &out {
         st.learn(l, morph);
     }

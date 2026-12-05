@@ -45,7 +45,7 @@ A review takes effect when it is inserted: triggers (`apply_item_review`, `apply
 
 ## Store-ready courses
 
-`curricula.store_ready` (migration 0007) marks a course as ready for the app stores. Bahussuta's store builds (Play Store, App Store) only ask for flagged courses; preview APKs show the whole library. Every course starts unflagged, and only an admin can flip the flag, in the studio's course page (who and when go in `store_ready_by` and `store_ready_at`; re-seeding never touches it). The key is the same public key in both channels, so this decides what store builds fetch, not who can read what.
+`curricula.store_ready` (migration 0008) marks a course as ready for the app stores. Bahussuta's store builds (Play Store, App Store) only ask for flagged courses; preview APKs show the whole library. Every course starts unflagged, and only an admin can flip the flag, in the studio's course page (who and when go in `store_ready_by` and `store_ready_at`; re-seeding never touches it). The key is the same public key in both channels, so this decides what store builds fetch, not who can read what.
 
 `course_readiness` (view) gives each course's review coverage: live items and how many are approved or corrected, lessons and how many have reviewed teaching notes, readings and how many are reviewed. It informs the admin's decision and does not gate it. Suggested bar before flagging: every live item, lesson note and reading reviewed (no `proposed` left), and the course `published`.
 

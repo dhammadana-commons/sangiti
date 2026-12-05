@@ -600,17 +600,10 @@ impl<'a> Generator<'a> {
     pub fn lesson_items(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab, per_direction: usize) -> (Vec<Item>, usize) {
         let mut pool = self.candidates(lesson, earlier, v);
         let available = pool.len();
-        // Only forms the text uses, unless that leaves too few sentences to practise with:
-        // then the best unattested ones top it up (they stay flagged for review).
+        // Only forms the text uses (course-spec: every form shown to a learner is attested;
+        // seed-sql rejects the rest). A small text may then give a lesson fewer sentences.
         const MIN_SENTENCES: usize = 8;
-        let attested = pool.iter().filter(|s| s.attested_forms).count();
-        if attested >= MIN_SENTENCES {
-            pool.retain(|s| s.attested_forms);
-        } else {
-            let mut keep_unattested = MIN_SENTENCES - attested;
-            pool.sort_by(|a, b| b.score.total_cmp(&a.score));
-            pool.retain(|s| s.attested_forms || { let k = keep_unattested > 0; keep_unattested = keep_unattested.saturating_sub(1); k });
-        }
+        pool.retain(|s| s.attested_forms);
         // Every exercise mixes this lesson's new words with words from earlier lessons, so
         // the whole vocabulary keeps being practised (lesson 1 has no earlier words). If the
         // text supports too few such sentences, new-word-only ones fill the gap.
@@ -731,6 +724,8 @@ impl<'a> Generator<'a> {
             tiles.sort();
             tiles.dedup();
             let used = self.stats.form_count.get(&sl.form).copied().unwrap_or(0);
+            // Drills show only forms the text uses.
+            if used == 0 { continue; }
             let checks = vec![
                 Check { name: "form attested".into(), ok: used > 0, detail: format!("{}: {used}× in target text", sl.form) },
                 Check { name: "flags".into(), ok: true, detail: String::new() },

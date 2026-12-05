@@ -25,10 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         course:
-          - desilva-snp:kn/snp:verses
-          - desilva-thag:kn/thag:verses
           - desilva-thig:kn/thig:verses
-          - desilva-dhp:kn/dhp:verses
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable

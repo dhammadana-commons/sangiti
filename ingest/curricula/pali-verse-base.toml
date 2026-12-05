@@ -1,0 +1,169 @@
+# Shared base for the verse books of the Khuddaka Nikāya (Sutta Nipāta, Theragāthā,
+# Therīgāthā). Not a course on its own: each verse course extends this file and sets
+# id, title, target_text and text_name.
+#
+# It reuses the Dhammapada course's grammar sequence, templates, verse reading thresholds
+# and passage phase two, and replaces the explanations that quote the Dhammapada with
+# general ones (`[[lesson_patch]]`, `[[stage_patch]]`). The new texts are our own words. No
+# lines are quoted from the target texts here: the reading units show the real verses.
+# Build each course with --collection kn/<book> --verses.
+
+extends = "pali-desilva-dhp.toml"
+
+[[lesson_patch]]
+number = 7
+explain = """
+The *locative* says **where** or **when**: "in", "on", "at", "among". For -a nouns the singular ends in **-e**, **-asmiṃ** or **-amhi**, the plural in **-esu**.
+
+*vihāre viharati* "he lives in the dwelling"; *samaye* "at the time"; *loke* "in the world". Verse often uses the locative for the place of practice: *vane* "in the forest", *pabbate* "on the mountain". Note that singular *-e* looks like the accusative plural; the verb usually settles it.
+"""
+
+[[lesson_patch]]
+number = 9
+explain = """
+The *absolutive* (also called gerund) describes an action finished **before** the main verb, by the same person: *gāmaṃ gantvā bhikkhuṃ passati* "having gone to the village, he sees the monk". It never changes its ending.
+
+It is made with **-tvā** or **-itvā** on the root (*gantvā*, *passitvā*), or **-ya** after a prefix (*upasaṅkamma* "having approached", *ādāya* "having taken"). Each absolutive takes its own object in the accusative. Verse packs a whole step of a life into one: *pabbajitvā* "having gone forth", *sutvā dhammaṃ* "having heard the teaching". Verse also has older forms in **-tvāna**.
+"""
+
+[[lesson_patch]]
+number = 12
+explain = """
+So far every verb has been third person. The full present tense adds endings for **I / we** and **you / you all**:
+
+- 1st person: **-āmi** "I", **-āma** "we" (*gacchāmi*, *gacchāma*)
+- 2nd person: **-asi** "you", **-atha** "you all" (*gacchasi*, *gacchatha*)
+- 3rd person: **-ati**, **-anti**, as before
+
+Because the ending already says who acts, Pāli usually leaves out the pronoun: *passāmi* is simply "I see". Verse is often spoken in the first person, by someone looking back on their own practice, so you will meet *-āmi* and the first person past (lesson 17) often in {text_name}.
+"""
+
+[[lesson_patch]]
+number = 14
+explain = """
+The *future* inserts **-ss-** (usually **-iss-**) between the base and the present endings: *gacchissati* "he will go", *passissāmi* "I will see", *desessāmi* "I will teach" (with -eti verbs the -e- stays).
+
+| | singular | plural |
+|---|---|---|
+| 3rd | -issati | -issanti |
+| 2nd | -issasi | -issatha |
+| 1st | -issāmi | -issāma |
+
+A few common verbs have short futures: *hoti* → *hessati* / *bhavissati*, *karoti* → *karissati*. In verse, the future often states a resolve: *na punāgamissāmi* "I will not come back".
+"""
+
+[[lesson_patch]]
+number = 15
+explain = """
+The *optative* expresses what **should**, **would** or **might** happen: advice, wishes and "if" clauses. Its sign is **-eyya** before the endings: *gaccheyya* "he should / would go", *passeyyāma* "we might see".
+
+| | singular | plural |
+|---|---|---|
+| 3rd | -eyya | -eyyuṃ |
+| 2nd | -eyyāsi | -eyyātha |
+| 1st | -eyyāmi | -eyyāma |
+
+Verse also uses short optatives: *kayirā* "he should do" (from *karoti*), *siyā* "might be" (from *atthi*). Advice to a practitioner is usually in the optative: *careyya* "he should live", *bhāveyya* "he should develop".
+"""
+
+[[lesson_patch]]
+number = 16
+explain = """
+The *imperative* gives **commands, requests and blessings**. The second person is the one you meet most: singular **-a** or **-āhi** (*gaccha*, *gacchāhi* "go!"), plural **-atha** (*gacchatha* "go, all of you!"). The plural looks like the present 2nd plural; context tells them apart.
+
+The third person **-atu / -antu** means "let him / let them": *sabbe sattā sukhitā hontu* "may all beings be happy". The first person plural **-āma** means "let us".
+
+In verse the imperative is often addressed to oneself or to one's own mind: *bhāvehi* "develop!", *passa* "see!".
+"""
+
+[[lesson_patch]]
+number = 17
+explain = """
+Past events are told in the *aorist*, the simple past. Verses that look back on a life are full of them: *pabbajiṃ* "I went forth", *addasaṃ* "I saw", *ahosiṃ* "I was".
+
+Most verbs form it with an **a-** prefix (often dropped) and **-i** endings:
+
+| | singular | plural |
+|---|---|---|
+| 3rd | -i | -iṃsu |
+| 2nd | -i | -ittha |
+| 1st | -iṃ | -imha |
+
+Some common verbs have their own aorists: *gacchati* → *agamāsi* / *agamā*, *karoti* → *akāsi*, *hoti* → *ahosi*, *passati* → *addasa* / *addasā*. These are in the dictionary under the present-tense verb, and you learn them as part of it.
+"""
+
+[[lesson_patch]]
+number = 22
+explain = """
+The *future passive participle* says what **should** or **must** be done: *kātabba* "to be done", *bhāvetabba* "to be developed", *karaṇīya* "what should be done". It ends in **-tabba** (often **-itabba**) or **-anīya** and agrees with its noun.
+
+The doer goes in the instrumental: *dhammo bhikkhunā sotabbo* "the teaching should be heard by the monk". *Kataṃ karaṇīyaṃ* "done is what had to be done" is how many verses of awakening end.
+"""
+
+[[lesson_patch]]
+number = 27
+explain = """
+Masculines in **-u** include *bhikkhu* "monk", one of the commonest words in the Pāli canon, and *hetu* "cause". Their endings parallel the -i masculines:
+
+| | singular | plural |
+|---|---|---|
+| nominative | -u | -ū, -avo |
+| accusative | -uṃ | -ū, -avo |
+| instrumental, ablative | -unā | -ūhi |
+| dative, genitive | -uno, -ussa | -ūnaṃ |
+| locative | -usmiṃ, -umhi | -ūsu |
+| vocative | -u | -ū, -ave |
+
+So *bhikkhave* is the vocative plural of *bhikkhu*. Masculines in **-ū** (*viññū* "a wise one", *sabbaññū* "the all-knowing one") follow the same pattern.
+"""
+
+[[lesson_patch]]
+number = 28
+explain = """
+Nouns for **doers** and **family members** have two stems, one in **-u** and one in **-ar**: *satthu* / *satthar* "teacher", *pitu* / *pitar* "father", *mātu* / *mātar* "mother".
+
+The nominative singular ends in **-ā**: *satthā* "the teacher", *pitā*, *mātā*. The other cases use the -ar stem (*satthāraṃ* acc.) or the -u stem (*satthu*, *satthuno* gen.). Verses about leaving home name the whole family this way: *mātā pitā ca bhātaro* "mother, father and brothers".
+"""
+
+[[lesson_patch]]
+number = 32
+explain = """
+The demonstratives **ta-** "that, the, he/she/it" and **ima-** "this" have three genders and decline like adjectives with some forms of their own:
+
+- **so** (masc.), **sā** (fem.), **taṃ** (neut.) "that"; plural **te**, **tā**, **tāni**
+- **ayaṃ** (masc. and fem.), **idaṃ** (neut.) "this"; plural **ime**, **imā**, **imāni**
+
+Placed before a noun they work like English "that" or "this": *so bhikkhu* "that monk". On their own they are the third person pronouns: *so gacchati* "he goes". Verse also uses short forms: *naṃ* for *taṃ* "him, it", *tato* "from that, then".
+
+Relative pronouns (*yo*, *yā*, *yaṃ* "who, which") and the relative–correlative sentence (*yo… so…*) are met in the reading passages of phase two.
+"""
+
+[[stage_patch]]
+number = 1
+prefer = []
+explain = """
+Verse repeats itself on purpose: whole lines come back across a chapter, and many verses end with the same refrain. The first readings are verses built from words you already know, so each one you can read pays off many times.
+
+A verse is one unit: read it aloud first, line by line. Find the verb (often at the end of a line), then its subject in the nominative, then everything else by its case ending. Tap a word only after you have tried it.
+
+New here: older absolutives and infinitives in **-tvāna** and **-tuye**, and the *reflexive* (middle) endings **-te**, **-nte**, which in verse usually mean the same as -ti, -nti.
+"""
+
+[[stage_patch]]
+number = 7
+explain = """
+A relative clause starts with a form of **ya-** (*yo*, *yā*, *yaṃ* "who, which", *yathā* "as", *yadā* "when") and is answered by a form of **ta-** (*so*, *taṃ*, *tathā*, *tadā*). Verse uses this frame constantly: *yo… so…* "whoever…, he…". Read the *ya-* clause as a whole, then attach it to the *ta-* word. Readings are now pairs of verses.
+"""
+
+[[stage_patch]]
+number = 9
+title = "Paired verses"
+explain = """
+Verses often come in pairs with the same frame: the second repeats the first with one or two words changed, or answers it. Read the first, then predict the second before you read it. The older past forms called the *imperfect* (*avoca* "said") appear here and mean the same as the aorist.
+"""
+
+[[stage_patch]]
+number = 11
+explain = """
+Verse images are short: *va* or *iva* "like" after the word, *viya* "like", or *yathā… evaṃ…* "as…, so…" across two lines. Read the image, then the point it makes. The *conditional* (*abhavissa* "would have been") also appears.
+"""

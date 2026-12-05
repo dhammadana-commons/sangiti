@@ -1,0 +1,10 @@
+# Pāli course for reading the Sutta Nipāta: the verse course sequence (pali-verse-base.toml,
+# itself the Dhammapada course's grammar sequence with general explanations), with
+# vocabulary, examples and reading units from the Sutta Nipāta's own counts.
+# Build with --collection kn/snp --verses.
+
+extends = "pali-verse-base.toml"
+id = "pli-desilva-snp"
+title = "Pāli for the Sutta Nipāta"
+target_text = "suttacentral:snp"
+text_name = "the Sutta Nipāta"

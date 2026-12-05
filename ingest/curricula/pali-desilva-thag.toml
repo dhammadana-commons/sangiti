@@ -1,0 +1,10 @@
+# Pāli course for reading the Theragāthā: the verse course sequence (pali-verse-base.toml,
+# itself the Dhammapada course's grammar sequence with general explanations), with
+# vocabulary, examples and reading units from the Theragāthā's own counts.
+# Build with --collection kn/thag --verses.
+
+extends = "pali-verse-base.toml"
+id = "pli-desilva-thag"
+title = "Pāli for the Theragāthā"
+target_text = "suttacentral:thag"
+text_name = "the Theragāthā"

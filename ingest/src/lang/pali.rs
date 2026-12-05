@@ -71,7 +71,8 @@ impl BilaraCorpus {
 
     /// As `load`; with `verses`, each verse is one segment. Bilara splits verse texts such as
     /// the Dhammapada into half-lines (`dhp1:1` … `dhp1:6`); a half-line is rarely a sentence,
-    /// so the half-lines of one verse (same id before the `:`) are joined, keeping the first
+    /// so the half-lines of one verse (same id before the `:`, or before the last `.` where
+    /// poems number their verses: `thig5.1:2.1`) are joined, keeping the first
     /// segment id. The work (`text_id`) is then the file, e.g. the chapter `dhp1-20`, which is
     /// also SuttaCentral's page for it.
     pub fn load_with(root: &Path, collection: &str, orth: &dyn Orthography, verses: bool) -> Result<Self> {
@@ -115,12 +116,20 @@ impl BilaraCorpus {
                         continue;
                     }
                     let display = t.nfc().collect::<String>().replace('ṁ', "ṃ").trim().to_string();
-                    if text_id == last_verse {
+                    // The verse is the id before the ':' in the Dhammapada (`dhp1:3`), and
+                    // the part before the last '.' where verses are numbered within a poem,
+                    // as in the Theragāthā, Therīgāthā and Sutta Nipāta (`thig5.1:2.3` is
+                    // half-line 3 of verse 2 of poem 5.1).
+                    let verse = match id.split_once(':') {
+                        Some((_, n)) if n.contains('.') => &id[..id.rfind('.').unwrap()],
+                        _ => text_id,
+                    };
+                    if verse == last_verse {
                         let s = segments.last_mut().unwrap();
                         s.text = format!("{} {}", s.text, orth.normalise(&t));
                         s.display = Some(format!("{} {}", s.display.take().unwrap_or_default(), display));
                     } else {
-                        last_verse = text_id.to_string();
+                        last_verse = verse.to_string();
                         segments.push(Segment { text_id: file_work.clone(), segment_id: id.clone(), text: orth.normalise(&t), display: Some(display) });
                     }
                     continue;

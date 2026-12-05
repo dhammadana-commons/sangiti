@@ -104,37 +104,69 @@ readers; whether they transfer to a classical language read slowly, with a gramm
 hand, is an open question (see below). They are curriculum settings
 (`[reading]` in the curriculum), not code, so they can be tuned.
 
-### Reading stages after the last lesson
+### Phase two: passage units after the last lesson
 
-After lesson 32 come twelve reading stages. Their order follows Gair and Karunatillake's
-*New Pali Course*: we computed which grammar each chapter's readings first use
-(`sangiti-ingest pali-profile`), and unlock it at the matching stage (for example the
-imperfect at stage 9, the conditional at stage 11). Each stage:
+The course is biphasic. Phase one builds sentences for the learner (templates, chosen so
+every form is attested); phase two works on **quotations from the text itself**: the
+learner decodes real passages, and the grammar and vocabulary exercises are built on
+those passages. Phase two runs as units until the learner can read about **90% of the
+MN's running words** (`target_coverage`), not for a fixed number of stages. In the MN
+that takes roughly 3,000 lemmas, against about 450 at the end of the primer; reading
+research puts comfortable reading at 95–98% and adequate reading with support at
+90% (Hu & Nation 2000; Schmitt, Jiang & Grabe 2011).
 
-- adds about 15 **reading words** chosen greedily for what they unlock: the word that
-  makes the most nearly-readable passages readable comes first. This is frequency-first
-  again, but measured in passages gained rather than raw counts;
-- offers longer passages: one segment at first, five consecutive segments by the end,
-  with the gloss allowance growing from 2 to 6 words;
-- has a theme (questions, lists, relative clauses, narrative, similes…) and prefers
-  passages that show it, using marker words such as *seyyathāpi* for similes.
+Each unit runs **teach → read → practise**, like a lesson:
 
-The stage themes and texts are ours; only the stage order comes from the New Pali Course.
+1. **Teach**: a short note and the unit's new words as flashcards and a matching round.
+2. **Read**: the unit's passages in the reader (tap a word for its gloss and grammar).
+3. **Practise** on those same passages (lesson `1000 + unit` in the database):
+   - *decode*: put the words' dictionary meanings in the passage's word order (tiles);
+   - *translate*: write a free translation, then compare it with the word-by-word
+     decoding and grade yourself;
+   - *parse*: what form is this word here (case, number, tense…)?
+   - *gloss*: what does this word mean here?
+   - *lemma*: what is this word's dictionary form?
+   - *cloze*: which form of the word fills the gap in the real sentence?
 
-### What the learner does with an extract
+   Passing (80%) opens the next unit; every answer goes into spaced review with the
+   phase-one exercises, so earlier words keep coming back.
 
-Read it, tap only the words they can't decode (each shows its dictionary form, gloss and
-grammar), and then check their understanding against Bhikkhu Sujato's translation on
-SuttaCentral via the extract's link. Words marked as taught in the current lesson are
-highlighted, so the learner sees the lesson pay off in the real text. This is the
-"I'm learning to read the actual text" moment that keeps people going.
+**Which passages and words.** The first twelve units are reading stages in Gair and
+Karunatillake's *New Pali Course* order: we computed which grammar each chapter's readings
+first use (`sangiti-ingest pali-profile`) and unlock it at the matching stage (for example
+the imperfect at stage 9, the conditional at stage 11). Their 15 words are chosen greedily
+for what they unlock: the word that makes the most nearly-readable passages readable
+comes first. They offer longer passages as they go (one segment at first, up to five),
+with the gloss allowance growing from 2 to 6 words, and have themes (questions, lists,
+relative clauses, narrative, similes) shown by marker words such as *seyyathāpi*. Only
+the stage order comes from the New Pali Course.
+
+After them, units are generated (`pick = "passages"`). Among the MN sentences still
+unread that lack at most three words, the engine takes the one whose missing words are
+commonest in the MN, pre-teaches those words, and repeats until it has about two thirds
+of the unit's 25 words; the passages it took are the unit's anchors, fully readable once
+the unit is learnt. The last third are simply the commonest words still unknown, because
+some very frequent words only occur in sentences that are not yet readable for other
+reasons; teaching them opens those sentences for later units. This keeps frequency first
+while making every unit about real passages.
+
+**Deterministic, no AI on the text.** Every exercise is computed from the analyser and the
+dictionary: the passage is the MN as published, glosses are DPD's, distractors are other
+attested forms of the same word (cloze) or other known words (gloss, lemma). Where a form
+is ambiguous out of context (*purisā*: nominative plural or ablative singular), the options
+contain only one of its readings and never another, so no item depends on a contextual
+judgement the engine can't make. No SuttaCentral text is ever sent to a language model,
+and we don't use SuttaCentral's translations as answers (we only link to them). That is
+why translation is self-graded against the word-by-word decoding: there is no licensed
+reference translation to grade against.
 
 ## The coverage metric
 
-Each lesson and stage records:
+Each lesson and unit records:
 
 - **running words readable**: the share of all word tokens in the MN that the learner
-  knows (lemma and grammar);
+  knows (lemma and grammar); proper names count as known, as in lexical coverage
+  research, since the reader marks them as names;
 - **readable sentences**: how many distinct MN sentences pass the extract rule above.
 
 The app shows these on the path ("You can read 41% of the Majjhima's words and 1,240 of
@@ -183,6 +215,14 @@ follow the brief's minimum-data rule.
 - **Particles are only taught as flashcards.** The 64 commonest particles (*ca*, *na*,
   *ti*, *kho*…) are introduced two per lesson but not drilled in sentences, because the
   templates don't yet place them; reading is where they get practised.
+- **The decoding is a gloss line, not a translation.** Decode and translate items show
+  one dictionary sense per word in Pāli order. That checks recognition, not whether the
+  learner understood the syntax; a scholar-reviewed translation per passage (written by
+  us, not taken from SuttaCentral) would let the app check that too.
+- **Phase two is long.** Reaching 90% of the MN takes over a hundred units of 25 words.
+  That is what the coverage numbers say reading the MN takes; whether learners will
+  stay for it, and whether 85% with a dictionary is enough in practice, is for the
+  measures above to show.
 - **Relative clauses and compounds** are left to the reading stages; De Silva covers
   them only briefly and the sentence engine can't generate them yet.
 - **No listening or speaking.** Pāli is read aloud in chanting traditions; audio would

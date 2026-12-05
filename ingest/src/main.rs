@@ -351,7 +351,7 @@ fn build(
     eprintln!("analysing {} segments…", corpus.segments().len());
     let stats = analyse_corpus(corpus, orth, morph);
     if let Some(b) = &c.bridge {
-        return write_bridge(c, b, corpus, orth, morph, &stats, &sources, out);
+        return write_bridge(c, b, corpus, orth, morph, &stats, &sources, licence, out);
     }
     let vocab = vocab::select(c, morph, &stats);
     if READING_ONLY.load(std::sync::atomic::Ordering::Relaxed) {
@@ -402,9 +402,12 @@ fn build(
     }
 
     std::fs::create_dir_all(out)?;
+    let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
+    if let Some(r) = &readings {
+        all.extend(unit_items(r, &gen.sources, &gen.licence));
+    }
     output::write_items(out, &all)?;
     output::write_vocab(out, &vocab, morph, &stats)?;
-    let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
     let mut intros = sangiti_ingest::intro::lesson_intros(c, corpus, orth, morph, &stats, &vocab);
     if let (Some(r), Some(list)) = (&readings, intros.as_array_mut()) {
         // Reading words join the lesson's new words (flashcards and matching), marked as
@@ -430,6 +433,17 @@ fn build(
     Ok(())
 }
 
+/// Exercises on phase-two passages, with the build's sources and licence.
+fn unit_items(r: &sangiti_ingest::reading::Readings, sources: &[String], licence: &str) -> Vec<sangiti_ingest::generate::Item> {
+    let mut v = r.exercises.clone();
+    for i in &mut v {
+        i.sources = sources.to_vec();
+        i.licence = licence.to_string();
+    }
+    eprintln!("passage exercises: {}", v.len());
+    v
+}
+
 /// A bridge course: readings only (its units are reading stages), plus a short report.
 #[allow(clippy::too_many_arguments)]
 fn write_bridge(
@@ -440,12 +454,15 @@ fn write_bridge(
     morph: &dyn sangiti_ingest::morph::Morphology,
     stats: &sangiti_ingest::freq::CorpusStats,
     sources: &[SourceInfo],
+    licence: &str,
     out: &std::path::Path,
 ) -> Result<()> {
     use std::fmt::Write as _;
     let r = sangiti_ingest::reading::build(c, corpus, orth, morph, stats, &[]).context("bridge needs [reading]")?;
     std::fs::create_dir_all(out)?;
     std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
+    let srcs: Vec<String> = sources.iter().map(|s| format!("{}@{}", s.id, &s.version[..s.version.len().min(12)])).collect();
+    output::write_items(out, &unit_items(&r, &srcs, licence))?;
     let mut rep = String::new();
     writeln!(rep, "# Ingestion report: {}\n", c.title)?;
     writeln!(rep, "Bridge for graduates of `{}` ({}): no grammar lessons; {} units of {} words new to them, each with readings.\n", b.prior, b.prior_title, b.units, b.new_words)?;

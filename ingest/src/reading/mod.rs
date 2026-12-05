@@ -21,6 +21,9 @@ use crate::morph::Morphology;
 use crate::text::{Corpus, Orthography};
 use crate::vocab::LessonVocab;
 use serde::{Deserialize, Serialize};
+
+mod units;
+pub use units::UNIT_LESSON_BASE;
 use std::collections::{BTreeMap, HashMap, HashSet};
 
 /// Grammar categories a learner has to have been taught to read a form.
@@ -61,7 +64,34 @@ pub struct ReadingSpec {
     pub order_source: Option<OrderSource>,
     #[serde(default)]
     pub stage: Vec<ReadingStage>,
+    /// Phase two keeps adding passage units after the configured stages until the learner
+    /// can read this share of the text's running words (or `max_units` is reached).
+    #[serde(default = "d_target")]
+    pub target_coverage: f64,
+    /// Most phase-two units in all (configured stages plus generated ones).
+    #[serde(default = "d_max_units")]
+    pub max_units: usize,
+    /// Words a generated unit pre-teaches (about; a unit's passages decide the exact set).
+    #[serde(default = "d_unit_words")]
+    pub unit_words: usize,
+    /// Anchor passages a generated unit is built on.
+    #[serde(default = "d_unit_passages")]
+    pub unit_passages: usize,
+    /// Share (percent) of a generated unit's words taken by frequency alone rather than from
+    /// its anchor passages.
+    #[serde(default = "d_freq_share")]
+    pub frequency_share_pct: usize,
+    /// Exercises on the real passages of each phase-two unit (see `units.rs`).
+    #[serde(default = "d_true")]
+    pub exercises: bool,
 }
+
+fn d_target() -> f64 { 0.9 }
+fn d_max_units() -> usize { 150 }
+fn d_unit_words() -> usize { 25 }
+fn d_unit_passages() -> usize { 6 }
+fn d_true() -> bool { true }
+fn d_freq_share() -> usize { 34 }
 
 /// A short path into this text for a learner who finished another course of the same
 /// language (`prior`): no grammar lessons, only the words of this text that the prior
@@ -249,6 +279,9 @@ pub struct Readings {
     pub extracts: Vec<Extract>,
     pub coverage: Vec<Coverage>,
     pub stages: Vec<StageOut>,
+    /// Exercises on phase-two passages (written to items.jsonl, not readings.json).
+    #[serde(skip)]
+    pub exercises: Vec<crate::generate::Item>,
 }
 
 struct Tok {
@@ -332,7 +365,13 @@ fn analyse_token(tok: &str, orth: &dyn Orthography, morph: &dyn Morphology) -> V
 
 /// Best reading of a token for display: a known one if any, else the most frequent lemma's.
 fn best<'a>(t: &'a Tok, st: &State, morph: &dyn Morphology, stats: &CorpusStats) -> Option<&'a Analysis> {
-    let key = |a: &&Analysis| (st.knows(a, morph), a.features.is_some(), (stats.lemma_count[a.lemma] * 10.0) as i64);
+    // Different words by frequency; homonyms of one word (same citation form) by DPD's
+    // numbering, which puts the main sense first (samaya 1.1 "time", not 2.1 "learning";
+    // udaka 1.1 "water", not 1.2 "living in water"). Their own counts are artefacts of
+    // how a token's count is split between its readings.
+    let lemmas = morph.lemmas();
+    let word_count = |l: usize| st.groups.get(&lemmas[l].citation).map(|g| g.iter().map(|&x| stats.lemma_count[x]).sum::<f64>()).unwrap_or(stats.lemma_count[l]);
+    let key = |a: &&Analysis| (st.knows(a, morph), a.features.is_some(), (word_count(a.lemma) * 10.0) as i64, std::cmp::Reverse(lemmas[a.lemma].headword.as_str()));
     t.analyses.iter().max_by_key(key)
 }
 
@@ -422,7 +461,9 @@ pub fn build(
         n >= spec.min_tokens && gl <= max_glossed && known as f64 >= share * n as f64
     };
     let measure = |st: &State, phase: u32, unit: u32| -> Coverage {
-        let known = all_tokens.iter().filter(|(s, k)| status(&segs[*s].toks[*k], st, morph) == 0).count();
+        // Proper names count as known, as in lexical coverage research (Nation 2006): the
+        // reader marks them as names and a learner reads them as such.
+        let known = all_tokens.iter().filter(|(s, k)| matches!(status(&segs[*s].toks[*k], st, morph), 0 | 3)).count();
         let r = unique.iter().filter(|&&i| readable(&segs[seg_of_idx[&i]], st, spec.max_glossed, spec.known_share)).count();
         Coverage {
             phase,
@@ -597,22 +638,53 @@ pub fn build(
     }
 
     // ---------------------------------------------------------------- phase two
+    // The configured stages (Gair & Karunatillake order for Pāli, or a bridge's units),
+    // then generated passage units until the learner reads `target_coverage` of the text.
     let mut stages = Vec::new();
-    for stage in &run_stages {
+    let mut exercises = Vec::new();
+    let forms = units::FormIndex::new(morph, stats);
+    let mut share = coverage.last().map(|c: &Coverage| c.token_share).unwrap_or(0.0);
+    let mut k = 0usize;
+    loop {
+        let stage = if k < run_stages.len() {
+            run_stages[k].clone()
+        } else if share < spec.target_coverage && k < spec.max_units {
+            units::generated_stage(k as u32 + 1, spec, c.text_name.as_deref().unwrap_or("this text"), k == run_stages.len())
+        } else {
+            break;
+        };
+        k += 1;
         for u in &stage.unlock {
             if let Some((k, v)) = u.split_once('=') {
                 st.grammar.insert((k.trim().into(), v.trim().into()));
             }
         }
         let max_gl = stage.max_glossed.unwrap_or(spec.max_glossed);
-        let share = stage.known_share.unwrap_or(spec.known_share);
-        // Reading vocabulary, greedily: the word that would make the most near-readable
-        // passages readable, ties to the more frequent; recomputed after each pick.
-        let fresh = if stage.pick.as_deref() == Some("frequency") {
-            frequent_words(stage.new_words, &mut st, morph, stats, &c.vocabulary)
-        } else {
-            greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary)
+        let share_req = stage.known_share.unwrap_or(spec.known_share);
+        // Reading vocabulary. "passages": the words missing from the nearly readable
+        // passages whose missing words are commonest in the text (the passages become the
+        // unit's anchors); "frequency": the commonest words not yet known; default
+        // "unlock": the word that makes the most near-readable passages readable, ties to
+        // the more frequent, recomputed after each pick.
+        let mut anchors: Vec<Vec<usize>> = Vec::new();
+        let fresh = match stage.pick.as_deref() {
+            Some("frequency") => frequent_words(stage.new_words, &mut st, morph, stats, &c.vocabulary),
+            Some("passages") => {
+                // Most of the unit's words come from its anchor passages; the rest are the
+                // commonest words still unknown, which often only occur in sentences that
+                // are not yet readable for other reasons (they open them up for later units).
+                let by_passage = stage.new_words - stage.new_words * spec.frequency_share_pct / 100;
+                let (mut w, a) = passage_words(by_passage, &mut st, &segs, &unique, &seg_of_idx, &occurrences, &assigned, spec, morph, stats, &c.vocabulary);
+                anchors = a.into_iter().map(|s| vec![s]).collect();
+                let rest = stage.new_words.saturating_sub(w.len());
+                w.extend(frequent_words(rest, &mut st, morph, stats, &c.vocabulary));
+                w
+            }
+            _ => greedy_words(stage.new_words, max_gl, &mut st, &segs, &unique, &seg_of_idx, &occurrences, spec, morph, stats, &c.vocabulary),
         };
+        if fresh.is_empty() {
+            break; // nothing left to teach
+        }
         let words = fresh.clone();
         stages.push(StageOut {
             number: stage.number,
@@ -621,7 +693,8 @@ pub fn build(
             follows: stage.follows.clone(),
             words: words.iter().map(|&i| word_json(i, morph, stats)).collect(),
         });
-        // Passages: runs of `segments` consecutive segments of one work, all readable.
+        // Passages: the unit's anchors first, then runs of `segments` consecutive segments
+        // of one work, all readable.
         let mut cands: Vec<Vec<usize>> = Vec::new();
         let n = stage.segments.max(1);
         for start in 0..segs.len() {
@@ -636,22 +709,73 @@ pub fn build(
             if n == 1 && (!unique.contains(&segs[start].idx) || assigned.contains(&start)) {
                 continue;
             }
-            if (start..end).all(|k| readable(&segs[k], &st, max_gl, share) || (segs[k].toks.len() < spec.min_tokens && !segs[k].opaque && segs[k].toks.iter().all(|t| matches!(status(t, &st, morph), 0 | 3)))) {
+            if (start..end).all(|k| readable(&segs[k], &st, max_gl, share_req) || (segs[k].toks.len() < spec.min_tokens && !segs[k].opaque && segs[k].toks.iter().all(|t| matches!(status(t, &st, morph), 0 | 3)))) {
                 cands.push((start..end).collect());
             }
         }
         // Never offer the same opening segment twice across stages.
-        cands.retain(|m| !assigned.contains(&m[0]) || n > 1);
+        cands.retain(|m| (!assigned.contains(&m[0]) || n > 1) && !anchors.iter().any(|a| a[0] == m[0]));
         let fresh: HashSet<usize> = fresh.into_iter().collect();
-        let picked = choose(cands, stage.passages, &fresh, &st, &stage.prefer);
-        for (p, m) in picked.into_iter().enumerate() {
+        anchors.retain(|m| readable(&segs[m[0]], &st, max_gl, share_req));
+        let mut picked = choose(anchors, stage.passages, &fresh, &st, &stage.prefer);
+        if picked.len() < stage.passages {
+            picked.extend(choose(cands, stage.passages - picked.len(), &fresh, &st, &stage.prefer));
+        }
+        let mut unit_extracts = Vec::new();
+        for (p, m) in picked.iter().enumerate() {
             assigned.insert(m[0]);
             let id = format!("{}-r2-s{}-{}", c.id, stage.number, segs_src[segs[m[0]].idx].segment_id);
-            extracts.push(make(id, 2, stage.number, p as u32 + 1, &m, &st, &fresh));
+            let e = make(id, 2, stage.number, p as u32 + 1, m, &st, &fresh);
+            unit_extracts.push((e.clone(), m.clone()));
+            extracts.push(e);
         }
-        coverage.push(measure(&st, 2, stage.number));
+        if spec.exercises {
+            let ctx = units::Ctx { c, morph, stats, forms: &forms, st: &st, segs: &segs, fresh: &fresh };
+            exercises.extend(units::exercises(&ctx, stage.number, &unit_extracts));
+        }
+        let cv = measure(&st, 2, stage.number);
+        share = cv.token_share;
+        coverage.push(cv);
     }
-    Some(Readings { extracts, coverage, stages, lesson_words })
+    if std::env::var("SANGITI_COVERAGE_DEBUG").is_ok() {
+        // Why the remaining running words are not known, by category.
+        let mut why: BTreeMap<String, u32> = BTreeMap::new();
+        let mut top: HashMap<String, u32> = HashMap::new();
+        for (s, k) in &all_tokens {
+            let t = &segs[*s].toks[*k];
+            let cat = match status(t, &st, morph) {
+                0 => continue,
+                2 => "opaque".to_string(),
+                3 => "name".to_string(),
+                _ => {
+                    if t.analyses.iter().any(|a| st.lemmas.contains(&a.lemma)) {
+                        let a = t.analyses.iter().find(|a| st.lemmas.contains(&a.lemma)).unwrap();
+                        let f = a.features.as_ref().map(|f| f.iter().filter(|(k, v)| GRAMMAR_KEYS.contains(&k.as_str()) && !st.grammar.contains(&(k.to_string(), v.to_string()))).map(|(k, v)| format!("{k}={v}")).collect::<Vec<_>>().join(",")).unwrap_or_default();
+                        format!("grammar:{f}")
+                    } else {
+                        let l = &lemmas[t.analyses[0].lemma];
+                        if l.glosses.is_empty() { "no gloss".into() } else if l.meta.contains_key("not_a_word") { format!("not_a_word:{}", l.meta.get("dpd_pos").cloned().unwrap_or_default()) } else {
+                            let ok = t.analyses.iter().any(|a| st.grammar_ok(a));
+                            *top.entry(format!("{} [{}] {}", l.citation, t.form, if ok { "" } else { "GRAMMAR" })).or_default() += 1;
+                            "unlearnt word".into()
+                        }
+                    }
+                }
+            };
+            *why.entry(cat).or_default() += 1;
+        }
+        let mut v: Vec<_> = why.into_iter().collect();
+        v.sort_by(|a, b| b.1.cmp(&a.1));
+        for (k, n) in v.iter().take(40) {
+            eprintln!("unknown {:6.2}% {n:>6} {k}", 100.0 * *n as f64 / all_tokens.len() as f64);
+        }
+        let mut t: Vec<_> = top.into_iter().collect();
+        t.sort_by(|a, b| b.1.cmp(&a.1));
+        for (k, n) in t.iter().take(60) {
+            eprintln!("unlearnt {n:>5} {k}");
+        }
+    }
+    Some(Readings { extracts, coverage, stages, lesson_words, exercises })
 }
 
 fn word_json(i: usize, morph: &dyn Morphology, stats: &CorpusStats) -> serde_json::Value {
@@ -677,6 +801,7 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
         .collect();
     let word = |l: &crate::model::Lemma| {
         !(is_name(l)
+            || is_reference(l)
             || names.contains(l.citation.as_str())
             || l.glosses.is_empty()
             || l.meta.contains_key("not_a_word")
@@ -701,7 +826,7 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
         let own = lemmas[i].citation.as_str();
         (f != own && citations.contains(f)) || morph.analyse(f).iter().any(|a| is_name(&lemmas[a.lemma]) || names.contains(lemmas[a.lemma].citation.as_str()))
     };
-    // Frequency over all homonyms of a headword; the commonest homonym stands for it.
+    // Frequency over all homonyms of a headword; the first-numbered (DPD's main sense) stands for it.
     let mut by_citation: HashMap<&str, (f64, usize)> = HashMap::new();
     for (i, l) in lemmas.iter().enumerate() {
         if !word(l) || stats.lemma_count[i] <= 0.0 {
@@ -709,7 +834,7 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
         }
         let e = by_citation.entry(l.citation.as_str()).or_insert((0.0, i));
         e.0 += stats.lemma_count[i];
-        if stats.lemma_count[i] > stats.lemma_count[e.1] {
+        if l.headword < lemmas[e.1].headword {
             e.1 = i;
         }
     }
@@ -721,6 +846,129 @@ fn frequent_words(n: usize, st: &mut State, morph: &dyn Morphology, stats: &Corp
         st.learn(l, morph);
     }
     out
+}
+
+/// A dictionary entry that only points to a text ("in reference to MN143 …"): not a word
+/// to teach, and shown like a name.
+pub(crate) fn is_reference(l: &crate::model::Lemma) -> bool {
+    l.glosses.first().map(|g| g.starts_with("in reference to")).unwrap_or(false)
+}
+
+/// The homonym that stands for a word when it is taught: DPD's first-numbered entry with
+/// the same citation form that is a real word (udaka 1.1 "water" for udaka 1.2 "living in
+/// water"; ariya 1 "noble" for ariya 2).
+fn main_sense(l: usize, st: &State, lemmas: &[crate::model::Lemma]) -> usize {
+    st.groups
+        .get(&lemmas[l].citation)
+        .into_iter()
+        .flatten()
+        .copied()
+        .filter(|&x| !lemmas[x].is_name && !is_reference(&lemmas[x]) && !lemmas[x].glosses.is_empty())
+        .min_by(|a, b| lemmas[*a].headword.cmp(&lemmas[*b].headword))
+        .unwrap_or(l)
+}
+
+/// Passage-driven word choice for a generated unit. Among the segments still unread that
+/// lack only a few words (at most three, all fixable by learning a word, not grammar), take
+/// the one whose missing words are commonest in the text (averaged, so short gaps of common
+/// words beat long gaps), learn those words, and repeat until about `n` words are learnt.
+/// Returns the words and the segments chosen (the unit's anchor passages), which are now
+/// fully readable.
+#[allow(clippy::too_many_arguments)]
+fn passage_words(
+    n: usize,
+    st: &mut State,
+    segs: &[Seg],
+    unique: &[usize],
+    seg_of_idx: &HashMap<usize, usize>,
+    occurrences: &HashMap<usize, u32>,
+    assigned: &HashSet<usize>,
+    spec: &ReadingSpec,
+    morph: &dyn Morphology,
+    stats: &CorpusStats,
+    ov: &crate::curriculum::VocabularyOverrides,
+) -> (Vec<usize>, Vec<usize>) {
+    let lemmas = morph.lemmas();
+    let excluded: HashSet<&str> = lemmas.iter().filter(|l| ov.exclude.iter().any(|x| *x == l.headword || *x == l.citation)).map(|l| l.citation.as_str()).collect();
+    let group_count = |st: &State, l: usize| -> f64 {
+        if lemmas[l].meta.contains_key("form_entry") {
+            return stats.lemma_count[l];
+        }
+        st.groups.get(&lemmas[l].citation).map(|g| g.iter().map(|&x| stats.lemma_count[x]).sum()).unwrap_or(stats.lemma_count[l])
+    };
+    // The word a reader needs for an unknown token, as in `greedy_words`.
+    let need = |st: &State, t: &Tok| -> Option<usize> {
+        let entry = |a: &Analysis| lemmas[a.lemma].meta.contains_key("form_entry") && lemmas[a.lemma].citation == t.form;
+        t.analyses
+            .iter()
+            // A token whose likeliest reading is a name never gets here (status 3), so a
+            // common word spelt like a name (udaka "water", Udaka Rāmaputta) is learnable.
+            .filter(|a| (!lemmas[a.lemma].meta.contains_key("not_a_word") || entry(a)) && !st.lemmas.contains(&a.lemma) && !lemmas[a.lemma].is_name && !is_reference(&lemmas[a.lemma]) && !excluded.contains(lemmas[a.lemma].citation.as_str()) && !lemmas[a.lemma].glosses.is_empty() && st.grammar_ok(a))
+            // The commonest word over all its homonyms, then its first-numbered homonym,
+            // DPD's main sense (ariya 1 "noble", not ariya 5 "speaker of an Indo-Aryan
+            // language").
+            .max_by(|a, b| group_count(st, a.lemma).total_cmp(&group_count(st, b.lemma)).then(lemmas[b.lemma].headword.cmp(&lemmas[a.lemma].headword)))
+            .map(|a| a.lemma)
+    };
+    let mut words = Vec::new();
+    let mut anchors = Vec::new();
+    let mut used: HashSet<usize> = HashSet::new();
+    while words.len() < n {
+        let mut best_seg: Option<(f64, usize, Vec<usize>)> = None;
+        for &i in unique {
+            let si = seg_of_idx[&i];
+            let s = &segs[si];
+            if assigned.contains(&si) || used.contains(&si) || s.opaque || s.toks.len() < spec.min_tokens || s.toks.len() > spec.max_tokens {
+                continue;
+            }
+            let mut missing: Vec<usize> = Vec::new();
+            let mut ok = true;
+            for t in &s.toks {
+                if status(t, st, morph) != 1 {
+                    continue;
+                }
+                match need(st, t) {
+                    Some(l) => {
+                        if !missing.contains(&l) {
+                            missing.push(l)
+                        }
+                    }
+                    None => {
+                        ok = false;
+                        break;
+                    }
+                }
+                if missing.len() > 3 {
+                    ok = false;
+                    break;
+                }
+            }
+            if !ok || missing.is_empty() || words.len() + missing.len() > n + 2 {
+                continue;
+            }
+            let avg = missing.iter().map(|&l| group_count(st, l)).sum::<f64>() / missing.len() as f64;
+            let occ = occurrences.get(&i).copied().unwrap_or(1).min(5) as f64;
+            let score = avg * (1.0 + 0.1 * occ);
+            if best_seg.as_ref().map(|b| score > b.0).unwrap_or(true) {
+                best_seg = Some((score, si, missing));
+            }
+        }
+        let Some((_, si, missing)) = best_seg else { break };
+        let mut seen: HashSet<&str> = HashSet::new();
+        for l in missing {
+            // One entry per word (udakaṃ and udako are one word), shown as its main sense.
+            if !seen.insert(lemmas[l].citation.as_str()) {
+                continue;
+            }
+            let shown = main_sense(l, st, lemmas);
+            st.learn(shown, morph);
+            st.learn(l, morph);
+            words.push(shown);
+        }
+        used.insert(si);
+        anchors.push(si);
+    }
+    (words, anchors)
 }
 
 fn greedy_words(

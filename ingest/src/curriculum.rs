@@ -222,6 +222,12 @@ pub const PERSON_VALUES: &[&str] = &["1st", "2nd", "3rd"];
 impl Curriculum {
     pub fn load(path: &Path) -> Result<Self> {
         let mut value = load_value(path, 0)?;
+        // A course that extends another can change single lessons or reading stages without
+        // copying the whole list: each `[[lesson_patch]]` / `[[stage_patch]]` names a
+        // `number` and sets the fields it gives (e.g. a verse course reusing the
+        // Dhammapada's sequence with explanations that suit its own text).
+        apply_patches(&mut value, "lesson_patch", &["lesson"])?;
+        apply_patches(&mut value, "stage_patch", &["reading", "stage"])?;
         // `text_name` (e.g. "the Majjhima") fills `{text_name}` / `{Text_name}` in teaching
         // text, so a shared lesson sequence can name each course's own text.
         if let Some(name) = value.get("text_name").and_then(|v| v.as_str()).map(str::to_string) {
@@ -301,6 +307,29 @@ fn load_value(path: &Path, depth: usize) -> Result<toml::Value> {
     let mut base = load_value(&base_path, depth + 1)?;
     merge(&mut base, v);
     Ok(base)
+}
+
+fn apply_patches(value: &mut toml::Value, key: &str, path: &[&str]) -> Result<()> {
+    let Some(patches) = value.as_table_mut().and_then(|t| t.remove(key)) else { return Ok(()) };
+    let patches = patches.as_array().cloned().with_context(|| format!("[[{key}]] must be an array of tables"))?;
+    let mut target = Some(&mut *value);
+    for p in path {
+        target = target.and_then(|v| v.get_mut(*p));
+    }
+    let list = target.and_then(|v| v.as_array_mut()).with_context(|| format!("[[{key}]]: nothing to patch"))?;
+    for patch in patches {
+        let fields = patch.as_table().with_context(|| format!("[[{key}]] entries must be tables"))?;
+        let n = fields.get("number").and_then(|x| x.as_integer()).with_context(|| format!("[[{key}]] needs a number"))?;
+        let entry = list
+            .iter_mut()
+            .find(|e| e.get("number").and_then(|x| x.as_integer()) == Some(n))
+            .with_context(|| format!("[[{key}]]: no entry numbered {n}"))?;
+        let entry = entry.as_table_mut().unwrap();
+        for (k, v) in fields {
+            entry.insert(k.clone(), v.clone());
+        }
+    }
+    Ok(())
 }
 
 fn fill(v: &mut toml::Value, name: &str, cap: &str) {

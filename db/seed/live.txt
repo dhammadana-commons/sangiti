@@ -17,3 +17,7 @@ pli-desilva-vinaya.sql
 pli-bridge-mn-vinaya.sql
 pli-desilva-dhp.sql
 pli-desilva-mn.sql
+pli-desilva-snp.sql
+pli-desilva-thag.sql
+pli-desilva-thig.sql
+archive.sql

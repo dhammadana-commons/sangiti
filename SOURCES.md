@@ -29,15 +29,15 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Text | Folder | Words | Lemmatised | Distinct unknown forms | Status |
 | --- | --- | ---: | ---: | ---: | --- |
 | Majjhima Nikāya | `mn` | 239,565 | 99.0% | 710 | Course live |
-| Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Course built, plus bridge from MN |
-| Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Course built, plus bridge from MN |
-| Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN |
+| Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
+| Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
+| Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
 | Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
-| Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
-| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Course built, plus bridge from MN |
-| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Course built, plus bridge from MN |
-| Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
-| Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Verse: needs its own course like the Dhammapada's (a Majjhima graduate knows 45–50% of its words; no verse readable from a bridge) |
+| Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Verse course built (pali-verse-base.toml: the Dhammapada sequence, read verse by verse); hidden for now (docs/archive.md) |
+| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
+| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
+| Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Verse course built (pali-verse-base.toml: the Dhammapada sequence, read verse by verse); hidden for now (docs/archive.md) |
+| Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Verse course built (pali-verse-base.toml: the Dhammapada sequence, read verse by verse); hidden for now (docs/archive.md) |
 | Vimānavatthu | `kn/vv` | 12,363 | 87.3% | 924 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Petavatthu | `kn/pv` | 10,384 | 91.3% | 681 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Jātaka (verses) | `kn/ja` | 87,030 | 87.6% | 8089 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
@@ -51,7 +51,7 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Nettippakaraṇa | `kn/ne` | 27,408 | 92.7% | 1267 | Gap: exegetical prose; unknown forms not yet inspected |
 | Peṭakopadesa | `kn/pe` | 32,854 | 91.0% | 2227 | Gap: exegetical prose; unknown forms not yet inspected |
 | Milindapañha | `kn/mil` | 70,317 | 91.9% | 4291 | Gap: exegetical prose; unknown forms not yet inspected |
-| Vinaya Piṭaka (all) | `vinaya` | 409,978 | 98.8% | 2050 | Course built, plus bridge from MN |
+| Vinaya Piṭaka (all) | `vinaya` | 409,978 | 98.8% | 2050 | Course built, plus bridge from MN; hidden for now (docs/archive.md) |
 | Dhammasaṅgaṇī | `abhidhamma/ds` | 50,143 | 91.0% | 806 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Vibhaṅga | `abhidhamma/vb` | 74,692 | 90.6% | 1345 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Dhātukathā | `abhidhamma/dt` | 16,136 | 89.7% | 175 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |

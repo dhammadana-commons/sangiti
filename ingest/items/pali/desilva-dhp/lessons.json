@@ -2444,43 +2444,43 @@
         "pos": "particle"
       },
       {
-        "count": 1.0,
-        "gloss": "badly directed",
-        "headword": "micchāpaṇihita",
-        "lemma": "dpd:52616",
+        "count": 34.0,
+        "gloss": "him I",
+        "headword": "tamahaṃ",
+        "lemma": "dpd:30024",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 18.0,
+        "gloss": "say",
+        "headword": "brūti",
+        "lemma": "dpd:49091",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "homeless wanderer",
+        "headword": "anāgāra",
+        "lemma": "dpd:3920",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "exhausted craving for becoming",
+        "headword": "taṇhābhavaparikkhīṇa",
+        "lemma": "dpd:29382",
         "pos": "adjective",
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "enemy",
-        "headword": "verī",
-        "lemma": "dpd:70455",
+        "count": 3.0,
+        "gloss": "thirst",
+        "headword": "taṇhā",
+        "lemma": "dpd:29349",
         "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 30.0,
-        "gloss": "monk",
-        "headword": "bhikkhu",
-        "lemma": "dpd:49885",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 11.0,
-        "gloss": "be said to be",
-        "headword": "vuccati",
-        "lemma": "dpd:69965",
-        "pos": "verb",
-        "reading": true
-      },
-      {
-        "count": 0.0,
-        "gloss": "show",
-        "headword": "pamuñcati",
-        "lemma": "dpd:42729",
-        "pos": "verb",
         "reading": true
       }
     ]
@@ -2608,11 +2608,11 @@
         "pos": "particle"
       },
       {
-        "count": 0.0,
-        "gloss": "soft thing",
-        "headword": "maddava",
-        "lemma": "dpd:51031",
-        "pos": "noun",
+        "count": 1.0,
+        "gloss": "exhausted existence in the realm of sense desire",
+        "headword": "kāmabhavaparikkhīṇa",
+        "lemma": "dpd:21017",
+        "pos": "adjective",
         "reading": true
       },
       {
@@ -2633,17 +2633,17 @@
       },
       {
         "count": 1.0,
-        "gloss": "improper deed",
-        "headword": "akaraṇa",
-        "lemma": "dpd:72523",
-        "pos": "noun",
+        "gloss": "badly directed",
+        "headword": "micchāpaṇihita",
+        "lemma": "dpd:52616",
+        "pos": "adjective",
         "reading": true
       },
       {
-        "count": 13.0,
-        "gloss": "wise",
-        "headword": "paṇḍita",
-        "lemma": "dpd:41608",
+        "count": 1.0,
+        "gloss": "enemy",
+        "headword": "verī",
+        "lemma": "dpd:70455",
         "pos": "noun",
         "reading": true
       }
@@ -2797,6 +2797,22 @@
         "pos": "particle"
       },
       {
+        "count": 1.0,
+        "gloss": "improper deed",
+        "headword": "akaraṇa",
+        "lemma": "dpd:72523",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 30.0,
+        "gloss": "monk",
+        "headword": "bhikkhu",
+        "lemma": "dpd:49885",
+        "pos": "noun",
+        "reading": true
+      },
+      {
         "count": 13.0,
         "gloss": "be",
         "headword": "hoti",
@@ -2805,19 +2821,11 @@
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "foolishness",
-        "headword": "bālya",
-        "lemma": "dpd:48311",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "imagining wise",
-        "headword": "paṇḍitamānī",
-        "lemma": "dpd:73974",
-        "pos": "adjective",
+        "count": 11.0,
+        "gloss": "be said to be",
+        "headword": "vuccati",
+        "lemma": "dpd:69965",
+        "pos": "verb",
         "reading": true
       },
       {
@@ -2825,14 +2833,6 @@
         "gloss": "bad deeds",
         "headword": "pāpaka",
         "lemma": "dpd:74587",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 10.0,
-        "gloss": "mind",
-        "headword": "manas",
-        "lemma": "dpd:51099",
         "pos": "noun",
         "reading": true
       }
@@ -2979,6 +2979,14 @@
         "reading": true
       },
       {
+        "count": 10.0,
+        "gloss": "mind",
+        "headword": "manas",
+        "lemma": "dpd:51099",
+        "pos": "noun",
+        "reading": true
+      },
+      {
         "count": 3.0,
         "gloss": "love",
         "headword": "ratī",
@@ -3000,14 +3008,6 @@
         "headword": "suparisaṃvuta",
         "lemma": "dpd:64087",
         "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 4.0,
-        "gloss": "be settled",
-        "headword": "sammati",
-        "lemma": "dpd:60720",
-        "pos": "verb",
         "reading": true
       }
     ]
@@ -3216,6 +3216,22 @@
         "pos": "particle"
       },
       {
+        "count": 13.0,
+        "gloss": "wise",
+        "headword": "paṇḍita",
+        "lemma": "dpd:41608",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "be settled",
+        "headword": "sammati",
+        "lemma": "dpd:60720",
+        "pos": "verb",
+        "reading": true
+      },
+      {
         "count": 1.0,
         "gloss": "the same",
         "headword": "tādī",
@@ -3236,22 +3252,6 @@
         "gloss": "good conduct",
         "headword": "sucarita",
         "lemma": "dpd:63655",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "could there be?",
-        "headword": "siyā",
-        "lemma": "dpd:62983",
-        "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 6.0,
-        "gloss": "Gotama's disciple",
-        "headword": "gotamasāvaka",
-        "lemma": "dpd:25278",
         "pos": "noun",
         "reading": true
       }
@@ -3390,43 +3390,43 @@
         "pos": "particle"
       },
       {
-        "count": 3.0,
-        "gloss": "wide awake",
-        "headword": "suppabuddhaṃ",
-        "lemma": "dpd:64167",
+        "count": 1.0,
+        "gloss": "could there be?",
+        "headword": "siyā",
+        "lemma": "dpd:62983",
         "pos": "particle",
         "reading": true
       },
       {
-        "count": 2.0,
-        "gloss": "regular",
-        "headword": "nicca",
-        "lemma": "dpd:80607",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
         "count": 0.0,
-        "gloss": "mindfulness",
-        "headword": "sati",
-        "lemma": "dpd:57616",
-        "pos": "noun",
+        "gloss": "should jump",
+        "headword": "attānaṃ",
+        "lemma": "dpd:2573",
+        "pos": "particle",
         "reading": true
       },
       {
         "count": 3.0,
-        "gloss": "non-violence",
-        "headword": "ahiṃsā",
-        "lemma": "dpd:10917",
+        "gloss": "arrowmaker",
+        "headword": "usukāra",
+        "lemma": "dpd:17098",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "wood",
+        "headword": "dāru",
+        "lemma": "dpd:32333",
         "pos": "noun",
         "reading": true
       },
       {
         "count": 1.0,
-        "gloss": "immersed in the teaching",
-        "headword": "dhammagata",
-        "lemma": "dpd:34668",
-        "pos": "adjective",
+        "gloss": "virtuous person",
+        "headword": "subbata",
+        "lemma": "dpd:64201",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -3557,35 +3557,35 @@
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "immersed in the Buddha",
-        "headword": "buddhagata",
-        "lemma": "dpd:48518",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "in reference to MN119 Kāyagatāsatisutta",
-        "headword": "kāyagata",
-        "lemma": "dpd:83039",
+        "count": 8.0,
+        "gloss": "alertness",
+        "headword": "appamāda",
+        "lemma": "dpd:6981",
         "pos": "noun",
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "immersed in the community",
-        "headword": "saṅghagata",
-        "lemma": "dpd:56995",
-        "pos": "adjective",
+        "count": 2.0,
+        "gloss": "hurt",
+        "headword": "hanati",
+        "lemma": "dpd:77708",
+        "pos": "verb",
         "reading": true
       },
       {
-        "count": 0.0,
-        "gloss": "meditation",
-        "headword": "bhāvanā",
-        "lemma": "dpd:83379",
+        "count": 7.0,
+        "gloss": "death",
+        "headword": "maccu",
+        "lemma": "dpd:50621",
         "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "kill",
+        "headword": "ghātayati",
+        "lemma": "dpd:25578",
+        "pos": "verb",
         "reading": true
       }
     ]
@@ -3713,43 +3713,43 @@
         "pos": "particle"
       },
       {
-        "count": 8.0,
-        "gloss": "alertness",
-        "headword": "appamāda",
-        "lemma": "dpd:6981",
-        "pos": "noun",
+        "count": 1.0,
+        "gloss": "thirst",
+        "headword": "tasati",
+        "lemma": "dpd:30136",
+        "pos": "verb",
         "reading": true
       },
       {
-        "count": 0.0,
-        "gloss": "should jump",
-        "headword": "attānaṃ",
-        "lemma": "dpd:2573",
-        "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 3.0,
-        "gloss": "arrowmaker",
-        "headword": "usukāra",
-        "lemma": "dpd:17098",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 2.0,
-        "gloss": "wood",
-        "headword": "dāru",
-        "lemma": "dpd:32333",
-        "pos": "noun",
+        "count": 14.0,
+        "gloss": "this",
+        "headword": "ima",
+        "lemma": "dpd:13779",
+        "pos": "pronoun",
         "reading": true
       },
       {
         "count": 1.0,
-        "gloss": "virtuous person",
-        "headword": "subbata",
-        "lemma": "dpd:64201",
-        "pos": "noun",
+        "gloss": "higher",
+        "headword": "para",
+        "lemma": "dpd:42860",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "of great fruit",
+        "headword": "mahapphala",
+        "lemma": "dpd:51609",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "ruined by weeds",
+        "headword": "tiṇadosa",
+        "lemma": "dpd:30532",
+        "pos": "adjective",
         "reading": true
       }
     ]
@@ -3861,42 +3861,42 @@
       },
       {
         "count": 1.0,
-        "gloss": "higher",
-        "headword": "para",
-        "lemma": "dpd:42860",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 14.0,
-        "gloss": "this",
-        "headword": "ima",
-        "lemma": "dpd:13779",
-        "pos": "pronoun",
-        "reading": true
-      },
-      {
-        "count": 5.0,
-        "gloss": "of great fruit",
-        "headword": "mahapphala",
-        "lemma": "dpd:51609",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
-        "count": 4.0,
-        "gloss": "ruined by weeds",
-        "headword": "tiṇadosa",
-        "lemma": "dpd:30532",
+        "gloss": "virtuous",
+        "headword": "dhammacārī",
+        "lemma": "dpd:34691",
         "pos": "adjective",
         "reading": true
       },
       {
         "count": 1.0,
-        "gloss": "virtuous",
-        "headword": "dhammacārī",
-        "lemma": "dpd:34691",
+        "gloss": "misconduct",
+        "headword": "duccarita",
+        "lemma": "dpd:33061",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "rejected",
+        "headword": "uttiṭṭha",
+        "lemma": "dpd:77728",
         "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "wary",
+        "headword": "appamatta",
+        "lemma": "dpd:74969",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "saint",
+        "headword": "vītarāga",
+        "lemma": "dpd:69815",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -4049,43 +4049,43 @@
         "pos": "particle"
       },
       {
-        "count": 7.0,
-        "gloss": "death",
-        "headword": "maccu",
-        "lemma": "dpd:50621",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 2.0,
-        "gloss": "hurt",
-        "headword": "hanati",
-        "lemma": "dpd:77708",
-        "pos": "verb",
-        "reading": true
-      },
-      {
-        "count": 2.0,
-        "gloss": "kill",
-        "headword": "ghātayati",
-        "lemma": "dpd:25578",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 1.0,
-        "gloss": "misconduct",
-        "headword": "duccarita",
-        "lemma": "dpd:33061",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "rejected",
-        "headword": "uttiṭṭha",
-        "lemma": "dpd:77728",
+        "gloss": "ruined by desire",
+        "headword": "rāgadosa",
+        "lemma": "dpd:54798",
         "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "who has made merit",
+        "headword": "katapuñña",
+        "lemma": "dpd:19635",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "benefit of both",
+        "headword": "ubhayattha",
+        "lemma": "dpd:16852",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "good destination",
+        "headword": "suggati",
+        "lemma": "dpd:63641",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "having seen",
+        "headword": "disvā",
+        "lemma": "dpd:32674",
+        "pos": "other",
         "reading": true
       }
     ]
@@ -4254,27 +4254,27 @@
         "reading": true
       },
       {
-        "count": 2.0,
-        "gloss": "benefit of both",
-        "headword": "ubhayattha",
-        "lemma": "dpd:16852",
+        "count": 1.0,
+        "gloss": "wrong-doer",
+        "headword": "pāpakārī",
+        "lemma": "dpd:45594",
         "pos": "noun",
         "reading": true
       },
       {
-        "count": 3.0,
-        "gloss": "who has made merit",
-        "headword": "katapuñña",
-        "lemma": "dpd:19635",
-        "pos": "adjective",
+        "count": 5.0,
+        "gloss": "state of misery",
+        "headword": "duggati",
+        "lemma": "dpd:33035",
+        "pos": "noun",
         "reading": true
       },
       {
-        "count": 2.0,
-        "gloss": "good destination",
-        "headword": "suggati",
-        "lemma": "dpd:63641",
-        "pos": "noun",
+        "count": 1.0,
+        "gloss": "one's own dirty deeds",
+        "headword": "kammakiliṭṭhamattano",
+        "lemma": "dpd:20257",
+        "pos": "particle",
         "reading": true
       }
     ]
@@ -4427,43 +4427,43 @@
         "pos": "particle"
       },
       {
-        "count": 3.0,
-        "gloss": "having seen",
-        "headword": "disvā",
-        "lemma": "dpd:32674",
-        "pos": "other",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "wrong-doer",
-        "headword": "pāpakārī",
-        "lemma": "dpd:45594",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 5.0,
-        "gloss": "state of misery",
-        "headword": "duggati",
-        "lemma": "dpd:33035",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "one's own dirty deeds",
-        "headword": "kammakiliṭṭhamattano",
-        "lemma": "dpd:20257",
-        "pos": "particle",
-        "reading": true
-      },
-      {
         "count": 0.0,
         "gloss": "produce",
         "headword": "savati",
         "lemma": "dpd:61311",
         "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "accept",
+        "headword": "paṭigaṇhāti",
+        "lemma": "dpd:77725",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "be delighted",
+        "headword": "pamodati",
+        "lemma": "dpd:42765",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "one's own pure deeds",
+        "headword": "kammavisuddhimattano",
+        "lemma": "dpd:20372",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "hunting ground",
+        "headword": "gocara",
+        "lemma": "dpd:89648",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -4617,42 +4617,42 @@
       },
       {
         "count": 0.0,
-        "gloss": "accept",
-        "headword": "paṭigaṇhāti",
-        "lemma": "dpd:77725",
-        "pos": "verb",
+        "gloss": "difference",
+        "headword": "visesa",
+        "lemma": "dpd:69330",
+        "pos": "noun",
         "reading": true
       },
       {
         "count": 2.0,
-        "gloss": "be delighted",
-        "headword": "pamodati",
-        "lemma": "dpd:42765",
-        "pos": "verb",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "one's own pure deeds",
-        "headword": "kammavisuddhimattano",
-        "lemma": "dpd:20372",
-        "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 2.0,
-        "gloss": "wary",
-        "headword": "appamatta",
-        "lemma": "dpd:74969",
+        "gloss": "very worst",
+        "headword": "parama",
+        "lemma": "dpd:42965",
         "pos": "adjective",
         "reading": true
       },
       {
-        "count": 1.0,
-        "gloss": "saint",
-        "headword": "vītarāga",
-        "lemma": "dpd:69815",
+        "count": 8.0,
+        "gloss": "many",
+        "headword": "bahu",
+        "lemma": "dpd:48098",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "Gotama's disciple",
+        "headword": "gotamasāvaka",
+        "lemma": "dpd:25278",
         "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "wide awake",
+        "headword": "suppabuddhaṃ",
+        "lemma": "dpd:64167",
+        "pos": "particle",
         "reading": true
       }
     ]
@@ -4805,43 +4805,43 @@
         "pos": "particle"
       },
       {
-        "count": 1.0,
-        "gloss": "hunting ground",
-        "headword": "gocara",
-        "lemma": "dpd:89648",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "cattle",
-        "headword": "gāvo",
-        "lemma": "dpd:73798",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
-        "gloss": "ruined by desire",
-        "headword": "rāgadosa",
-        "lemma": "dpd:54798",
+        "count": 2.0,
+        "gloss": "regular",
+        "headword": "nicca",
+        "lemma": "dpd:80607",
         "pos": "adjective",
         "reading": true
       },
       {
         "count": 0.0,
-        "gloss": "difference",
-        "headword": "visesa",
-        "lemma": "dpd:69330",
+        "gloss": "mindfulness",
+        "headword": "sati",
+        "lemma": "dpd:57616",
         "pos": "noun",
         "reading": true
       },
       {
-        "count": 34.0,
-        "gloss": "him I",
-        "headword": "tamahaṃ",
-        "lemma": "dpd:30024",
-        "pos": "particle",
+        "count": 3.0,
+        "gloss": "non-violence",
+        "headword": "ahiṃsā",
+        "lemma": "dpd:10917",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "immersed in the teaching",
+        "headword": "dhammagata",
+        "lemma": "dpd:34668",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "immersed in the Buddha",
+        "headword": "buddhagata",
+        "lemma": "dpd:48518",
+        "pos": "adjective",
         "reading": true
       }
     ]
@@ -4979,14 +4979,6 @@
         "pos": "particle"
       },
       {
-        "count": 18.0,
-        "gloss": "say",
-        "headword": "brūti",
-        "lemma": "dpd:49091",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 0.0,
         "gloss": "one thing",
         "headword": "eka",
@@ -5016,6 +5008,14 @@
         "headword": "ekāhaṃ",
         "lemma": "dpd:17760",
         "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "not seeing",
+        "headword": "apassaṃ",
+        "lemma": "dpd:6536",
+        "pos": "adjective",
         "reading": true
       }
     ]
@@ -5194,14 +5194,6 @@
         "pos": "particle"
       },
       {
-        "count": 0.0,
-        "gloss": "not seeing",
-        "headword": "apassaṃ",
-        "lemma": "dpd:6536",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
         "count": 3.0,
         "gloss": "rising and falling",
         "headword": "udayabbaya",
@@ -5231,6 +5223,14 @@
         "headword": "dhammamuttamaṃ",
         "lemma": "dpd:34828",
         "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "aspect of the teaching",
+        "headword": "dhammapada",
+        "lemma": "dpd:89646",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -5369,14 +5369,6 @@
       },
       {
         "count": 1.0,
-        "gloss": "aspect of the teaching",
-        "headword": "dhammapada",
-        "lemma": "dpd:89646",
-        "pos": "noun",
-        "reading": true
-      },
-      {
-        "count": 1.0,
         "gloss": "beneficial saying",
         "headword": "atthapada",
         "lemma": "dpd:2666",
@@ -5392,19 +5384,27 @@
         "reading": true
       },
       {
-        "count": 8.0,
-        "gloss": "many",
-        "headword": "bahu",
-        "lemma": "dpd:48098",
-        "pos": "adjective",
+        "count": 1.0,
+        "gloss": "in reference to MN119 Kāyagatāsatisutta",
+        "headword": "kāyagata",
+        "lemma": "dpd:83039",
+        "pos": "noun",
         "reading": true
       },
       {
-        "count": 6.0,
-        "gloss": "be called",
-        "headword": "pavuccati",
-        "lemma": "dpd:44996",
-        "pos": "verb",
+        "count": 1.0,
+        "gloss": "cattle",
+        "headword": "gāvo",
+        "lemma": "dpd:73798",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "immersed in the community",
+        "headword": "saṅghagata",
+        "lemma": "dpd:56995",
+        "pos": "adjective",
         "reading": true
       }
     ]

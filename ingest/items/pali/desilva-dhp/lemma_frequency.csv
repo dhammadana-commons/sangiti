@@ -2,7 +2,7 @@
 1,ta 1.1,dpd:29188,pronoun,ta pron,that,168.64,136
 2,ya 2.1,dpd:53444,pronoun,ya pron,whoever,116.56,110
 3,vāti 1.1,dpd:66766,verb,āti pr,blow,38.57,41
-4,tamahaṃ,dpd:30024,particle,,him I,34.00,33
+4,tamahaṃ,dpd:30024,particle,,him I,34.00,34
 5,ca 2.1,dpd:25662,particle,,and,32.00,87
 6,ca 2.2,dpd:25663,particle,,but,32.00,87
 7,ca 2.3,dpd:25664,particle,,and,32.00,87
@@ -15,8 +15,8 @@
 14,karoti 1,dpd:20558,verb,karoti pr,do,17.62,44
 15,karoti 2,dpd:20559,verb,karoti pr,make,17.62,44
 16,karoti 3,dpd:20560,verb,karoti pr,build,17.62,44
-17,brūti,dpd:49091,verb,brūti pr,say,17.50,33
-18,brūmi,dpd:49092,verb,,,17.50,33
+17,brūti,dpd:49091,verb,brūti pr,say,17.50,34
+18,brūmi,dpd:49092,verb,,,17.50,34
 19,atta 1.1,dpd:2433,noun,a2 masc,self,17.38,27
 20,atta 1.3,dpd:89702,noun,a2 masc,self,17.38,27
 21,hi 1,dpd:71212,particle,,indeed,15.97,28
@@ -29,10 +29,10 @@
 28,ramati,dpd:54668,verb,ati pr,enjoy,12.79,11
 29,paṇḍita 1,dpd:41607,adjective,a adj,wise,12.50,23
 30,paṇḍita 2,dpd:41608,noun,a masc east,wise,12.50,23
-31,brāhmaṇa 1,dpd:49033,noun,a masc,Brahman,12.50,42
-32,brāhmaṇa 2,dpd:49034,noun,a masc,arahant,12.50,42
-33,brāhmaṇa 3,dpd:49035,noun,a masc,monk,12.50,42
-34,brāhmaṇa 4,dpd:83367,noun,a masc,in reference to MN49 Brahmanimantanikasutta,12.50,42
+31,brāhmaṇa 1,dpd:49033,noun,a masc,Brahman,12.50,43
+32,brāhmaṇa 2,dpd:49034,noun,a masc,arahant,12.50,43
+33,brāhmaṇa 3,dpd:49035,noun,a masc,monk,12.50,43
+34,brāhmaṇa 4,dpd:83367,noun,a masc,in reference to MN49 Brahmanimantanikasutta,12.50,43
 35,nara,dpd:35842,noun,a masc,man,12.00,12
 36,soka,dpd:65088,noun,a masc,grief,11.91,7
 37,vuccati,dpd:69965,verb,ati pr,be said to be,11.00,10
@@ -45,7 +45,7 @@
 44,vassasata,dpd:66551,noun,a nt,one hundred years,9.00,8
 45,pāpa 3,dpd:45578,noun,a nt,evil,8.94,24
 46,para 1,dpd:42854,pronoun,a pron,other,8.73,16
-47,pajahati,dpd:39683,verb,ati pr,give up,8.67,8
+47,pajahati,dpd:39683,verb,ati pr,give up,8.67,9
 48,na 1,dpd:35345,particle,,no,8.50,105
 49,na 2,dpd:35346,particle,,surely?,8.50,105
 50,kaci,dpd:19253,pronoun,kaci pron,someone,8.31,10
@@ -183,7 +183,7 @@
 182,vācā 1,dpd:66692,noun,ā fem,speech,4.01,8
 183,vācā 2,dpd:66693,noun,ā fem,line of verse,4.01,8
 184,anaṅgaṇa,dpd:3475,adjective,a adj,unblemished,4.00,4
-185,anāgāra,dpd:3920,noun,a masc,homeless wanderer,4.00,3
+185,anāgāra,dpd:3920,noun,a masc,homeless wanderer,4.00,4
 186,anādāna,dpd:3958,adjective,a adj,free from attachment,4.00,4
 187,kuñjara,dpd:22197,noun,a masc,elephant,4.00,3
 188,kodha 1.1,dpd:23048,noun,a masc,anger,4.00,4
@@ -288,8 +288,8 @@
 287,maggavagga,dpd:50549,noun,a masc,Vagga 20 of the Dhammapada,3.00,1
 288,mārabandhana,dpd:52401,noun,a nt,Māra's bond,3.00,3
 289,micchādiṭṭhisamādāna,dpd:52603,noun,a nt,taking up wrong views,3.00,3
-290,yodha 1.1,dpd:54290,noun,a masc,soldier,3.00,5
-291,yodha 2.1,dpd:54291,particle,,whoever here,3.00,5
+290,yodha 1.1,dpd:54290,noun,a masc,soldier,3.00,6
+291,yodha 2.1,dpd:54291,particle,,whoever here,3.00,6
 292,raṭṭha,dpd:54497,noun,a nt,country,3.00,3
 293,rāga 1.1,dpd:54789,noun,a masc,desire,3.00,6
 294,rāga 2.1,dpd:54790,noun,a masc,dye,3.00,6
@@ -319,11 +319,11 @@
 318,pāpikā,dpd:45649,adjective,aka adj,wicked,2.56,6
 319,evaṃ 1,dpd:18134,particle,,thus,2.56,17
 320,evaṃ 2,dpd:18135,particle,,yes!,2.56,17
-321,taṇha,dpd:29333,adjective,a adj,with craving,2.52,10
-322,taṇhā 1,dpd:29346,noun,ā fem,craving,2.52,10
-323,taṇhā 2,dpd:29347,noun,ā fem,attachment,2.52,10
-324,taṇhā 3,dpd:29348,noun,ā fem,name of one of the three daughters of Death,2.52,10
-325,taṇhā 4,dpd:29349,noun,ā fem,thirst,2.52,10
+321,taṇha,dpd:29333,adjective,a adj,with craving,2.52,11
+322,taṇhā 1,dpd:29346,noun,ā fem,craving,2.52,11
+323,taṇhā 2,dpd:29347,noun,ā fem,attachment,2.52,11
+324,taṇhā 3,dpd:29348,noun,ā fem,name of one of the three daughters of Death,2.52,11
+325,taṇhā 4,dpd:29349,noun,ā fem,thirst,2.52,11
 326,icchati 1.1,dpd:13354,verb,ati pr,wish,2.51,3
 327,ekādasa 1,dpd:17719,other,a1 card,eleven,2.50,1
 328,ekādasa 2,dpd:17720,other,a ordin,eleventh,2.50,1
@@ -440,7 +440,7 @@
 439,jivhā,dpd:28513,noun,ā fem,tongue,2.00,2
 440,jīrati,dpd:28557,verb,ati pr,age,2.00,2
 441,taṇhakkhaya,dpd:29334,noun,a masc,wearing away of craving,2.00,2
-442,taṇhābhavaparikkhīṇa,dpd:29382,adjective,a adj,exhausted craving for becoming,2.00,1
+442,taṇhābhavaparikkhīṇa,dpd:29382,adjective,a adj,exhausted craving for becoming,2.00,2
 443,taṇhāvagga,dpd:29415,noun,a masc,Vagga 24 of the Dhammapada,2.00,1
 444,tathāgata,dpd:29667,noun,a masc,Such Become,2.00,2
 445,damayati,dpd:31959,verb,ati pr,tame,2.00,2
@@ -617,8 +617,8 @@
 616,niraya 2,dpd:89055,noun,a nt,hell,1.75,7
 617,nibba,dpd:86930,noun,a nt,eaves,1.75,7
 618,vijānati,dpd:75423,verb,āti pr,comprehend,1.71,6
-619,paribbajati 1,dpd:43737,verb,ati pr,wander around,1.68,3
-620,paribbajati 2,dpd:43738,verb,ati pr,run away,1.68,3
+619,paribbajati 1,dpd:43737,verb,ati pr,wander around,1.68,4
+620,paribbajati 2,dpd:43738,verb,ati pr,run away,1.68,4
 621,parama 1,dpd:42964,adjective,a adj,highest,1.67,4
 622,parama 2,dpd:42965,adjective,a adj,very worst,1.67,4
 623,sabbattha 1,dpd:58840,particle,,everywhere,1.67,4
@@ -1981,7 +1981,7 @@
 1980,āgacchati 4,dpd:11146,verb,ati pr,come out,0.64,4
 1981,āgacchati 5,dpd:11147,verb,ati pr,happen,0.64,4
 1982,sarati 1.1,dpd:61019,verb,ati pr,remember,0.64,7
-1983,paribbaja,dpd:43736,noun,a masc,homeless spiritual life,0.64,2
+1983,paribbaja,dpd:43736,noun,a masc,homeless spiritual life,0.64,3
 1984,nāga 4,dpd:36028,noun,a masc,elephant,0.62,4
 1985,nāga 3,dpd:36029,noun,a masc,elephant,0.62,4
 1986,nāga 1,dpd:36030,noun,a masc,elephant,0.62,4

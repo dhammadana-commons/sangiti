@@ -3,6 +3,7 @@ name: Build Pāli canon courses
 # Long course builds (20–60 min each) run here, one course per job, and the outputs
 # (items/pali/<course>, db/seed/pli-<course>.sql) are committed back to the branch.
 # Start it by pushing a change to this file on a claude/* branch, or run it by hand.
+# Rebuild after engine changes (last: #44, word senses and migration 0011).
 on:
   push:
     branches: ["claude/**"]

@@ -1,0 +1,194 @@
+# Language pack metadata for Classical Tibetan (ISO 639-3 xct). See pli.toml for the fields.
+#
+# Taught in Tibetan script (Uchen): items, tables and tiles are stored in Unicode Tibetan
+# (`native_items`), and Wylie romanisation (EWTS) is shown beneath as an optional aid from the
+# course's generated `romanise` table (syllable -> Wylie, built by `sangiti-ingest tibetan`).
+
+id = "xct"
+name = "Classical Tibetan"
+native_name = "ཆོས་སྐད"
+# A stupa (chorten), drawn for Saṅgīti; currentColor takes the app's accent.
+icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1em" height="1em" fill="currentColor"><path d="M32 3l2.2 5h-4.4z"/><circle cx="32" cy="10.5" r="2.2"/><path d="M30 13h4l1.2 13h-6.4z"/><rect x="27.5" y="26" width="9" height="3" rx="1"/><path d="M32 29c7.5 0 12.5 4.6 12.5 11H19.5c0-6.4 5-11 12.5-11z"/><rect x="18" y="41" width="28" height="3.2" rx="1"/><rect x="15" y="45.5" width="34" height="3.2" rx="1"/><rect x="12" y="50" width="40" height="3.2" rx="1"/><rect x="8" y="54.5" width="48" height="4" rx="1.2"/></svg>'
+sort = 6
+
+[input]
+default_mode = "tiles"
+scripts = ["Tibt"]
+# Items are written in Tibetan script; the app shows them as they are, with the Wylie from
+# `romanise` beneath (a longest-match lookup: syllables here).
+native_items = true
+# Tibetan has no inflection for person or number and marks roles with particles; a word's
+# particle is part of its tile, so word order inside the answer is free as in other courses.
+fold = { "༌" = "་" }
+
+# The on-screen keyboard writes Tibetan directly. Letters written below another (the ya, ra,
+# la and wa "feet", and the lower letter of a stack under ར ལ ས) are on long-press of their
+# letter or in the bottom row. Type a tsheg ་ between syllables.
+[input.keyboard]
+name = "བོད་ཡིག (Tibetan)"
+rows = [
+  "ཀ ཁ ག ང ཅ ཆ ཇ ཉ",
+  "ཏ ཐ ད ན པ ཕ བ མ",
+  "ཙ ཚ ཛ ཝ ཞ ཟ འ ཡ",
+  "ར ལ ཤ ས ཧ ཨ ་ །",
+  "ི ུ ེ ོ ྱ ྲ ླ ྭ",
+]
+long_press = { "ཀ" = "ྐ", "ག" = "ྒ", "ང" = "ྔ", "ཅ" = "ྕ", "ཇ" = "ྗ", "ཉ" = "ྙ", "ཏ" = "ྟ", "ད" = "ྡ", "ན" = "ྣ", "པ" = "ྤ", "བ" = "ྦ", "མ" = "ྨ", "ཙ" = "ྩ", "ཛ" = "ྫ", "ཧ" = "ྷ", "ཨ" = "ཱ", "ས" = "ྶ" }
+
+[[text]]
+id = "ctc:mdzangs_blun"
+title = "The Sutra of the Wise and the Foolish"
+subtitle = "མཛངས་བླུན། Stories of the Buddha's past lives, a classic first reader"
+icon = "☸"
+source = "Classical Tibetan Corpus (SOAS), Derge Kangyur text, tagged by hand"
+url = "https://github.com/tibetan-nlp/classical-tibetan-corpus"
+
+# ---------------------------------------------------------------- script lessons
+# Uchen, the printed Tibetan script. All script lessons come before lesson 1, so the
+# grammar is read in Tibetan from the start. Wylie is the standard romanisation; sound
+# descriptions are our own approximations of the traditional reading pronunciation for
+# English speakers (spelling is old, and many written letters are silent today).
+
+[[script]]
+title = "Uchen: the first eight letters"
+before_lesson = 1
+explain = """
+Tibetan is written left to right in **Uchen** ("headed") script: each letter hangs from a line at the top. The alphabet has thirty letters, learnt in rows of four. Every letter carries the vowel **a**: ཀ is *ka*, not just *k*.
+
+Each row goes plain, breathy (aspirated, written **h** in Wylie), voiced, nasal. **kh** is a k with a puff of breath, as in "packhorse"; **c** is the ch of "church", **ch** the same with a puff of breath. **ng** is the ng of "sing", even at the start of a syllable; **ny** is the ny of "canyon".
+"""
+letters = [
+  { glyph = "ཀ", roman = "ka", sound = "k as in 'skin'" },
+  { glyph = "ཁ", roman = "kha", sound = "k with a breath, as in 'kite'" },
+  { glyph = "ག", roman = "ga", sound = "g as in 'go' (often said with a breath)" },
+  { glyph = "ང", roman = "nga", sound = "ng as in 'sing'" },
+  { glyph = "ཅ", roman = "ca", sound = "ch as in 'itchy'" },
+  { glyph = "ཆ", roman = "cha", sound = "ch with a breath, as in 'cheese'" },
+  { glyph = "ཇ", roman = "ja", sound = "j as in 'jam'" },
+  { glyph = "ཉ", roman = "nya", sound = "ny as in 'canyon'" },
+]
+
+[[script]]
+title = "Uchen: ta to ma"
+before_lesson = 1
+explain = """
+The next two rows follow the same pattern: **t th d n** and **p ph b m**. **th** is a t with a breath ("top"), never the th of "thin"; **ph** is a p with a breath ("pot"), never an f.
+"""
+letters = [
+  { glyph = "ཏ", roman = "ta", sound = "t as in 'stop'" },
+  { glyph = "ཐ", roman = "tha", sound = "t with a breath, as in 'top'" },
+  { glyph = "ད", roman = "da", sound = "d as in 'dog'" },
+  { glyph = "ན", roman = "na", sound = "n as in 'no'" },
+  { glyph = "པ", roman = "pa", sound = "p as in 'spin'" },
+  { glyph = "ཕ", roman = "pha", sound = "p with a breath, as in 'pot'" },
+  { glyph = "བ", roman = "ba", sound = "b as in 'bat'" },
+  { glyph = "མ", roman = "ma", sound = "m as in 'mat'" },
+]
+
+[[script]]
+title = "Uchen: tsa to ya"
+before_lesson = 1
+explain = """
+**ts** is the ts of "cats", **tsh** the same with a breath, **dz** the ds of "adds". **zh** is the s of "pleasure". The letter འ (**'a**, *a-chung*) is a soft vowel-carrier: alone it sounds like a plain *a*; inside a word it is mostly silent.
+"""
+letters = [
+  { glyph = "ཙ", roman = "tsa", sound = "ts as in 'cats'" },
+  { glyph = "ཚ", roman = "tsha", sound = "ts with a breath" },
+  { glyph = "ཛ", roman = "dza", sound = "ds as in 'adds'" },
+  { glyph = "ཝ", roman = "wa", sound = "w as in 'wet'" },
+  { glyph = "ཞ", roman = "zha", sound = "s as in 'pleasure'" },
+  { glyph = "ཟ", roman = "za", sound = "z as in 'zoo'" },
+  { glyph = "འ", roman = "'a", sound = "a soft vowel-carrier, a plain 'a'" },
+  { glyph = "ཡ", roman = "ya", sound = "y as in 'yes'" },
+]
+
+[[script]]
+title = "Uchen: ra to a"
+before_lesson = 1
+explain = """
+The last six letters: **r l**, two hissing sounds **sh** ("shine") and **s** ("sun"), **h**, and ཨ, the letter that carries a vowel at the start of a word with no consonant (ཨ *a*, ཨོ *o*).
+"""
+letters = [
+  { glyph = "ར", roman = "ra", sound = "a lightly tapped r" },
+  { glyph = "ལ", roman = "la", sound = "l as in 'love'" },
+  { glyph = "ཤ", roman = "sha", sound = "sh as in 'shine'" },
+  { glyph = "ས", roman = "sa", sound = "s as in 'sun'" },
+  { glyph = "ཧ", roman = "ha", sound = "h as in 'hat'" },
+  { glyph = "ཨ", roman = "a", sound = "a plain vowel 'a', as in 'father'" },
+]
+
+[[script]]
+title = "Vowel signs, the tsheg and the shad"
+before_lesson = 1
+explain = """
+Four signs change a letter's **a** into another vowel: **i** ི and **e** ེ above, **o** ོ above, **u** ུ below. So ཀ *ka*, ཀི *ki*, ཀུ *ku*, ཀེ *ke*, ཀོ *ko*.
+
+Syllables are separated by a dot, the **tsheg** ་ (Wylie writes a space). A word may have several syllables: རྒྱལ་པོ *rgyal po* "king". A **shad** ། ends a phrase or sentence, like a comma or full stop.
+"""
+letters = [
+  { glyph = "ཨི", roman = "i", sound = "i as in 'machine'" },
+  { glyph = "ཨུ", roman = "u", sound = "u as in 'rule'" },
+  { glyph = "ཨེ", roman = "e", sound = "e as in 'they'" },
+  { glyph = "ཨོ", roman = "o", sound = "o as in 'go'" },
+  { glyph = "ཀི", roman = "ki", sound = "k + i" },
+  { glyph = "མུ", roman = "mu", sound = "m + u" },
+  { glyph = "ནེ", roman = "ne", sound = "n + e" },
+  { glyph = "བོ", roman = "bo", sound = "b + o" },
+]
+
+[[script]]
+title = "Letters after the root: suffixes"
+before_lesson = 1
+explain = """
+A syllable is built round its **root letter**, the one whose vowel you say. Ten letters can follow it as a **suffix**: ག ང ད ན བ མ འ ར ལ ས, and ས or (rarely) ད can follow a suffix as a **second suffix**.
+
+When there is no vowel sign, the *a* goes after the root: ཆོས has the vowel sign, so it is *chos* "Dharma"; དག is *dag*; གངས is *gangs* "snow". Today many final letters are silent or change the vowel (ཆོས is said *chö*), but the spelling, which Wylie follows, is what grammar works with.
+"""
+letters = [
+  { glyph = "ཆོས", roman = "chos", sound = "Dharma; said 'chö'" },
+  { glyph = "དག", roman = "dag", sound = "pure; said 'dak'" },
+  { glyph = "གངས", roman = "gangs", sound = "snow; said 'gang'" },
+  { glyph = "ཡུལ", roman = "yul", sound = "land; said 'yül'" },
+  { glyph = "མིག", roman = "mig", sound = "eye; said 'mik'" },
+  { glyph = "ལམ", roman = "lam", sound = "road; said 'lam'" },
+  { glyph = "ཁྱིམ", roman = "khyim", sound = "house; said 'khyim'" },
+  { glyph = "སྐད", roman = "skad", sound = "speech; said 'ké'" },
+]
+
+[[script]]
+title = "Letters before the root: prefixes"
+before_lesson = 1
+explain = """
+Five letters can stand **before** the root as a silent **prefix**: ག ད བ མ འ. They are written on the line like any letter, so you must find the root: in དམག *dmag* "army" the root is མ (the vowel *a* follows it) and ད is a prefix. In འགྲོ *'gro* "go" the root is ག (with ར below it) and འ is a prefix.
+
+When a syllable has no vowel sign and could be read two ways, Tibetan adds a final འ: དགའ is *dga'* "joy" (prefix ད, root ག), not *dag*.
+"""
+letters = [
+  { glyph = "དམག", roman = "dmag", sound = "army; said 'mak'" },
+  { glyph = "འགྲོ", roman = "'gro", sound = "go; said 'dro'" },
+  { glyph = "དགའ", roman = "dga'", sound = "joy; said 'ga'" },
+  { glyph = "བདག", roman = "bdag", sound = "self; said 'dak'" },
+  { glyph = "མཐོང", roman = "mthong", sound = "see; said 'thong'" },
+  { glyph = "གནས", roman = "gnas", sound = "place; said 'né'" },
+  { glyph = "འཁོར", roman = "'khor", sound = "retinue; said 'khor'" },
+  { glyph = "བཞུགས", roman = "bzhugs", sound = "dwell; said 'zhuk'" },
+]
+
+[[script]]
+title = "Stacked letters: above and below the root"
+before_lesson = 1
+explain = """
+Letters can be **stacked**. ར ལ ས can sit **above** the root (the ར then loses its top: རྐ *rka*, ལྡ *lda*, སྐ *ska*); ཡ ར ལ ཝ can hang **below** it as small "feet": ཀྱ *kya*, ཀྲ *kra*, ཀླ *kla*, ཀྭ *kwa*. A syllable can have prefix, top letter, root, feet, vowel and suffixes all at once: བསྒྲུབས *bsgrubs* "accomplished".
+
+In a stack, the root is the letter in the middle: the one the feet hang from.
+"""
+letters = [
+  { glyph = "རྒྱལ", roman = "rgyal", sound = "victory, rule; said 'gyel'" },
+  { glyph = "སྐད", roman = "skad", sound = "speech; said 'ké'" },
+  { glyph = "ལྷ", roman = "lha", sound = "god; said 'lha'" },
+  { glyph = "སྲོག", roman = "srog", sound = "life; said 'sok'" },
+  { glyph = "ཀླུ", roman = "klu", sound = "naga; said 'lu'" },
+  { glyph = "བྲམ", roman = "bram", sound = "(brahmin); said 'dram'" },
+  { glyph = "སྦྱིན", roman = "sbyin", sound = "give; said 'jin'" },
+  { glyph = "བསྒྲུབས", roman = "bsgrubs", sound = "accomplished; said 'drup'" },
+]

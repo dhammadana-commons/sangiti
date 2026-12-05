@@ -1,0 +1,86 @@
+﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,noun,རྒྱལ་པོ་,ctc:རྒྱལ་པོ་,vowel,king,1097.0,1056
+1,noun,བཅོམ་ལྡན་འདས་,ctc:བཅོམ་ལྡན་འདས་,d b s,Blessed One,639.0,635
+1,noun,བུ་,ctc:བུ་,vowel,son,334.6,325
+1,noun,སངས་རྒྱས་,ctc:སངས་རྒྱས་,d b s,buddha,273.0,271
+1,noun,དགེ་སློང་,ctc:དགེ་སློང་,g ng,monk,258.0,250
+1,noun,ཚེ་,ctc:ཚེ་,vowel,"time, when",663.0,640
+1,verb,འགྲོ་,ctc:འགྲོ་,verb,go,627.7,565
+1,verb,སེམས་,ctc:སེམས་,verb,think,463.9,457
+1,verb,འབྱུང་,ctc:འབྱུང་,verb,arise,353.3,351
+1,verb,འོང་,ctc:འོང་,verb,come,278.0,273
+2,noun,སྐད་,ctc:སྐད་,d b s,speech,576.0,569
+2,noun,བཞིན་,ctc:བཞིན་,n m r l,like,380.0,367
+2,noun,ཕྱི་,ctc:ཕྱི་,vowel,after,378.8,485
+2,noun,དུས་,ctc:དུས་,d b s,time,329.0,322
+2,noun,ཆོས་,ctc:ཆོས་,d b s,Dharma,317.0,303
+2,noun,བཀའ་,ctc:བཀའ་,vowel,command,279.9,280
+2,verb,འཇུག་√1,ctc:འཇུག་√1,verb,enter,52.4,91
+2,verb,འདྲི་,ctc:འདྲི་,verb,ask,139.9,140
+2,verb,ངུ་,ctc:ངུ་,verb,weep,41.0,39
+3,noun,རིན་པོ་ཆེ་,ctc:རིན་པོ་ཆེ་,vowel,jewel,274.0,262
+3,noun,ལུས་,ctc:ལུས་,d b s,body,248.0,241
+3,noun,ལྷ་,ctc:ལྷ་,vowel,god,242.0,228
+3,noun,ནང་,ctc:ནང་,g ng,inside,231.1,226
+3,noun,བུ་མོ་,ctc:བུ་མོ་,vowel,daughter,210.0,198
+3,verb,སྟོན་,ctc:སྟོན་,verb,teach,335.5,324
+3,verb,སྦྱིན་,ctc:སྦྱིན་,verb,give,323.4,303
+3,verb,སྩོལ་,ctc:སྩོལ་,verb,bestow,258.5,258
+3,verb,མཐོང་,ctc:མཐོང་,verb,see,247.0,245
+3,verb,ཟ་√2,ctc:ཟ་√2,verb,eat,123.9,125
+4,noun,འཁོར་,ctc:འཁོར་,n m r l,retinue,198.4,193
+4,noun,བྲམ་ཟེ་,ctc:བྲམ་ཟེ་,vowel,brahmin,198.0,189
+4,noun,རྒྱལ་བུ་,ctc:རྒྱལ་བུ་,vowel,prince,195.0,190
+4,noun,ཡིད་,ctc:ཡིད་,d b s,mind,184.0,183
+4,noun,ཆུང་མ་,ctc:ཆུང་མ་,vowel,wife,183.0,175
+4,noun,ཁྱིམ་བདག་,ctc:ཁྱིམ་བདག་,g ng,householder,179.0,176
+4,verb,སྲུང་,ctc:སྲུང་,verb,guard,300.1,300
+4,verb,ཐོས་,ctc:ཐོས་,verb,hear,261.7,265
+4,verb,གསོད་,ctc:གསོད་,verb,kill,133.0,126
+4,verb,འབུལ་,ctc:འབུལ་,verb,offer,131.8,130
+5,noun,བློན་པོ་,ctc:བློན་པོ་,vowel,minister,175.0,175
+5,noun,རིགས་,ctc:རིགས་,d b s,family,171.0,164
+5,noun,ཡུལ་,ctc:ཡུལ་,n m r l,land,166.0,164
+5,noun,ཁྱེའུ་,ctc:ཁྱེའུ་,vowel,boy,150.0,143
+5,noun,གནས་,ctc:གནས་,d b s,place,148.0,146
+5,noun,རྒྱ་མཚོ་,ctc:རྒྱ་མཚོ་,vowel,ocean,146.0,140
+5,verb,ཡིན་,ctc:ཡིན་,copula,is,350.5,349
+5,verb,ཡོད་,ctc:ཡོད་,verb,exist,308.0,303
+5,verb,འཆི་,ctc:འཆི་,verb,die,31.0,30
+6,noun,སེམས་ཅན་,ctc:སེམས་ཅན་,n m r l,living being,144.0,142
+6,noun,ཁྱིམ་,ctc:ཁྱིམ་,n m r l,house,140.0,132
+6,noun,གསེར་,ctc:གསེར་,n m r l,gold,139.0,134
+6,noun,བསོད་ནམས་,ctc:བསོད་ནམས་,d b s,merit,123.0,122
+6,noun,ཆུ་,ctc:ཆུ་,vowel,water,121.8,114
+6,noun,དགེ་འདུན་,ctc:དགེ་འདུན་,n m r l,Sangha,113.0,113
+6,verb,དགའ་,ctc:དགའ་,verb,rejoice,323.5,323
+6,verb,འདུག་,ctc:འདུག་,verb,stay,165.0,160
+6,verb,འདའ་,ctc:འདའ་,verb,pass away,158.7,154
+7,noun,མིག་,ctc:མིག་,g ng,eye,112.0,103
+7,noun,འབྲས་བུ་,ctc:འབྲས་བུ་,vowel,fruit,106.0,96
+7,noun,བཙུན་མོ་,ctc:བཙུན་མོ་,vowel,queen,98.0,95
+7,noun,འཇིག་རྟེན་,ctc:འཇིག་རྟེན་,n m r l,world,93.0,93
+7,noun,ཕོ་བྲང་,ctc:ཕོ་བྲང་,g ng,palace,88.0,86
+7,verb,ཅེས་√cl,ctc:ཅེས་√cl,verb,thus (quoting),1739.0,1705
+7,verb,བྱེད་,ctc:བྱེད་,verb,do,1240.3,1158
+7,verb,སྨྲ་,ctc:སྨྲ་,verb,say,1026.7,1007
+7,verb,འགྱུར་,ctc:འགྱུར་,verb,become,911.0,887
+7,verb,གསོལ་,ctc:གསོལ་,verb,request,468.0,458
+8,noun,ནོར་བུ་,ctc:ནོར་བུ་,vowel,gem,86.0,80
+8,noun,སྲོག་,ctc:སྲོག་,g ng,life,85.0,81
+8,noun,གླིང་,ctc:གླིང་,g ng,continent,84.0,81
+8,noun,ཚུལ་ཁྲིམས་,ctc:ཚུལ་ཁྲིམས་,d b s,moral discipline,76.0,76
+8,noun,དོན་,ctc:དོན་,n m r l,purpose,75.0,74
+8,verb,སྙམ་,ctc:སྙམ་,verb,think (that),260.0,257
+8,verb,གཤེགས་,ctc:གཤེགས་,verb,proceed,175.8,173
+8,verb,གཅོད་,ctc:གཅོད་,verb,cut,121.9,121
+8,verb,ལེན་,ctc:ལེན་,verb,take,121.4,121
+9,noun,ཚལ་,ctc:ཚལ་,n m r l,grove,79.0,79
+9,noun,གོས་,ctc:གོས་,d b s,garment,72.2,75
+9,noun,ཀླུ་,ctc:ཀླུ་,vowel,naga,72.0,72
+9,noun,ཤ་,ctc:ཤ་,vowel,meat,70.6,67
+9,noun,བྱང་ཆུབ་སེམས་དཔའ་,ctc:བྱང་ཆུབ་སེམས་དཔའ་,vowel,bodhisattva,70.0,69
+9,noun,མཚན་,ctc:མཚན་,n m r l,name,70.0,67
+9,verb,འཐོབ་,ctc:འཐོབ་,verb,obtain,117.0,137
+9,verb,ཤེས་,ctc:ཤེས་,verb,know,113.4,109
+9,verb,ཉན་√1,ctc:ཉན་√1,verb,listen,94.0,95

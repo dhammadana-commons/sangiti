@@ -25,6 +25,13 @@ pub struct Curriculum {
     /// (a dictionary's first sense is often not the one the text uses).
     #[serde(default)]
     pub glosses: BTreeMap<String, String>,
+    /// Reviewed word metadata merged into each lemma's `meta`, keyed by citation form, for
+    /// facts no source gives but templates need: `"རྒྱལ་པོ" = { animate = "yes" }`, or what
+    /// kind of object a verb takes. Slots and vocabulary rules filter on it with
+    /// `require_meta`, so a template can keep "the king offered the gem" and leave out
+    /// "the gem offered the king".
+    #[serde(default)]
+    pub meta: BTreeMap<String, BTreeMap<String, String>>,
     /// Reading extracts from the target text (phase one after each lesson, phase two stages).
     #[serde(default)]
     pub reading: Option<crate::reading::ReadingSpec>,

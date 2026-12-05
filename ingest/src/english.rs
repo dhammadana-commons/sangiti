@@ -311,6 +311,8 @@ pub fn render_verb(base: &str, f: &crate::model::Features) -> Vec<String> {
     match modal {
         Some("fut") => vec![format!("will {base}"), format!("shall {base}")],
         Some("opt") => vec![format!("should {base}"), format!("would {base}"), format!("may {base}"), format!("might {base}")],
+        // A command with no person marked (Tibetan): addressed to "you".
+        Some("imp") if !f.contains_key("person") => vec![base.to_string()],
         Some("imp") => match (person, plural) {
             ("2nd", _) => vec![base.to_string()],
             ("1st", false) => vec![format!("let me {base}")],
@@ -318,7 +320,7 @@ pub fn render_verb(base: &str, f: &crate::model::Features) -> Vec<String> {
             (_, false) => vec![format!("let him {base}"), format!("let her {base}")],
             (_, true) => vec![format!("let them {base}")],
         },
-        Some("aor") | Some("imperf") | Some("perf") => vec![past(base, plural || person == "2nd")],
+        Some("aor") | Some("imperf") | Some("perf") | Some("past") => vec![past(base, plural || person == "2nd")],
         _ => vec![present()],
     }
 }

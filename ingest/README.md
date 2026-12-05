@@ -62,3 +62,14 @@ cargo run --release -p sangiti-ingest -- chinese --curriculum curricula/lzh-kies
 - Never copy textbook text, vocabulary lists or exercises. Lesson order may follow a textbook, with credit.
 - SuttaCentral text is used for counting only, and never sent to an AI.
 - Every item records its sources and licence.
+
+Classical Tibetan (the *Sutra of the Wise and the Foolish*, mdzangs blun; 9 lessons and 2
+reading stages after Jäschke's *Tibetan Grammar*). Source: the SOAS Classical Tibetan Corpus,
+segmented and tagged by hand. Writes `romanise.json` (syllable → Wylie) beside the items:
+
+```sh
+scripts/fetch-tibetan.sh
+cargo run --release -p sangiti-ingest -- tibetan --curriculum curricula/tibetan-mdzangs-blun.toml \
+  --conllu data/tibetan/ctc/conllu/mdzangs_blun.conllu --text-id mdzangs_blun \
+  --out items/tibetan/mdzangs-blun
+```

@@ -1,0 +1,1387 @@
+[
+  {
+    "explain": "Many Tibetan nouns end in a little syllable, {པ} {པོ} {བ} {བོ} (or {མ} {མོ} for women): {རྒྱལ་པོ} *rgyal po* \"king\" is \"rule\" + {པོ}; {བུ་མོ} *bu mo* \"daughter\" is \"child\" + {མོ}. Older grammars called these syllables the *article*. They are part of the word: learn {རྒྱལ་པོ} as one word.\n\nTibetan has no \"the\" or \"a\", and nouns don't change for one or many. A noun with nothing after it is the **absolutive**, the plain form. The one who goes, comes or dies stands in this form.\n\nThe verb comes **last**. A sentence that is finished ends in the **statement particle** -o, which repeats the verb's last letter: {ཐོས} *thos* + {སོ} = {ཐོས་སོ} \"heard\"; {བྱུང} + {ངོ} = {བྱུང་ངོ}; after a vowel it is {འོ}: {འགྲོའོ}. The shad {།} closes the sentence.\n\nIn this lesson every verb is in its **past** form: \"the king went\".\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "འགྲོའོ / འགྲོ་འོ"
+          ],
+          [
+            "སོང་ངོ"
+          ],
+          [
+            "འགྲོའོ / འགྲོ་འོ"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "go",
+        "headword": "འགྲོ",
+        "lemma": "ctc:འགྲོ་",
+        "row_feature": "tense",
+        "rows": [
+          "pres",
+          "past",
+          "fut"
+        ],
+        "title": "a verb's statement forms"
+      }
+    ],
+    "topic": "nouns and their 'article' syllables; the bare noun as subject; the finished statement",
+    "words": [
+      {
+        "count": 1097.0,
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "pos": "noun",
+        "reading": "rgyal po"
+      },
+      {
+        "count": 639.0,
+        "gloss": "Blessed One",
+        "headword": "བཅོམ་ལྡན་འདས",
+        "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+        "pos": "noun",
+        "reading": "bcom ldan 'das"
+      },
+      {
+        "count": 335.0,
+        "gloss": "son",
+        "headword": "བུ",
+        "lemma": "ctc:བུ་",
+        "pos": "noun",
+        "reading": "bu"
+      },
+      {
+        "count": 273.0,
+        "gloss": "buddha",
+        "headword": "སངས་རྒྱས",
+        "lemma": "ctc:སངས་རྒྱས་",
+        "pos": "noun",
+        "reading": "sangs rgyas"
+      },
+      {
+        "count": 258.0,
+        "gloss": "monk",
+        "headword": "དགེ་སློང",
+        "lemma": "ctc:དགེ་སློང་",
+        "pos": "noun",
+        "reading": "dge slong"
+      },
+      {
+        "count": 663.0,
+        "gloss": "time, when",
+        "headword": "ཚེ",
+        "lemma": "ctc:ཚེ་",
+        "pos": "noun",
+        "reading": "tshe"
+      },
+      {
+        "count": 628.0,
+        "gloss": "go",
+        "headword": "འགྲོ",
+        "lemma": "ctc:འགྲོ་",
+        "pos": "verb",
+        "reading": "'gro"
+      },
+      {
+        "count": 464.0,
+        "gloss": "think",
+        "headword": "སེམས",
+        "lemma": "ctc:སེམས་",
+        "pos": "verb",
+        "reading": "sems"
+      },
+      {
+        "count": 353.0,
+        "gloss": "arise",
+        "headword": "འབྱུང",
+        "lemma": "ctc:འབྱུང་",
+        "pos": "verb",
+        "reading": "'byung"
+      },
+      {
+        "count": 278.0,
+        "gloss": "come",
+        "headword": "འོང",
+        "lemma": "ctc:འོང་",
+        "pos": "verb",
+        "reading": "'ong"
+      },
+      {
+        "count": 3475.0,
+        "gloss": "and (then)",
+        "headword": "ཏེ",
+        "lemma": "ctc:ཏེ་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1123.0,
+        "gloss": "having, then",
+        "headword": "ནས",
+        "lemma": "ctc:ནས་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 2525.0,
+        "gloss": "that",
+        "headword": "དེ",
+        "lemma": "ctc:དེ་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Tibetan marks a noun's role with a **particle** after it, never before it. The **genitive** (\"of\", \"'s\") is the first. Its spelling depends on the last letter of the word before:\n\n- after {ག} or {ང}: {གི} — {ལུག་གི} \"of the sheep\";\n- after {ད} {བ} {ས}: {ཀྱི} — {ཆོས་ཀྱི} \"of the Dharma\";\n- after {ན} {མ} {ར} {ལ}: {གྱི} — {ཡུལ་གྱི} \"of the land\";\n- after a vowel: {འི}, written **onto** the last syllable — {རྒྱལ་པོའི} \"of the king\".\n\nThe genitive comes **before** the noun it describes: {རྒྱལ་པོའི་བུ} \"the king's son, the son of the king\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "རྒྱལ་པོ"
+          ],
+          [
+            "རྒྱལ་པོའི / རྒྱལ་པོ་ཡི"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen"
+        ],
+        "title": "after a vowel"
+      },
+      {
+        "cells": [
+          [
+            "དགེ་སློང"
+          ],
+          [
+            "དགེ་སློང་གི"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "monk",
+        "headword": "དགེ་སློང",
+        "lemma": "ctc:དགེ་སློང་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen"
+        ],
+        "title": "after ག or ང"
+      },
+      {
+        "cells": [
+          [
+            "ཆོས"
+          ],
+          [
+            "ཆོས་ཀྱི"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "Dharma",
+        "headword": "ཆོས",
+        "lemma": "ctc:ཆོས་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen"
+        ],
+        "title": "after ད བ ས"
+      },
+      {
+        "cells": [
+          [
+            "ཡུལ"
+          ],
+          [
+            "ཡུལ་གྱི"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "land",
+        "headword": "ཡུལ",
+        "lemma": "ctc:ཡུལ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen"
+        ],
+        "title": "after ན མ ར ལ"
+      }
+    ],
+    "topic": "the genitive particle: 'of'",
+    "words": [
+      {
+        "count": 576.0,
+        "gloss": "speech",
+        "headword": "སྐད",
+        "lemma": "ctc:སྐད་",
+        "pos": "noun",
+        "reading": "skad"
+      },
+      {
+        "count": 380.0,
+        "gloss": "like",
+        "headword": "བཞིན",
+        "lemma": "ctc:བཞིན་",
+        "pos": "noun",
+        "reading": "bzhin"
+      },
+      {
+        "count": 379.0,
+        "gloss": "after",
+        "headword": "ཕྱི",
+        "lemma": "ctc:ཕྱི་",
+        "pos": "noun",
+        "reading": "phyi"
+      },
+      {
+        "count": 329.0,
+        "gloss": "time",
+        "headword": "དུས",
+        "lemma": "ctc:དུས་",
+        "pos": "noun",
+        "reading": "dus"
+      },
+      {
+        "count": 317.0,
+        "gloss": "Dharma",
+        "headword": "ཆོས",
+        "lemma": "ctc:ཆོས་",
+        "pos": "noun",
+        "reading": "chos"
+      },
+      {
+        "count": 280.0,
+        "gloss": "command",
+        "headword": "བཀའ",
+        "lemma": "ctc:བཀའ་",
+        "pos": "noun",
+        "reading": "bka'"
+      },
+      {
+        "count": 52.0,
+        "gloss": "enter",
+        "headword": "འཇུག",
+        "lemma": "ctc:འཇུག་√1",
+        "pos": "verb",
+        "reading": "'jug"
+      },
+      {
+        "count": 140.0,
+        "gloss": "ask",
+        "headword": "འདྲི",
+        "lemma": "ctc:འདྲི་",
+        "pos": "verb",
+        "reading": "'dri"
+      },
+      {
+        "count": 41.0,
+        "gloss": "weep",
+        "headword": "ངུ",
+        "lemma": "ctc:ངུ་",
+        "pos": "verb",
+        "reading": "ngu"
+      },
+      {
+        "count": 1763.0,
+        "gloss": "also, even",
+        "headword": "འང",
+        "lemma": "ctc:འང་√cl",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1309.0,
+        "gloss": "so as to",
+        "headword": "དུ",
+        "lemma": "ctc:དུ་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1739.0,
+        "gloss": "thus (quoting)",
+        "headword": "ཅེས",
+        "lemma": "ctc:ཅེས་√cl",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "With a verb that does something **to** something (see, hear, give, kill), the doer takes the **agentive** particle and the thing done to stays plain (absolutive). The agentive is the genitive with an added -s:\n\n- after {ག} or {ང}: {གིས};\n- after {ད} {བ} {ས}: {ཀྱིས};\n- after {ན} {མ} {ར} {ལ}: {གྱིས};\n- after a vowel: {ས}, written onto the syllable — {རྒྱལ་པོས} \"the king (did it)\".\n\nOrder: doer, thing, verb. {རྒྱལ་པོས་ཆོས་ཐོས་སོ} \"The king heard the Dharma.\" The verbs that go, come and die (lesson 1) never take an agentive.\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "རྒྱལ་པོ"
+          ],
+          [
+            "རྒྱལ་པོའི / རྒྱལ་པོ་ཡི"
+          ],
+          [
+            "རྒྱལ་པོས / རྒྱལ་པོ་ཡིས"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen",
+          "agn"
+        ],
+        "title": "after a vowel"
+      },
+      {
+        "cells": [
+          [
+            "ཡུལ"
+          ],
+          [
+            "ཡུལ་གྱི"
+          ],
+          [
+            "ཡུལ་གྱིས"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "land",
+        "headword": "ཡུལ",
+        "lemma": "ctc:ཡུལ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "gen",
+          "agn"
+        ],
+        "title": "after ན མ ར ལ"
+      }
+    ],
+    "topic": "the agentive particle: who does it",
+    "words": [
+      {
+        "count": 274.0,
+        "gloss": "jewel",
+        "headword": "རིན་པོ་ཆེ",
+        "lemma": "ctc:རིན་པོ་ཆེ་",
+        "pos": "noun",
+        "reading": "rin po che"
+      },
+      {
+        "count": 248.0,
+        "gloss": "body",
+        "headword": "ལུས",
+        "lemma": "ctc:ལུས་",
+        "pos": "noun",
+        "reading": "lus"
+      },
+      {
+        "count": 242.0,
+        "gloss": "god",
+        "headword": "ལྷ",
+        "lemma": "ctc:ལྷ་",
+        "pos": "noun",
+        "reading": "lha"
+      },
+      {
+        "count": 231.0,
+        "gloss": "inside",
+        "headword": "ནང",
+        "lemma": "ctc:ནང་",
+        "pos": "noun",
+        "reading": "nang"
+      },
+      {
+        "count": 210.0,
+        "gloss": "daughter",
+        "headword": "བུ་མོ",
+        "lemma": "ctc:བུ་མོ་",
+        "pos": "noun",
+        "reading": "bu mo"
+      },
+      {
+        "count": 335.0,
+        "gloss": "teach",
+        "headword": "སྟོན",
+        "lemma": "ctc:སྟོན་",
+        "pos": "verb",
+        "reading": "ston"
+      },
+      {
+        "count": 323.0,
+        "gloss": "give",
+        "headword": "སྦྱིན",
+        "lemma": "ctc:སྦྱིན་",
+        "pos": "verb",
+        "reading": "sbyin"
+      },
+      {
+        "count": 259.0,
+        "gloss": "bestow",
+        "headword": "སྩོལ",
+        "lemma": "ctc:སྩོལ་",
+        "pos": "verb",
+        "reading": "stsol"
+      },
+      {
+        "count": 247.0,
+        "gloss": "see",
+        "headword": "མཐོང",
+        "lemma": "ctc:མཐོང་",
+        "pos": "verb",
+        "reading": "mthong"
+      },
+      {
+        "count": 124.0,
+        "gloss": "eat",
+        "headword": "ཟ",
+        "lemma": "ctc:ཟ་√2",
+        "pos": "verb",
+        "reading": "za"
+      },
+      {
+        "count": 1240.0,
+        "gloss": "do",
+        "headword": "བྱེད",
+        "lemma": "ctc:བྱེད་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 963.0,
+        "gloss": "and, while",
+        "headword": "ཅིང",
+        "lemma": "ctc:ཅིང་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1027.0,
+        "gloss": "say",
+        "headword": "སྨྲ",
+        "lemma": "ctc:སྨྲ་",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "{ལ} *la* never changes its spelling. It marks where something goes or is given, the person spoken to, and where something is: \"to\", \"for\", \"at\". {རྒྱལ་པོ་ལ} \"to the king\".\n\nIt sits with its noun before the verb, usually after the doer and the thing: {བྲམ་ཟེས་རྒྱལ་པོ་ལ་ནོར་བུ་ཕུལ་ལོ} \"The brahmin offered the king a gem.\"\n",
+    "number": 4,
+    "tables": [
+      {
+        "cells": [
+          [
+            "རྒྱལ་པོ"
+          ],
+          [
+            "རྒྱལ་པོ་ལ"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "all"
+        ],
+        "title": "the la-case"
+      }
+    ],
+    "topic": "the particle ལ: to, for, at",
+    "words": [
+      {
+        "count": 198.0,
+        "gloss": "retinue",
+        "headword": "འཁོར",
+        "lemma": "ctc:འཁོར་",
+        "pos": "noun",
+        "reading": "'khor"
+      },
+      {
+        "count": 198.0,
+        "gloss": "brahmin",
+        "headword": "བྲམ་ཟེ",
+        "lemma": "ctc:བྲམ་ཟེ་",
+        "pos": "noun",
+        "reading": "bram ze"
+      },
+      {
+        "count": 195.0,
+        "gloss": "prince",
+        "headword": "རྒྱལ་བུ",
+        "lemma": "ctc:རྒྱལ་བུ་",
+        "pos": "noun",
+        "reading": "rgyal bu"
+      },
+      {
+        "count": 184.0,
+        "gloss": "mind",
+        "headword": "ཡིད",
+        "lemma": "ctc:ཡིད་",
+        "pos": "noun",
+        "reading": "yid"
+      },
+      {
+        "count": 183.0,
+        "gloss": "wife",
+        "headword": "ཆུང་མ",
+        "lemma": "ctc:ཆུང་མ་",
+        "pos": "noun",
+        "reading": "chung ma"
+      },
+      {
+        "count": 179.0,
+        "gloss": "householder",
+        "headword": "ཁྱིམ་བདག",
+        "lemma": "ctc:ཁྱིམ་བདག་",
+        "pos": "noun",
+        "reading": "khyim bdag"
+      },
+      {
+        "count": 300.0,
+        "gloss": "guard",
+        "headword": "སྲུང",
+        "lemma": "ctc:སྲུང་",
+        "pos": "verb",
+        "reading": "srung"
+      },
+      {
+        "count": 262.0,
+        "gloss": "hear",
+        "headword": "ཐོས",
+        "lemma": "ctc:ཐོས་",
+        "pos": "verb",
+        "reading": "thos"
+      },
+      {
+        "count": 133.0,
+        "gloss": "kill",
+        "headword": "གསོད",
+        "lemma": "ctc:གསོད་",
+        "pos": "verb",
+        "reading": "gsod"
+      },
+      {
+        "count": 132.0,
+        "gloss": "offer",
+        "headword": "འབུལ",
+        "lemma": "ctc:འབུལ་",
+        "pos": "verb",
+        "reading": "'bul"
+      },
+      {
+        "count": 1320.0,
+        "gloss": "this",
+        "headword": "འདི",
+        "lemma": "ctc:འདི་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 1067.0,
+        "gloss": "as for",
+        "headword": "ནི",
+        "lemma": "ctc:ནི་√cl",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 911.0,
+        "gloss": "become",
+        "headword": "འགྱུར",
+        "lemma": "ctc:འགྱུར་",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "{ན} *na* \"in, at\" marks where something is or happens: {ཕོ་བྲང་ན} \"in the palace\". Like {ལ}, it never changes.\n\nThe **terminative** marks where something ends up: \"into, onto, as\". Its spelling follows the word before:\n\n- after {ས}: {སུ}; after {ག} {བ}: {ཏུ};\n- after {ང} {ད} {ན} {མ} {ར} {ལ}: {དུ} (old texts also write {ཏུ} after {ན} {ར} {ལ});\n- after a vowel: {ར} written onto the syllable, or {རུ}.\n\nSo {ཡུལ་དུ} \"into the land\", {ཁྱིམ་དུ} \"home, into the house\", {རྒྱ་མཚོར} \"into the ocean\".\n",
+    "number": 5,
+    "tables": [
+      {
+        "cells": [
+          [
+            "རྒྱལ་པོ"
+          ],
+          [
+            "རྒྱལ་པོ་ན"
+          ],
+          [
+            "རྒྱལ་པོར / རྒྱལ་པོ་རུ"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "loc",
+          "ter"
+        ],
+        "title": "after a vowel"
+      },
+      {
+        "cells": [
+          [
+            "ཆོས"
+          ],
+          [
+            "ཆོས་ན"
+          ],
+          [
+            "ཆོས་སུ"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "Dharma",
+        "headword": "ཆོས",
+        "lemma": "ctc:ཆོས་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "loc",
+          "ter"
+        ],
+        "title": "after ད བ ས"
+      }
+    ],
+    "topic": "the locative ན and the terminative: in, into",
+    "words": [
+      {
+        "count": 175.0,
+        "gloss": "minister",
+        "headword": "བློན་པོ",
+        "lemma": "ctc:བློན་པོ་",
+        "pos": "noun",
+        "reading": "blon po"
+      },
+      {
+        "count": 171.0,
+        "gloss": "family",
+        "headword": "རིགས",
+        "lemma": "ctc:རིགས་",
+        "pos": "noun",
+        "reading": "rigs"
+      },
+      {
+        "count": 166.0,
+        "gloss": "land",
+        "headword": "ཡུལ",
+        "lemma": "ctc:ཡུལ་",
+        "pos": "noun",
+        "reading": "yul"
+      },
+      {
+        "count": 150.0,
+        "gloss": "boy",
+        "headword": "ཁྱེའུ",
+        "lemma": "ctc:ཁྱེའུ་",
+        "pos": "noun",
+        "reading": "khye'u"
+      },
+      {
+        "count": 148.0,
+        "gloss": "place",
+        "headword": "གནས",
+        "lemma": "ctc:གནས་",
+        "pos": "noun",
+        "reading": "gnas"
+      },
+      {
+        "count": 146.0,
+        "gloss": "ocean",
+        "headword": "རྒྱ་མཚོ",
+        "lemma": "ctc:རྒྱ་མཚོ་",
+        "pos": "noun",
+        "reading": "rgya mtsho"
+      },
+      {
+        "count": 351.0,
+        "gloss": "is",
+        "headword": "ཡིན",
+        "lemma": "ctc:ཡིན་",
+        "pos": "verb",
+        "reading": "yin"
+      },
+      {
+        "count": 308.0,
+        "gloss": "exist",
+        "headword": "ཡོད",
+        "lemma": "ctc:ཡོད་",
+        "pos": "verb",
+        "reading": "yod"
+      },
+      {
+        "count": 31.0,
+        "gloss": "die",
+        "headword": "འཆི",
+        "lemma": "ctc:འཆི་",
+        "pos": "verb",
+        "reading": "'chi"
+      },
+      {
+        "count": 8.0,
+        "gloss": "not",
+        "headword": "མི",
+        "lemma": "ctc:མི་√neg",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 518.0,
+        "gloss": "if, when",
+        "headword": "ན",
+        "lemma": "ctc:ན་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 14.0,
+        "gloss": "not",
+        "headword": "མ",
+        "lemma": "ctc:མ་√neg",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Two particles mean \"from\", and neither changes its spelling. {ནས} *nas* is \"from (a place), out of\": {ཁྱིམ་ནས} \"from the house\". {ལས} *las* is \"from\" too, and is also used for comparing (\"more than\") and for what something is made of. In these stories {ནས} is the commoner \"from\" a place.\n",
+    "number": 6,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ཁྱིམ"
+          ],
+          [
+            "ཁྱིམ་ནས"
+          ],
+          [
+            "ཁྱིམ་ལས"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "house",
+        "headword": "ཁྱིམ",
+        "lemma": "ctc:ཁྱིམ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "ela",
+          "abl"
+        ],
+        "title": "from"
+      }
+    ],
+    "topic": "ནས and ལས: from",
+    "words": [
+      {
+        "count": 144.0,
+        "gloss": "living being",
+        "headword": "སེམས་ཅན",
+        "lemma": "ctc:སེམས་ཅན་",
+        "pos": "noun",
+        "reading": "sems can"
+      },
+      {
+        "count": 140.0,
+        "gloss": "house",
+        "headword": "ཁྱིམ",
+        "lemma": "ctc:ཁྱིམ་",
+        "pos": "noun",
+        "reading": "khyim"
+      },
+      {
+        "count": 139.0,
+        "gloss": "gold",
+        "headword": "གསེར",
+        "lemma": "ctc:གསེར་",
+        "pos": "noun",
+        "reading": "gser"
+      },
+      {
+        "count": 123.0,
+        "gloss": "merit",
+        "headword": "བསོད་ནམས",
+        "lemma": "ctc:བསོད་ནམས་",
+        "pos": "noun",
+        "reading": "bsod nams"
+      },
+      {
+        "count": 122.0,
+        "gloss": "water",
+        "headword": "ཆུ",
+        "lemma": "ctc:ཆུ་",
+        "pos": "noun",
+        "reading": "chu"
+      },
+      {
+        "count": 113.0,
+        "gloss": "Sangha",
+        "headword": "དགེ་འདུན",
+        "lemma": "ctc:དགེ་འདུན་",
+        "pos": "noun",
+        "reading": "dge 'dun"
+      },
+      {
+        "count": 324.0,
+        "gloss": "rejoice",
+        "headword": "དགའ",
+        "lemma": "ctc:དགའ་",
+        "pos": "verb",
+        "reading": "dga'"
+      },
+      {
+        "count": 165.0,
+        "gloss": "stay",
+        "headword": "འདུག",
+        "lemma": "ctc:འདུག་",
+        "pos": "verb",
+        "reading": "'dug"
+      },
+      {
+        "count": 159.0,
+        "gloss": "pass away",
+        "headword": "འདའ",
+        "lemma": "ctc:འདའ་",
+        "pos": "verb",
+        "reading": "'da'"
+      },
+      {
+        "count": 468.0,
+        "gloss": "request",
+        "headword": "གསོལ",
+        "lemma": "ctc:གསོལ་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 627.0,
+        "gloss": "I",
+        "headword": "བདག",
+        "lemma": "ctc:བདག་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 539.0,
+        "gloss": "(plural)",
+        "headword": "དག",
+        "lemma": "ctc:དག་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "A Tibetan verb has up to four **stems**: present, past, future and imperative. They differ by a prefix letter, a final -s, or the vowel: {སྟོན} \"teaches\", {བསྟན} \"taught\", {བསྟན} \"will teach\", {སྟོན} \"teach!\". Many verbs use one spelling for several stems, and some (like {ཐོས} \"hear\") have only one.\n\nThe stem alone tells the time: there is no ending for person or number. With the statement particle, the present stem means \"does\" or \"is doing\": {རྒྱལ་པོས་ཆོས་ཉན་ཏོ} \"The king listens to the Dharma.\" Learn each verb's stems as you meet them; the table shows the ones the text uses.\n",
+    "number": 7,
+    "tables": [
+      {
+        "cells": [
+          [
+            "སྟོན"
+          ],
+          [
+            "བསྟན"
+          ],
+          [
+            "བསྟན"
+          ],
+          [
+            ""
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "teach",
+        "headword": "སྟོན",
+        "lemma": "ctc:སྟོན་",
+        "row_feature": "tense",
+        "rows": [
+          "pres",
+          "past",
+          "fut",
+          "imp"
+        ],
+        "title": "the stems alone"
+      },
+      {
+        "cells": [
+          [
+            "སྟོན་ཏོ"
+          ],
+          [
+            "བསྟན་ཏོ"
+          ],
+          [
+            "བསྟན་ཏོ"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "teach",
+        "headword": "སྟོན",
+        "lemma": "ctc:སྟོན་",
+        "row_feature": "tense",
+        "rows": [
+          "pres",
+          "past",
+          "fut"
+        ],
+        "title": "stems of a verb (statement forms)"
+      }
+    ],
+    "topic": "the verb's stems: present and future",
+    "words": [
+      {
+        "count": 112.0,
+        "gloss": "eye",
+        "headword": "མིག",
+        "lemma": "ctc:མིག་",
+        "pos": "noun",
+        "reading": "mig"
+      },
+      {
+        "count": 106.0,
+        "gloss": "fruit",
+        "headword": "འབྲས་བུ",
+        "lemma": "ctc:འབྲས་བུ་",
+        "pos": "noun",
+        "reading": "'bras bu"
+      },
+      {
+        "count": 98.0,
+        "gloss": "queen",
+        "headword": "བཙུན་མོ",
+        "lemma": "ctc:བཙུན་མོ་",
+        "pos": "noun",
+        "reading": "btsun mo"
+      },
+      {
+        "count": 93.0,
+        "gloss": "world",
+        "headword": "འཇིག་རྟེན",
+        "lemma": "ctc:འཇིག་རྟེན་",
+        "pos": "noun",
+        "reading": "'jig rten"
+      },
+      {
+        "count": 88.0,
+        "gloss": "palace",
+        "headword": "ཕོ་བྲང",
+        "lemma": "ctc:ཕོ་བྲང་",
+        "pos": "noun",
+        "reading": "pho brang"
+      },
+      {
+        "count": 1739.0,
+        "gloss": "thus (quoting)",
+        "headword": "ཅེས",
+        "lemma": "ctc:ཅེས་√cl",
+        "pos": "verb",
+        "reading": "ces"
+      },
+      {
+        "count": 1240.0,
+        "gloss": "do",
+        "headword": "བྱེད",
+        "lemma": "ctc:བྱེད་",
+        "pos": "verb",
+        "reading": "byed"
+      },
+      {
+        "count": 1027.0,
+        "gloss": "say",
+        "headword": "སྨྲ",
+        "lemma": "ctc:སྨྲ་",
+        "pos": "verb",
+        "reading": "smra"
+      },
+      {
+        "count": 911.0,
+        "gloss": "become",
+        "headword": "འགྱུར",
+        "lemma": "ctc:འགྱུར་",
+        "pos": "verb",
+        "reading": "'gyur"
+      },
+      {
+        "count": 468.0,
+        "gloss": "request",
+        "headword": "གསོལ",
+        "lemma": "ctc:གསོལ་",
+        "pos": "verb",
+        "reading": "gsol"
+      },
+      {
+        "count": 535.0,
+        "gloss": "what",
+        "headword": "ཅི",
+        "lemma": "ctc:ཅི་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 532.0,
+        "gloss": "you",
+        "headword": "ཁྱོད",
+        "lemma": "ctc:ཁྱོད་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 670.0,
+        "gloss": "a, one",
+        "headword": "ཅིག",
+        "lemma": "ctc:ཅིག་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The **imperative** stem often has the vowel -o ({ལྟོས} \"look!\") and is followed by the particle *cig* \"do it!\", spelt by the letter before:\n\n- after {ག} {ད} {བ}: {ཅིག};\n- after {ས}: {ཤིག} — {ཉོན་ཅིག}, {ལྟོས་ཤིག};\n- otherwise: {ཞིག}.\n\nThe person told is not named: {ནོར་བུ་བྱིན་ཅིག} \"Give the gem!\"\n",
+    "number": 8,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ཉན / མཉན"
+          ],
+          [
+            ""
+          ],
+          [
+            "ཉན / མཉན"
+          ],
+          [
+            "ཉོན"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "listen",
+        "headword": "ཉན",
+        "lemma": "ctc:ཉན་√1",
+        "row_feature": "tense",
+        "rows": [
+          "pres",
+          "past",
+          "fut",
+          "imp"
+        ],
+        "title": "the four stems"
+      },
+      {
+        "cells": [
+          [
+            "ཉོན་ཅིག"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "listen",
+        "headword": "ཉན",
+        "lemma": "ctc:ཉན་√1",
+        "row_feature": "tense",
+        "rows": [
+          "imp"
+        ],
+        "title": "the command"
+      }
+    ],
+    "topic": "commands: the imperative stem and ཅིག",
+    "words": [
+      {
+        "count": 86.0,
+        "gloss": "gem",
+        "headword": "ནོར་བུ",
+        "lemma": "ctc:ནོར་བུ་",
+        "pos": "noun",
+        "reading": "nor bu"
+      },
+      {
+        "count": 85.0,
+        "gloss": "life",
+        "headword": "སྲོག",
+        "lemma": "ctc:སྲོག་",
+        "pos": "noun",
+        "reading": "srog"
+      },
+      {
+        "count": 84.0,
+        "gloss": "continent",
+        "headword": "གླིང",
+        "lemma": "ctc:གླིང་",
+        "pos": "noun",
+        "reading": "gling"
+      },
+      {
+        "count": 76.0,
+        "gloss": "moral discipline",
+        "headword": "ཚུལ་ཁྲིམས",
+        "lemma": "ctc:ཚུལ་ཁྲིམས་",
+        "pos": "noun",
+        "reading": "tshul khrims"
+      },
+      {
+        "count": 75.0,
+        "gloss": "purpose",
+        "headword": "དོན",
+        "lemma": "ctc:དོན་",
+        "pos": "noun",
+        "reading": "don"
+      },
+      {
+        "count": 260.0,
+        "gloss": "think (that)",
+        "headword": "སྙམ",
+        "lemma": "ctc:སྙམ་",
+        "pos": "verb",
+        "reading": "snyam"
+      },
+      {
+        "count": 176.0,
+        "gloss": "proceed",
+        "headword": "གཤེགས",
+        "lemma": "ctc:གཤེགས་",
+        "pos": "verb",
+        "reading": "gshegs"
+      },
+      {
+        "count": 122.0,
+        "gloss": "cut",
+        "headword": "གཅོད",
+        "lemma": "ctc:གཅོད་",
+        "pos": "verb",
+        "reading": "gcod"
+      },
+      {
+        "count": 121.0,
+        "gloss": "take",
+        "headword": "ལེན",
+        "lemma": "ctc:ལེན་",
+        "pos": "verb",
+        "reading": "len"
+      },
+      {
+        "count": 344.0,
+        "gloss": "be born",
+        "headword": "སྐྱེ",
+        "lemma": "ctc:སྐྱེ་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 379.0,
+        "gloss": "all",
+        "headword": "ཐམས་ཅད",
+        "lemma": "ctc:ཐམས་ཅད་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 351.0,
+        "gloss": "great",
+        "headword": "ཆེན་པོ",
+        "lemma": "ctc:ཆེན་པོ་",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "{དང} *dang* joins two nouns: \"A and B\". It follows the first noun: {རྒྱལ་པོ་དང་བཙུན་མོ} \"the king and the queen\". With a verb of meeting or fighting it means \"with\". Like {ལ} and {ན} it never changes.\n",
+    "number": 9,
+    "tables": [
+      {
+        "cells": [
+          [
+            "རྒྱལ་པོ"
+          ],
+          [
+            "རྒྱལ་པོ་དང"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "king",
+        "headword": "རྒྱལ་པོ",
+        "lemma": "ctc:རྒྱལ་པོ་",
+        "row_feature": "case",
+        "rows": [
+          "abs",
+          "com"
+        ],
+        "title": "with dang"
+      }
+    ],
+    "topic": "དང: and, with",
+    "words": [
+      {
+        "count": 79.0,
+        "gloss": "grove",
+        "headword": "ཚལ",
+        "lemma": "ctc:ཚལ་",
+        "pos": "noun",
+        "reading": "tshal"
+      },
+      {
+        "count": 72.0,
+        "gloss": "garment",
+        "headword": "གོས",
+        "lemma": "ctc:གོས་",
+        "pos": "noun",
+        "reading": "gos"
+      },
+      {
+        "count": 72.0,
+        "gloss": "naga",
+        "headword": "ཀླུ",
+        "lemma": "ctc:ཀླུ་",
+        "pos": "noun",
+        "reading": "klu"
+      },
+      {
+        "count": 71.0,
+        "gloss": "meat",
+        "headword": "ཤ",
+        "lemma": "ctc:ཤ་",
+        "pos": "noun",
+        "reading": "sha"
+      },
+      {
+        "count": 70.0,
+        "gloss": "bodhisattva",
+        "headword": "བྱང་ཆུབ་སེམས་དཔའ",
+        "lemma": "ctc:བྱང་ཆུབ་སེམས་དཔའ་",
+        "pos": "noun",
+        "reading": "byang chub sems dpa'"
+      },
+      {
+        "count": 70.0,
+        "gloss": "name",
+        "headword": "མཚན",
+        "lemma": "ctc:མཚན་",
+        "pos": "noun",
+        "reading": "mtshan"
+      },
+      {
+        "count": 117.0,
+        "gloss": "obtain",
+        "headword": "འཐོབ",
+        "lemma": "ctc:འཐོབ་",
+        "pos": "verb",
+        "reading": "'thob"
+      },
+      {
+        "count": 113.0,
+        "gloss": "know",
+        "headword": "ཤེས",
+        "lemma": "ctc:ཤེས་",
+        "pos": "verb",
+        "reading": "shes"
+      },
+      {
+        "count": 94.0,
+        "gloss": "listen",
+        "headword": "ཉན",
+        "lemma": "ctc:ཉན་√1",
+        "pos": "verb",
+        "reading": "nyan"
+      },
+      {
+        "count": 343.0,
+        "gloss": "(plural)",
+        "headword": "རྣམས",
+        "lemma": "ctc:རྣམས་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 366.0,
+        "gloss": "one",
+        "headword": "གཅིག",
+        "lemma": "ctc:གཅིག་",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 295.0,
+        "gloss": "I",
+        "headword": "ང",
+        "lemma": "ctc:ང་√p",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  }
+]

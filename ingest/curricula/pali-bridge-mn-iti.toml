@@ -1,0 +1,17 @@
+# Bridge from the Majjhima course to the Itivuttaka: no grammar lessons, only the words of
+# the Itivuttaka that the Majjhima course didn't teach, commonest first, with readings. The
+# inherited lessons only say which grammar the learner already knows.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-bridge-mn-iti"
+title = "Itivuttaka, after the Majjhima course"
+target_text = "suttacentral:iti"
+text_name = "the Itivuttaka"
+
+[bridge]
+prior = "pli-desilva-mn"
+prior_title = "Pāli for the Majjhima Nikāya"
+prior_items = "../items/pali/desilva-mn"
+units = 6
+new_words = 15
+passages = 6

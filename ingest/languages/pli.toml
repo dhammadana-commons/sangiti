@@ -62,6 +62,22 @@ icon = "☸"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/an"
 
+[[text]]
+id = "suttacentral:ud"
+title = "Udāna"
+subtitle = "Inspired Utterances: 80 discourses"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/ud"
+
+[[text]]
+id = "suttacentral:iti"
+title = "Itivuttaka"
+subtitle = "So It Was Said: 112 discourses"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/iti"
+
 # ---------------------------------------------------------------- script lessons
 # Pāli has been written in many scripts; this course uses the standard romanisation.
 # These lessons teach what its letters and marks sound like. Descriptions are our own

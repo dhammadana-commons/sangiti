@@ -1,0 +1,2001 @@
+﻿rank,headword,lemma id,pos,class,gloss,count,segments
+1,ta 1.1,dpd:29188,pronoun,ta pron,that,657.49,607
+2,bhagavant 1,dpd:49139,noun,ant masc,the Blessed One,351.71,611
+3,bhagavant 2,dpd:49140,adjective,ant adj,the Blessed One,351.71,611
+4,kho,dpd:23966,particle,,indeed,344.00,661
+5,kho pana,dpd:23967,particle,,and now,344.00,661
+6,bhikkhu,dpd:49885,noun,u masc,monk,329.35,286
+7,ima 1.1,dpd:13779,pronoun,ima pron,this,315.75,274
+8,ya 2.1,dpd:53444,pronoun,ya pron,whoever,307.19,304
+9,ahaṃ,dpd:10868,pronoun,ahaṃ pron,I,256.51,252
+10,āyasmant 1,dpd:12241,noun,ant masc,sir,127.06,217
+11,āyasmant 2,dpd:12242,adjective,ant adj,venerable,127.06,217
+12,etadavoca,dpd:17868,other,avoca aor,said this,124.00,124
+13,tumha,dpd:31017,pronoun,tvaṃ pron,you,115.58,279
+14,upasaṅkamati,dpd:16087,verb,ati pr,approach,108.00,105
+15,tenupasaṅkami,dpd:31236,other,i aor,approached there,107.87,106
+16,sāvatthī,dpd:62659,noun,ī fem,name of a city,107.00,106
+17,bhāti 1.1,dpd:49699,verb,āti pr,illuminate,94.18,198
+18,udāneti,dpd:15013,verb,eti pr,say something inspirational,90.59,91
+19,bhavant,dpd:49552,noun,bhavant masc,master,85.88,207
+20,nisīdati 1,dpd:38204,verb,ati pr,sit,84.82,152
+21,nisīdati 2,dpd:88824,verb,ati pr,sit down,84.82,152
+22,ca 2.1,dpd:25662,particle,,and,70.94,172
+23,ca 2.2,dpd:25663,particle,,but,70.94,172
+24,ca 2.3,dpd:25664,particle,,and,70.94,172
+25,ca 1.1,dpd:25666,particle,,6th item in a numerical list,70.94,172
+26,viharati 1,dpd:69661,verb,ati pr,live,70.47,135
+27,viharati 2,dpd:69662,verb,ati pr,stay,70.47,135
+28,jetavana,dpd:28686,noun,a nt,name of a monastery in Sāvatthī,64.00,64
+29,pana,dpd:42281,particle,,moreover,62.00,124
+30,pana āha,dpd:85117,particle,,"however, said",62.00,124
+31,abhivādeti,dpd:8333,verb,eti pr,bow down,60.00,59
+32,atthi 1.1,dpd:2736,verb,atthi pr,,55.36,65
+33,āmanteti,dpd:12084,verb,eti pr,invite,53.00,53
+34,ekamantaṃ 1,dpd:17613,particle,,to one side,53.00,83
+35,mahāsamudda,dpd:51943,noun,a masc,great sea,53.00,34
+36,ekamantaṃ 2,dpd:76684,particle,,solely,53.00,83
+37,bhikkhusaṅgha,dpd:49930,noun,a masc,community of monks,52.00,52
+38,hoti 1,dpd:71483,verb,hoti pr,be,51.99,147
+39,hoti 2,dpd:71484,verb,hoti pr,be,51.99,147
+40,hoti 3,dpd:71485,verb,hoti pr,be,51.99,147
+41,carati 1.1,dpd:26276,verb,ati pr,walk,49.84,54
+42,disvā,dpd:32674,other,,having seen,48.00,28
+43,upāsaka,dpd:16404,noun,a masc,lay disciple,47.00,43
+44,evaṃvādī,dpd:18200,adjective,ī adj,of such a view,46.00,46
+45,sambahula,dpd:60558,adjective,a adj,many,46.00,46
+46,evaṃdiṭṭhī,dpd:18155,adjective,ī adj,of such a view,45.00,45
+47,moghamaññanti,dpd:53321,particle,,'anything else is wrong',45.00,45
+48,vidati,dpd:67953,verb,ati pr,know,44.00,88
+49,vindati 1.1,dpd:68276,verb,ati pr,find,44.00,88
+50,addasā,dpd:2975,other,addasā imperf,saw,42.49,43
+51,āvuso,dpd:13147,particle,,sir,41.00,37
+52,edisa,dpd:17958,adjective,aī adj,such,40.00,40
+53,meghiya,dpd:71800,noun,a masc,name of an arahant monk,40.00,38
+54,suṇāti 1,dpd:63756,verb,āti pr,hear,38.61,108
+55,suṇāti 2,dpd:63757,verb,āti pr,listen,38.61,108
+56,etamatthaṃ 1,dpd:17880,particle,,meaning of this,38.50,77
+57,etamatthaṃ 2,dpd:17881,particle,,this matter,38.50,77
+58,atha kho 1,dpd:2788,particle,,then,36.88,294
+59,atha kho 2,dpd:2789,particle,,yet,36.88,294
+60,atha ca pana,dpd:2790,particle,,and yet,36.88,294
+61,atha ce,dpd:2791,particle,,but if,36.88,294
+62,atha vā,dpd:2792,particle,,or,36.88,294
+63,atha vā pi,dpd:2793,particle,,or also,36.88,294
+64,atha 1,dpd:2794,particle,,then,36.88,294
+65,atha 2,dpd:2795,particle,,but,36.88,294
+66,kaci,dpd:19253,pronoun,kaci pron,someone,34.16,35
+67,karoti 1,dpd:20558,verb,karoti pr,do,34.15,86
+68,karoti 2,dpd:20559,verb,karoti pr,make,34.15,86
+69,karoti 3,dpd:20560,verb,karoti pr,build,34.15,86
+70,na 1,dpd:35345,particle,,no,34.00,154
+71,na 2,dpd:35346,particle,,surely?,34.00,154
+72,saddhiṃ,dpd:58108,particle,,together,34.00,33
+73,evamāhaṃsu,dpd:18093,particle,,they said this,33.00,33
+74,dhammavinaya,dpd:34917,noun,a masc,teaching and training,33.00,23
+75,pavisati,dpd:44968,verb,ati pr,enter,32.92,33
+76,ratti,dpd:54569,noun,ratti fem,night,32.51,31
+77,pivati,dpd:46294,verb,ati pr,drink,32.51,24
+78,suppavāsā,dpd:64176,noun,ā fem,name of a female lay disciple,32.00,31
+79,acchariya 1,dpd:1044,adjective,a adj,wonderful,31.75,33
+80,udāna 1,dpd:15005,noun,a masc,inspired saying,31.52,92
+81,udāna 2,dpd:15006,noun,a masc,Book 3 of the Khuddaka Nikāya,31.52,92
+82,abbhuta 1,dpd:7334,adjective,a adj,marvellous,31.48,33
+83,bhante,dpd:49408,noun,,sir,31.06,197
+84,paṭissuṇāti,dpd:40973,verb,āti pr,agree,31.00,31
+85,ānanda 1,dpd:11717,noun,a masc,happiness,30.06,81
+86,ānanda 2,dpd:11718,noun,a masc,name of an arahant monk,30.06,81
+87,ānanda 3,dpd:11719,noun,a masc,name of four privately awakened Buddhas,30.06,81
+88,koliyadhītar,dpd:23154,noun,ar fem,young woman of the Koliyan clan,30.00,29
+89,paribbājaka,dpd:43744,noun,a masc,homeless spiritual seeker,30.00,30
+90,bhavati 1,dpd:49534,verb,ati pr,become,29.37,46
+91,bhavati 2,dpd:49535,verb,ati pr,exist,29.37,46
+92,udānaṃ udānesi,dpd:15012,particle,,uttered an exclamation,28.38,90
+93,samaya 1.1,dpd:59451,noun,a masc,time,28.22,172
+94,samaya 1.2,dpd:59452,noun,a masc,right time,28.22,172
+95,samaya 1.3,dpd:59453,noun,a masc,condition,28.22,172
+96,samaya 1.4,dpd:59454,noun,a masc,gathering,28.22,172
+97,samaya 1.5,dpd:59455,noun,a masc,religion,28.22,172
+98,samaya 2.1,dpd:59456,noun,a masc,learning,28.22,172
+99,mahākaccāna,dpd:51648,noun,a masc,name of an arahant monk,28.00,24
+100,seyyathāpi,dpd:64953,particle,,just like,28.00,28
+101,velā 1,dpd:70462,noun,ā fem,time,27.67,83
+102,velā 2,dpd:70463,noun,ā fem,bank,27.67,83
+103,velā 3,dpd:70464,noun,ā fem,limit,27.67,83
+104,cetas,dpd:27053,noun,as masc,mind,27.43,25
+105,bhagavā,dpd:49147,noun,,Sublime One,27.16,450
+106,vā 1,dpd:66665,particle,,or,27.02,55
+107,vā 4,dpd:66666,particle,,or,27.02,55
+108,vā 2,dpd:66667,particle,,exact,27.02,55
+109,vā 3,dpd:78006,particle,,and,27.02,55
+110,pattacīvaramādāya,dpd:41872,particle,,taking one's bowl and robe,27.00,27
+111,rājagaha,dpd:54872,noun,a nt,name of a city,27.00,27
+112,sāriputta,dpd:62518,noun,a masc,name of an arahant monk,27.00,25
+113,tathāgata,dpd:29667,noun,a masc,the Realized One,26.00,24
+114,evaṃ 1,dpd:18134,particle,,thus,25.89,159
+115,evaṃ 2,dpd:18135,particle,,yes!,25.89,159
+116,etadahosi,dpd:17869,particle,,this occurred,25.00,25
+117,putta 1,dpd:46624,noun,a masc,son,24.90,24
+118,hatthi 1.1,dpd:70880,noun,i masc,elephant,24.58,50
+119,hatthī 1,dpd:70939,noun,ī masc,elephant,24.58,50
+120,rāja 1,dpd:54851,noun,rāja masc,king,24.24,40
+121,rāja 3,dpd:82864,noun,rāja masc,name of a daemon,24.24,40
+122,anāthapiṇḍika 1,dpd:3946,noun,a masc,name of a layman,24.00,48
+123,anāthapiṇḍika 2,dpd:83156,noun,a masc,in reference to MN143 Anāthapiṇḍikovādasutta,24.00,48
+124,samaṇabrāhmaṇa,dpd:59204,noun,a masc,ascetic or Brahman,23.50,47
+125,samaṇabrāhmaṇā,dpd:59215,noun,a masc pl,ascetics and Brahmans,23.50,47
+126,uṭṭhāyāsanā,dpd:14535,other,,rising from one's seat,23.00,23
+127,etarahi,dpd:17887,particle,,now,23.00,23
+128,kammāraputta,dpd:20383,noun,a masc,smith's son,23.00,18
+129,pasenadi,dpd:44729,noun,i masc,name of the king of Kosala,23.00,20
+130,atta 1.1,dpd:2433,noun,a2 masc,self,22.30,54
+131,atta 1.3,dpd:89702,noun,a2 masc,body,22.30,54
+132,ābhujati,dpd:12034,verb,ati pr,,22.00,22
+133,dārucīriya,dpd:32347,adjective,a adj,name of an arahant ascetic,22.00,19
+134,ramati,dpd:54668,verb,ati pr,enjoy,22.00,10
+135,nedisa,dpd:74286,adjective,a adj,not of this kind,22.00,22
+136,abhiramati,dpd:8087,verb,ati pr,enjoy,21.98,21
+137,sakkoti,dpd:56475,verb,oti pr,be able,21.77,26
+138,arahant,dpd:8928,noun,arahant masc,awakened being,21.53,23
+139,eta,dpd:17847,pronoun,ta pron,this,21.46,26
+140,evamevaṃ,dpd:18112,particle,,similarly,21.00,21
+141,paneke,dpd:42334,particle,,but some,21.00,21
+142,dukkha 1,dpd:32875,adjective,a adj,uncomfortable,20.99,64
+143,dukkha 2,dpd:32876,adjective,a adj,painful,20.99,64
+144,vā pana,dpd:66664,particle,,or else,20.48,52
+145,manussa,dpd:51177,noun,a masc,human being,20.00,20
+146,nadī 1,dpd:35569,noun,nadī fem,river,19.97,23
+147,jaccandha 1,dpd:27801,adjective,a adj,blind from birth,19.50,38
+148,jaccandha 2,dpd:74547,noun,a masc,man blind from birth,19.50,38
+149,ka 1.1,dpd:19158,pronoun,ka pron,who?; what?,19.38,64
+150,ka 1.2,dpd:19159,pronoun,ka pron,who?; what?,19.38,64
+151,ki,dpd:21591,pronoun,ka pron,who?,19.38,64
+152,eka 2,dpd:17377,adjective,eka adj,one,19.13,91
+153,eka 3,dpd:17378,adjective,eka adj,one,19.13,91
+154,eka 5,dpd:17380,adjective,eka adj,one,19.13,91
+155,pañca,dpd:39751,other,a1 card,five,19.09,26
+156,evarūpa,dpd:18116,adjective,aī adj,such,19.00,19
+157,caparaṃ,dpd:26212,particle,,and further,19.00,19
+158,piṇḍapātapaṭikkanta,dpd:46050,adjective,a adj,after returning from alms-round,19.00,19
+159,mahākassapa,dpd:51668,noun,a masc,name of an arahant monk,19.00,19
+160,bāhiya 1,dpd:48332,noun,a masc,name of an ascetic,18.50,34
+161,bāhiya 2,dpd:89627,noun,a masc,name of a monk,18.50,34
+162,ambavana,dpd:8657,noun,a nt,mango grove,18.00,17
+163,kathā 1,dpd:19850,noun,ā fem,talk,17.80,35
+164,kathā 2,dpd:19851,noun,ā fem,talk,17.80,35
+165,devatā,dpd:34038,noun,ā fem,deity,17.39,17
+166,aññatitthiya,dpd:1524,adjective,a adj,who belongs to another sect,17.00,17
+167,mahāmoggallāna,dpd:51886,noun,a masc,name of an arahant monk,17.00,17
+168,loka 1,dpd:55972,noun,a masc,world,17.00,68
+169,loka 2,dpd:55973,noun,a masc,world,17.00,68
+170,loka 3,dpd:55974,noun,a masc,people,17.00,68
+171,loka 4,dpd:55975,noun,a masc,world of experience,17.00,68
+172,suppabuddha,dpd:74257,noun,a masc,name of a leper,16.86,16
+173,bhamati,dpd:49421,verb,ati pr,roam about,16.65,172
+174,sīlavant,dpd:63230,adjective,ant adj,virtuous,16.60,18
+175,khādati,dpd:23612,verb,ati pr,chew,16.50,13
+176,sippa 1,dpd:62936,noun,a nt,skill,16.50,31
+177,sippa 2,dpd:62937,adjective,a adj,related to a craft or skill,16.50,31
+178,satta 1.1,dpd:57675,other,a1 card,seven,16.25,24
+179,ārāma 2,dpd:12461,noun,a masc,pleasure,16.00,48
+180,ārāma 3,dpd:12462,noun,a masc,park,16.00,48
+181,ārāma 4,dpd:12463,noun,a masc,monastery,16.00,48
+182,ajānanta,dpd:1170,adjective,anta prp,not knowing,16.00,4
+183,aroga,dpd:9100,adjective,a adj,healthy,16.00,8
+184,cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāra,dpd:26854,noun,a masc,"robes, alms-food, accommodation, healthcare and medicinal ingredients",16.00,16
+185,dāni,dpd:32290,particle,,now,16.00,10
+186,manāpika,dpd:51156,adjective,a adj,likeable,16.00,4
+187,māneti,dpd:52331,verb,eti pr,honour,16.00,16
+188,lābhī,dpd:55763,adjective,ī adj,who gains,16.00,16
+189,samādapeti,dpd:59568,verb,eti pr,arouse,16.00,16
+190,samuttejeti,dpd:59980,verb,eti pr,fire up,16.00,16
+191,sampahaṃseti,dpd:60424,verb,eti pr,delight,16.00,16
+192,cetiya,dpd:27092,noun,a nt,pagoda,15.93,6
+193,sandasseti,dpd:58373,verb,eti pr,explain,15.73,16
+194,ti 1,dpd:30430,other,ti card,three,15.63,17
+195,sassata,dpd:61279,adjective,a adj,eternal,15.53,17
+196,samaṇa 1,dpd:59177,noun,a masc,ascetic,15.50,30
+197,samaṇa 2,dpd:59178,noun,a masc,Ascetic,15.50,30
+198,apacāyati,dpd:6063,verb,ati pr,honour,15.00,15
+199,gahapati,dpd:24654,noun,i masc,householder,15.00,15
+200,sammāsambuddha,dpd:60847,noun,a masc,perfectly awakened Buddha,15.00,15
+201,seyyathidaṃ,dpd:64954,particle,,i.e.,15.00,15
+202,eka 1,dpd:17376,other,eka card,one,14.70,88
+203,pabbajati,dpd:42469,verb,ati pr,ordain as a monastic,14.41,15
+204,sattāha 1,dpd:57818,noun,a nt,seven days,14.28,29
+205,sattāha 2,dpd:57819,noun,a masc,seven days,14.28,29
+206,disvāna,dpd:32675,other,,having seen,14.00,14
+207,mahārāja,dpd:51909,noun,rāja masc,great king,14.00,14
+208,dvi,dpd:34379,other,dvi card,two,13.58,12
+209,kosala 1,dpd:23180,noun,a masc,name of a kingdom,13.00,23
+210,kosala 2,dpd:23181,adjective,a adj,from the kingdom of Kosala,13.00,23
+211,rājamahāmatta,dpd:54927,noun,a masc,royal minister,13.00,13
+212,dasseti,dpd:32155,verb,eti pr,point out,12.96,13
+213,gacchati 1,dpd:24043,verb,ati pr,go,12.86,40
+214,gacchati 2,dpd:24044,verb,ati pr,become,12.86,40
+215,gacchati 3,dpd:90229,verb,ati pr,mate,12.86,40
+216,suta 2.1,dpd:63773,noun,a masc,son,12.53,90
+217,dhammī 1,dpd:34983,adjective,ī adj,righteous,12.34,21
+218,catu,dpd:25849,other,catu card,four,12.30,12
+219,kalahajāta,dpd:20592,adjective,a adj,quarrelling,12.00,12
+220,kuṭikaṇṇa,dpd:22206,noun,a masc,name of an arahant monk,12.00,12
+221,gopālaka,dpd:25342,noun,a masc,young cowherd,12.00,11
+222,bhaṇḍanajāta,dpd:49255,adjective,a adj,blaming,12.00,12
+223,magadhamahāmatta,dpd:50491,noun,a masc,chief minister of Magadha,12.00,12
+224,sannipatati,dpd:58539,verb,ati pr,gather together,12.00,12
+225,sunidhavassakārā,dpd:64009,noun,a masc pl,names of two ministers of Magadha,12.00,12
+226,vivādāpanna,dpd:69584,adjective,a adj,fallen into dispute,12.00,12
+227,evaṃ eva,dpd:18125,particle,,"just so, just like that",11.91,152
+228,evaṃ no ettha hoti,dpd:18126,particle,,we see it like this,11.91,152
+229,evaṃ me ettha hoti,dpd:18127,particle,,I see it like this,11.91,152
+230,evaṃ me sutaṃ,dpd:18128,particle,,I heard it like this,11.91,152
+231,evaṃ santaṃ,dpd:18129,particle,,this being the case,11.91,152
+232,evaṃ santāyaṃ,dpd:18130,particle,,in this situation,11.91,152
+233,evaṃ sante,dpd:18131,particle,,this being the case,11.91,152
+234,evaṃ vutte,dpd:18132,particle,,when this was said,11.91,152
+235,evaṃ hoti,dpd:18133,particle,,the thought occurs,11.91,152
+236,eka 6,dpd:17381,noun,a nt,one,11.87,84
+237,garukaroti,dpd:24519,verb,oti pr,honour,11.62,15
+238,tīra,dpd:30918,noun,a nt,shore,11.61,16
+239,aññatara 1,dpd:1507,pronoun,a pron,a certain,11.60,35
+240,aññatara 2,dpd:1508,pronoun,a pron,one,11.60,35
+241,aññatara 3,dpd:1509,pronoun,a pron,another,11.60,35
+242,dukkha 3,dpd:32877,noun,a nt east,discomfort,11.54,59
+243,dukkha 4,dpd:32878,noun,a nt,pain,11.54,59
+244,nivāseti 1,dpd:38443,verb,eti pr,wear,11.50,23
+245,nivāseti 2,dpd:38444,verb,eti pr,"dress oneself, gets clothed or dressed",11.50,23
+246,yakkha 1,dpd:53453,noun,a masc,spirit,11.50,16
+247,yakkha 2,dpd:53454,noun,a masc,soul,11.50,16
+248,avidūra 1,dpd:10590,adjective,a adj,not far,11.38,32
+249,avidūra 2,dpd:10591,noun,a nt,neighbourhood,11.38,32
+250,diṭṭha 1.1,dpd:32428,adjective,a pp,seen,11.27,25
+251,diṭṭha 2.1,dpd:32431,noun,a masc,foe,11.27,25
+252,āgantuka 1,dpd:11179,noun,a masc,guest,11.00,11
+253,chaṭṭha,dpd:27290,other,aī ordin,sixth,11.00,11
+254,tela,dpd:31275,noun,a nt,oil,11.00,11
+255,nāgasamāla,dpd:36082,noun,a masc,name of an arahant monk,11.00,11
+256,paṇidahati 1,dpd:41542,verb,ati pr,intend,11.00,22
+257,paṇidahati 2,dpd:41543,verb,ati pr,make a wish,11.00,22
+258,pubbaṇhasamaya,dpd:46852,noun,a masc,early morning,11.00,22
+259,pubbaṇhasamayaṃ,dpd:46853,particle,,early in the morning,11.00,22
+260,hi 1,dpd:71212,particle,,indeed,11.00,22
+261,hi 2,dpd:71213,particle,,because,11.00,22
+262,pāṭaligāmiya,dpd:74337,adjective,a adj,from the village of Pāṭalī,11.00,10
+263,deseti 1,dpd:34001,verb,eti pr,preach,10.97,24
+264,deseti 2,dpd:34002,verb,eti pr,confess,10.97,24
+265,deseti 3,dpd:81275,verb,eti pr,appoint,10.97,24
+266,sukhī 1,dpd:63571,adjective,ī adj,at ease,10.83,11
+267,mahanta 1,dpd:51598,adjective,anta adj,big,10.61,23
+268,mahanta 2,dpd:51599,adjective,anta adj,great,10.61,23
+269,saṅgāmaji 1,dpd:56940,noun,i masc,winner in war,10.50,15
+270,saṅgāmaji 2,dpd:74079,noun,i masc,name of a monk,10.50,15
+271,piya 1,dpd:46170,adjective,a adj,dear,10.46,30
+272,piya 2,dpd:46171,adjective,a adj,liked,10.46,30
+273,nikkhamati 1,dpd:36768,verb,ati pr,come out,10.40,21
+274,nikkhamati 2,dpd:36769,verb,ati pr,go forth,10.40,21
+275,tattha 1,dpd:29586,particle,,there,10.38,28
+276,tattha 2,dpd:29587,particle,,in that regard,10.38,28
+277,ekacca 1,dpd:17431,pronoun,ekacca pron,certain,10.33,31
+278,ekacca 2,dpd:17432,pronoun,ekacca pron,some,10.33,31
+279,ekacca 3,dpd:17433,adjective,a adj,part of,10.33,31
+280,pallaṅka 1,dpd:44559,noun,a masc,couch,10.33,27
+281,pallaṅka 2,dpd:44560,noun,a masc,cross-legged sitting position,10.33,27
+282,yāvant,dpd:54047,adjective,ant adj,as many as,10.30,22
+283,tiṭṭhati 1,dpd:30486,verb,ati pr,stand,10.30,33
+284,tiṭṭhati 2,dpd:30487,verb,ati pr,stay,10.30,33
+285,tiṭṭhati 3,dpd:30488,verb,ati pr,remain,10.30,33
+286,tiṭṭhati 4,dpd:30489,verb,ati pr,exist,10.30,33
+287,dhamma 1.01,dpd:34626,noun,a masc,teaching; thing,10.18,117
+288,dhamma 1.02,dpd:34627,noun,a masc,teaching; thing,10.18,117
+289,dhamma 1.03,dpd:34628,noun,a masc,teaching; thing,10.18,117
+290,dhamma 1.04,dpd:34629,noun,a masc,teaching; thing,10.18,117
+291,dhamma 1.05,dpd:34630,noun,a masc,teaching; thing,10.18,117
+292,dhamma 1.06,dpd:34631,noun,a masc,teaching; thing,10.18,117
+293,dhamma 1.07,dpd:34632,noun,a masc,teaching; thing,10.18,117
+294,dhamma 1.08,dpd:34633,noun,a masc,teaching; thing,10.18,117
+295,dhamma 1.09,dpd:34634,noun,a masc,teaching; thing,10.18,117
+296,dhamma 1.10,dpd:34635,adjective,a adj,teaching; thing,10.18,117
+297,dhamma 1.11,dpd:34636,noun,a masc,teaching; thing,10.18,117
+298,dhamma 1.13,dpd:34638,noun,a masc,teaching; thing,10.18,117
+299,dhamma 1.14,dpd:34639,noun,a masc,teaching; thing,10.18,117
+300,dhamma 1.15,dpd:34640,noun,a masc,teaching; thing,10.18,117
+301,piṇḍa 1,dpd:46041,noun,a masc,ball,10.16,51
+302,piṇḍa 2,dpd:46042,noun,a masc,bit of food,10.16,51
+303,piṇḍa 3,dpd:46043,noun,a masc,stalk of a toadstool,10.16,51
+304,udapāna,dpd:14956,noun,a masc,well,10.00,10
+305,kuṭṭhī 1,dpd:22240,adjective,ī adj,with leprosy,10.00,19
+306,kuṭṭhī 2,dpd:22241,noun,ī masc,leper,10.00,19
+307,paribbājikā,dpd:43755,noun,ā fem,homeless female seeker,10.00,9
+308,parivitakka,dpd:44289,noun,a masc,reflection,10.00,10
+309,pahāna,dpd:45077,noun,a nt,giving up,10.00,9
+310,piṇḍapāta,dpd:46048,noun,a masc,alms food,10.00,7
+311,pilindavaccha,dpd:46260,noun,a masc,name of an arahant monk,10.00,8
+312,manasikaroti,dpd:51124,verb,oti pr,pay attention,10.00,10
+313,mukhasatti,dpd:52783,noun,i fem,sharp speech,10.00,10
+314,yannūnāhaṃ,dpd:53767,particle,,what if I were to,10.00,10
+315,samādiyati,dpd:59606,verb,ati pr,accept,10.00,2
+316,vitudati,dpd:67892,verb,ati pr,,10.00,10
+317,kāḷīgodhā,dpd:74120,noun,ā fem,name of a Sakyan princess,10.00,8
+318,accharāsata,dpd:74132,noun,a nt,one hundred celestial nymphs,10.00,10
+319,katama,dpd:19645,pronoun,a pron,what?,9.95,10
+320,maraṇa,dpd:51445,noun,a nt,death,9.89,10
+321,pacchābhattaṃ,dpd:39621,particle,,after eating,9.50,19
+322,sukhadukkha 1,dpd:63468,noun,a nt east,ease and discomfort,9.50,19
+323,sukhadukkha 2,dpd:63469,adjective,a adj,having ease and discomfort,9.50,19
+324,pacchābhatta,dpd:86676,noun,a nt,after eating,9.50,19
+325,parinibbāti 1,dpd:43577,verb,āti pr,die one's last death,9.49,13
+326,parinibbāti 2,dpd:43578,verb,āti pr,be completely quenched,9.49,13
+327,vassa 1.3,dpd:66530,noun,a nt,year,9.40,10
+328,avidūre,dpd:10593,particle,,near,9.23,31
+329,bhāveti,dpd:49849,verb,eti pr,cultivate,9.23,7
+330,antaradhāyati,dpd:5694,verb,ati pr,disappear,9.00,9
+331,antarākathā,dpd:5721,noun,ā fem,conversation,9.00,9
+332,abbhuggacchati,dpd:7317,verb,ati pr,arise,9.00,9
+333,asassata,dpd:9614,adjective,a adj,not eternal,9.00,9
+334,upāsikā,dpd:16430,noun,ā fem,female disciple,9.00,9
+335,kalandakanivāpa,dpd:20575,noun,a masc,name of a park in Rājagaha,9.00,9
+336,navama,dpd:35925,other,aī ordin,ninth,9.00,9
+337,pañcamatta,dpd:39843,adjective,a adj,five in number,9.00,9
+338,paṭisallīyati,dpd:40876,verb,ati pr,go into solitude,9.00,9
+339,pāṭaligāma,dpd:45286,noun,a masc,name of a village,9.00,9
+340,buddhappamukha,dpd:48538,adjective,a adj,led by the Buddha,9.00,9
+341,bhojanīya,dpd:50392,noun,a nt,cooked food,9.00,9
+342,rahogata,dpd:54776,adjective,a adj,in private,9.00,9
+343,rukkhamūlagata,dpd:55063,adjective,a adj,gone to the foot of a tree,9.00,9
+344,sāvaka,dpd:62632,noun,a masc,disciple,9.00,7
+345,suññāgāragata,dpd:63746,adjective,a adj,gone to an uninhabited place,9.00,9
+346,visārada,dpd:69248,adjective,a adj,confident,9.00,9
+347,veḷuvana,dpd:70557,noun,a nt,name of a park outside Rājagaha,9.00,9
+348,tatiya 1.1,dpd:29427,other,a ordin,third,9.00,32
+349,tatiya 1.2,dpd:29428,noun,a masc,third consonant of each vagga,9.00,32
+350,tatiya 2.1,dpd:29429,adjective,a adj,"true, real",9.00,32
+351,sabba 1,dpd:58771,pronoun,a pron,all,8.98,28
+352,sabba 2,dpd:58772,pronoun,a pron,everything,8.98,28
+353,sabba 3,dpd:58773,pronoun,a pron,whole,8.98,28
+354,vandati,dpd:66243,verb,ati pr,honour,8.94,9
+355,ekaṃ samayaṃ,dpd:17690,particle,,at one time,8.91,81
+356,sacca 1,dpd:57121,adjective,a adj,true,8.67,50
+357,sacca 2,dpd:57122,noun,a nt,truth,8.67,50
+358,saccaṃ,dpd:57160,particle,,truly,8.67,50
+359,sacca 3,dpd:83154,noun,a nt,in reference to MN141 Saccavibhaṅgasutta,8.67,50
+360,piṇḍāya,dpd:46071,noun,,for alms,8.66,50
+361,pahāra,dpd:45101,noun,a masc,punch,8.50,8
+362,nirujjhati,dpd:38062,verb,ati pr,dissolve,8.44,8
+363,dussīla 1,dpd:33839,adjective,a adj,unprincipled,8.37,18
+364,dussīla 3,dpd:74588,noun,a masc,unethical person,8.37,18
+365,vata 2.1,dpd:65968,noun,a nt,religious duty,8.11,19
+366,vata 2.2,dpd:65969,adjective,a adj,undertaking a religious practice,8.11,19
+367,anudhammacārī,dpd:4581,adjective,ī adj,living according to the Dhamma,8.00,8
+368,iṅgha,dpd:13334,particle,,please!,8.00,8
+369,kakuṭapāda,dpd:19175,adjective,a adj,dove-footed,8.00,8
+370,kumāraka,dpd:22387,noun,a masc,young boy,8.00,7
+371,ḍayhati,dpd:29134,verb,ati pr,be burned,8.00,7
+372,tassuddānaṃ,dpd:30192,particle,,summary,8.00,8
+373,dāraka,dpd:32325,noun,a masc,boy,8.00,8
+374,devānaminda,dpd:34148,noun,a masc,lord of the gods,8.00,8
+375,dhammadhara,dpd:34749,adjective,a adj,who knows the Dhamma by heart,8.00,8
+376,dhammānudhammappaṭipanna,dpd:34952,adjective,a adj,practising correctly,8.00,8
+377,paccavekkhati,dpd:39425,verb,ati pr,view,8.00,8
+378,paraṅkata,dpd:42889,adjective,a adj,done by another,8.00,8
+379,parappavāda,dpd:42955,noun,a masc,beliefs of others,8.00,8
+380,piyatara,dpd:46191,adjective,a adj,dearer,8.00,8
+381,pūjeti 1,dpd:47176,verb,eti pr,revere,8.00,16
+382,pūjeti 2,dpd:47177,verb,eti pr,offer with devotion,8.00,16
+383,yenāyasmā,dpd:54177,particle,,where venerable,8.00,8
+384,sayaṅkata,dpd:60943,adjective,a adj,self-made,8.00,8
+385,sāmīcippaṭipanna,dpd:62384,adjective,a adj,going the right way,8.00,8
+386,hatthinī,dpd:70909,noun,ī fem,female elephant,8.00,4
+387,sandati,dpd:58360,verb,ati pr,flow,7.94,5
+388,dutiya 1,dpd:33114,other,a ordin,second,7.85,40
+389,dutiya 4,dpd:33116,noun,a masc,second consonant of each vagga,7.85,40
+390,dutī,dpd:33570,noun,ī fem,"messenger, envoy",7.85,40
+391,dutiya 3,dpd:88673,noun,a masc,second man,7.85,40
+392,sa 3.1,dpd:56233,pronoun,a pron,own,7.81,154
+393,cunda 1,dpd:26919,noun,a masc,name of a monk,7.75,26
+394,cunda 2,dpd:26920,noun,a masc,name of the lay disciple who gave Buddha his last meal,7.75,26
+395,vesālī,dpd:70487,noun,ī fem,name of a city,7.75,8
+396,cunda 3,dpd:78437,noun,a masc,name of a monk,7.75,26
+397,cunda 4,dpd:89754,noun,a masc,smith,7.75,26
+398,agāra 1,dpd:526,noun,a nt,dwelling,7.73,18
+399,agāra 2,dpd:527,noun,a nt,household life,7.73,18
+400,vacati,dpd:65575,verb,ati pr,speak,7.71,22
+401,manas,dpd:51099,noun,as masc,mind,7.69,13
+402,saccaṃ kira,dpd:57161,particle,,is it really true?,7.65,49
+403,saccaṃ bhaṇasi,dpd:77906,particle,,you speak the truth,7.65,49
+404,bahu,dpd:48098,adjective,u adj,many,7.59,6
+405,vippakata 2,dpd:83220,noun,a nt,present participle,7.40,9
+406,diva 1,dpd:32677,noun,a masc,heaven,7.29,9
+407,diva 2,dpd:32678,noun,a masc,day,7.29,9
+408,puna,dpd:46721,particle,,again,7.26,20
+409,punāti,dpd:46774,verb,āti pr,clean,7.26,20
+410,maññati 1,dpd:50807,verb,ati pr,think,7.24,20
+411,maññati 2,dpd:50808,verb,ati pr,know,7.24,20
+412,maññati 3,dpd:50809,verb,ati pr,consider,7.24,20
+413,samma 2,dpd:60693,noun,a nt,cymbal,7.22,15
+414,catuttha 1,dpd:25899,other,aī ordin,fourth,7.20,15
+415,catuttha 2,dpd:25900,noun,a masc,fourth consonant of each vagga,7.20,15
+416,addha 2.1,dpd:2987,noun,addha masc,time,7.15,8
+417,uppajjati 1,dpd:16535,verb,ati pr,appear,7.06,34
+418,uppajjati 2,dpd:16536,verb,ati pr,re-arise,7.06,34
+419,uppajjati 3,dpd:16537,verb,ati pr,become available,7.06,34
+420,uppajjati 4,dpd:16538,verb,ati pr,be tenable,7.06,34
+421,abbhokāsa,dpd:7374,noun,a masc,open space,7.00,7
+422,arahattamagga,dpd:8920,noun,a masc,path of arahantship,7.00,7
+423,uttarāsaṅga,dpd:14706,noun,a masc,upper robe,7.00,7
+424,evamāvuso,dpd:18091,particle,,yes friend,7.00,7
+425,kulaputta,dpd:22556,noun,a masc,son of a good family,7.00,7
+426,jaṭila,dpd:27832,noun,a masc,dreadlocked ascetic,7.00,7
+427,tuṇhībhāva,dpd:30991,noun,a masc,silence,7.00,7
+428,paṭivasati,dpd:40999,verb,ati pr,live,7.00,7
+429,parinibbānakāla,dpd:43582,noun,a masc,time of death of an arahant,7.00,7
+430,purāṇadutiyikā,dpd:46986,noun,ā fem,former wife,7.00,7
+431,mallaputta,dpd:51533,noun,a masc,young Mallan man,7.00,7
+432,mahānubhāva,dpd:51771,adjective,a adj,of mighty power,7.00,7
+433,mahiddhika,dpd:52054,adjective,a adj,of great supernormal power,7.00,7
+434,māra,dpd:52373,noun,a masc,death,7.00,6
+435,mūḷhagabbha,dpd:53158,adjective,a adj,having a difficult delivery,7.00,7
+436,yadā,dpd:53738,particle,,when,7.00,7
+437,lakuṇḍakabhaddiya,dpd:55462,noun,a masc,name of an arahant monk,7.00,7
+438,sace,dpd:57113,particle,,if,7.00,14
+439,sace te agaru,dpd:57114,particle,,if it is not troublesome for you,7.00,14
+440,sacchikaroti,dpd:57188,verb,oti pr,know for oneself,7.00,7
+441,sīlasampadā,dpd:63201,noun,ā fem,attainment of virtue,7.00,7
+442,sīlavipatti,dpd:63237,noun,i fem,failure in morality,7.00,7
+443,suppatiṭṭhita,dpd:64152,adjective,a adj,well established,7.00,7
+444,voropeti,dpd:70618,verb,eti pr,deprive,7.00,7
+445,nu,dpd:38664,particle,,surely?,7.00,21
+446,nu kho,dpd:38665,particle,,does?,7.00,21
+447,nu khosmi,dpd:38666,particle,,was I?,7.00,21
+448,bhatta 1.1,dpd:49284,noun,a nt,food,7.00,21
+449,bhatta 1.2,dpd:49285,noun,a nt,meal,7.00,21
+450,bhatta 2.1,dpd:49287,adjective,a adj,devoted to,7.00,21
+451,suta 1.3,dpd:63771,noun,a nt,what is heard,6.99,88
+452,suta 1.4,dpd:63772,noun,a nt,learning,6.99,88
+453,sutā,dpd:63805,noun,ā fem,daughter,6.99,88
+454,sugata 1,dpd:63608,adjective,a adj,faring well,6.98,14
+455,sugata 2,dpd:63609,noun,a masc,Accomplished One,6.98,14
+456,akkosati,dpd:335,verb,ati pr,insult,6.93,7
+457,jīvita 1,dpd:28594,noun,a nt,life,6.90,15
+458,jīvita 2,dpd:28595,noun,a nt,livelihood,6.90,15
+459,nivesana 1,dpd:38485,noun,a nt,house,6.87,14
+460,nivesana 2,dpd:38486,noun,a nt,attaching,6.87,14
+461,sappi 1.1,dpd:58712,noun,i nt,ghee,6.87,7
+462,tejeti,dpd:31188,verb,eti pr,,6.83,7
+463,labhati 1,dpd:55630,verb,ati pr,get,6.82,9
+464,labhati 2,dpd:55631,verb,ati pr,be possible,6.82,9
+465,labhati 3,dpd:78404,verb,ati pr,get through,6.82,9
+466,brāhmaṇa 1,dpd:49033,noun,a masc,Brahman,6.75,27
+467,brāhmaṇa 2,dpd:49034,noun,a masc,arahant,6.75,27
+468,brāhmaṇa 3,dpd:49035,noun,a masc,monk,6.75,27
+469,brāhmaṇa 4,dpd:83367,noun,a masc,in reference to MN49 Brahmanimantanikasutta,6.75,27
+470,soṇa 1,dpd:65146,noun,a masc,name of a monk,6.55,33
+471,soṇa 2,dpd:65147,noun,a masc,name of a layman,6.55,33
+472,soṇa 3,dpd:65148,noun,a masc,dog,6.55,33
+473,soṇa 4,dpd:76506,noun,a masc,name of an arahant monk,6.55,33
+474,soṇa 5,dpd:89424,noun,a masc,name of an arahant monk,6.55,33
+475,brahmacariya 1,dpd:48913,noun,a nt,spiritual path,6.54,26
+476,brahmacariya 2,dpd:48914,adjective,a adj,related to the spiritual path,6.54,26
+477,brahmacariyā,dpd:48930,noun,ā fem,spiritual path,6.54,26
+478,brahmacariya 3,dpd:80399,noun,a nt,celibacy,6.54,26
+479,sukha 1,dpd:63455,adjective,a adj,happiness,6.51,26
+480,sukha 3,dpd:63457,adjective,a adj,happiness,6.51,26
+481,sukha 4,dpd:78563,adjective,a adj,happiness,6.51,26
+482,sukha 5,dpd:89694,adjective,a adj,happiness,6.51,26
+483,attabhāva 1,dpd:2516,noun,a masc,being,6.50,3
+484,attabhāva 2,dpd:2517,noun,a masc,incarnation,6.50,3
+485,asura 1,dpd:9836,noun,a masc,titan,6.50,13
+486,māpeti 1,dpd:52342,verb,eti pr,make,6.50,13
+487,māpeti 2,dpd:52343,verb,eti pr,cause to appear by supernormal power,6.50,13
+488,asura 2,dpd:81187,adjective,a adj,of the titans,6.50,13
+489,samādhi 1,dpd:59623,noun,i masc,perfect peace of mind,6.50,14
+490,samādhi 2,dpd:59624,noun,i masc,stability,6.50,14
+491,kāla 1.1,dpd:21392,noun,a masc,time,6.47,26
+492,kāla 1.2,dpd:21393,noun,a masc,suitable time,6.47,26
+493,kāla 1.6,dpd:21394,noun,a masc,tense,6.47,26
+494,kāla 1.5,dpd:21395,noun,a masc,rest,6.47,26
+495,kāla 1.3,dpd:21396,noun,a masc,time of death,6.47,26
+496,kāla 1.4,dpd:21397,noun,a masc,daybreak,6.47,26
+497,kāla 2.1,dpd:21398,noun,a masc,necklace plant,6.47,26
+498,bāhā 1,dpd:48317,noun,ā fem,arm,6.43,6
+499,bāhā 2,dpd:48318,noun,ā fem,post,6.43,6
+500,paṭhama 1,dpd:41150,other,a ordin,first,6.42,21
+501,paṭhama 2,dpd:41151,adjective,a adj,3rd,6.42,21
+502,paṭhama 3,dpd:41152,noun,a masc,first consonant of each vagga,6.42,21
+503,deva 1,dpd:34018,noun,a masc,deity,6.38,26
+504,deva 2,dpd:34019,noun,a masc,king,6.38,26
+505,deva 3,dpd:34020,noun,a masc,rain god,6.38,26
+506,deva 4,dpd:34021,noun,a masc,sky,6.38,26
+507,vācā 1,dpd:66692,noun,ā fem,speech,6.31,13
+508,vācā 2,dpd:66693,noun,ā fem,line of verse,6.31,13
+509,jānāti 1,dpd:28313,verb,āti pr,know,6.17,13
+510,jānāti 2,dpd:28314,verb,āti pr,know,6.17,13
+511,jānāti 3,dpd:28315,verb,āti pr,know,6.17,13
+512,jānāti 4,dpd:79971,verb,āti pr,know,6.17,13
+513,pañcabhi,dpd:39837,other,a1 card,by five,6.03,25
+514,acirapakkanta,dpd:891,adjective,aī adj,recently departed,6.00,6
+515,atikkantamānusaka,dpd:2060,adjective,aka adj,surpassing normal human ability,6.00,6
+516,aneka,dpd:5492,adjective,eka adj,many,6.00,3
+517,appātaṅka,dpd:7083,adjective,a adj,healthy,6.00,6
+518,appābādha,dpd:7087,adjective,a adj,well,6.00,6
+519,appekacca,dpd:7117,pronoun,ekacca pron,a certain,6.00,2
+520,abrahmacārī,dpd:7459,adjective,ī adj,not celibate,6.00,6
+521,ayamantarākathā,dpd:8737,particle,,this conversation,6.00,6
+522,allakesa,dpd:9270,adjective,a adj,with wet hair,6.00,6
+523,allavattha,dpd:9276,adjective,a adj,with wet clothes,6.00,6
+524,asabbha 1,dpd:9495,adjective,a adj,impolite,6.00,6
+525,ātāpī,dpd:11470,adjective,ī adj,avid,6.00,6
+526,uruvelā,dpd:17017,noun,ā fem,name of a town in Magadha,6.00,6
+527,koliyaputta,dpd:23155,noun,a masc,young man of the Koliyan clan,6.00,6
+528,khaya,dpd:23520,noun,a masc,wearing away,6.00,6
+529,catugguṇa,dpd:25881,adjective,a adj,folded four times,6.00,6
+530,ciraṃ,dpd:26795,particle,,for a long time,6.00,6
+531,cundaka,dpd:26921,noun,a masc,name of a monk,6.00,5
+532,chārikā,dpd:27614,noun,ā fem,ash,6.00,6
+533,dibba,dpd:32606,adjective,a adj,divine,6.00,6
+534,nānākhantika,dpd:36264,adjective,a adj,accepting different beliefs,6.00,6
+535,nānādiṭṭhika,dpd:36281,adjective,a adj,having different views,6.00,6
+536,nānārucika,dpd:36309,adjective,a adj,with different preferences,6.00,6
+537,nerañjarā,dpd:38792,noun,ā fem,name of a river,6.00,6
+538,paṭisammodati,dpd:40851,verb,ati pr,communicate happily,6.00,6
+539,paṭhamābhisambuddha,dpd:41497,adjective,a adj,in the first period after full awakening,6.00,6
+540,pantha,dpd:42347,noun,a masc,road,6.00,6
+541,paribhāsati,dpd:43793,verb,ati pr,abuse,6.00,6
+542,phāsuvihāra,dpd:47732,noun,a masc,comfortable existence,6.00,6
+543,bhikkhunī,dpd:49901,noun,ī fem,nun,6.00,6
+544,malla,dpd:51528,noun,a masc,wrestler,6.00,5
+545,mahesakkha,dpd:52086,adjective,a adj,renowned,6.00,3
+546,migāramātar,dpd:52563,noun,mātar fem,Migāra's mother,6.00,6
+547,rukkhamūla,dpd:55062,noun,a nt,foot of a tree,6.00,6
+548,lahuṭṭhāna,dpd:55689,noun,a nt,agility,6.00,6
+549,sakyaputtiya,dpd:56519,adjective,a adj,Buddhist,6.00,5
+550,samāpajjati 1,dpd:59723,verb,ati pr,enter,6.00,12
+551,samāpajjati 2,dpd:59724,verb,ati pr,engage,6.00,12
+552,sundarī,dpd:64044,noun,ī fem,name of an arahant nun,6.00,5
+553,susaṃvihita,dpd:64463,adjective,a adj,well organized,6.00,1
+554,sūkaramaddava,dpd:64677,noun,a nt,tender pork,6.00,6
+555,vaggumudātīriya,dpd:65544,adjective,a adj,living on the banks of the Vaggumudā river,6.00,5
+556,vimuttisukhapaṭisaṃvedī,dpd:68750,adjective,ī adj,experiencing the relief of emancipation,6.00,6
+557,visujjhati,dpd:69289,verb,ati pr,become pure,6.00,6
+558,hatthināga,dpd:70905,noun,a masc,mighty elephant,6.00,6
+559,ciranisinna,dpd:71878,adjective,a adj,sitting for a long time,6.00,6
+560,vasalavāda,dpd:74188,noun,a masc,the word 'outcaste',6.00,6
+561,paramadāna,dpd:74193,noun,a nt,highest offering,6.00,6
+562,nānātitthiyasamaṇabrāhmaṇaparibbājakā,dpd:74284,noun,a masc pl,"ascetics, Brahmans and wanderers belonging to various religious sects",6.00,6
+563,nānādiṭṭhinissayanissita,dpd:74285,adjective,a adj,attached to a variety of grounds for views,6.00,6
+564,nāma 5,dpd:36431,adjective,a adj,called,6.00,27
+565,padesa 1,dpd:42213,noun,a masc,place,5.98,11
+566,padesa 2,dpd:42214,noun,a masc,part,5.98,11
+567,sajjati 1.1,dpd:57210,verb,ati pr,be attached,5.98,39
+568,sajjati 1.2,dpd:82729,verb,ati pr,be hesitant,5.98,39
+569,sajjati 1.3,dpd:88654,verb,ati pr,coalesce,5.98,39
+570,sajjati 1.4,dpd:89707,verb,ati pr,stick,5.98,39
+571,piṇḍāya carituṃ,dpd:46072,particle,,to walk for alms,5.93,47
+572,piṇḍāya caritvā,dpd:46073,particle,,having walked for alms food,5.93,47
+573,masi,dpd:51549,noun,i masc,soot,5.80,6
+574,kosambī,dpd:23178,noun,ī fem,name of a town,5.80,6
+575,pajahati,dpd:39683,verb,ati pr,give up,5.80,6
+576,na upeti saṅkhaṃ,dpd:35323,particle,,cannot be defined,5.55,146
+577,na upeti 1,dpd:35324,particle,,is not fit,5.55,146
+578,na upeti 2,dpd:35325,particle,,does not engage,5.55,146
+579,na eva,dpd:35326,particle,,indeed not,5.55,146
+580,na katthaci,dpd:35327,particle,,nowhere,5.55,146
+581,na kadāci,dpd:35328,particle,,never,5.55,146
+582,na kiñcana,dpd:35329,particle,,none whatsoever,5.55,146
+583,na kiñci,dpd:35330,particle,,not one,5.55,146
+584,na kudācanaṃ,dpd:35331,particle,,never,5.55,146
+585,na koci,dpd:35332,particle,,no one,5.55,146
+586,na kvaci,dpd:35333,particle,,nowhere,5.55,146
+587,na cāpi,dpd:35334,particle,,but not,5.55,146
+588,na cirassaṃ,dpd:35335,particle,,"shortly, before long",5.55,146
+589,na ciraṃ,dpd:35336,particle,,recently,5.55,146
+590,na cirena,dpd:35337,particle,,quickly,5.55,146
+591,na ceva,dpd:35338,particle,,and not even,5.55,146
+592,na panāhaṃ,dpd:35339,particle,,but nor do I,5.55,146
+593,na sukaraṃ,dpd:35340,particle,,it is not easy,5.55,146
+594,na hi,dpd:35341,particle,,certainly not,5.55,146
+595,na hi tena,dpd:35342,particle,,certainly not on account of that,5.55,146
+596,na hi nūna,dpd:35343,particle,,certainly not!,5.55,146
+597,na hi sādhu,dpd:35344,particle,,it is certainly not good,5.55,146
+598,na kassaci,dpd:35358,particle,,not to someone,5.55,146
+599,na bhattaṃ paṭibhāti,dpd:77905,particle,,has no desire to eat,5.55,146
+600,puggala 1,dpd:46448,noun,a masc,person,5.50,10
+601,sattama 1.1,dpd:57742,other,a ordin east,seventh,5.50,11
+602,sattama 2.1,dpd:57743,adjective,a adj,best,5.50,11
+603,sayati,dpd:60945,verb,ati pr,lie down,5.50,7
+604,vedanā 1,dpd:70238,noun,ā fem,feeling,5.50,11
+605,vedanā 2,dpd:70239,noun,ā fem,feeling,5.50,11
+606,puggala 2,dpd:89703,noun,a masc,type of person,5.50,10
+607,parisā 1,dpd:44108,noun,parisā fem,assembly,5.48,11
+608,parisā 2,dpd:44109,noun,parisā fem,retinue,5.48,11
+609,sukha 2,dpd:63456,noun,a nt east,happiness,5.44,25
+610,puna caparaṃ,dpd:46722,particle,,and what is more,5.44,19
+611,ayya 1,dpd:8815,noun,a masc,master,5.41,11
+612,ayya 2,dpd:8816,adjective,a adj,noble,5.41,11
+613,buddha 1,dpd:48511,noun,a masc,Buddha,5.37,7
+614,adhivāseti 1,dpd:3376,verb,eti pr,agree,5.33,16
+615,adhivāseti 2,dpd:3377,verb,eti pr,endure,5.33,16
+616,adhivāseti 3,dpd:3378,verb,eti pr,wait for,5.33,16
+617,aṭṭhama 1,dpd:1786,other,aī ordin,eighth,5.30,12
+618,aṭṭhama 2,dpd:1787,noun,a masc,name of a privately awakened Buddha,5.30,12
+619,dakkhati 1,dpd:31688,verb,dakkhati pr,see,5.26,10
+620,tarati 1.1,dpd:30087,verb,ati pr,cross,5.16,9
+621,jana 1,dpd:27858,noun,a masc,man,5.01,9
+622,jana 2,dpd:27859,noun,a masc,men,5.01,9
+623,agarukata,dpd:513,adjective,a pp,not respected,5.00,5
+624,attamana,dpd:2524,adjective,a adj,pleased,5.00,5
+625,anapacita,dpd:3704,adjective,a pp,not respected,5.00,5
+626,apūjita,dpd:6715,adjective,a pp,not revered,5.00,5
+627,amanasikaronta,dpd:8497,adjective,onta prp,not paying attention,5.00,5
+628,amānita,dpd:8549,adjective,a pp,not respected,5.00,5
+629,asakkata,dpd:9296,adjective,a pp,not honoured,5.00,5
+630,ādīnava 1,dpd:11627,noun,a masc,danger,5.00,10
+631,ādīnava 2,dpd:11628,noun,a masc,disadvantage,5.00,10
+632,upacināti,dpd:15464,verb,āti pr,heap up,5.00,1
+633,ūnatta,dpd:17314,noun,a nt,depletion,5.00,5
+634,ekarasa,dpd:17638,adjective,a adj,having one taste,5.00,5
+635,kalyāṇasampavaṅka,dpd:20679,adjective,a adj,with good associates,5.00,5
+636,kalyāṇasahāya,dpd:20681,adjective,a adj,with good companions,5.00,5
+637,cāpāla,dpd:26442,noun,a nt,name of a pagoda,5.00,5
+638,tadavasari,dpd:29799,other,i aor,went there,5.00,5
+639,tāvāhaṃ,dpd:30404,particle,,as long as I,5.00,5
+640,nagara 1,dpd:35405,noun,a nt,town,5.00,9
+641,nagara 2,dpd:35406,noun,a nt,fortress,5.00,9
+642,nāmagotta,dpd:36440,noun,a nt,first name and surname,5.00,5
+643,nibbānadhātu,dpd:37578,noun,u fem,condition of being liberated,5.00,3
+644,nimanteti,dpd:37749,verb,eti pr,invite,5.00,5
+645,pakkhāleti,dpd:39137,verb,eti pr,wash,5.00,5
+646,paṭilābha,dpd:40780,noun,a masc,obtaining,5.00,5
+647,pattacīvara,dpd:41870,noun,a nt,bowl and robe,5.00,5
+648,panesā,dpd:42338,particle,,and this,5.00,5
+649,piṇḍapātika 1,dpd:46060,adjective,a adj,who collects alms-food,5.00,10
+650,piṇḍapātika 2,dpd:46061,noun,a masc,who lives on alms-food,5.00,10
+651,pūratta,dpd:47223,noun,a nt,fullness,5.00,5
+652,bhātar,dpd:49695,noun,ar2 masc,brother,5.00,5
+653,mallikā 1,dpd:51539,noun,ā fem,Arabian jasmine,5.00,9
+654,mallikā 2,dpd:51540,noun,ā fem,name of a queen,5.00,9
+655,mahānubhāvatā,dpd:51773,noun,ā fem,mighty power,5.00,5
+656,mahiddhikatā,dpd:52056,noun,ā fem,great supernormal ability,5.00,5
+657,mātucchāputta,dpd:52230,noun,a masc,maternal cousin,5.00,5
+658,sandhāreti,dpd:58449,verb,eti pr,hold back,5.00,5
+659,sampajāna 1,dpd:60224,adjective,a adj,clearly aware,5.00,5
+660,sīlasampanna,dpd:63211,adjective,a adj,of excellent morality,5.00,5
+661,sīlavipanna,dpd:63239,adjective,a adj,who has transgressed the moral precepts,5.00,5
+662,senāsana 1,dpd:64914,noun,a nt,housing,5.00,10
+663,senāsana 2,dpd:64915,noun,a nt,furniture,5.00,10
+664,bahuratana,dpd:71807,adjective,a adj,having many jewels,5.00,5
+665,anekaratana,dpd:71813,adjective,a adj,having many jewels,5.00,5
+666,jantugāma,dpd:72041,noun,a masc,name of a village,5.00,5
+667,vihesati,dpd:74099,verb,ati pr,harass,5.00,5
+668,pañcama 1,dpd:39840,other,aī ordin,fifth,5.00,15
+669,pañcama 2,dpd:86140,noun,a masc,fifth of the seven primary musical notes,5.00,15
+670,pañcama 3,dpd:89575,other,a ordin,fifth,5.00,15
+671,pucchati,dpd:46484,verb,ati pr,ask,4.99,6
+672,āsana 1,dpd:12763,noun,a nt,seat,4.98,15
+673,āsana 2,dpd:12764,noun,a nt,sitting,4.98,15
+674,āsana 3,dpd:12765,noun,a nt,altar,4.98,15
+675,nanda 1,dpd:35597,noun,a masc,name of a deity,4.97,29
+676,nanda 2,dpd:35598,noun,a masc,name of an ascetic,4.97,29
+677,nanda 3,dpd:35599,noun,a masc,name of a cowherd,4.97,29
+678,nanda 4,dpd:35600,noun,a masc,rejoicing,4.97,29
+679,nanda 5,dpd:35601,noun,a masc,name of a privately awakened Buddha,4.97,29
+680,nanda 6,dpd:76308,noun,a masc,name of an arahant monk,4.97,29
+681,saka 1,dpd:56270,adjective,a adj,one's own,4.96,13
+682,saka 3,dpd:56272,noun,a masc,relation,4.96,13
+683,mahati 2.1,dpd:51580,verb,ati pr,,4.86,14
+684,pasāreti 1,dpd:44688,verb,eti pr,stretch out,4.78,5
+685,pasāreti 2,dpd:79415,verb,eti pr,put on display,4.78,5
+686,vimuccati,dpd:68698,verb,ati pr,be released,4.75,5
+687,kāma 3,dpd:20959,noun,a masc,sense desire,4.73,9
+688,kāma 4,dpd:20960,noun,a masc,pleasure,4.73,9
+689,sakkaroti,dpd:56420,verb,oti pr,honour,4.71,15
+690,anagāriya 1,dpd:3462,noun,a nt,homelessness,4.67,14
+691,anagāriyā,dpd:3464,noun,ā fem,homelessness,4.67,14
+692,anagāriya 2,dpd:77884,adjective,a adj,homeless,4.67,14
+693,nattar,dpd:35530,noun,ar masc,grandson,4.56,5
+694,antalikkha 1,dpd:5751,noun,a nt,sky,4.50,10
+695,antalikkha 2,dpd:5752,adjective,a adj,related to sky,4.50,10
+696,araññagata 1,dpd:8847,adjective,a adj,gone to the forest,4.50,9
+697,araññagata 2,dpd:8848,adjective,a adj,in the forest,4.50,9
+698,ācikkhati 1,dpd:11332,verb,ati pr,inform,4.50,9
+699,ācikkhati 2,dpd:11333,verb,ati pr,describe,4.50,9
+700,namati 1,dpd:35774,verb,ati pr,bend,4.50,9
+701,namati 2,dpd:35775,verb,ati pr,bow down,4.50,9
+702,paṇāmeti 1,dpd:41536,verb,eti pr,dismiss,4.50,9
+703,bahussuta 1,dpd:48208,adjective,a adj,very learned,4.50,9
+704,bahussuta 2,dpd:48209,noun,a masc,well learned monk,4.50,9
+705,sannisīdati 1,dpd:58577,verb,ati pr,sit down together,4.50,9
+706,sannisīdati 2,dpd:58578,verb,ati pr,settle down,4.50,9
+707,saṃvattati 1,dpd:61869,verb,ati pr,lead,4.50,9
+708,paṇāmeti 2,dpd:77985,verb,eti pr,stretch out,4.50,9
+709,saṃvattati 2,dpd:85782,verb,ati pr,occur,4.50,9
+710,yāva tāva,dpd:54012,particle,,as long as… then,4.49,21
+711,yāva 1,dpd:54013,particle,,as long as,4.49,21
+712,yāva 2,dpd:54014,particle,,how,4.49,21
+713,pakkamati 1,dpd:39074,verb,ati pr,go,4.49,18
+714,pakkamati 3,dpd:39075,verb,ati pr,step forward,4.49,18
+715,pakkamati 4,dpd:39076,verb,ati pr,attack,4.49,18
+716,pakkamati 2,dpd:89649,verb,ati pr,leave,4.49,18
+717,uttarati 1,dpd:14674,verb,ati pr,cross,4.47,10
+718,uttarati 2,dpd:89923,verb,ati pr,overflow,4.47,10
+719,natthi ayaṃ loko,dpd:35535,particle,,this world does not exist,4.43,25
+720,natthi dinnaṃ,dpd:35536,particle,,there is no giving,4.43,25
+721,natthi paro loko,dpd:35537,particle,,there is no afterlife,4.43,25
+722,natthi yiṭṭhaṃ,dpd:35538,particle,,there is no donation,4.43,25
+723,natthi hutaṃ,dpd:35539,particle,,there is no offering gifts,4.43,25
+724,natthi 1,dpd:35540,verb,natthi pr,be not,4.43,25
+725,natthi 2,dpd:35541,verb,natthi pr,do not exist,4.43,25
+726,uju 1,dpd:14392,adjective,u adj,straight,4.40,22
+727,ujuṃ,dpd:14413,particle,,uprightly,4.40,22
+728,ujuṃ karoti,dpd:14414,particle,,straightens,4.40,22
+729,ujuṃ kātuṃ,dpd:14415,particle,,to make straight,4.40,22
+730,paññāpeti 1,dpd:40048,verb,eti pr,teach,4.40,22
+731,paññāpeti 2,dpd:40049,verb,eti pr,define as,4.40,22
+732,paññāpeti 3,dpd:40050,verb,eti pr,be evident,4.40,22
+733,paññāpeti 4,dpd:40051,verb,eti pr,prepare,4.40,22
+734,paññāpeti 5,dpd:40052,verb,eti pr,formulate,4.40,22
+735,ujuṃ katvā,dpd:79177,particle,,having straightened out,4.40,22
+736,tiṇa 1,dpd:30507,noun,a nt,grass,4.40,9
+737,tiṇa 2,dpd:30508,noun,a nt,weed,4.40,9
+738,vata 1.1,dpd:65966,particle,,oh!,4.39,17
+739,vata 1.2,dpd:65967,particle,,certainly,4.39,17
+740,cattāro,dpd:26128,other,,four,4.37,10
+741,aññamañña 1,dpd:1573,pronoun,a pron,mutual,4.33,13
+742,aññamaññaṃ,dpd:1579,particle,,one another,4.33,13
+743,aññamañña 2,dpd:88837,pronoun,a pron,different from one another,4.33,13
+744,agga 1.1,dpd:559,adjective,a adj,highest,4.33,26
+745,agga 1.2,dpd:560,adjective,a adj,most,4.33,26
+746,agga 1.3,dpd:561,noun,a nt,tip,4.33,26
+747,agga 1.4,dpd:562,noun,a nt,chief,4.33,26
+748,agga 1.5,dpd:563,noun,,outcome,4.33,26
+749,agga 2.1,dpd:564,noun,,hall,4.33,26
+750,nandati,dpd:35611,verb,ati pr,delight,4.30,29
+751,passati 1,dpd:44738,verb,ati pr,see,4.28,19
+752,passati 2,dpd:44739,verb,ati pr,understand,4.28,19
+753,passati 3,dpd:44740,verb,ati pr,find,4.28,19
+754,passati 4,dpd:44741,verb,ati pr,look at,4.28,19
+755,pāvā,dpd:45933,noun,ā fem,name of a city of the Mallas,4.26,4
+756,kālaṅkata 3,dpd:82910,noun,a masc,dead person,4.26,8
+757,piya 3,dpd:46173,noun,a nt,friend,4.19,26
+758,piya 4,dpd:46174,noun,a nt,love,4.19,26
+759,jahāti,dpd:28135,verb,āti pr,give up,4.19,8
+760,dhammiya,dpd:34978,adjective,a adj,righteous,4.18,18
+761,dhammiyā kathāya,dpd:34980,particle,,with a Dhamma talk,4.18,18
+762,vāti 1.1,dpd:66766,verb,āti pr,blow,4.11,14
+763,kayirati,dpd:20417,verb,ati pr,be done,4.08,4
+764,paññā 1,dpd:39994,noun,ā fem,wisdom,4.08,6
+765,kālaṅkaroti,dpd:21414,verb,oti pr,die,4.05,8
+766,acakkhuka,dpd:852,adjective,a adj,sightless,4.00,4
+767,acelaka,dpd:909,noun,a masc,naked ascetic,4.00,4
+768,acchādeti 1.1,dpd:1064,verb,eti pr,dress,4.00,4
+769,adhicittamanuyutta,dpd:3180,adjective,a adj,engaged in meditation,4.00,4
+770,adhiccasamuppanna,dpd:3190,adjective,a adj,occurring by chance,4.00,4
+771,anattha 1,dpd:3586,noun,a masc,harm,4.00,8
+772,anākiṇṇa,dpd:3888,adjective,a pp,not crowded,4.00,2
+773,aparaṅkāra,dpd:6266,adjective,a adj,not done by another,4.00,4
+774,appiccha,dpd:7103,adjective,a adj,with few wishes,4.00,4
+775,asayaṅkāra,dpd:9593,adjective,a adj,not done by oneself,4.00,4
+776,asaṃsaṭṭha,dpd:9646,adjective,a pp,not mixed-up,4.00,4
+777,ākaṅkhati,dpd:10988,verb,ati pr,wish,4.00,4
+778,ākirati 1,dpd:11105,verb,ati pr,stir up,4.00,9
+779,ākirati 2,dpd:11106,verb,ati pr,fill,4.00,9
+780,ācariyaka 1,dpd:11292,adjective,a adj,belonging to a teacher,4.00,8
+781,ācariyaka 2,dpd:11293,noun,a masc,teaching,4.00,8
+782,ānisaṃsa 1,dpd:11774,noun,a masc,profit,4.00,8
+783,īdisa,dpd:13946,adjective,aī adj,such,4.00,2
+784,uttānīkaroti 1,dpd:14783,verb,oti pr,explain,4.00,8
+785,uttānīkaroti 2,dpd:14784,verb,oti pr,reveal,4.00,8
+786,upanighaṃsanta,dpd:15759,adjective,anta prp,"rubbing against, pressing up near to",4.00,4
+787,upādānanirodha,dpd:16326,noun,a masc,ending of acquisition,4.00,4
+788,ekantaparipuṇṇa,dpd:17545,adjective,a adj,completely perfect,4.00,4
+789,ekantaparisuddha,dpd:17546,adjective,a adj,completely pure,4.00,4
+790,ekabhatta,dpd:17604,noun,a nt,one meal,4.00,4
+791,ekasāṭaka 1,dpd:17657,noun,a masc,ascetic wearing a loin-cloth,4.00,4
+792,ekaseyya,dpd:17665,adjective,a adj,sleeping alone,4.00,4
+793,esevanto,dpd:18047,particle,,just this is the end,4.00,4
+794,evametassa,dpd:18101,particle,,thus of this,4.00,4
+795,ohāreti,dpd:19132,verb,eti pr,shave,4.00,4
+796,ohitasota,dpd:19138,adjective,a adj,listening attentively,4.00,4
+797,kappāvasesa,dpd:20125,noun,a masc,remainder of an aeon,4.00,4
+798,kalyāṇadhamma,dpd:20651,adjective,a adj,good-natured,4.00,4
+799,kalyāṇamittassetaṃ,dpd:20675,particle,,for having good friends this,4.00,4
+800,kāmavitakka,dpd:21077,noun,a masc,sensual thought,4.00,4
+801,kira 1,dpd:21807,particle,,really,4.00,12
+802,kira 2,dpd:21808,particle,,it is said,4.00,12
+803,kirati,dpd:21810,verb,ati pr,scatter,4.00,12
+804,kesamassu,dpd:22868,noun,u nt,hair and beard,4.00,4
+805,kocañño,dpd:22944,particle,,someone else,4.00,4
+806,koṭṭhāgāra,dpd:23009,noun,a nt,granary,4.00,4
+807,gantheti,dpd:24282,verb,eti pr,tie,4.00,4
+808,gijjhati,dpd:24893,verb,ati pr,"long for, desires much",4.00,4
+809,cakkacchinna,dpd:25677,adjective,a adj,churned by the wheels,4.00,4
+810,janapada,dpd:27872,noun,a masc,country,4.00,3
+811,jarāmaraṇa,dpd:28042,noun,a nt,old age and death,4.00,4
+812,jātinirodha,dpd:28245,noun,a masc,ending of birth,4.00,4
+813,jīvitantarāya,dpd:28599,noun,a masc,danger to the life,4.00,2
+814,taṇhānirodha,dpd:29373,noun,a masc,ending of craving,4.00,4
+815,tatrime,dpd:29632,particle,,there these,4.00,4
+816,tathāgatappavedita,dpd:29674,adjective,a adj,preached by the realized One,4.00,4
+817,tikkhattuṃ,dpd:30472,particle,,three times,4.00,4
+818,titthiyasāvaka,dpd:30626,noun,a masc,disciple of another religious teacher,4.00,4
+819,telappadīpa 1,dpd:31294,noun,a masc,oil lamp,4.00,5
+820,dasama 1,dpd:32035,other,aī ordin,tenth,4.00,8
+821,dasama 2,dpd:32036,noun,a masc,name of a householder,4.00,8
+822,dukkhakkhandha,dpd:32880,noun,a masc,heap of suffering,4.00,4
+823,dujjāna,dpd:33080,adjective,a adj,hard to know,4.00,4
+824,devatāsata,dpd:34046,noun,a nt,one hundred deities,4.00,4
+825,devamanussā,dpd:34108,noun,a masc pl,gods and human beings,4.00,4
+826,nāmarūpanirodha,dpd:36460,noun,a masc,ending of name and form,4.00,4
+827,nāsassata,dpd:36552,adjective,a adj,nor not eternal,4.00,4
+828,niṭṭhāti,dpd:37104,verb,āti pr,be prepared,4.00,4
+829,nibbānapaṭisaṃyutta,dpd:37582,adjective,a adj,connected with complete quenching,4.00,4
+830,paṭikaṅkhati,dpd:40179,verb,ati pr,anticipate,4.00,4
+831,paṭibhāti,dpd:40689,verb,āti pr,come to mind,4.00,4
+832,paṭiyādeti,dpd:40754,verb,eti pr,organiz,4.00,4
+833,paṇeti,dpd:41589,verb,eti pr,impose,4.00,4
+834,paticaya,dpd:41738,noun,a masc,improvement,4.00,4
+835,pariggaṇhāti 1,dpd:43291,verb,āti pr,grab,4.00,12
+836,pariggaṇhāti 2,dpd:43292,verb,āti pr,acquire,4.00,12
+837,pariggaṇhāti 3,dpd:43293,verb,āti pr,understand,4.00,12
+838,pariyesati,dpd:44012,verb,ati pr,search,4.00,2
+839,pavivitta,dpd:44980,adjective,a pp,separated,4.00,4
+840,pubbārāma,dpd:46912,noun,a masc,name of a monastery outside Sāvatthī,4.00,4
+841,pecca,dpd:47270,particle,,after death,4.00,4
+842,phassanirodha,dpd:47658,noun,a masc,ending of sense contact,4.00,4
+843,bahulīkaroti,dpd:48195,verb,oti pr,practice often,4.00,4
+844,bodhirukkhamūla,dpd:48683,noun,a nt,foot of the Bodhi tree,4.00,4
+845,byāpādavitakka,dpd:48860,noun,a masc,malevolent thought,4.00,4
+846,bhavanirodha,dpd:49545,noun,a masc,ending of becoming,4.00,4
+847,bhikkhusata,dpd:49933,noun,a nt,one hundred monks,4.00,4
+848,migāramātupāsāda,dpd:52564,noun,a masc,"name of a monastery outside Sāvatthī, built by Visākhā",4.00,4
+849,yadidaṃ,dpd:53750,particle,,namely,4.00,4
+850,yānīkata,dpd:53977,adjective,a adj,mastered,4.00,4
+851,rosati,dpd:55427,verb,ati pr,get angry,4.00,4
+852,saṅkhalikhita,dpd:56743,adjective,a adj,perfect,4.00,4
+853,saṅkhāranirodha,dpd:56787,noun,a masc,ending of thought,4.00,4
+854,sappāṭihāriya 1,dpd:58694,adjective,a adj,miraculous,4.00,8
+855,sappāṭihāriya 2,dpd:58695,adjective,a adj,convincing,4.00,8
+856,samannāharati,dpd:59414,verb,ati pr,focuse,4.00,4
+857,sampavāreti,dpd:60400,verb,eti pr,satisfy,4.00,4
+858,sahadhamma,dpd:61391,adjective,a adj,having the same nature,4.00,8
+859,sahadhammena,dpd:61398,particle,,rightly,4.00,8
+860,saḷāyatananirodha,dpd:61510,noun,a masc,ending of the six sense fields,4.00,4
+861,saṃsāmetvā,dpd:61783,other,,having neatly arranged,4.00,4
+862,sākhābhaṅga,dpd:62076,noun,a masc,broken branch,4.00,4
+863,sāvikā,dpd:62665,noun,ā fem,female disciple,4.00,4
+864,sikkhāpada,dpd:62746,noun,a nt,precept,4.00,4
+865,suniggahita 1,dpd:64004,adjective,a adj,carefully held down,4.00,8
+866,suniggahita 2,dpd:64005,adjective,a adj,well disproved,4.00,8
+867,susamāraddha,dpd:64444,adjective,a adj,resolutely undertaken,4.00,4
+868,sokaparidevadukkhadomanassupāyāsā,dpd:65101,noun,a masc pl,"grief, wailing, pain, suffering and trouble",4.00,4
+869,vaggumudā,dpd:65543,noun,ā fem,name of a river,4.00,3
+870,vatidaṃ,dpd:65988,particle,,indeed this,4.00,3
+871,vatthukata,dpd:66088,adjective,a adj,made a foundation,4.00,4
+872,viññāṇanirodha,dpd:67723,noun,a masc,ending of awareness,4.00,4
+873,viyojeti,dpd:68810,verb,eti pr,separate,4.00,8
+874,vihiṃsāvitakka,dpd:69737,noun,a masc,thought of harming,4.00,4
+875,vūpakāseti,dpd:70128,verb,eti pr,take away,4.00,4
+876,vedanānirodha,dpd:70257,noun,a masc,ending of feeling,4.00,4
+877,vyañjayati,dpd:70687,verb,ati pr,,4.00,8
+878,hatthikalabha,dpd:70883,noun,a masc,young of an elephant,4.00,4
+879,kimikāḷā,dpd:72043,noun,ā fem,name of a river,4.00,4
+880,hatthicchāpa,dpd:72092,noun,a masc,elephant calf,4.00,4
+881,yasoja,dpd:74184,noun,a masc,name of an arahant monk,4.00,4
+882,sammattakajāta,dpd:74314,adjective,a adj,besotted,4.00,4
+883,ānisaṃsa 3,dpd:74973,adjective,a adj,expecting,4.00,8
+884,anattha 2,dpd:77903,noun,a masc,what is useless,4.00,8
+885,ākirati 3,dpd:78101,verb,ati pr,sprinkle,4.00,9
+886,luḷati,dpd:79357,verb,ati pr,move,4.00,4
+887,pariyeti,dpd:90038,verb,eti pr,encircle,4.00,4
+888,pāpa 1,dpd:45576,adjective,aī adj,evil,3.92,6
+889,abhikkanta 2,dpd:7554,noun,a nt,going forward,3.90,15
+890,abhikkamati 1,dpd:7563,verb,ati pr,go forward,3.90,15
+891,abhikkamati 2,dpd:7564,verb,ati pr,be increasing,3.90,15
+892,abhikkamati 3,dpd:7565,verb,ati pr,come,3.90,15
+893,nava 1.1,dpd:35885,adjective,a adj,new,3.88,6
+894,nava 1.2,dpd:35887,noun,a masc,newcomer,3.88,6
+895,pātimokkha 1,dpd:45427,noun,a nt,precepts for Buddhist monastics,3.88,8
+896,pātimokkha 2,dpd:45428,noun,a masc,precepts for Buddhist monastics,3.88,8
+897,nadī 2,dpd:83216,noun,ī fem,"technical term for i, ī, u, ū on feminine stems",3.88,17
+898,dassanakāma,dpd:32111,adjective,a adj,wishing to see,3.88,4
+899,mātar,dpd:52175,noun,mātar fem,mother,3.88,3
+900,nīca 1,dpd:38538,adjective,a adj,low,3.87,5
+901,nīca 2,dpd:38539,adjective,a adj,poor,3.87,5
+902,bhaddiya 1,dpd:49380,noun,a masc,name of an arahant,3.86,14
+903,bhaddiya 2,dpd:49381,noun,a masc,name of a Licchavi,3.86,14
+904,bhaddiya 4,dpd:76413,noun,a masc,name of an arahant monk,3.86,14
+905,bhaddiya 5,dpd:89421,noun,a masc,name of an arahant monk,3.86,14
+906,brahmacariyaṃ carati,dpd:48929,particle,,lives the holy life,3.86,23
+907,ubha,dpd:16814,pronoun,ubha pron,both,3.84,6
+908,idha no,dpd:13683,particle,,what here?,3.83,23
+909,idha pana,dpd:13684,particle,,and here,3.83,23
+910,idha vā huraṃ vā,dpd:13685,particle,,here or there,3.83,23
+911,idha 1,dpd:13686,particle,,here,3.83,23
+912,idha 2,dpd:13687,particle,,here,3.83,23
+913,idha 3,dpd:13688,particle,,in this teaching,3.83,23
+914,vitakka 1,dpd:67819,noun,a masc,thought,3.81,11
+915,vitakka 2,dpd:67820,noun,a masc,application of mind,3.81,11
+916,vitakka 3,dpd:73787,noun,a nt,thought,3.81,11
+917,parivisati,dpd:44295,verb,ati pr,serve,3.78,4
+918,socati,dpd:65126,verb,ati pr,sorrow,3.78,4
+919,rajati,dpd:54417,verb,ati pr,dye,3.78,9
+920,āgacchati 1,dpd:11143,verb,ati pr,come,3.74,21
+921,āgacchati 2,dpd:11144,verb,ati pr,come along,3.74,21
+922,āgacchati 3,dpd:11145,verb,ati pr,come back,3.74,21
+923,āgacchati 4,dpd:11146,verb,ati pr,come out,3.74,21
+924,āgacchati 5,dpd:11147,verb,ati pr,happen,3.74,21
+925,tīreti 1,dpd:30930,verb,eti pr,settle,3.69,14
+926,tīreti 2,dpd:30931,verb,eti pr,investigate,3.69,14
+927,nibbāna 1,dpd:37569,noun,a nt,extinguishing,3.68,8
+928,nibbāna 2,dpd:37570,noun,a nt,complete quenching,3.68,8
+929,uddhaṃseti,dpd:15248,verb,eti pr,,3.67,4
+930,cetovimutti 1,dpd:27150,noun,i fem,mental liberation,3.67,11
+931,cetovimutti 2,dpd:27151,noun,i fem,meditation attainment,3.67,11
+932,cetovimuttī,dpd:27156,adjective,ī adj,mentally liberated,3.67,11
+933,nandimukhī,dpd:35648,adjective,ī adj,happy faced,3.67,4
+934,manāpa 1,dpd:51140,adjective,a adj,pleasant,3.67,4
+935,sammodati,dpd:60925,verb,ati pr,greet,3.67,4
+936,vivarati 1,dpd:69552,verb,ati pr,uncover,3.65,11
+937,vivarati 2,dpd:69553,verb,ati pr,open,3.65,11
+938,vivarati 3,dpd:69554,verb,ati pr,clarify,3.65,11
+939,sikkhati 1,dpd:62711,verb,ati pr,learn,3.65,12
+940,sikkhati 2,dpd:62712,verb,ati pr,train,3.65,12
+941,sikkhati 3,dpd:62713,verb,ati pr,present,3.65,12
+942,nirodha,dpd:38097,noun,a masc,ending,3.56,7
+943,upapajjati 1,dpd:15855,verb,ati pr,re-arise,3.53,25
+944,upapajjati 2,dpd:15856,verb,ati pr,appear,3.53,25
+945,upapajjati 3,dpd:15857,verb,ati pr,be suitable,3.53,25
+946,satthar 1,dpd:57880,noun,ar masc,master,3.52,18
+947,satthar 2,dpd:57881,noun,ar masc,name of a privately awakened Buddha,3.52,18
+948,anabhirata 1,dpd:3766,adjective,a pp,not enjoying,3.50,7
+949,anabhirata 2,dpd:3767,adjective,a pp,dissatisfied,3.50,7
+950,anujānāti 1,dpd:4473,verb,āti pr,allow,3.50,7
+951,anujānāti 2,dpd:4474,verb,āti pr,acknowledge,3.50,7
+952,anupāpuṇāti 1,dpd:4822,verb,āti pr,reach,3.50,7
+953,anupāpuṇāti 2,dpd:4823,verb,āti pr,attain,3.50,7
+954,āvasathāgāra 1,dpd:13025,noun,a nt,rest house,3.50,6
+955,āvasathāgāra 2,dpd:13026,noun,a nt,living place,3.50,6
+956,āvila 1,dpd:13111,adjective,a adj,cloudy,3.50,7
+957,āvila 2,dpd:13112,adjective,a adj,stirred up,3.50,7
+958,ekapallaṅka 1,dpd:17579,noun,a masc,one couch,3.50,7
+959,ekapallaṅka 2,dpd:17580,noun,a masc,one sitting posture,3.50,7
+960,gaṅgā 1,dpd:24010,noun,ā fem,name of a river,3.50,7
+961,gaṅgā 2,dpd:24011,noun,ā fem,river,3.50,7
+962,tenañjaliṃ,dpd:31220,particle,,hands in reverential salutation towards someone,3.50,7
+963,tenañjaliṃ paṇāmetvā,dpd:31221,particle,,having stretched out the hands in reverential salutation towards,3.50,7
+964,pharusa 1,dpd:47568,adjective,a adj,harsh,3.50,7
+965,pharusa 2,dpd:47569,adjective,a adj,violent,3.50,7
+966,yassadāni,dpd:53849,particle,,now for whatever,3.50,7
+967,yassadāni kālaṃ maññati,dpd:53850,particle,,it is time to do as one wishes,3.50,7
+968,yāpeti 1,dpd:53988,verb,eti pr,sustain oneself,3.50,7
+969,yāpeti 2,dpd:53989,verb,eti pr,keep going,3.50,7
+970,saṅghāṭi 1,dpd:57054,noun,i fem,outer robe,3.50,7
+971,saṅghāṭi 2,dpd:57055,noun,i fem,outer cloth,3.50,7
+972,sāyanhasamaya,dpd:62404,noun,a masc,late afternoon,3.50,7
+973,sāyanhasamayaṃ,dpd:62405,particle,,in the late afternoon,3.50,7
+974,vippasīdati 1,dpd:68499,verb,ati pr,shine,3.50,7
+975,vippasīdati 2,dpd:68500,verb,ati pr,be pleased,3.50,7
+976,vehāsaṃ,dpd:70534,particle,,in the air,3.50,7
+977,vehāsaṃ gacchanta,dpd:88847,particle,,going through the air,3.50,7
+978,me 1,dpd:53163,pronoun,,me; my,3.48,140
+979,me 2,dpd:53164,pronoun,,me; my,3.48,140
+980,me 3,dpd:53165,pronoun,,me; my,3.48,140
+981,me 4,dpd:53166,pronoun,,me; my,3.48,140
+982,me 5,dpd:53167,pronoun,,me; my,3.48,140
+983,me 6,dpd:53168,pronoun,,me; my,3.48,140
+984,tāva 1,dpd:30371,particle,,until then,3.47,12
+985,tāva 2,dpd:30372,particle,,that much,3.47,12
+986,tāva 3,dpd:30373,particle,,to begin with,3.47,12
+987,tāva 4,dpd:78700,particle,,now,3.47,12
+988,paññavant 1,dpd:39992,adjective,ant adj,wise,3.42,7
+989,paññavant 2,dpd:83358,adjective,ant adj,in reference to MN34 Cūḷagopālakasutta,3.42,7
+990,purisa 1,dpd:47031,noun,a masc,man,3.40,17
+991,purisa 2,dpd:47032,noun,a masc,servant,3.40,17
+992,purisa 5,dpd:47033,noun,a masc,grammatical person,3.40,17
+993,purisa 3,dpd:47034,adjective,a adj,male,3.40,17
+994,purisa 4,dpd:47035,noun,a masc,World Soul,3.40,17
+995,nissayati,dpd:38296,verb,ati pr,depend,3.40,5
+996,ogāhati,dpd:18383,verb,ati pr,plunge down,3.40,5
+997,sārajjati,dpd:62443,verb,ati pr,have lust,3.38,4
+998,vijāyati 1,dpd:67591,verb,ati pr,be born,3.36,12
+999,vijāyati 2,dpd:67592,verb,ati pr,give birth,3.36,12
+1000,vijāyati 3,dpd:67593,verb,ati pr,become pregnant,3.36,12
+1001,siras,dpd:62987,noun,as masc,head,3.33,10
+1002,sirasā,dpd:62988,noun,,with the head,3.33,10
+1003,sirasa,dpd:90119,noun,a nt,hair,3.33,10
+1004,kaṭuka 1,dpd:19346,adjective,a adj,severe,3.30,7
+1005,kaṭuka 2,dpd:19347,adjective,a adj,bitter,3.30,7
+1006,pāpaka 1.1,dpd:45580,adjective,aka adj,bad,3.27,12
+1007,pāpaka 2.2,dpd:45583,adjective,a adj,"what reaches, causes to reach",3.27,12
+1008,pāpikā,dpd:45649,adjective,aka adj,wicked,3.27,12
+1009,nāma 7,dpd:36428,noun,a nt,noun,3.24,26
+1010,nāma 3,dpd:36429,noun,a nt,name,3.24,26
+1011,nāma 4,dpd:36430,noun,a nt,mental objects of consciousness,3.24,26
+1012,nāma 8,dpd:83214,noun,a nt,nominal stem,3.24,26
+1013,vuṭṭhahati 1,dpd:69974,verb,ati pr,stand above,3.19,19
+1014,vuṭṭhahati 2,dpd:69975,verb,ati pr,stand up,3.19,19
+1015,vuṭṭhahati 3,dpd:69976,verb,ati pr,emerge,3.19,19
+1016,vuṭṭhahati 5,dpd:69977,verb,ati pr,be produced,3.19,19
+1017,vuṭṭhahati 4,dpd:80837,verb,ati pr,get better,3.19,19
+1018,disa 1.1,dpd:32641,noun,a masc,enemy,3.19,4
+1019,dasa 1.1,dpd:32001,other,a1 card,ten,3.15,7
+1020,dasā,dpd:32081,noun,ā fem,fringe,3.15,7
+1021,tenupasaṅkamati,dpd:31234,verb,ati pr,go there,3.13,7
+1022,saka 2,dpd:56271,noun,a nt,one's own,3.12,13
+1023,pallaṅkaṃ ābhujitvā,dpd:44563,particle,,having crossed the legs into a sitting meditation position,3.09,22
+1024,pallaṅkaṃ bhindati,dpd:89378,particle,,breaks one's sitting posture,3.09,22
+1025,accaya 1,dpd:950,noun,a masc,passing away,3.00,15
+1026,accaya 2,dpd:951,noun,a masc,passing,3.00,15
+1027,accaya 3,dpd:952,noun,a masc,fault,3.00,15
+1028,accayena 1,dpd:961,particle,,after the passing,3.00,15
+1029,accayena 2,dpd:962,particle,,after the death,3.00,15
+1030,agāriyabhūta,dpd:543,adjective,a adj,household,3.00,3
+1031,aciravatī,dpd:897,noun,ī fem,name of a river,3.00,3
+1032,ajjatagge,dpd:1227,particle,,from today onwards,3.00,3
+1033,ajjhosati,dpd:1431,verb,ati pr,fixate,3.00,3
+1034,atthakāma,dpd:2615,adjective,a adj,benevolent,3.00,3
+1035,anumodati 1,dpd:5056,verb,ati pr,approve,3.00,6
+1036,anumodati 2,dpd:5057,verb,ati pr,rejoice in the merit,3.00,6
+1037,anekapariyāya,dpd:5507,noun,a masc,various ways,3.00,6
+1038,anekapariyāyena,dpd:5508,particle,,variously,3.00,6
+1039,antarāmagge,dpd:5729,particle,,along the road,3.00,3
+1040,antopūti,dpd:5848,adjective,i adj,rotten inside,3.00,3
+1041,aparipakka 1,dpd:6367,adjective,a pp,undigested,3.00,6
+1042,aparisuddha,dpd:6415,adjective,a pp,impure,3.00,3
+1043,appāyuka,dpd:7094,adjective,a adj,short-lived,3.00,3
+1044,abhisamparāya,dpd:8228,noun,a masc,future state,3.00,3
+1045,amama,dpd:8526,adjective,a adj,free from 'mine',3.00,3
+1046,ayyaputta,dpd:8819,noun,a masc,young gentleman,3.00,3
+1047,arahatta,dpd:8904,noun,a nt,awakened state,3.00,3
+1048,alajjī,dpd:9142,adjective,ī adj,shameless,3.00,3
+1049,asahamāna,dpd:9621,adjective,māna prp,not accepting,3.00,3
+1050,avihaññamāna,dpd:10707,adjective,māna prp,not annoyed,3.00,3
+1051,āpas,dpd:11910,noun,as masc,water,3.00,3
+1052,āraddhavīriya 1,dpd:12380,adjective,a adj,energetic,3.00,6
+1053,idāni,dpd:13634,particle,,now,3.00,3
+1054,iddhipāda 1,dpd:13657,noun,a masc,basis for success,3.00,6
+1055,upasampajjati 1,dpd:16127,verb,ati pr,become fully ordained,3.00,6
+1056,upasena,dpd:16181,noun,a masc,name of an arahant monk,3.00,3
+1057,evamāroceti,dpd:18088,verb,eti pr,report thus,3.00,3
+1058,evametaṃ,dpd:18102,particle,,so it is,3.00,3
+1059,obhaggobhagga,dpd:18763,adjective,a adj,bent and broken,3.00,3
+1060,ovamitvā,dpd:19073,other,,having expelled,3.00,3
+1061,karerimaṇḍalamāḷa,dpd:20556,noun,a masc,circular pavilion by the karira tree,3.00,3
+1062,kasambujāta,dpd:20736,adjective,a adj,rotten,3.00,3
+1063,kāyagata 1,dpd:21147,adjective,a adj,related to the body,3.00,6
+1064,kusinārā,dpd:22687,noun,ā fem,name of a Mallan town,3.00,3
+1065,kuhiñci,dpd:22732,particle,,somewhere,3.00,3
+1066,khvetaṃ,dpd:23995,particle,,this indeed,3.00,3
+1067,ghara 1,dpd:25530,noun,a nt,house,3.00,5
+1068,ghāna,dpd:25594,noun,a nt,nose,3.00,3
+1069,ghāyati,dpd:25613,verb,ati pr,smell,3.00,3
+1070,cetoparivitakkamaññāya,dpd:27133,other,,reading state of mind,3.00,3
+1071,cora,dpd:27224,noun,a masc,thief,3.00,3
+1072,janapadakalyāṇī,dpd:27874,noun,ī fem,national beauty queen,3.00,3
+1073,jivhā,dpd:28513,noun,ā fem,tongue,3.00,3
+1074,ṭhitadhamma,dpd:29103,adjective,a adj,stable in nature,3.00,3
+1075,ḍahati,dpd:29145,verb,ati pr,burn,3.00,3
+1076,timi,dpd:30701,noun,i masc,giant fish,3.00,3
+1077,timiṅgala,dpd:30702,noun,a masc,eater of giant fish,3.00,3
+1078,timitimiṅgala,dpd:30703,noun,a masc,eater of eater of giant fish,3.00,3
+1079,dānāhaṃ,dpd:32289,particle,,right now I,3.00,3
+1080,devadatta,dpd:34062,noun,a masc,name of a monk,3.00,3
+1081,devī 1,dpd:34161,noun,ī fem,queen,3.00,5
+1082,devī 2,dpd:34162,noun,ī fem,goddess,3.00,5
+1083,dviyojanasatika,dpd:34431,adjective,a adj,two hundred yojanas in measure,3.00,3
+1084,nāsakkhi,dpd:36544,other,i aor issaṃ,was unable,3.00,3
+1085,nigacchati,dpd:36842,verb,ati pr,suffer,3.00,3
+1086,nirāsa,dpd:38049,adjective,a adj,desire-less,3.00,3
+1087,nissaṃsayaṃ,dpd:38323,particle,,without a doubt,3.00,3
+1088,nuttha,dpd:38668,particle,,what here?,3.00,3
+1089,nuppajjati,dpd:38680,verb,ati pr,do not arise,3.00,3
+1090,nopeti,dpd:38909,verb,eti pr,do not approach,3.00,1
+1091,nhāyati,dpd:38937,verb,ati pr,bathe,3.00,3
+1092,paccuṭṭhāti,dpd:39494,verb,āti pr,rise,3.00,3
+1093,pañcayojanasatika,dpd:39868,adjective,a adj,five hundred yojanas in measure,3.00,3
+1094,paṭiccasamuppāda,dpd:40373,noun,a masc,arising together from a cause,3.00,3
+1095,paṭicchannakammanta,dpd:40385,adjective,a adj,with concealed deeds,3.00,3
+1096,paṭibāha,dpd:40653,noun,a masc,keeping out,3.00,3
+1097,paṭiyādāpetvā,dpd:40751,other,,having organized,3.00,3
+1098,patirūpa,dpd:41814,adjective,a adj,suitable,3.00,3
+1099,padakkhiṇa,dpd:42063,adjective,a adj,auspicious,3.00,12
+1100,padakkhiṇaṃ katvā,dpd:42065,particle,,having gone around a person to the right out of respect,3.00,12
+1101,padakkhiṇā,dpd:42066,noun,ā fem,circumambulation to the right,3.00,12
+1102,panāhaṃ,dpd:42308,particle,,but I,3.00,3
+1103,pamodati,dpd:42765,verb,ati pr,be delighted,3.00,3
+1104,parinibbāyati 1,dpd:43594,verb,ati pr,be completely quenched,3.00,9
+1105,parinibbāyati 2,dpd:43595,verb,ati pr,die one's last death,3.00,9
+1106,parivāreti,dpd:44281,verb,eti pr,surround,3.00,3
+1107,pāṭibhoga 1,dpd:45323,noun,a masc,guarantor,3.00,9
+1108,pāṭibhoga 2,dpd:45324,noun,a masc,"sponsor, surety, bail, security",3.00,9
+1109,pāṭibhoga 3,dpd:45325,noun,a masc,"agent, intermediary, proxy",3.00,9
+1110,pāpadhamma 1,dpd:45606,adjective,a adj,evil-natured,3.00,6
+1111,pāpadhamma 2,dpd:45607,noun,a masc,bad habit,3.00,6
+1112,pāpimant 1,dpd:45655,adjective,ant adj,evil,3.00,8
+1113,pāpimant 2,dpd:45656,noun,ant masc,evil,3.00,8
+1114,pāpimant 3,dpd:45657,noun,ant masc,evil one,3.00,8
+1115,pītisomanassajāta,dpd:46413,adjective,a adj,full of joy and happiness,3.00,3
+1116,purakkharoti,dpd:46956,verb,oti pr,"put in front, honours",3.00,3
+1117,brahmacāripaṭiñña,dpd:48941,adjective,a adj,pretending to be celibate,3.00,3
+1118,maṇḍalamāḷa,dpd:50898,noun,a masc,round hall,3.00,3
+1119,manussakapaṇa,dpd:51180,noun,a masc,wretched person,3.00,3
+1120,manussadalidda,dpd:51199,noun,a masc,poor person,3.00,3
+1121,manussavarāka,dpd:51225,noun,a masc,wretched person,3.00,3
+1122,mamassa,dpd:51400,particle,,it could be my,3.00,3
+1123,masāragalla,dpd:51547,noun,a nt,emerald,3.00,3
+1124,mahājanakāya,dpd:51710,noun,a masc,great crowd of people,3.00,3
+1125,mahānadī,dpd:51744,noun,nadī fem,great river,3.00,3
+1126,musāvādī,dpd:53061,adjective,ī adj,who lies,3.00,3
+1127,yatindriya,dpd:53530,adjective,a adj,mentally controlled,3.00,3
+1128,yadi vā,dpd:53746,particle,,or,3.00,3
+1129,yadi 1,dpd:53747,particle,,if,3.00,3
+1130,yadi 2,dpd:53748,particle,,whether… or,3.00,3
+1131,yamunā,dpd:53796,noun,ā fem,name of a river,3.00,3
+1132,yāvataka,dpd:54023,adjective,a adj,as much as,3.00,3
+1133,yojanasatika,dpd:54261,adjective,a adj,one hundred yojanas in measure,3.00,3
+1134,rājāhaṃ,dpd:54967,particle,,I am the king,3.00,3
+1135,lohitaṅga,dpd:56205,noun,a masc,ruby,3.00,3
+1136,saṅkassarasamācāra,dpd:56635,adjective,a adj,of suspect behaviour,3.00,3
+1137,saṅghakamma,dpd:56992,noun,a nt,legal action of the community,3.00,3
+1138,satīmant,dpd:57664,adjective,ant adj,mindful,3.00,3
+1139,sadevaka,dpd:57966,adjective,a adj,with devas,3.00,3
+1140,santappeti,dpd:58198,verb,eti pr,please,3.00,3
+1141,sabbadhi,dpd:58875,particle,,everywhere,3.00,3
+1142,samacārī,dpd:59152,noun,ī masc,ethical person,3.00,3
+1143,samaṇapaṭiñña,dpd:59193,adjective,a adj,claiming to be a monk,3.00,3
+1144,samannāgata,dpd:59404,adjective,a pp,possessing,3.00,3
+1145,sarabhū,dpd:61044,noun,ū fem,name of a river,3.00,3
+1146,sahassasahassa,dpd:61450,adjective,a adj,thousands upon thousands,3.00,3
+1147,sahāyaka,dpd:61470,noun,a masc,friend,3.00,3
+1148,sākiyānī,dpd:62051,noun,ī fem,Sakyan woman,3.00,3
+1149,sāyati,dpd:62397,verb,ati pr,taste,3.00,3
+1150,sāvakasaṅgha,dpd:62637,noun,a masc,community of disciples,3.00,3
+1151,sīlakathā,dpd:63152,noun,ā fem,talk on ethical conduct,3.00,3
+1152,sukara 1,dpd:63395,adjective,a adj,easily done,3.00,6
+1153,suppaṭipanna,dpd:64140,adjective,a adj,gone the right way,3.00,3
+1154,vaṅgantaputta,dpd:65566,noun,a masc,name of an arahant monk,3.00,3
+1155,vippaṭisāra,dpd:68469,noun,a masc,remorse,3.00,3
+1156,viraja,dpd:68817,adjective,a adj,pure,3.00,3
+1157,vissandati,dpd:69441,verb,ati pr,"flow out, overflows",3.00,3
+1158,viheseti,dpd:69769,verb,eti pr,harass,3.00,3
+1159,vedeti 1,dpd:70328,verb,eti pr,feel,3.00,6
+1160,vedeti 2,dpd:70329,verb,eti pr,know,3.00,6
+1161,veḷuriya,dpd:70551,noun,a masc,cat's eye,3.00,3
+1162,have,dpd:71116,particle,,truly,3.00,3
+1163,anupubbaninna,dpd:71870,adjective,a adj,sloping gradually,3.00,3
+1164,anupubbapoṇa,dpd:71871,adjective,a adj,sloping down gradually,3.00,3
+1165,anupubbapabbhāra,dpd:71872,adjective,a adj,sloping gradually,3.00,3
+1166,loṇarasa,dpd:71873,adjective,a adj,salty,3.00,3
+1167,chinnagga,dpd:72093,adjective,a adj,with broken tips,3.00,3
+1168,aparipakka 2,dpd:73143,adjective,a pp,unripened,3.00,6
+1169,tamanussaramāna,dpd:74123,adjective,māna prp,remembering that,3.00,3
+1170,āraddhavīriya 2,dpd:74162,noun,a masc,energetic person,3.00,6
+1171,appodakapāyāsa,dpd:74234,noun,a masc,thick milk porridge,3.00,3
+1172,utena,dpd:74328,noun,a masc,name of a king,3.00,3
+1173,sukara 2,dpd:76419,adjective,a adj,easy to make,3.00,6
+1174,iddhipāda 2,dpd:76745,noun,a nt,basis for success,3.00,6
+1175,parinibbāyati 3,dpd:77964,verb,ati pr,settle down,3.00,9
+1176,upasampajjati 2,dpd:80055,verb,ati pr,,3.00,6
+1177,kāyagata 2,dpd:83039,noun,a masc,in reference to MN119 Kāyagatāsatisutta,3.00,6
+1178,ghara 3,dpd:88062,noun,a nt,level,3.00,5
+1179,avasavati,dpd:89955,verb,ati pr,flow down,3.00,3
+1180,paṭisāmayati,dpd:90058,verb,ati pr,set in order,3.00,3
+1181,padakkhiṇaṃ,dpd:90208,particle,,rightly,3.00,12
+1182,cha 2.1,dpd:27264,other,a1 card,six,2.97,4
+1183,paññāyati 1,dpd:40072,verb,ati pr,be clearly known,2.87,15
+1184,paññāyati 2,dpd:40073,verb,ati pr,be allowed,2.87,15
+1185,paññāyati 3,dpd:40074,verb,ati pr,be well known,2.87,15
+1186,paññāyati 5,dpd:40075,verb,ati pr,be manifested,2.87,15
+1187,paññāyati 4,dpd:40076,verb,ati pr,happen,2.87,15
+1188,munāti,dpd:53021,verb,āti pr,know,2.85,5
+1189,para 1,dpd:42854,pronoun,a pron,other,2.84,12
+1190,dadāti,dpd:31832,verb,āti pr,give,2.83,3
+1191,santharati,dpd:58332,verb,ati pr,spread,2.83,3
+1192,kuto nu,dpd:22294,particle,,from where?,2.80,10
+1193,kuto 1,dpd:22295,particle,,from where?,2.80,10
+1194,kuto 2,dpd:22296,particle,,how?,2.80,10
+1195,kuto 3,dpd:22297,particle,,let alone,2.80,10
+1196,sakkāra,dpd:56455,noun,a masc,honour,2.80,4
+1197,ku 2.1,dpd:86031,noun,u fem,earth,2.80,10
+1198,satta 2.1,dpd:57676,noun,a masc,being,2.79,31
+1199,satta 2.2,dpd:57677,noun,a masc,"bright principal, sattva",2.79,31
+1200,aho 2.4,dpd:245,particle,,oh may!,2.75,14
+1201,abhikkhaṇa 2.1,dpd:7575,noun,a nt,digging,2.75,11
+1202,abhikkhaṇati,dpd:7576,verb,ati pr,dig,2.75,11
+1203,abhikkhaṇaṃ,dpd:7579,particle,,constantly,2.75,11
+1204,abhikkhaṇi,dpd:7582,other,i aor,dug,2.75,11
+1205,aho dukkhaṃ,dpd:10946,particle,,oh dear!,2.75,14
+1206,aho nūna,dpd:10947,particle,,ah yes!,2.75,14
+1207,aho vata,dpd:10948,particle,,oh may!,2.75,14
+1208,aho vata re,dpd:10949,particle,,oh aren't you a!,2.75,14
+1209,aho 2.1,dpd:10951,particle,,oh!,2.75,14
+1210,aho 2.3,dpd:10952,particle,,surely,2.75,14
+1211,aho 2.2,dpd:77682,particle,,oh dear!,2.75,14
+1212,phusati 1,dpd:47762,verb,ati pr,touch,2.74,11
+1213,phusati 2,dpd:47763,verb,ati pr,affect,2.74,11
+1214,phusati 3,dpd:47764,verb,ati pr,experience,2.74,11
+1215,phusati 4,dpd:47765,verb,ati pr,perform,2.74,11
+1216,sammati 1.1,dpd:60719,verb,ati pr,be calmed,2.71,13
+1217,sammati 1.2,dpd:60720,verb,ati pr,be settled,2.71,13
+1218,pāpuṇāti 1,dpd:45663,verb,āti pr,reach,2.68,12
+1219,pāpuṇāti 2,dpd:45664,verb,āti pr,attain,2.68,12
+1220,pāpuṇāti 4,dpd:45665,verb,āti pr,become,2.68,12
+1221,pāpuṇāti 3,dpd:89610,verb,āti pr,belong,2.68,12
+1222,uggaṇhāti 1,dpd:14147,verb,āti pr,pick up,2.67,8
+1223,uggaṇhāti 2,dpd:14148,verb,āti pr,take,2.67,8
+1224,uggaṇhāti 3,dpd:14149,verb,āti pr,grasp,2.67,8
+1225,upakkamati 1,dpd:15363,verb,ati pr,attack,2.67,2
+1226,upakkamati 3,dpd:15364,verb,ati pr,,2.67,2
+1227,kacci nu kho,dpd:19263,particle,,is it so?,2.67,3
+1228,kacci 1,dpd:19264,particle,,I hope,2.67,3
+1229,kacci 2,dpd:19265,particle,,I suspect,2.67,3
+1230,niggaṇhāti 1,dpd:36892,verb,āti pr,catch,2.67,8
+1231,niggaṇhāti 2,dpd:36893,verb,āti pr,refute,2.67,8
+1232,paṭṭhapeti 2,dpd:41135,verb,eti pr,posit,2.67,8
+1233,paṭṭhapeti 3,dpd:41136,verb,eti pr,establish,2.67,8
+1234,paṭṭhapeti 1,dpd:41137,verb,eti pr,set out,2.67,8
+1235,phāsu 1,dpd:47717,adjective,u adj,easy,2.67,8
+1236,phāsu 2,dpd:47718,noun,u masc,ease,2.67,8
+1237,phāsu 3,dpd:47719,particle,,easily,2.67,8
+1238,yebhuyya,dpd:54185,adjective,a adj,whichever is more,2.67,8
+1239,yebhuyyena 1,dpd:54188,particle,,mostly,2.67,8
+1240,vibhajati 1,dpd:68567,verb,ati pr,dissect,2.67,8
+1241,vibhajati 2,dpd:68568,verb,ati pr,divide,2.67,8
+1242,vibhajati 3,dpd:77908,verb,ati pr,distribute,2.67,8
+1243,niggaṇhāti 3,dpd:78082,verb,āti pr,rebuke,2.67,8
+1244,yebhuyyena 2,dpd:83291,particle,,normally,2.67,8
+1245,upakkamati 2,dpd:88043,verb,ati pr,approach with a purpose,2.67,2
+1246,cārikaṃ carati,dpd:26465,particle,,wanders on tour,2.67,16
+1247,cārikaṃ caramāna,dpd:26466,particle,,wandering on tour,2.67,16
+1248,cārikaṃ pakkamati,dpd:26467,particle,,sets out on walking journey,2.67,16
+1249,cārikā,dpd:26468,noun,ā fem,walking tour,2.67,16
+1250,cārika 1,dpd:82213,adjective,a adj,undergoing,2.67,16
+1251,cārika 2,dpd:85889,adjective,a adj,walking,2.67,16
+1252,citta 1.1,dpd:26555,noun,a nt,mind,2.65,17
+1253,citta 1.2,dpd:26556,noun,a nt,mind,2.65,17
+1254,citta 2.1,dpd:26557,adjective,a adj,mind,2.65,17
+1255,citta 2.2,dpd:26558,adjective,a adj,mind,2.65,17
+1256,citta 2.3,dpd:26559,noun,a nt,mind,2.65,17
+1257,citta 1.3,dpd:26563,noun,a nt,mind,2.65,17
+1258,akusala 1,dpd:243,adjective,a adj,unwholesome,2.62,8
+1259,akusala 2,dpd:244,noun,a nt,unwholesome,2.62,8
+1260,akusala 3,dpd:246,adjective,a adj,unwholesome,2.62,8
+1261,nāma 1,dpd:36426,particle,,certainly,2.62,25
+1262,nāma 2,dpd:36427,particle,,called,2.62,25
+1263,nāma 6,dpd:36432,particle,,normally,2.62,25
+1264,kāya 1.1,dpd:21131,noun,a masc,body,2.61,45
+1265,kāya 1.2,dpd:21132,noun,a masc,group,2.61,45
+1266,kāya 1.3,dpd:21133,noun,a masc,process,2.61,45
+1267,kāya 1.5,dpd:21135,noun,a masc,physical existence,2.61,45
+1268,kāya 1.6,dpd:21136,noun,a masc,group of beings,2.61,45
+1269,kāya 1.7,dpd:21137,noun,a masc,mass,2.61,45
+1270,kāya 1.8,dpd:78280,adjective,a adj,with a body,2.61,45
+1271,kāya 1.9,dpd:82969,noun,a masc,embodiment,2.61,45
+1272,dabba 1.1,dpd:31937,adjective,a ptp,competent,2.60,9
+1273,dabba 2.1,dpd:74825,noun,a masc,Bermuda grass,2.60,9
+1274,dabba 1.2,dpd:76179,noun,a masc,name of an arahant monk,2.60,9
+1275,paṭipajjati 1,dpd:40521,verb,ati pr,follow a path,2.60,7
+1276,paṭipajjati 2,dpd:40522,verb,ati pr,practice,2.60,7
+1277,paṭipajjati 3,dpd:40523,verb,ati pr,go to,2.60,7
+1278,paṭipajjati 4,dpd:80944,verb,ati pr,do,2.60,7
+1279,paṭipajjati 5,dpd:83255,verb,ati pr,take possession,2.60,7
+1280,khara 1,dpd:23541,adjective,a adj,rough,2.59,8
+1281,khara 2,dpd:23542,adjective,a adj,hard,2.59,8
+1282,khara 4,dpd:81199,adjective,a adj,rough,2.59,8
+1283,atta 2.1,dpd:2435,noun,a nt,taking up,2.58,36
+1284,atta 3,dpd:2437,noun,a nt,the negative prefix a,2.58,36
+1285,ādadāti,dpd:11499,verb,āti pr,take,2.58,36
+1286,ajjhatta,dpd:1259,adjective,a adj,inner,2.50,5
+1287,ajjhattaṃ,dpd:1279,particle,,internally,2.50,5
+1288,anāgāmī 1,dpd:3919,adjective,ī adj,who does not return,2.50,3
+1289,āyataka,dpd:12192,adjective,aka adj,long,2.50,5
+1290,āyatakena,dpd:12193,particle,,after a long stretch,2.50,5
+1291,uccāsadda 1,dpd:14326,noun,a masc,loud noise,2.50,5
+1292,uccāsadda 2,dpd:14327,adjective,a adj,making a loud noise,2.50,5
+1293,camhi 1,dpd:26252,particle,,and I am,2.50,5
+1294,camhi 2,dpd:26253,particle,,but I am,2.50,5
+1295,jhāyati 1.1,dpd:28812,verb,ati pr,think,2.50,10
+1296,jhāyati 1.2,dpd:28813,verb,ati pr,meditate,2.50,10
+1297,jhāyati 1.3,dpd:28814,verb,ati pr,brood,2.50,10
+1298,jhāyati 2.1,dpd:28815,verb,ati pr,burn,2.50,10
+1299,tejodhātu 1,dpd:31196,noun,u fem,fiery state,2.50,5
+1300,tedha 1,dpd:31207,particle,,they here,2.50,5
+1301,duppañña 1,dpd:33615,adjective,a adj,foolish,2.50,5
+1302,duppañña 2,dpd:33616,noun,a masc,fool,2.50,5
+1303,nāhosi,dpd:36620,other,hosi aor,was not,2.50,3
+1304,balavant 1,dpd:48017,adjective,ant adj,strong,2.50,5
+1305,balavant 2,dpd:48018,adjective,ant adj,intense,2.50,5
+1306,brahmacāri,dpd:48937,noun,i masc,celibate man,2.50,4
+1307,bhāyati 1,dpd:49712,verb,ati pr,fear,2.50,5
+1308,bhāyati 2,dpd:49713,verb,ati pr,fear,2.50,5
+1309,mahāsadda 1,dpd:51934,noun,a masc,great noise,2.50,5
+1310,mahāsadda 2,dpd:51935,adjective,a adj,with a great noise,2.50,5
+1311,sakadāgāmī 1,dpd:56301,adjective,ī adj,returning once,2.50,3
+1312,sannipāteti,dpd:58558,verb,eti pr,unite,2.50,3
+1313,samiñjita 1,dpd:59840,noun,a nt,bending back,2.50,5
+1314,sammiñjati,dpd:60867,verb,ati pr,bend back,2.50,5
+1315,saṃvasati 1,dpd:61904,verb,ati pr,live together,2.50,5
+1316,sudaṃ 1,dpd:63877,particle,,indeed,2.50,5
+1317,sudaṃ 2,dpd:63878,particle,,indeed this,2.50,5
+1318,vattha 1.1,dpd:66053,noun,a nt,cloth,2.50,5
+1319,vattha 2.1,dpd:66054,noun,a nt,corn,2.50,5
+1320,hīnāyāvattati 1,dpd:71350,verb,ati pr,revert back to lay-life,2.50,5
+1321,ajakalāpaka 2,dpd:74075,noun,a masc,name of a daemon,2.50,2
+1322,tejodhātu 2,dpd:74598,noun,u fem,element of heat,2.50,5
+1323,hīnāyāvattati 2,dpd:82765,verb,ati pr,go backwards,2.50,5
+1324,saṃvasati 2,dpd:89602,verb,ati pr,affiliate,2.50,5
+1325,tedha 2,dpd:90337,particle,,for you here,2.50,5
+1326,accha 1.1,dpd:1022,adjective,a adj,clean,2.49,6
+1327,accha 2.1,dpd:1023,noun,a masc,bear,2.49,6
+1328,yāma 1,dpd:53995,noun,a masc,watch,2.46,15
+1329,yāma 2,dpd:53996,noun,a masc,stage of life,2.46,15
+1330,yāma 3,dpd:53997,noun,a masc,restraint,2.46,15
+1331,yāma 4,dpd:53998,adjective,a adj,of the underworld,2.46,15
+1332,yāma 5,dpd:53999,noun,a masc,underworld,2.46,15
+1333,yāma 6,dpd:88908,noun,a masc,time between noon and dawn,2.46,15
+1334,sapati 1,dpd:58610,verb,ati pr,avow,2.45,30
+1335,sapati 2,dpd:74252,verb,ati pr,curse,2.45,30
+1336,pānīya 1,dpd:45560,noun,a nt,water,2.44,17
+1337,pānīya 3,dpd:88700,noun,a nt,drink,2.44,17
+1338,sattar,dpd:57767,noun,ar masc,enemy,2.44,30
+1339,vajjī 2,dpd:65751,adjective,ī adj,belonging to Vajjī,2.42,5
+1340,vajjī 3,dpd:65752,noun,ī masc,name of a country,2.42,5
+1341,dutiyaṃ,dpd:33506,particle,,second time,2.41,33
+1342,dutiyā 1,dpd:33507,noun,ā fem,second woman,2.41,33
+1343,dutiyā 2,dpd:33508,noun,ā fem,accusative case,2.41,33
+1344,brahmañña 1,dpd:48952,noun,a nt,devotion to Brahmans,2.40,12
+1345,brahmañña 2,dpd:48953,noun,a nt,Brahmanhood,2.40,12
+1346,brahmañña 3,dpd:48954,noun,a nt,spiritual life,2.40,12
+1347,brahmañña 4,dpd:78323,adjective,a adj,Brahman,2.40,12
+1348,brahmañña 5,dpd:79271,adjective,a adj,devoted to Brahmans,2.40,12
+1349,agārasmā anagāriyaṃ pabbajati,dpd:533,particle,,goes forth from home to homelessness,2.37,14
+1350,jahati 1,dpd:28132,verb,ati pr,give up,2.36,8
+1351,jahati 2,dpd:28133,verb,ati pr,disappear,2.36,8
+1352,visākha 1,dpd:69227,adjective,a adj,forked,2.33,14
+1353,visākha 2,dpd:69228,noun,a masc,name of a lay disciple,2.33,14
+1354,visākhā 1,dpd:69232,noun,ā fem,name of the Buddha's chief female disciple,2.33,14
+1355,visākhā 2,dpd:69233,noun,ā fem,"name of a lunar mansion corresponding to α, β, γ, and ι Librae in the Libra constellation",2.33,14
+1356,visākhā 3,dpd:69234,noun,ā fem,name of Kakusandha Buddha's mother,2.33,14
+1357,visākhā 4,dpd:77296,noun,ā fem,name of an arahant nun,2.33,14
+1358,anāvila 1,dpd:4085,adjective,a adj,tranquil,2.33,7
+1359,anāvila 2,dpd:4086,adjective,a adj,still,2.33,7
+1360,uddisati 1,dpd:15111,verb,ati pr,recite,2.33,7
+1361,uddisati 2,dpd:15112,verb,ati pr,point out,2.33,7
+1362,uddisati 3,dpd:15113,verb,ati pr,appoint,2.33,7
+1363,khamati 1,dpd:23486,verb,ati pr,endure,2.33,7
+1364,khamati 2,dpd:23487,verb,ati pr,seem good,2.33,7
+1365,khamati 3,dpd:23488,verb,ati pr,pardon,2.33,7
+1366,paṭisallāna 1,dpd:40862,noun,a nt,privacy,2.33,7
+1367,paṭisallāna 2,dpd:40863,adjective,a adj,alone,2.33,7
+1368,paṭisallāna 3,dpd:40864,noun,a nt,settling down,2.33,7
+1369,sarīra 1,dpd:61086,noun,a nt,body,2.33,7
+1370,sarīra 2,dpd:61087,noun,a nt,dead body,2.33,7
+1371,sarīra 3,dpd:61088,noun,a nt,physical remains,2.33,7
+1372,anāvila 3,dpd:72095,adjective,a adj,not muddy,2.33,7
+1373,pātubhavati 1,dpd:45453,verb,ati pr,appear,2.31,7
+1374,pātubhavati 3,dpd:45454,verb,ati pr,occur,2.31,7
+1375,saṅgha 1,dpd:56989,noun,a masc,community,2.31,3
+1376,saṅgha 2,dpd:56990,noun,a masc,group,2.31,3
+1377,saṅgha 3,dpd:56991,noun,a masc,name of a privately awakened Buddha,2.31,3
+1378,pātubhavati 2,dpd:82903,verb,ati pr,appear,2.31,7
+1379,moggalla,dpd:53306,noun,a masc,name of a minister,2.25,5
+1380,moggallāna 1,dpd:53307,noun,a masc,name of an arahant monk,2.25,5
+1381,moggallāna 2,dpd:53308,noun,a masc,family name,2.25,5
+1382,moggallāna 3,dpd:53309,noun,a nt,name of an eminent grammatical treatise,2.25,5
+1383,vadati 1,dpd:66122,verb,ati pr,say,2.24,12
+1384,vadati 2,dpd:66123,verb,ati pr,dispute,2.24,12
+1385,vadati 3,dpd:66124,verb,ati pr,play,2.24,12
+1386,vadati 4,dpd:66125,verb,ati pr,advise,2.24,12
+1387,vadati 5,dpd:66126,verb,ati pr,say,2.24,12
+1388,vapati 1,dpd:66269,verb,ati pr,sow,2.24,21
+1389,vapati 2,dpd:66270,verb,ati pr,shave,2.24,21
+1390,vutta 2.5,dpd:70039,adjective,a pp,said,2.24,21
+1391,vutta 3.1,dpd:77977,adjective,a adj,said,2.24,21
+1392,vadeti 1.1,dpd:66145,verb,eti pr,say,2.23,9
+1393,vadeti 2.1,dpd:66146,verb,eti pr,say,2.23,9
+1394,vadeti 1.2,dpd:87984,verb,eti pr,say,2.23,9
+1395,tatiyaṃ,dpd:29525,particle,,for the third time,2.20,25
+1396,tatiyā 2,dpd:29527,noun,ā fem,instrumental case,2.20,25
+1397,pūreti 1,dpd:47236,verb,eti pr,fill up,2.19,7
+1398,pūreti 3,dpd:47237,verb,eti pr,fulfil,2.19,7
+1399,pūreti 2,dpd:47238,verb,eti pr,qualify,2.19,7
+1400,pāpaka 1.3,dpd:74587,noun,a nt,bad deeds,2.18,11
+1401,gopeti,dpd:25358,verb,eti pr,guard,2.16,3
+1402,aññatra 1,dpd:1535,particle,,elsewhere,2.12,3
+1403,aññatra 2,dpd:1536,particle,,apart,2.12,3
+1404,añña 1.1,dpd:1497,pronoun,a pron,another,2.10,8
+1405,añña 1.2,dpd:1498,pronoun,a pron,something more,2.10,8
+1406,añña 2.1,dpd:74340,adjective,a adj,ignorant,2.10,8
+1407,añña 1.3,dpd:80675,pronoun,a pron,other,2.10,8
+1408,sattha 1.1,dpd:57863,noun,a masc,caravan,2.06,18
+1409,sattha 2.1,dpd:57864,noun,a nt,weapon,2.06,18
+1410,sattha 2.2,dpd:57865,noun,a nt,scalpel,2.06,18
+1411,sattha 2.3,dpd:57866,noun,a nt,words in retaliation,2.06,18
+1412,sattha 3.1,dpd:57867,noun,a nt,science,2.06,18
+1413,sattha 3.2,dpd:57868,noun,a nt,lore,2.06,18
+1414,sattha 4.1,dpd:79962,noun,a nt,breath,2.06,18
+1415,pāda 1,dpd:45486,noun,a masc,foot,2.04,20
+1416,pāda 2,dpd:45487,noun,a masc,leg,2.04,20
+1417,pāda 3,dpd:45488,noun,a masc,coin,2.04,20
+1418,pāda 4,dpd:45489,noun,a masc,base,2.04,20
+1419,pāda 5,dpd:45490,noun,a masc,one-fourth of any measure or of a stanza,2.04,20
+1420,pāda 6,dpd:45491,noun,a masc,part of a building,2.04,20
+1421,pāda 8,dpd:78551,adjective,a adj,with a foot,2.04,20
+1422,pāda 9,dpd:79871,noun,a masc,measure of volume,2.04,20
+1423,pāda 10,dpd:90339,noun,a masc,ray of light,2.04,20
+1424,kusala 1,dpd:22620,adjective,a adj,wholesome,2.03,6
+1425,kusala 2,dpd:22621,adjective,a adj,wholesome,2.03,6
+1426,kusala 3,dpd:22622,noun,a masc,wholesome,2.03,6
+1427,akasiralābhī,dpd:136,adjective,ī adj,who gains without trouble,2.00,2
+1428,akicchalābhī,dpd:190,adjective,ī adj,who gains without trouble,2.00,2
+1429,akiñcana,dpd:192,adjective,a adj,with nothing,2.00,2
+1430,ajja,dpd:1225,particle,,today,2.00,2
+1431,ajjhogāhati,dpd:1410,verb,ati pr,enter,2.00,2
+1432,aññāpaṭivedha,dpd:1638,noun,a masc,breakthrough to spiritual insight,2.00,2
+1433,aññāsikoṇḍañña,dpd:1647,noun,a masc,name of an arahant monk,2.00,2
+1434,aṭṭhakavaggika,dpd:1736,adjective,a adj,belonging to the Aṭṭhakavagga,2.00,2
+1435,aṭṭhaṅgika,dpd:1747,adjective,a adj,with eight parts,2.00,2
+1436,aḍḍhaṭṭhamaratana,dpd:1927,adjective,a adj,seven and a half cubits tall,2.00,2
+1437,aṇumatta,dpd:1977,adjective,a adj,tiniest,2.00,2
+1438,ativiya,dpd:2366,particle,,too much,2.00,2
+1439,attabhara,dpd:2515,adjective,a adj,self-supported,2.00,2
+1440,atthañño,dpd:2646,particle,,is there another person?,2.00,2
+1441,adhipatati,dpd:3244,verb,ati pr,fall on,2.00,2
+1442,adhipātaka,dpd:3257,noun,a masc,moth,2.00,2
+1443,anaññaposī,dpd:3509,adjective,ī adj,not nurturing another,2.00,2
+1444,anāgāmiphalasacchikiriyā,dpd:3915,noun,ā fem,personal experience of the fruit of a non-returner,2.00,2
+1445,anāsava 1,dpd:4053,adjective,a adj,free from the effluents,2.00,4
+1446,anāsava 2,dpd:4054,noun,a masc,name of a privately awakened Buddha,2.00,4
+1447,anugacchati,dpd:4376,verb,ati pr,follow,2.00,2
+1448,anupubba,dpd:4851,adjective,a adj,gradual,2.00,4
+1449,anupubbakiriyā,dpd:4853,noun,ā fem,gradual undertaking,2.00,2
+1450,anupubbapaṭipadā,dpd:4858,noun,ā fem,gradual progress,2.00,2
+1451,anupubbasikkhā,dpd:4863,noun,ā fem,gradual training,2.00,2
+1452,anupubbena,dpd:4878,particle,,gradually,2.00,4
+1453,anuvicarati,dpd:5412,verb,ati pr,wander about,2.00,2
+1454,antepura 1,dpd:5787,noun,a nt,king's palace,2.00,3
+1455,antepura 2,dpd:5788,noun,a nt,inner city,2.00,3
+1456,andhīkata,dpd:5918,adjective,a adj,"made blind, blinded",2.00,2
+1457,anvāsatta,dpd:5969,adjective,a adj,"ensnared, entwined",2.00,2
+1458,appakilamatha,dpd:6775,noun,a masc,little fatigue,2.00,2
+1459,appicchakathā,dpd:7104,noun,ā fem,talk on the fewness of wishes,2.00,2
+1460,abhinandati 1,dpd:7781,verb,ati pr,delight,2.00,4
+1461,abhinandati 2,dpd:7782,verb,ati pr,wish,2.00,4
+1462,abhirūpatara,dpd:8122,adjective,a adj,more beautiful,2.00,2
+1463,abhisallekhika,dpd:8261,adjective,a adj,very stern,2.00,2
+1464,abhūtavādī,dpd:8418,noun,ī masc,liar,2.00,2
+1465,araññakuṭikā,dpd:8846,noun,ā fem,small forest hut,2.00,2
+1466,asamāhita,dpd:9537,adjective,a pp,not meditatively composed,2.00,2
+1467,asampajāna,dpd:9552,adjective,a adj,not clearly aware,2.00,2
+1468,asaṃsaggakathā,dpd:9644,noun,ā fem,talk about detachment,2.00,2
+1469,asesavirāganirodha,dpd:9875,noun,a masc,complete fading away and ending,2.00,2
+1470,asmimānasamugghāta,dpd:9907,noun,a masc,eradication of self-conceit,2.00,2
+1471,avasiṭṭha,dpd:10391,adjective,a pp,left over,2.00,2
+1472,avijjā,dpd:10520,noun,ā fem,ignorance,2.00,2
+1473,avijjāpaccayā,dpd:10535,particle,,dependent on ignorance,2.00,2
+1474,avitakka,dpd:10579,adjective,a adj,free from thinking,2.00,2
+1475,ahi,dpd:10884,noun,i masc,snake,2.00,2
+1476,āgatigati,dpd:11174,noun,i fem,coming and going,2.00,2
+1477,āgārikabhūta,dpd:11234,adjective,a adj,"being a householder, leading a householder's life",2.00,2
+1478,ācāragocarasampanna,dpd:11325,adjective,a adj,who knows how to behave and keep to suitable places,2.00,2
+1479,ātāpiya,dpd:11469,adjective,a adj,energetic,2.00,2
+1480,āpātaparipātaṃ,dpd:11914,particle,,circling around and falling into,2.00,2
+1481,ābādha 1,dpd:11982,noun,a masc,disease,2.00,4
+1482,āyāti,dpd:12265,verb,āti pr,approach,2.00,2
+1483,ālapati,dpd:12607,verb,ati pr,address,2.00,2
+1484,āvāsa 1,dpd:13049,noun,a masc,home,2.00,4
+1485,āvāsa 2,dpd:13050,noun,a masc,sphere of existence,2.00,4
+1486,itthisata,dpd:13598,noun,a nt,one hundred women,2.00,2
+1487,idhāhaṃ 1,dpd:13708,particle,,here I,2.00,4
+1488,idhāhaṃ 2,dpd:13709,particle,,with regard to that I,2.00,4
+1489,idhūpasaṅkanta,dpd:13714,adjective,a adj,come here,2.00,2
+1490,imassuppādā,dpd:13796,particle,,from the arising of this,2.00,2
+1491,uttamadamathasamathamanuppatta,dpd:14641,adjective,a adj,attained the ultimate self-mastery and peace,2.00,2
+1492,udakamaṇika,dpd:14878,noun,a masc,water jar,2.00,2
+1493,udayatthagāmī,dpd:14974,adjective,ī adj,which discerns appearance and disappearance,2.00,2
+1494,upajjhā,dpd:15487,noun,ā fem,state of having a preceptor,2.00,4
+1495,upajjhāya,dpd:15488,noun,a masc,preceptor,2.00,4
+1496,uparipāsādavaragata,dpd:15996,adjective,a adj,promenading on the top deck of the palace,2.00,2
+1497,upādānapaccayā,dpd:16328,particle,,dependent on acquisition,2.00,2
+1498,ubhayamantarena,dpd:16859,particle,,in-between the two,2.00,2
+1499,ummujjanimujjā,dpd:16931,noun,ā fem,emerging and diving,2.00,2
+1500,uyyānagata,dpd:16949,adjective,a adj,gone to the park,2.00,2
+1501,ekantanibbidā,dpd:17543,noun,ā fem,complete dis-enchantment,2.00,2
+1502,ekaputtaka,dpd:17592,noun,a masc,only young son,2.00,2
+1503,evamāha,dpd:18092,particle,,one said thus,2.00,2
+1504,okoṭimaka,dpd:18312,adjective,a adj,deformed,2.00,2
+1505,ogha 1,dpd:18410,noun,a masc,flood,2.00,2
+1506,onītapattapāṇī,dpd:18676,adjective,ī adj,having removed one's hand from the bowl,2.00,2
+1507,oloketi,dpd:18952,verb,eti pr,look,2.00,2
+1508,oḷārika 1,dpd:19153,adjective,a adj,coarse,2.00,2
+1509,oḷārika 2,dpd:19154,adjective,a adj,solid,2.00,2
+1510,kaṅkhārevata,dpd:19232,noun,a masc,name of an arahant monk,2.00,2
+1511,kaṅkhāvitaraṇavisuddhi,dpd:19237,noun,i fem,purity of crossing over doubt,2.00,2
+1512,katara,dpd:19657,adjective,a adj,which of the two?,2.00,2
+1513,katheti 1,dpd:19894,verb,eti pr,speak,2.00,4
+1514,katheti 2,dpd:19895,verb,eti pr,answer,2.00,4
+1515,kālayuttaṃ,dpd:21443,particle,,suitably for the time or occasion,2.00,2
+1516,kāsāya 1,dpd:21488,adjective,a adj,organic brown,2.00,4
+1517,kāsāya 2,dpd:21489,noun,a nt,organic brown colour robes,2.00,4
+1518,kāsikacandana,dpd:21504,noun,a nt,sandalwood from Kāsi,2.00,2
+1519,kiñcāpi,dpd:21655,particle,,however much,2.00,2
+1520,kittāvatā,dpd:21707,particle,,in what way?,2.00,2
+1521,kittisadda,dpd:21715,noun,a masc,reputation,2.00,2
+1522,kirāyasmā,dpd:21813,particle,,we heard the venerable,2.00,1
+1523,kūṭāgārasālā 1,dpd:22791,noun,ā fem,hall with a peaked roof,2.00,4
+1524,kūṭāgārasālā 2,dpd:22792,noun,ā fem,name of monastery outside Vesālī,2.00,4
+1525,khattavijjāsippa,dpd:23379,noun,a nt,skill in polity,2.00,2
+1526,khattiyaparisā,dpd:23390,noun,parisā fem,assembly of the warrior caste,2.00,2
+1527,khārivividhamādāya,dpd:23663,particle,,carrying an assortment of bundles on a pole,2.00,2
+1528,khīṇāsava,dpd:23763,adjective,a adj,who has destroyed the effluents,2.00,2
+1529,khīrapaka,dpd:23797,adjective,a adj,suckling,2.00,2
+1530,gantukāma,dpd:24263,adjective,a adj,wishing to go,2.00,2
+1531,gahapatiparisā,dpd:24665,noun,parisā fem,assembly of householders,2.00,2
+1532,gāvī,dpd:24842,noun,ī fem,cow,2.00,2
+1533,gihī,dpd:25037,noun,ī masc,householder,2.00,2
+1534,gotamadvāra,dpd:25275,noun,a nt,Gotama's gate,2.00,2
+1535,ghositārāma,dpd:25656,noun,a masc,name of a monastery in Kosambī,2.00,2
+1536,cakkhu 1,dpd:25717,noun,u nt,eye,2.00,8
+1537,cakkhu 2,dpd:25718,noun,u nt,eyesight,2.00,8
+1538,cakkhu 3,dpd:25719,noun,u nt,vision,2.00,8
+1539,cakkhu 4,dpd:25720,noun,u nt,spiritual vision,2.00,8
+1540,catuyojanasatika,dpd:26020,adjective,a adj,four hundred yojanas in measure,2.00,2
+1541,capala,dpd:26213,adjective,a adj,unsteady,2.00,2
+1542,cāha,dpd:26515,particle,,and one said,2.00,2
+1543,cutūpapāta,dpd:26902,noun,a masc,falling and arising,2.00,2
+1544,cūḷapanthaka,dpd:26976,noun,a masc,name of an arahant monk,2.00,2
+1545,cetovivaraṇasappāya,dpd:27158,adjective,a adj,conducive to opening the heart,2.00,2
+1546,jātarūparajata,dpd:28200,noun,a nt,gold and money,2.00,2
+1547,jātipaccayā,dpd:28248,particle,,dependent on birth,2.00,2
+1548,jātisaṃsāra,dpd:28281,noun,a masc,birth and wandering on,2.00,2
+1549,jātu,dpd:28291,particle,,ever,2.00,2
+1550,jīvitahetu,dpd:28620,particle,,for the sake of one's life,2.00,2
+1551,juhati,dpd:28648,verb,ati pr,make an oblation,2.00,2
+1552,jhāpeti,dpd:28800,verb,eti pr,burn,2.00,2
+1553,ñāti,dpd:28910,noun,i masc,family,2.00,2
+1554,takkika,dpd:29211,noun,a masc,logician,2.00,2
+1555,taṇhāsaṅkhayavimutti,dpd:29397,noun,i fem,liberation through the extinction of craving,2.00,2
+1556,tadahuposathe,dpd:29803,particle,,on that observance day,2.00,2
+1557,tadā,dpd:29806,particle,,then,2.00,2
+1558,tamahaṃ,dpd:30024,particle,,him I,2.00,2
+1559,taruṇavaccha,dpd:30113,adjective,a adj,with a young calf,2.00,2
+1560,tāvataka,dpd:30377,adjective,aka adj,just this much,2.00,2
+1561,tāvatiṃsa 1,dpd:30386,adjective,a adj,belonging to the Thirty Three,2.00,4
+1562,tāvatiṃsa 2,dpd:30387,noun,a masc,heaven of the Thirty Three,2.00,4
+1563,tiyojanasatika,dpd:30731,adjective,a adj,three hundred yojanas in measure,2.00,2
+1564,thāmavant,dpd:31475,adjective,ant adj,having stamina,2.00,2
+1565,thūṇa,dpd:31558,noun,a masc,pillar,2.00,3
+1566,thūṇeyyaka,dpd:31565,adjective,a adj,from Thūṇa,2.00,2
+1567,dassanīyatara,dpd:32130,adjective,a adj,more beautiful to behold,2.00,2
+1568,daḷhaparakkama,dpd:32215,adjective,a adj,having persistent effort,2.00,2
+1569,diṭṭhamatta,dpd:32461,noun,a nt,merely the seen,2.00,2
+1570,diṭṭhosi,dpd:32571,particle,,you are seen,2.00,2
+1571,dīgharatta,dpd:32754,noun,a nt,long time,2.00,4
+1572,dīgharattaṃ,dpd:32757,particle,,for a long time,2.00,4
+1573,dīyati,dpd:32832,verb,ati pr,be given,2.00,2
+1574,dukkara 1,dpd:32863,adjective,a adj,difficult to do,2.00,4
+1575,dukkara 2,dpd:32864,noun,a nt,which is difficult to do,2.00,4
+1576,dukkhakkhayagāmī,dpd:32882,adjective,ī adj,leading to the destruction of suffering,2.00,2
+1577,duggati,dpd:33035,noun,i fem,state of misery,2.00,2
+1578,duddasika,dpd:33583,adjective,a adj,unsightly,2.00,2
+1579,devasika,dpd:34136,adjective,a adj,daily,2.00,4
+1580,devasikaṃ,dpd:34137,particle,,daily,2.00,4
+1581,dvidhāpatha,dpd:34409,noun,a masc,fork in the road,2.00,2
+1582,dhanusippa,dpd:34600,noun,a nt,art of shooting,2.00,2
+1583,dhammadesanā,dpd:34737,noun,ā fem,Dhamma talk,2.00,2
+1584,dhammassānudhamma,dpd:34902,adjective,a adj,in accordance with the teaching,2.00,2
+1585,dhammādhikaraṇa,dpd:34936,noun,a nt,controversy about the teaching,2.00,2
+1586,dhutavāda,dpd:35197,adjective,a adj,advocating ascetic practice,2.00,2
+1587,naṅguṭṭha,dpd:35454,noun,a nt,tail,2.00,2
+1588,nati,dpd:35514,noun,i fem,inclination,2.00,2
+1589,natthañño,dpd:35533,particle,,there is nothing else,2.00,2
+1590,navuti,dpd:35956,other,i card,ninety,2.00,1
+1591,nātivattati 1,dpd:36186,verb,ati pr,do not overstep,2.00,4
+1592,nātivattati 2,dpd:36187,verb,ati pr,do not go beyond,2.00,4
+1593,nāmarūpapaccayā,dpd:36463,particle,,dependent on mind and body,2.00,2
+1594,nāvā,dpd:36598,noun,ā fem,ship,2.00,2
+1595,nikāmalābhī,dpd:36679,adjective,ī adj,who easily gets,2.00,2
+1596,nikkhāmeti,dpd:36790,verb,eti pr,drive out,2.00,2
+1597,nigaṇṭha 1,dpd:36844,noun,a masc,Jain,2.00,4
+1598,nigaṇṭha 2,dpd:36845,noun,a masc,epithet of Mahāvīra,2.00,4
+1599,nibbedhika,dpd:37721,adjective,a adj,penetrating,2.00,2
+1600,nimujjati,dpd:37799,verb,ati pr,dive,2.00,2
+1601,niraya 1,dpd:37999,noun,a masc,hell,2.00,4
+1602,nissaraṇa,dpd:38309,noun,a nt,escape,2.00,2
+1603,nevidha,dpd:38876,particle,,neither here,2.00,2
+1604,pañcime,dpd:39947,particle,,these five,2.00,2
+1605,paññapeti 1,dpd:39984,verb,eti pr,teach,2.00,8
+1606,paññapeti 2,dpd:39985,verb,eti pr,define as,2.00,8
+1607,paññapeti 3,dpd:39986,verb,eti pr,prepare,2.00,8
+1608,paññākathā,dpd:39996,noun,ā fem,talk on understanding,2.00,2
+1609,paññāvimutti,dpd:40109,noun,i fem,liberation by understanding,2.00,4
+1610,paññāvimuttī,dpd:40112,adjective,ī adj,liberated by wisdom,2.00,4
+1611,paṭikkhipati,dpd:40285,verb,ati pr,object,2.00,2
+1612,paṭibaddhacitta,dpd:40646,adjective,a adj,attracted,2.00,2
+1613,paṭibandhati,dpd:40651,verb,ati pr,tie,2.00,2
+1614,paṭissava,dpd:40971,noun,a masc,agreement,2.00,2
+1615,padāleti,dpd:42136,verb,eti pr,split,2.00,2
+1616,padhāna 1,dpd:42245,noun,a nt,making effort,2.00,8
+1617,padhāna 2,dpd:42246,adjective,a adj,chief,2.00,8
+1618,padhāna 3,dpd:42247,noun,a nt,control,2.00,8
+1619,padhāna 4,dpd:42248,noun,a nt,Basic Principle in Sāṃkhya system,2.00,8
+1620,padhānatthika,dpd:42251,adjective,a adj,wanting to make an effort,2.00,2
+1621,panañña,dpd:42284,pronoun,a pron,and another,2.00,2
+1622,panāyasmā,dpd:42303,particle,,and venerable,2.00,2
+1623,panimehi,dpd:42317,particle,,but with these,2.00,2
+1624,panetaṃ,dpd:42335,particle,,and this,2.00,2
+1625,pabbatakūṭa,dpd:42503,noun,a masc,mountain peak,2.00,2
+1626,pamuccati,dpd:42718,verb,ati pr,be freed,2.00,2
+1627,paribhuñjati 1,dpd:43815,verb,ati pr,use,2.00,3
+1628,paribhuñjati 2,dpd:43816,verb,ati pr,eat,2.00,3
+1629,paribhūtarūpa,dpd:43837,adjective,a adj,despised,2.00,2
+1630,pariyuṭṭhitacitta,dpd:44008,adjective,a adj,who is mentally obsessed,2.00,2
+1631,parūḷhakacchanakhaloma,dpd:44399,adjective,a adj,"with long armpit hair, nails and body hair",2.00,2
+1632,passaddhi,dpd:44749,noun,i fem,calm,2.00,2
+1633,pavivekakathā,dpd:44985,noun,ā fem,talk on solitude,2.00,2
+1634,pākatindriya,dpd:45228,adjective,a adj,having a vulgar mind,2.00,2
+1635,pāṭaliputta,dpd:45290,noun,a nt,name of a town,2.00,2
+1636,pātimokkhasaṃvarasaṃvuta,dpd:45433,adjective,a adj,controlled by restraint of Patimokkha,2.00,2
+1637,pālileyyaka 1,dpd:45858,noun,a nt,name of a town near Kosambī,2.00,4
+1638,pāsādikatara,dpd:45911,adjective,a adj,more pleasing,2.00,2
+1639,piṇḍaka,dpd:46044,noun,a masc,alms food,2.00,2
+1640,piṇḍolabhāradvāja,dpd:46090,noun,a masc,name of an arahant monk,2.00,2
+1641,pippaliguhā,dpd:46161,noun,ā fem,name of a cave,2.00,2
+1642,piyarūpa,dpd:46208,adjective,a adj,agreeable,2.00,2
+1643,pisāca,dpd:46274,noun,a masc,goblin,2.00,2
+1644,puttasambādhasayana,dpd:46652,noun,a nt,home crowded with children,2.00,2
+1645,puthubhūta,dpd:46701,adjective,a adj,widely spread,2.00,2
+1646,punabbhava,dpd:46750,noun,a masc,appearing again,2.00,2
+1647,pubbāpariya,dpd:46910,adjective,a adj,successive,2.00,2
+1648,puratthābhimukha,dpd:46963,adjective,a adj,facing east,2.00,2
+1649,phassa 1,dpd:47646,noun,a masc,sense contact,2.00,4
+1650,phassa 2,dpd:47647,noun,a masc,experience,2.00,4
+1651,phīta,dpd:47745,adjective,a pp,successful,2.00,2
+1652,bahidvārakoṭṭhaka,dpd:48089,noun,a nt,outside the entrance gate,2.00,2
+1653,bahujanahitāya,dpd:48127,noun,,for the benefit of many people,2.00,2
+1654,bimbisāra,dpd:48429,noun,a masc,name of a Magadhan king,2.00,2
+1655,buddhacakkhu,dpd:48525,noun,u nt,eye of complete understanding,2.00,2
+1656,bodhisattamātar,dpd:48689,noun,mātar fem,mother of the Buddha before his awakening,2.00,2
+1657,byasana,dpd:48765,noun,a nt,misfortune,2.00,2
+1658,brahmacariyapariyosāna,dpd:48921,noun,a nt,perfection of the holy life,2.00,2
+1659,brāhmaṇakaraṇa,dpd:49037,adjective,a adj,which makes one a Brahman,2.00,2
+1660,brāhmaṇagahapatikā,dpd:49044,noun,a masc pl,Brahmans and householders,2.00,2
+1661,brāhmaṇaparisā,dpd:49061,noun,parisā fem,assembly of Brahmans,2.00,2
+1662,bhaddasālamūla,dpd:49365,noun,a nt,foot of an auspicious sal tree,2.00,2
+1663,bhayadassāvī,dpd:49444,adjective,ī adj,seeing the danger,2.00,2
+1664,bhavapaccayā,dpd:49561,particle,,dependent on existence,2.00,2
+1665,bhājīyati,dpd:49676,verb,ati pr,be divided or distributed,2.00,2
+1666,bhāvanāpāripūri,dpd:49804,noun,i fem,maturity by development,2.00,2
+1667,bhitti,dpd:49973,noun,i fem,wall,2.00,2
+1668,magadha,dpd:50489,noun,a masc,name of a country,2.00,2
+1669,maccurāja,dpd:50634,noun,rāja masc,King of Death,2.00,2
+1670,macchaka,dpd:50640,noun,a masc,small fish,2.00,2
+1671,macchavilopa,dpd:50676,noun,a masc,catch of fish,2.00,2
+1672,manuja,dpd:51168,noun,a masc,human being,2.00,2
+1673,maraṇamatta,dpd:51464,adjective,a adj,deadly,2.00,2
+1674,mahapphalatara,dpd:51610,adjective,a adj,even more fruitful,2.00,2
+1675,mahānisaṃsatara,dpd:51769,adjective,a adj,of greater benefit,2.00,2
+1676,mahānubhāvatara,dpd:51772,adjective,a adj,of greater majesty,2.00,2
+1677,mahiddhikatara,dpd:52055,adjective,a adj,of greater supernormal power,2.00,2
+1678,māgadha,dpd:52141,adjective,a adj,of Magadha,2.00,2
+1679,māṇavaka,dpd:52159,noun,a masc,youngster,2.00,2
+1680,māraṇantika,dpd:52380,adjective,a adj,close to death,2.00,2
+1681,mālāgandhavilepana,dpd:52452,noun,a masc,"garlands, perfumes and oils",2.00,2
+1682,mukhara,dpd:52777,adjective,a adj,talkative,2.00,2
+1683,mucchati 2,dpd:52837,verb,ati pr,become unconscious,2.00,4
+1684,muṭṭhassatī,dpd:52880,adjective,ī adj,unmindful,2.00,2
+1685,mutamatta,dpd:52910,noun,a nt,merely the sensed,2.00,2
+1686,mohakkhaya,dpd:53386,noun,a masc,wearing away of delusion,2.00,2
+1687,yaññadeva,dpd:53501,particle,,just whatever,2.00,2
+1688,yathādhippāya,dpd:53613,adjective,a adj,going according to plan,2.00,2
+1689,yaṃsa,dpd:53896,particle,,when he whatever,2.00,2
+1690,yāvatika,dpd:54038,adjective,a adj,however many,2.00,2
+1691,yāvadattha,dpd:54043,adjective,a adj,as much as one needs,2.00,4
+1692,yāvadatthaṃ,dpd:54044,particle,,as much as one likes,2.00,4
+1693,rattandhakāratimisā,dpd:54552,noun,ā fem,pitch black darkness of night,2.00,2
+1694,roseti,dpd:55435,verb,eti pr,anger,2.00,2
+1695,leḍḍu,dpd:55941,noun,u masc,clod,2.00,2
+1696,lokānukampā,dpd:56038,noun,ā fem,compassion for the world,2.00,2
+1697,sakadāgāmiphalasacchikiriyā,dpd:56297,noun,ā fem,personal experience of the fruit of once-returner,2.00,2
+1698,sakiñcana,dpd:56353,adjective,a adj,who has baggage,2.00,2
+1699,saṅkhārapaccayā,dpd:56791,particle,,dependent on intention,2.00,2
+1700,saṭṭhi 1.1,dpd:57485,other,i card,sixty,2.00,1
+1701,sattamba,dpd:57763,noun,a nt,name of a pagoda,2.00,2
+1702,sattāhajāta,dpd:57823,adjective,a adj,one week old,2.00,2
+1703,sadā,dpd:57946,particle,,always,2.00,4
+1704,sadā sata,dpd:57947,particle,,ever mindful,2.00,4
+1705,santamānasa,dpd:58204,adjective,a adj,with a calm mind,2.00,2
+1706,santindriya,dpd:58277,adjective,a adj,calm,2.00,2
+1707,santuṭṭha 2,dpd:58289,noun,a masc,name of a lay disciple,2.00,4
+1708,santuṭṭhikathā,dpd:58293,noun,ā fem,talk about satisfaction,2.00,2
+1709,santussati,dpd:58301,verb,ati pr,"be contented, pleased, or happy",2.00,4
+1710,sabbadā,dpd:58858,particle,,always,2.00,2
+1711,sabbāvant,dpd:59020,adjective,ant adj,entire,2.00,2
+1712,samaṇaka,dpd:59179,noun,a masc,low ascetic,2.00,2
+1713,samaṇaparisā,dpd:59197,noun,parisā fem,assembly of ascetics,2.00,2
+1714,samasamaphala,dpd:59482,adjective,a adj,having the same fruit,2.00,2
+1715,samasamavipāka,dpd:59483,adjective,a adj,having exactly the same result,2.00,2
+1716,samādapiyamāna,dpd:59565,adjective,māna prp,being aroused,2.00,2
+1717,samādāti,dpd:59587,verb,āti pr,,2.00,2
+1718,samādhikathā,dpd:59626,noun,ā fem,talk about stability of mind,2.00,2
+1719,samāpanna 1,dpd:59760,adjective,,entered,2.00,4
+1720,samāpanna 2,dpd:59761,adjective,,undertaken,2.00,4
+1721,samuttejiyamāna,dpd:59979,adjective,māna prp,being fired up,2.00,2
+1722,sampahaṃsiyamāna,dpd:60422,adjective,māna prp,being delighted,2.00,2
+1723,sambodha,dpd:60601,noun,a masc,full awakening,2.00,2
+1724,sarīraka,dpd:61089,noun,a nt,corpse,2.00,2
+1725,saḷāyatanapaccayā,dpd:61512,particle,,dependent on six sense fields,2.00,2
+1726,sārandada,dpd:62480,noun,a nt,name of a pagoda,2.00,2
+1727,sāriputtatthera,dpd:62520,noun,a masc,name of an arahant monk,2.00,2
+1728,sukilantarūpa,dpd:63402,adjective,a adj,extremely tired,2.00,2
+1729,sukhakāma,dpd:63458,adjective,a adj,wishing for ease,2.00,2
+1730,sutamatta,dpd:63791,noun,a nt,merely what is heard,2.00,2
+1731,suppakāsita,dpd:64127,adjective,a adj,well explained,2.00,2
+1732,sūpaṭṭhita 1,dpd:64732,adjective,a adj,well established,2.00,4
+1733,sotāpattiphalasacchikiriyā,dpd:65237,noun,ā fem,personal experience of the fruit of stream entry,2.00,2
+1734,somhi,dpd:65386,particle,,now I am,2.00,2
+1735,vāladhi,dpd:66958,noun,i masc,tail,2.00,2
+1736,vikiṇṇavāca,dpd:67179,adjective,a adj,chatty,2.00,2
+1737,vikkhīyati,dpd:67291,verb,ati pr,become exhausted,2.00,2
+1738,viññāṇapaccayā,dpd:67727,particle,,dependent on consciousness,2.00,2
+1739,viññātamatta,dpd:67764,noun,a nt,merely the known,2.00,2
+1740,viññātuṃ,dpd:67769,other,,to know,2.00,2
+1741,vitthārika,dpd:67936,adjective,a adj,wide-spread,2.00,2
+1742,vidvant,dpd:68016,noun,ant masc,who is wise,2.00,2
+1743,vineti 1,dpd:68249,verb,eti pr,train,2.00,8
+1744,vineti 2,dpd:68250,verb,eti pr,curb,2.00,8
+1745,vineti 3,dpd:68251,verb,eti pr,guide,2.00,8
+1746,vibbhantacitta,dpd:68549,adjective,a adj,with a wandering mind,2.00,2
+1747,vimuttikathā,dpd:68724,noun,ā fem,talk on liberation,2.00,2
+1748,vimuttiñāṇadassanakathā,dpd:68727,noun,ā fem,talk about understanding and insight into liberation,2.00,2
+1749,vimuttirasa,dpd:68741,adjective,a adj,having the flavour of freedom,2.00,2
+1750,viya,dpd:68788,particle,,like,2.00,1
+1751,virāga 1.1,dpd:68871,noun,a masc,fading of desire,2.00,2
+1752,vītisāreti,dpd:69854,verb,eti pr,conduct,2.00,2
+1753,vītivattati,dpd:69859,verb,ati pr,pass,2.00,2
+1754,vīriyārambhakathā,dpd:69929,noun,ā fem,talk on arousing energy,2.00,2
+1755,vīsati,dpd:69937,other,i card,twenty,2.00,1
+1756,vedanāpaccayā,dpd:70262,particle,,dependent on felt experience,2.00,2
+1757,voloketi,dpd:70624,verb,eti pr,scrutiniz,2.00,2
+1758,hatthisippa,dpd:70937,noun,a nt,knowledge of elephant training,2.00,2
+1759,himapātasamaya,dpd:71244,noun,a masc,time of snow-fall,2.00,2
+1760,huraṃ 1,dpd:71388,particle,,there,2.00,4
+1761,huraṃ 2,dpd:71389,particle,,outside,2.00,4
+1762,hemantika,dpd:71461,adjective,a adj,winter,2.00,2
+1763,sukhamesāna,dpd:73986,adjective,āna prp,seeking comfort,2.00,2
+1764,vippamuñcati,dpd:74051,verb,ati pr,get free,2.00,2
+1765,vapayāti,dpd:74059,verb,āti pr,vanish,2.00,2
+1766,piṇḍapātapaṭilābha,dpd:74070,noun,a masc,getting almsfood,2.00,2
+1767,daliddavisikhā,dpd:74071,noun,ā fem,poor street,2.00,2
+1768,kapaṇavisikhā,dpd:74072,noun,ā fem,skid-row,2.00,2
+1769,pesakāravisikhā,dpd:74073,noun,ā fem,street of embroiderers,2.00,2
+1770,suppāraka,dpd:74080,noun,a nt,name of western seaport,2.00,2
+1771,mahaddhanatara,dpd:74091,adjective,a adj,wealthier,2.00,2
+1772,mahābhogatara,dpd:74092,adjective,a adj,richer,2.00,2
+1773,mahākosatara,dpd:74093,adjective,a adj,having a greater treasury,2.00,2
+1774,mahāvijitatara,dpd:74094,adjective,a adj,with greater territory,2.00,2
+1775,mahāvāhanatara,dpd:74095,adjective,a adj,with more vehicles,2.00,2
+1776,mahabbalatara,dpd:74096,adjective,a adj,more powerful,2.00,2
+1777,parivaṭṭati,dpd:74106,verb,ati pr,writhe,2.00,2
+1778,idhūpasaṅkamanta,dpd:74108,adjective,anta prp,coming here,2.00,2
+1779,rajjasukha,dpd:74122,noun,a nt,royal pleasure,2.00,2
+1780,purāṇakammavipākaja,dpd:74127,adjective,a adj,caused by the effect of old actions,2.00,2
+1781,bhatakavāda,dpd:74180,noun,a masc,the word 'hired worker',2.00,2
+1782,upakkitakavāda,dpd:74181,noun,a masc,the word 'bought man',2.00,2
+1783,yasojappamukha,dpd:74183,adjective,a adj,led by Yasoja,2.00,2
+1784,āneñjasamādhi,dpd:74187,noun,i masc,imperturbable stability of mind,2.00,2
+1785,assasippa,dpd:74199,noun,a nt,horsemanship,2.00,2
+1786,rathasippa,dpd:74200,noun,a nt,chariotry,2.00,2
+1787,tharusippa,dpd:74201,noun,a nt,weaponry,2.00,2
+1788,muddāsippa,dpd:74202,noun,a nt,skill of hand-calculation,2.00,2
+1789,gaṇanāsippa,dpd:74203,noun,a nt,skill of counting,2.00,2
+1790,saṅkhānasippa,dpd:74205,noun,a nt,skill of calculation,2.00,2
+1791,kāveyyasippa,dpd:74207,noun,a nt,art of composing poetry,2.00,2
+1792,lekhāsippa,dpd:74208,noun,a nt,art of writing,2.00,2
+1793,lokāyatasippa,dpd:74211,noun,a nt,art of natural philosophy,2.00,2
+1794,uppilāva,dpd:74222,noun,a masc,excitement,2.00,2
+1795,sīmantarikā,dpd:74235,noun,ā fem,area between two boundaries,2.00,2
+1796,navoropita,dpd:74241,adjective,a adj,freshly shaven,2.00,2
+1797,rakkhitavanasaṇḍa,dpd:74246,noun,a masc,name of forest,2.00,2
+1798,parikhākūpa,dpd:74248,noun,a masc,trench pit,2.00,2
+1799,nātivassati,dpd:74260,verb,ati pr,do not soak,2.00,2
+1800,pabbajjābhisaṅkhāra,dpd:74261,noun,a masc,intention to become a monastic,2.00,2
+1801,sadhāyamānarūpa,dpd:74269,adjective,a adj,as if mocking,2.00,2
+1802,papañcasaññāsaṅkhāpahāna,dpd:74326,noun,a nt,"abandoning the proliferation of opinions, concepts and constructs",2.00,2
+1803,sāmāvatīpamukha,dpd:74329,adjective,a adj,headed by Sāmāvatī,2.00,2
+1804,vipphālesi,dpd:74338,other,esi aor,tore apart,2.00,2
+1805,ābādha 2,dpd:76068,noun,a masc,affliction,2.00,4
+1806,paññapeti 4,dpd:78334,verb,eti pr,decree,2.00,8
+1807,vineti 4,dpd:78623,verb,eti pr,remove,2.00,8
+1808,kilantosmi,dpd:80932,particle,,I am tired,2.00,2
+1809,sūpaṭṭhita 2,dpd:82391,adjective,a adj,well laid out,2.00,4
+1810,mucchati 1,dpd:82764,verb,ati pr,become infatuated,2.00,4
+1811,pālileyyaka 2,dpd:84611,noun,a masc,name of an elephant that served the Buddha in a Dhammapada story,2.00,4
+1812,niraya 2,dpd:89055,noun,a nt,hell,2.00,4
+1813,anuppatta 1,dpd:4901,adjective,,reached,2.00,6
+1814,anuppatta 2,dpd:4902,adjective,,attained,2.00,6
+1815,anuppatta 3,dpd:4903,adjective,,presented,2.00,6
+1816,apagacchati 1,dpd:6028,verb,ati pr,go away,2.00,3
+1817,apagata 2,dpd:6031,noun,a nt,offence,2.00,3
+1818,kuṇapa 1,dpd:22252,noun,a masc,corpse,2.00,3
+1819,kuṇapa 2,dpd:22253,noun,a nt,corpse,2.00,3
+1820,kuṇapa 3,dpd:22254,noun,a nt,disgusting thing,2.00,3
+1821,parimukhaṃ 1,dpd:43897,particle,,as first priority,2.00,6
+1822,parimukhaṃ 2,dpd:43898,particle,,at the tip of the nose or on the upper lip,2.00,6
+1823,parimukhaṃ 3,dpd:43899,particle,,on the chest,2.00,6
+1824,vaccha 1.1,dpd:65659,noun,a masc,calf,2.00,6
+1825,vaccha 1.2,dpd:65660,noun,a masc,family name,2.00,6
+1826,vaccha 2.1,dpd:65661,noun,a masc,tree,2.00,6
+1827,apagacchati 2,dpd:77562,verb,ati pr,turn aside,2.00,3
+1828,bhusa 1.1,dpd:50129,adjective,a adj,strong,1.99,5
+1829,bhusa 2.1,dpd:50130,noun,a nt,chaff,1.99,5
+1830,yathā 1,dpd:53575,particle,,like,1.98,9
+1831,yathā 2,dpd:53576,particle,,because,1.98,9
+1832,yathā 3,dpd:53577,particle,,for example,1.98,9
+1833,anupāda 1,dpd:4801,noun,a masc,sequence,1.98,5
+1834,sammukha 1,dpd:60883,adjective,a adj,face to face with,1.98,4
+1835,sammukha 2,dpd:60884,adjective,a adj,confrontation,1.98,4
+1836,anupāda 2,dpd:83035,noun,a nt,in reference to MN111 Anupadasutta,1.98,5
+1837,bhāsati 1.1,dpd:49753,verb,ati pr,speak,1.97,10
+1838,bhāsati 1.2,dpd:49754,verb,ati pr,speak,1.97,10
+1839,bhāsati 1.3,dpd:78010,verb,ati pr,recite,1.97,10
+1840,sukhaṃ,dpd:63552,particle,,easily,1.96,18
+1841,āya 1.2,dpd:12183,noun,a masc,income,1.96,115
+1842,āya 1.4,dpd:12185,noun,a masc,improvement,1.96,115
+1843,āyasmā,dpd:12243,noun,,venerable,1.96,115
+1844,āsava 1.1,dpd:12811,noun,a masc,discharge from a sore,1.92,8
+1845,āsava 1.2,dpd:12812,noun,a masc,discharge,1.92,8
+1846,āsava 1.3,dpd:12813,noun,a nt,discharge,1.92,8
+1847,āsava 2.1,dpd:12814,noun,a masc,extract,1.92,8
+1848,abhijānāti 1,dpd:7637,verb,āti pr,experience,1.89,10
+1849,abhijānāti 2,dpd:7638,verb,āti pr,understand experientially,1.89,10
+1850,abhijānāti 3,dpd:7639,verb,āti pr,be aware,1.89,10
+1851,abhijānāti 4,dpd:7640,verb,āti pr,,1.89,10
+1852,kamma 1,dpd:20233,noun,kamma nt,action,1.83,7
+1853,kamma 2,dpd:20234,noun,kamma nt,work,1.83,7
+1854,kamma 5,dpd:20237,noun,kamma nt,legal act,1.83,7
+1855,kamma 7,dpd:20238,noun,kamma nt,object of the verb,1.83,7
+1856,kamma 8,dpd:20239,noun,kamma nt,passive voice,1.83,7
+1857,kamma 6,dpd:20240,noun,a nt,volitional action,1.83,7
+1858,ajjhāvasati 1,dpd:1360,verb,ati pr,live,1.82,6
+1859,ajjhāvasati 2,dpd:1361,verb,ati pr,reign over,1.82,6
+1860,ajjhāvasati 3,dpd:75795,verb,ati pr,govern,1.82,6
+1861,attā nirattā,dpd:2561,particle,,self and no-self,1.81,35
+1862,vijjati 1,dpd:67615,verb,ati pr,exist,1.80,4
+1863,vijjati 2,dpd:67616,verb,ati pr,be possible,1.80,4
+1864,kassapa 1,dpd:20798,noun,a masc,name of the 1st previous Buddha,1.80,9
+1865,kassapa 2,dpd:20799,noun,a masc,name of a deity,1.80,9
+1866,kassapa 3,dpd:20800,noun,a masc,family name,1.80,9
+1867,kassapa 4,dpd:20801,noun,a masc,name of a Vedic sage,1.80,9
+1868,vacana 1,dpd:65577,noun,a nt,word,1.80,9
+1869,vacana 2,dpd:65578,noun,a nt,saying,1.80,9
+1870,vacana 3,dpd:65579,noun,a nt,term,1.80,9
+1871,vacana 5,dpd:65580,noun,a nt,grammatical number,1.80,9
+1872,vacana 4,dpd:65581,noun,a nt,bidding,1.80,9
+1873,kassapa 5,dpd:76257,noun,a masc,name of an arahant monk,1.80,9
+1874,vutta 2.4,dpd:70038,noun,a nt,said,1.78,20
+1875,vutta 2.6,dpd:72473,noun,a nt,said,1.78,20
+1876,vutta 2.7,dpd:83222,noun,a nt,said,1.78,20
+1877,ce 1,dpd:27021,particle,,if,1.78,11
+1878,ce 2,dpd:27022,particle,,but,1.78,11
+1879,kāmesu gedhaṃ,dpd:21120,particle,,greed for sensual pleasures,1.77,7
+1880,kāmesu micchācāra,dpd:21121,particle,,sexual misconduct,1.77,7
+1881,pura 1.1,dpd:46945,noun,a nt,fortified town,1.75,5
+1882,veti,dpd:70221,verb,eti pr,disappear,1.75,9
+1883,anukampaka,dpd:4325,adjective,aka adj,caring,1.75,2
+1884,ummujjati,dpd:16929,verb,ati pr,rise up,1.75,2
+1885,ocarati,dpd:18442,verb,ati pr,come down,1.75,2
+1886,osiñcati,dpd:19018,verb,ati pr,pour down,1.75,2
+1887,chamā 1,dpd:27507,noun,ā fem,earth,1.75,2
+1888,paripāka 1,dpd:43632,noun,a masc,decay,1.75,7
+1889,paripāka 2,dpd:43633,noun,a masc,perfection,1.75,7
+1890,paripāka 3,dpd:43634,noun,a masc,maturation,1.75,7
+1891,paripāka 4,dpd:43635,noun,a masc,digestion,1.75,7
+1892,rathiyā,dpd:54644,noun,ā fem,road,1.75,1
+1893,saṅkhipati,dpd:56833,verb,ati pr,,1.75,2
+1894,saññāpeti 1.1,dpd:57429,verb,eti pr,convince,1.75,2
+1895,santappati 2.1,dpd:58192,verb,ati pr,grieve,1.75,2
+1896,cālikā,dpd:72039,noun,ā fem,name of a town,1.75,1
+1897,ubho,dpd:16872,pronoun,,both,1.74,5
+1898,vatthu 1,dpd:66079,noun,u nt,land,1.74,13
+1899,vatthu 2,dpd:66080,noun,u nt,site,1.74,13
+1900,vatthu 3,dpd:66081,noun,u nt,matter,1.74,13
+1901,vatthu 4,dpd:66082,noun,u nt,story,1.74,13
+1902,vatthu 5,dpd:66083,noun,u nt,support,1.74,13
+1903,vatthu 6,dpd:66084,noun,u nt,basis,1.74,13
+1904,vatthu 7,dpd:66085,noun,u nt,physical basis,1.74,13
+1905,vatthu 8,dpd:66086,noun,u nt,object,1.74,13
+1906,tattha tattha 1,dpd:29582,particle,,right there,1.74,21
+1907,tattha tattha 2,dpd:29583,particle,,in each and every case,1.74,21
+1908,tattha tattha 3,dpd:29584,particle,,here and there,1.74,21
+1909,tattha tattheva,dpd:29585,particle,,right there,1.74,21
+1910,sattāhaṃ 1,dpd:57828,particle,,for a week,1.72,22
+1911,sattāhaṃ 2,dpd:88914,particle,,within seven days,1.72,22
+1912,vuṭṭhāti 2,dpd:69985,verb,āti pr,emerge,1.72,13
+1913,vuṭṭhāti 3,dpd:69986,verb,āti pr,rehabilitate,1.72,13
+1914,vuṭṭhāti 4,dpd:69987,verb,āti pr,get better,1.72,13
+1915,vuṭṭhāti 1,dpd:80912,verb,āti pr,arise,1.72,13
+1916,muñcati 1,dpd:52850,verb,ati pr,release,1.71,7
+1917,muñcati 2,dpd:52851,verb,ati pr,get angry,1.71,7
+1918,muñcati 3,dpd:52852,verb,ati pr,emit,1.71,7
+1919,attha 1.1,dpd:2597,noun,a masc,meaning,1.71,17
+1920,attha 1.2,dpd:2598,noun,a masc,benefit,1.71,17
+1921,attha 1.3,dpd:2599,noun,a masc,purpose,1.71,17
+1922,attha 1.4,dpd:2600,noun,a masc,matter,1.71,17
+1923,attha 2.1,dpd:2603,noun,a masc,need,1.71,17
+1924,attha 3.1,dpd:2605,noun,a masc,home,1.71,17
+1925,attha 3.2,dpd:78587,noun,a masc,end,1.71,17
+1926,attha 3.3,dpd:83055,noun,a masc,western mountain,1.71,17
+1927,pāda 7,dpd:45492,noun,a nt,foot,1.70,19
+1928,udaka 1.1,dpd:14832,noun,a nt,water,1.68,6
+1929,udaka 1.3,dpd:14834,noun,a nt,juice,1.68,6
+1930,udaka 2.1,dpd:14835,noun,a masc,name of the Buddha's second teacher,1.68,6
+1931,ariya 6,dpd:8973,adjective,a adj,supra-mundane,1.68,9
+1932,ariya 2,dpd:8974,noun,a masc,ethically noble person,1.68,9
+1933,ariya 3,dpd:8975,noun,a masc,awakened being,1.68,9
+1934,ariya 4,dpd:8976,noun,a masc,name of a privately awakened Buddha,1.68,9
+1935,ariya 5,dpd:8977,noun,a masc,speaker of an Indo-Aryan language,1.68,9
+1936,bala 1,dpd:47973,noun,a nt,strength,1.68,8
+1937,bala 2,dpd:47974,noun,a nt,mental power,1.68,8
+1938,bala 3,dpd:47975,noun,a nt,army,1.68,8
+1939,bala 4,dpd:79219,noun,a nt,financial ability,1.68,8
+1940,papatati 1,dpd:42404,verb,ati pr,fall,1.68,4
+1941,papatati 2,dpd:42405,verb,ati pr,fall down,1.68,4
+1942,tādi,dpd:30254,adjective,i adj,such,1.67,5
+1943,tādī 1,dpd:30265,adjective,ī adj,such,1.67,5
+1944,titthiya 1,dpd:30616,noun,a masc,teacher of another sect,1.67,5
+1945,titthiya 2,dpd:30617,noun,a masc,person of another sect,1.67,5
+1946,danta 1.1,dpd:31866,noun,a masc,tooth,1.67,5
+1947,danta 1.2,dpd:31867,noun,a masc,tusk,1.67,5
+1948,dammati,dpd:31978,verb,ati pr,tame,1.67,5
+1949,paccakkha 1,dpd:39292,adjective,a adj,seen,1.67,5
+1950,paccakkha 2,dpd:39293,adjective,a adj,visible,1.67,5
+1951,paccakkhāti,dpd:39299,verb,āti pr,reject,1.67,5
+1952,samiñjati 1,dpd:59835,verb,ati pr,move,1.67,5
+1953,samiñjati 2,dpd:59836,verb,ati pr,bend back,1.67,5
+1954,tādī 2,dpd:71826,adjective,ī adj,the same,1.67,5
+1955,samiñjeti,dpd:74810,verb,eti pr,make bend back,1.67,5
+1956,titthiya 3,dpd:80362,adjective,a adj,of another sect,1.67,5
+1957,samayena samayaṃ,dpd:59467,particle,,from time to time,1.65,92
+1958,vihāra 1,dpd:69685,noun,a masc,dwelling,1.64,6
+1959,vihāra 2,dpd:69686,noun,a masc,monastery,1.64,6
+1960,vihāra 3,dpd:69687,noun,a masc,mode of living,1.64,6
+1961,vihāra 4,dpd:69688,noun,a masc,meditation attainment,1.64,6
+1962,sīsa 1,dpd:63261,noun,a nt,head,1.63,10
+1963,sīsa 2,dpd:63262,noun,a nt,lead,1.63,10
+1964,sīsa 3,dpd:63263,noun,a nt,front,1.63,10
+1965,sīsa 4,dpd:63264,noun,a nt,heading,1.63,10
+1966,sīsa 5,dpd:63265,noun,a nt,highest point,1.63,10
+1967,sīsa 6,dpd:63266,noun,a nt,ear of corn,1.63,10
+1968,rakkhati 1,dpd:54351,verb,ati pr,protect,1.61,2
+1969,rakkhati 2,dpd:54352,verb,ati pr,ward off,1.61,2
+1970,rakkhati 3,dpd:82869,verb,ati pr,keep hidden,1.61,2
+1971,dahati 1.1,dpd:32178,verb,ati pr,take,1.61,6
+1972,dahati 1.2,dpd:78466,verb,ati pr,place,1.61,6
+1973,obhāseti,dpd:18787,verb,eti pr,"cause to make radiant, causes to illumine",1.60,3
+1974,anukampati,dpd:4327,verb,ati pr,care,1.60,2
+1975,anubandhati,dpd:4955,verb,ati pr,follow,1.60,2
+1976,saṃvarati,dpd:61892,verb,ati pr,restrain,1.60,2
+1977,hiṃsati,dpd:71309,verb,ati pr,harm,1.60,2
+1978,saṅkha 1,dpd:56706,noun,a masc,conch shell,1.58,8
+1979,saṅkha 2,dpd:56707,noun,a masc,name of a long rooted aquatic plant,1.58,8
+1980,saṅkha 3,dpd:56709,noun,a masc,name of a mythological future king,1.58,8
+1981,saṅkha 4,dpd:86894,noun,a masc,one of the four treasures of a Bodhisatta,1.58,8
+1982,bhavatī,dpd:82879,verb,ati pr,have,1.56,25
+1983,pāpa 3,dpd:45578,noun,a nt,evil action,1.55,5
+1984,sādhu 1,dpd:62220,adjective,u adj,good,1.55,4
+1985,sādhu 5,dpd:62224,noun,u nt,goodness,1.55,4
+1986,sādhu 6,dpd:74546,noun,u masc,good person,1.55,4
+1987,aggi,dpd:648,noun,i masc,fire,1.50,3
+1988,aggī,dpd:698,adjective,ī adj,with the highest,1.50,3
+1989,anupādisesa 1,dpd:4820,adjective,a adj,with no grasping,1.50,3
+1990,anupādisesa 2,dpd:4821,adjective,a adj,with no residue remaining,1.50,3
+1991,appeti 1,dpd:7120,verb,eti pr,lead,1.50,3
+1992,appeti 2,dpd:7121,verb,eti pr,achieve,1.50,3
+1993,arañña,dpd:8844,noun,a nt,forest,1.50,3
+1994,asaṅkhata 1,dpd:9320,adjective,a pp,unconditioned,1.50,3
+1995,assamaṇa 1,dpd:9981,noun,a masc,not a monk,1.50,3
+1996,assamaṇa 2,dpd:9982,noun,a masc,fake monk,1.50,3
+1997,āroceti 1,dpd:12551,verb,eti pr,tell,1.50,3
+1998,āroceti 2,dpd:12552,verb,eti pr,announce,1.50,3
+1999,āsādeti 1,dpd:12868,verb,eti pr,offend,1.50,3
+2000,āsādeti 2,dpd:12869,verb,eti pr,assail,1.50,3

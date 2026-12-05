@@ -1,4 +1,4 @@
--- Tests for 0007_store_ready.sql on a local Postgres with db/tests/supabase_stub.sql loaded.
+-- Tests for 0008_store_ready.sql on a local Postgres with db/tests/supabase_stub.sql loaded.
 -- psql -v ON_ERROR_STOP=1 -f supabase_stub.sql -f ../migrations/000*.sql -f store_ready.sql
 \set ON_ERROR_STOP 1
 begin;

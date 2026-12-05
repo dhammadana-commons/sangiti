@@ -34,6 +34,7 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 | `item_counts` (view) | items per lesson and status, for the studio's progress bars |
 | `readings` | reading extracts: passages of the target text readable after a lesson (phase 1) or in a reading stage (phase 2), word by word with gloss and grammar |
 | `reading_stages` | phase-two stages: title, explanation, reading vocabulary |
+| `reports` | problem reports from the apps: insert-only for everyone, read by the filing job (docs/reports.md) |
 | `coverage` | per lesson and stage: share of the text's running words readable, readable segments |
 
 A review takes effect when it is inserted: triggers (`apply_item_review`, `apply_lesson_review`) set the status, or apply the correction, as the table owner. So scholars can review without being able to edit content directly, and the change still lands in the history under their id. Re-seeding never overwrites a corrected or rejected item, or a corrected explanation.
@@ -44,7 +45,7 @@ A review takes effect when it is inserted: triggers (`apply_item_review`, `apply
 
 ## Store-ready courses
 
-`curricula.store_ready` (migration 0007) marks a course as ready for the app stores. Bahussuta's store builds (Play Store, App Store) only ask for flagged courses; preview APKs show the whole library. Every course starts unflagged, and only an admin can flip the flag, in the studio's course page (who and when go in `store_ready_by` and `store_ready_at`; re-seeding never touches it). The key is the same public key in both channels, so this decides what store builds fetch, not who can read what.
+`curricula.store_ready` (migration 0008) marks a course as ready for the app stores. Bahussuta's store builds (Play Store, App Store) only ask for flagged courses; preview APKs show the whole library. Every course starts unflagged, and only an admin can flip the flag, in the studio's course page (who and when go in `store_ready_by` and `store_ready_at`; re-seeding never touches it). The key is the same public key in both channels, so this decides what store builds fetch, not who can read what.
 
 `course_readiness` (view) gives each course's review coverage: live items and how many are approved or corrected, lessons and how many have reviewed teaching notes, readings and how many are reviewed. It informs the admin's decision and does not gate it. Suggested bar before flagging: every live item, lesson note and reading reviewed (no `proposed` left), and the course `published`.
 

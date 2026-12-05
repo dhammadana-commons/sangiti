@@ -99,10 +99,10 @@ After each lesson (phase one) and reading stage (phase two): share of the text's
 | 1 | lesson 1 | 10 | 25.5% | 0 of 41 | 0 |
 | 1 | lesson 2 | 16 | 31.9% | 1 of 41 | 1 |
 | 1 | lesson 3 | 26 | 39.4% | 1 of 41 | 0 |
-| 1 | lesson 4 | 36 | 59.0% | 5 of 41 | 2 |
+| 1 | lesson 4 | 36 | 59.0% | 5 of 41 | 4 |
 | 1 | lesson 5 | 42 | 62.8% | 5 of 41 | 0 |
-| 1 | lesson 6 | 50 | 68.6% | 8 of 41 | 2 |
-| 1 | lesson 7 | 61 | 77.7% | 15 of 41 | 2 |
-| 1 | lesson 8 | 71 | 86.2% | 26 of 41 | 2 |
-| 1 | lesson 9 | 78 | 89.9% | 32 of 41 | 2 |
-| 1 | lesson 10 | 88 | 95.7% | 39 of 41 | 2 |
+| 1 | lesson 6 | 50 | 68.6% | 8 of 41 | 3 |
+| 1 | lesson 7 | 61 | 77.7% | 15 of 41 | 6 |
+| 1 | lesson 8 | 71 | 86.2% | 26 of 41 | 6 |
+| 1 | lesson 9 | 78 | 89.9% | 32 of 41 | 6 |
+| 1 | lesson 10 | 88 | 95.7% | 39 of 41 | 6 |

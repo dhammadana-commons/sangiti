@@ -170,6 +170,106 @@
       "occurrences": 1
     },
     {
+      "id": "lzh-kieschnick-heart-r1-l4-t251:18",
+      "phase": 1,
+      "unit": 4,
+      "position": 3,
+      "segments": [
+        "t251:18"
+      ],
+      "citation": "t251:18",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no",
+          "new": true
+        },
+        {
+          "text": "受",
+          "form": "受",
+          "status": "known",
+          "lemma": "lzh:受",
+          "headword": "受",
+          "gloss": "feeling"
+        },
+        {
+          "text": "想",
+          "form": "想",
+          "status": "known",
+          "lemma": "lzh:想",
+          "headword": "想",
+          "gloss": "perception"
+        },
+        {
+          "text": "行",
+          "form": "行",
+          "status": "known",
+          "lemma": "lzh:行",
+          "headword": "行",
+          "gloss": "volition"
+        },
+        {
+          "text": "識",
+          "form": "識",
+          "status": "known",
+          "lemma": "lzh:識",
+          "headword": "識",
+          "gloss": "consciousness"
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l4-t251:21",
+      "phase": 1,
+      "unit": 4,
+      "position": 4,
+      "segments": [
+        "t251:21"
+      ],
+      "citation": "t251:21",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no",
+          "new": true
+        },
+        {
+          "text": "眼",
+          "form": "眼",
+          "status": "known",
+          "lemma": "lzh:眼",
+          "headword": "眼",
+          "gloss": "eye"
+        },
+        {
+          "text": "界",
+          "form": "界",
+          "status": "known",
+          "lemma": "lzh:界",
+          "headword": "界",
+          "gloss": "realm"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
       "id": "lzh-kieschnick-heart-r1-l6-t251:19",
       "phase": 1,
       "unit": 6,
@@ -300,6 +400,48 @@
       ],
       "tokens": 5,
       "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l6-t251:3",
+      "phase": 1,
+      "unit": 6,
+      "position": 3,
+      "segments": [
+        "t251:3"
+      ],
+      "citation": "t251:3",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "度",
+          "form": "度",
+          "status": "known",
+          "lemma": "lzh:度",
+          "headword": "度",
+          "gloss": "cross over"
+        },
+        {
+          "text": "一切",
+          "form": "一切",
+          "status": "known",
+          "lemma": "lzh:一切",
+          "headword": "一切",
+          "gloss": "all",
+          "new": true
+        },
+        {
+          "text": "苦厄",
+          "form": "苦厄",
+          "status": "known",
+          "lemma": "lzh:苦厄",
+          "headword": "苦厄",
+          "gloss": "distress"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
       "glossed": 0,
       "occurrences": 1
     },
@@ -454,6 +596,214 @@
       "occurrences": 1
     },
     {
+      "id": "lzh-kieschnick-heart-r1-l7-t251:28",
+      "phase": 1,
+      "unit": 7,
+      "position": 3,
+      "segments": [
+        "t251:28"
+      ],
+      "citation": "t251:28",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "以",
+          "form": "以",
+          "status": "known",
+          "lemma": "lzh:以",
+          "headword": "以",
+          "gloss": "by means of"
+        },
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "所",
+          "form": "所",
+          "status": "known",
+          "lemma": "lzh:所",
+          "headword": "所",
+          "gloss": "that which"
+        },
+        {
+          "text": "得",
+          "form": "得",
+          "status": "known",
+          "lemma": "lzh:得",
+          "headword": "得",
+          "gloss": "attain"
+        },
+        {
+          "text": "故",
+          "form": "故",
+          "status": "known",
+          "lemma": "lzh:故",
+          "headword": "故",
+          "gloss": "because",
+          "new": true
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l7-t251:40",
+      "phase": 1,
+      "unit": 7,
+      "position": 4,
+      "segments": [
+        "t251:40"
+      ],
+      "citation": "t251:40",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "故",
+          "form": "故",
+          "status": "known",
+          "lemma": "lzh:故",
+          "headword": "故",
+          "gloss": "because",
+          "new": true
+        },
+        {
+          "text": "說",
+          "form": "說",
+          "status": "known",
+          "lemma": "lzh:說",
+          "headword": "說",
+          "gloss": "speak"
+        },
+        {
+          "text": "般若",
+          "form": "般若",
+          "status": "known",
+          "lemma": "lzh:般若",
+          "headword": "般若",
+          "gloss": "wisdom"
+        },
+        {
+          "text": "波羅蜜多",
+          "form": "波羅蜜多",
+          "status": "known",
+          "lemma": "lzh:波羅蜜多",
+          "headword": "波羅蜜多",
+          "gloss": "perfection"
+        },
+        {
+          "text": "咒",
+          "form": "咒",
+          "status": "known",
+          "lemma": "lzh:咒",
+          "headword": "咒",
+          "gloss": "mantra"
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l7-t251:15",
+      "phase": 1,
+      "unit": 7,
+      "position": 5,
+      "segments": [
+        "t251:15"
+      ],
+      "citation": "t251:15",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "不",
+          "form": "不",
+          "status": "known",
+          "lemma": "lzh:不",
+          "headword": "不",
+          "gloss": "not"
+        },
+        {
+          "text": "增",
+          "form": "增",
+          "status": "known",
+          "lemma": "lzh:增",
+          "headword": "增",
+          "gloss": "increase"
+        },
+        {
+          "text": "不",
+          "form": "不",
+          "status": "known",
+          "lemma": "lzh:不",
+          "headword": "不",
+          "gloss": "not"
+        },
+        {
+          "text": "減",
+          "form": "減",
+          "status": "known",
+          "lemma": "lzh:減",
+          "headword": "減",
+          "gloss": "decrease",
+          "new": true
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l7-t251:31",
+      "phase": 1,
+      "unit": 7,
+      "position": 6,
+      "segments": [
+        "t251:31"
+      ],
+      "citation": "t251:31",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "罣礙",
+          "form": "罣礙",
+          "status": "known",
+          "lemma": "lzh:罣礙",
+          "headword": "罣礙",
+          "gloss": "hindrance"
+        },
+        {
+          "text": "故",
+          "form": "故",
+          "status": "known",
+          "lemma": "lzh:故",
+          "headword": "故",
+          "gloss": "because",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
       "id": "lzh-kieschnick-heart-r1-l8-t251:10",
       "phase": 1,
       "unit": 8,
@@ -571,6 +921,222 @@
       "occurrences": 1
     },
     {
+      "id": "lzh-kieschnick-heart-r1-l8-t251:25",
+      "phase": 1,
+      "unit": 8,
+      "position": 3,
+      "segments": [
+        "t251:25"
+      ],
+      "citation": "t251:25",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "苦",
+          "form": "苦",
+          "status": "known",
+          "lemma": "lzh:苦",
+          "headword": "苦",
+          "gloss": "suffering"
+        },
+        {
+          "text": "集",
+          "form": "集",
+          "status": "known",
+          "lemma": "lzh:集",
+          "headword": "集",
+          "gloss": "origin"
+        },
+        {
+          "text": "滅",
+          "form": "滅",
+          "status": "known",
+          "lemma": "lzh:滅",
+          "headword": "滅",
+          "gloss": "cease"
+        },
+        {
+          "text": "道",
+          "form": "道",
+          "status": "known",
+          "lemma": "lzh:道",
+          "headword": "道",
+          "gloss": "path",
+          "new": true
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l8-t251:29",
+      "phase": 1,
+      "unit": 8,
+      "position": 4,
+      "segments": [
+        "t251:29"
+      ],
+      "citation": "t251:29",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "菩提薩埵",
+          "form": "菩提薩埵",
+          "status": "known",
+          "lemma": "lzh:菩提薩埵",
+          "headword": "菩提薩埵",
+          "gloss": "bodhisattva",
+          "new": true
+        },
+        {
+          "text": "依",
+          "form": "依",
+          "status": "known",
+          "lemma": "lzh:依",
+          "headword": "依",
+          "gloss": "rely on"
+        },
+        {
+          "text": "般若",
+          "form": "般若",
+          "status": "known",
+          "lemma": "lzh:般若",
+          "headword": "般若",
+          "gloss": "wisdom"
+        },
+        {
+          "text": "波羅蜜多",
+          "form": "波羅蜜多",
+          "status": "known",
+          "lemma": "lzh:波羅蜜多",
+          "headword": "波羅蜜多",
+          "gloss": "perfection"
+        },
+        {
+          "text": "故",
+          "form": "故",
+          "status": "known",
+          "lemma": "lzh:故",
+          "headword": "故",
+          "gloss": "because"
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l8-t251:5",
+      "phase": 1,
+      "unit": 8,
+      "position": 5,
+      "segments": [
+        "t251:5"
+      ],
+      "citation": "t251:5",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "色",
+          "form": "色",
+          "status": "known",
+          "lemma": "lzh:色",
+          "headword": "色",
+          "gloss": "form"
+        },
+        {
+          "text": "不",
+          "form": "不",
+          "status": "known",
+          "lemma": "lzh:不",
+          "headword": "不",
+          "gloss": "not"
+        },
+        {
+          "text": "異",
+          "form": "異",
+          "status": "known",
+          "lemma": "lzh:異",
+          "headword": "異",
+          "gloss": "differ from",
+          "new": true
+        },
+        {
+          "text": "空",
+          "form": "空",
+          "status": "known",
+          "lemma": "lzh:空",
+          "headword": "空",
+          "gloss": "emptiness"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l8-t251:6",
+      "phase": 1,
+      "unit": 8,
+      "position": 6,
+      "segments": [
+        "t251:6"
+      ],
+      "citation": "t251:6",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "空",
+          "form": "空",
+          "status": "known",
+          "lemma": "lzh:空",
+          "headword": "空",
+          "gloss": "emptiness"
+        },
+        {
+          "text": "不",
+          "form": "不",
+          "status": "known",
+          "lemma": "lzh:不",
+          "headword": "不",
+          "gloss": "not"
+        },
+        {
+          "text": "異",
+          "form": "異",
+          "status": "known",
+          "lemma": "lzh:異",
+          "headword": "異",
+          "gloss": "differ from",
+          "new": true
+        },
+        {
+          "text": "色",
+          "form": "色",
+          "status": "known",
+          "lemma": "lzh:色",
+          "headword": "色",
+          "gloss": "form"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
       "id": "lzh-kieschnick-heart-r1-l9-t251:33",
       "phase": 1,
       "unit": 9,
@@ -668,6 +1234,182 @@
       ],
       "tokens": 5,
       "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l9-t251:17",
+      "phase": 1,
+      "unit": 9,
+      "position": 3,
+      "segments": [
+        "t251:17"
+      ],
+      "citation": "t251:17",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "空",
+          "form": "空",
+          "status": "known",
+          "lemma": "lzh:空",
+          "headword": "空",
+          "gloss": "emptiness"
+        },
+        {
+          "text": "中",
+          "form": "中",
+          "status": "known",
+          "lemma": "lzh:中",
+          "headword": "中",
+          "gloss": "in",
+          "new": true
+        },
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "色",
+          "form": "色",
+          "status": "known",
+          "lemma": "lzh:色",
+          "headword": "色",
+          "gloss": "form"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l9-t251:41",
+      "phase": 1,
+      "unit": 9,
+      "position": 4,
+      "segments": [
+        "t251:41"
+      ],
+      "citation": "t251:41",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "即",
+          "form": "即",
+          "status": "known",
+          "lemma": "lzh:即",
+          "headword": "即",
+          "gloss": "precisely"
+        },
+        {
+          "text": "說",
+          "form": "說",
+          "status": "known",
+          "lemma": "lzh:說",
+          "headword": "說",
+          "gloss": "speak"
+        },
+        {
+          "text": "咒",
+          "form": "咒",
+          "status": "known",
+          "lemma": "lzh:咒",
+          "headword": "咒",
+          "gloss": "mantra"
+        },
+        {
+          "text": "曰",
+          "form": "曰",
+          "status": "known",
+          "lemma": "lzh:曰",
+          "headword": "曰",
+          "gloss": "say",
+          "new": true
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l9-t251:32",
+      "phase": 1,
+      "unit": 9,
+      "position": 5,
+      "segments": [
+        "t251:32"
+      ],
+      "citation": "t251:32",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "有",
+          "form": "有",
+          "status": "known",
+          "lemma": "lzh:有",
+          "headword": "有",
+          "gloss": "have"
+        },
+        {
+          "text": "恐怖",
+          "form": "恐怖",
+          "status": "known",
+          "lemma": "lzh:恐怖",
+          "headword": "恐怖",
+          "gloss": "fear",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l9-t251:34",
+      "phase": 1,
+      "unit": 9,
+      "position": 6,
+      "segments": [
+        "t251:34"
+      ],
+      "citation": "t251:34",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "究竟",
+          "form": "究竟",
+          "status": "known",
+          "lemma": "lzh:究竟",
+          "headword": "究竟",
+          "gloss": "reach at last"
+        },
+        {
+          "text": "涅槃",
+          "form": "涅槃",
+          "status": "known",
+          "lemma": "lzh:涅槃",
+          "headword": "涅槃",
+          "gloss": "nirvana",
+          "new": true
+        }
+      ],
+      "tokens": 2,
+      "known": 2,
       "glossed": 0,
       "occurrences": 1
     },
@@ -914,6 +1656,231 @@
       ],
       "tokens": 8,
       "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l10-t251:39",
+      "phase": 1,
+      "unit": 10,
+      "position": 3,
+      "segments": [
+        "t251:39"
+      ],
+      "citation": "t251:39",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "真實",
+          "form": "真實",
+          "status": "known",
+          "lemma": "lzh:真實",
+          "headword": "真實",
+          "gloss": "true",
+          "new": true
+        },
+        {
+          "text": "不",
+          "form": "不",
+          "status": "known",
+          "lemma": "lzh:不",
+          "headword": "不",
+          "gloss": "not"
+        },
+        {
+          "text": "虛",
+          "form": "虛",
+          "status": "known",
+          "lemma": "lzh:虛",
+          "headword": "虛",
+          "gloss": "false",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l10-t251:24",
+      "phase": 1,
+      "unit": 10,
+      "position": 4,
+      "segments": [
+        "t251:24"
+      ],
+      "citation": "t251:24",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "乃至",
+          "form": "乃至",
+          "status": "known",
+          "lemma": "lzh:乃至",
+          "headword": "乃至",
+          "gloss": "and so on up to",
+          "new": true
+        },
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "老死",
+          "form": "老死",
+          "status": "known",
+          "lemma": "lzh:老死",
+          "headword": "老死",
+          "gloss": "old age and death"
+        },
+        {
+          "text": "亦",
+          "form": "亦",
+          "status": "known",
+          "lemma": "lzh:亦",
+          "headword": "亦",
+          "gloss": "also"
+        },
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "老死",
+          "form": "老死",
+          "status": "known",
+          "lemma": "lzh:老死",
+          "headword": "老死",
+          "gloss": "old age and death"
+        },
+        {
+          "text": "盡",
+          "form": "盡",
+          "status": "known",
+          "lemma": "lzh:盡",
+          "headword": "盡",
+          "gloss": "ending"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l10-t251:22",
+      "phase": 1,
+      "unit": 10,
+      "position": 5,
+      "segments": [
+        "t251:22"
+      ],
+      "citation": "t251:22",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "乃至",
+          "form": "乃至",
+          "status": "known",
+          "lemma": "lzh:乃至",
+          "headword": "乃至",
+          "gloss": "and so on up to",
+          "new": true
+        },
+        {
+          "text": "無",
+          "form": "無",
+          "status": "known",
+          "lemma": "lzh:無",
+          "headword": "無",
+          "gloss": "there is no"
+        },
+        {
+          "text": "意",
+          "form": "意",
+          "status": "known",
+          "lemma": "lzh:意",
+          "headword": "意",
+          "gloss": "intellect"
+        },
+        {
+          "text": "識",
+          "form": "識",
+          "status": "known",
+          "lemma": "lzh:識",
+          "headword": "識",
+          "gloss": "consciousness"
+        },
+        {
+          "text": "界",
+          "form": "界",
+          "status": "known",
+          "lemma": "lzh:界",
+          "headword": "界",
+          "gloss": "realm"
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "lzh-kieschnick-heart-r1-l10-t251:38",
+      "phase": 1,
+      "unit": 10,
+      "position": 6,
+      "segments": [
+        "t251:38"
+      ],
+      "citation": "t251:38",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251_001",
+      "pieces": [
+        {
+          "text": "能",
+          "form": "能",
+          "status": "known",
+          "lemma": "lzh:能",
+          "headword": "能",
+          "gloss": "can",
+          "new": true
+        },
+        {
+          "text": "除",
+          "form": "除",
+          "status": "known",
+          "lemma": "lzh:除",
+          "headword": "除",
+          "gloss": "remove"
+        },
+        {
+          "text": "一切",
+          "form": "一切",
+          "status": "known",
+          "lemma": "lzh:一切",
+          "headword": "一切",
+          "gloss": "all"
+        },
+        {
+          "text": "苦",
+          "form": "苦",
+          "status": "known",
+          "lemma": "lzh:苦",
+          "headword": "苦",
+          "gloss": "suffering"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
       "glossed": 0,
       "occurrences": 1
     }

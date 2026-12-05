@@ -64,6 +64,29 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Build lesson items for a Literary Chinese curriculum from CoNLL-U made by
+    /// `scripts/lzh-annotate.py` (CBETA text, UD-Kanbun tags, pypinyin readings) and the
+    /// language's reviewed terms file.
+    Chinese {
+        #[arg(long)]
+        curriculum: PathBuf,
+        #[arg(long)]
+        conllu: PathBuf,
+        /// languages/lzh-terms.toml
+        #[arg(long)]
+        terms: PathBuf,
+        /// Text id used in segment ids, e.g. `t251`
+        #[arg(long)]
+        text_id: String,
+        /// CBETA edition, e.g. `T08n0251`
+        #[arg(long)]
+        cbeta_id: String,
+        /// Pinned commit of cbeta-org/xml-p5 the text came from
+        #[arg(long)]
+        source_version: String,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Profile a graded reader's grammar chapter by chapter (order only), to set the
     /// phase-two reading stages. `--text` has the reader's lines with `## <chapter>` markers.
     PaliProfile {
@@ -139,6 +162,35 @@ fn main() -> Result<()> {
             let untagged = std::mem::take(&mut lex.token_forms);
             let sources = vec![corpus.info(), lex.info.clone()];
             build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
+        }
+        Cmd::Chinese { curriculum, conllu, terms, text_id, cbeta_id, source_version, out } => {
+            use sangiti_ingest::lang::chinese::{ChineseCorpus, ChineseLexicon, ChineseOrthography, TermsFile};
+            let c = Curriculum::load(&curriculum)?;
+            if c.language != "lzh" {
+                bail!("curriculum language is {}, this command builds Literary Chinese", c.language);
+            }
+            let terms = TermsFile::load(&terms)?;
+            let info = SourceInfo {
+                id: format!("cbeta:{cbeta_id}"),
+                name: format!("CBETA Chinese Electronic Tripiṭaka, {cbeta_id} (TEI P5, cbeta-org/xml-p5)"),
+                licence: "CC-BY-NC-SA-4.0".into(),
+                version: source_version,
+                conditions: "Credit CBETA and include its notice and version information; non-profit use only. Segmentation and tags: UD-Kanbun (Koichi Yasuoka, MIT); readings: pypinyin (MIT); corrections: Saṅgīti terms file.".into(),
+            };
+            let corpus = ChineseCorpus::load(&conllu, &text_id, info, &terms)?;
+            let lex_info = SourceInfo {
+                id: "sangiti:lzh-terms".into(),
+                name: "Saṅgīti Literary Chinese terms (merges, parts of speech, readings, glosses)".into(),
+                licence: "CC-BY-NC-SA-4.0".into(),
+                version: "1".into(),
+                conditions: "Our own work; proposals until scholar-reviewed.".into(),
+            };
+            let mut lex = ChineseLexicon::build(&corpus, &terms, lex_info);
+            if !lex.unglossed.is_empty() {
+                eprintln!("no gloss (not taught): {}", lex.unglossed.join(" "));
+            }
+            let sources = vec![corpus.info(), lex.info.clone()];
+            build(&c, &corpus, &ChineseOrthography, &mut lex.morphology, Vec::new(), sources, "CC-BY-NC-SA-4.0", &out)
         }
         Cmd::PaliProfile { text, dpd, min } => {
             let orth = PaliOrthography;

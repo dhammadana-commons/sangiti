@@ -1,0 +1,664 @@
+# Literary (Buddhist) Chinese terms: corrections to the automatic annotation.
+#
+# UD-Kanbun was trained on secular classics, so it splits Buddhist terms and
+# transliterations into single characters (般 若 for 般若) and tags some words oddly. Each
+# multi-character `word` here is merged back into one word wherever its characters occur
+# in sequence (longest first). A single-character entry only overrides that word's part
+# of speech, reading or gloss. Lemmas are one per written form: a word used both as noun
+# and verb (空 "empty, emptiness") is one word with one entry.
+#
+# Glosses and readings are our own wording, drafted with AI help and checked against
+# standard references by meaning only (nothing copied). They are proposals until a
+# scholar reviews them in Saṅgīti. Glosses: best sense first, separated by ";". The first
+# sense is what exercises use, so it is chosen for the Heart Sūtra's usage.
+#
+# meta: semantic classes that templates select with require_meta, so generated
+# sentences pair words that belong together (phenomenon, aggregate, sense, object,
+# affliction, goal, support, teaching, being, truth; verbs: process, takes = <class>).
+#
+# pos: noun, verb, adjective, pronoun, particle, other.  name = true: a proper name or
+# mantra syllable (glossed when reading, never drilled).  trans = true: takes an object.
+
+# ---------------------------------------------------------------- names and mantra
+[[term]]
+word = "觀自在"
+pos = "noun"
+reading = "Guānzìzài"
+gloss = "Avalokiteśvara"
+name = true
+
+[[term]]
+word = "舍利子"
+pos = "noun"
+reading = "Shèlìzǐ"
+gloss = "Śāriputra"
+name = true
+
+[[term]]
+word = "揭帝"
+pos = "other"
+reading = "jiēdì"
+gloss = "gone (mantra: gate)"
+name = true
+
+[[term]]
+word = "般羅揭帝"
+pos = "other"
+reading = "bōluójiēdì"
+gloss = "gone beyond (mantra: pāragate)"
+name = true
+
+[[term]]
+word = "般羅僧揭帝"
+pos = "other"
+reading = "bōluósēngjiēdì"
+gloss = "gone completely beyond (mantra: pārasaṃgate)"
+name = true
+
+[[term]]
+word = "莎婆訶"
+pos = "other"
+reading = "suōpóhē"
+gloss = "svāhā (mantra ending)"
+name = true
+
+# ---------------------------------------------------------------- Buddhist terms
+[[term]]
+word = "菩薩"
+meta = { being = "yes" }
+pos = "noun"
+reading = "púsà"
+gloss = "bodhisattva"
+
+[[term]]
+word = "菩提薩埵"
+pos = "noun"
+reading = "pútísàduǒ"
+gloss = "bodhisattva"
+
+[[term]]
+word = "般若"
+meta = { support = "yes", teaching = "yes" }
+pos = "noun"
+reading = "bōrě"
+gloss = "wisdom; prajñā"
+
+[[term]]
+word = "波羅蜜多"
+meta = { support = "yes", teaching = "yes" }
+pos = "noun"
+reading = "bōluómìduō"
+gloss = "perfection; pāramitā"
+
+[[term]]
+word = "阿耨多羅三藐三菩提"
+meta = { goal = "yes" }
+pos = "noun"
+reading = "ānòuduōluó sānmiǎo sānpútí"
+gloss = "supreme perfect awakening; anuttarā samyaksaṃbodhi"
+
+[[term]]
+word = "菩提"
+meta = { goal = "yes" }
+pos = "noun"
+reading = "pútí"
+gloss = "awakening; bodhi"
+
+[[term]]
+word = "涅槃"
+meta = { goal = "yes" }
+pos = "noun"
+reading = "nièpán"
+gloss = "nirvana"
+
+[[term]]
+word = "無明"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "wúmíng"
+gloss = "ignorance"
+
+[[term]]
+word = "老死"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "lǎosǐ"
+gloss = "old age and death"
+
+[[term]]
+word = "苦厄"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "kǔ'è"
+gloss = "distress"
+
+[[term]]
+word = "罣礙"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "guà'ài"
+gloss = "hindrance"
+
+[[term]]
+word = "恐怖"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "kǒngbù"
+gloss = "fear"
+
+[[term]]
+word = "顛倒"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "diāndǎo"
+gloss = "delusion; inverted views"
+
+[[term]]
+word = "夢想"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "mèngxiǎng"
+gloss = "fantasy; dream-like thinking"
+
+# ---------------------------------------------------------------- other compounds
+[[term]]
+word = "照見"
+meta = { takes = "phenomenon" }
+pos = "verb"
+reading = "zhàojiàn"
+gloss = "see into"
+trans = true
+
+[[term]]
+word = "遠離"
+meta = { takes = "affliction" }
+pos = "verb"
+reading = "yuǎnlí"
+gloss = "leave behind"
+trans = true
+
+[[term]]
+word = "究竟"
+meta = { takes = "goal" }
+pos = "verb"
+reading = "jiūjìng"
+gloss = "reach at last"
+trans = true
+
+[[term]]
+word = "一切"
+pos = "adjective"
+reading = "yīqiè"
+gloss = "all"
+
+[[term]]
+word = "乃至"
+pos = "particle"
+reading = "nǎizhì"
+gloss = "and so on up to"
+
+[[term]]
+word = "無上"
+pos = "adjective"
+reading = "wúshàng"
+gloss = "unsurpassed"
+
+[[term]]
+word = "無等等"
+pos = "adjective"
+reading = "wúděngděng"
+gloss = "unequalled"
+
+[[term]]
+word = "真實"
+pos = "adjective"
+reading = "zhēnshí"
+gloss = "true; real"
+
+# ---------------------------------------------------------------- single words
+# Function words (taught with their constructions)
+[[term]]
+word = "無"
+pos = "particle"
+reading = "wú"
+gloss = "there is no; without"
+
+[[term]]
+word = "不"
+pos = "particle"
+reading = "bù"
+gloss = "not"
+
+[[term]]
+word = "是"
+pos = "pronoun"
+reading = "shì"
+gloss = "this; is"
+
+[[term]]
+word = "故"
+pos = "particle"
+reading = "gù"
+gloss = "because; therefore"
+
+[[term]]
+word = "以"
+pos = "particle"
+reading = "yǐ"
+gloss = "by means of; because of"
+
+[[term]]
+word = "所"
+pos = "particle"
+reading = "suǒ"
+gloss = "that which"
+
+[[term]]
+word = "亦"
+pos = "particle"
+reading = "yì"
+gloss = "also"
+
+[[term]]
+word = "復"
+pos = "particle"
+reading = "fù"
+gloss = "again; likewise"
+
+[[term]]
+word = "即"
+pos = "particle"
+reading = "jí"
+gloss = "precisely; then"
+
+[[term]]
+word = "皆"
+pos = "particle"
+reading = "jiē"
+gloss = "all alike"
+
+[[term]]
+word = "中"
+pos = "particle"
+reading = "zhōng"
+gloss = "in; within"
+
+[[term]]
+word = "能"
+pos = "particle"
+reading = "néng"
+gloss = "can"
+
+[[term]]
+word = "諸"
+pos = "adjective"
+reading = "zhū"
+gloss = "the various; all the"
+
+# Nouns
+[[term]]
+word = "色"
+meta = { aggregate = "yes", object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "sè"
+gloss = "form; matter"
+
+[[term]]
+word = "空"
+pos = "noun"
+reading = "kōng"
+gloss = "emptiness; empty"
+
+[[term]]
+word = "受"
+meta = { aggregate = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "shòu"
+gloss = "feeling"
+
+[[term]]
+word = "想"
+meta = { aggregate = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "xiǎng"
+gloss = "perception"
+
+[[term]]
+word = "行"
+meta = { aggregate = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "xíng"
+gloss = "volition; formations; to practise"
+
+[[term]]
+word = "識"
+meta = { aggregate = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "shí"
+gloss = "consciousness"
+
+[[term]]
+word = "蘊"
+meta = { phenomenon = "yes" }
+pos = "noun"
+reading = "yùn"
+gloss = "aggregate"
+
+[[term]]
+word = "法"
+meta = { object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "fǎ"
+gloss = "dharma; phenomenon"
+
+[[term]]
+word = "相"
+meta = { phenomenon = "yes" }
+pos = "noun"
+reading = "xiàng"
+gloss = "mark; characteristic"
+
+[[term]]
+word = "眼"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "yǎn"
+gloss = "eye"
+
+[[term]]
+word = "耳"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "ěr"
+gloss = "ear"
+
+[[term]]
+word = "鼻"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "bí"
+gloss = "nose"
+
+[[term]]
+word = "舌"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "shé"
+gloss = "tongue"
+
+[[term]]
+word = "身"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "shēn"
+gloss = "body"
+
+[[term]]
+word = "意"
+meta = { sense = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "yì"
+gloss = "intellect; mind"
+
+[[term]]
+word = "聲"
+meta = { object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "shēng"
+gloss = "sound"
+
+[[term]]
+word = "香"
+meta = { object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "xiāng"
+gloss = "smell"
+
+[[term]]
+word = "味"
+meta = { object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "wèi"
+gloss = "taste"
+
+[[term]]
+word = "觸"
+meta = { object = "yes", phenomenon = "yes" }
+pos = "noun"
+reading = "chù"
+gloss = "touch"
+
+[[term]]
+word = "界"
+pos = "noun"
+reading = "jiè"
+gloss = "realm; element"
+
+[[term]]
+word = "盡"
+pos = "noun"
+reading = "jìn"
+gloss = "ending; exhaustion"
+
+[[term]]
+word = "苦"
+meta = { affliction = "yes" }
+pos = "noun"
+reading = "kǔ"
+gloss = "suffering"
+
+[[term]]
+word = "集"
+meta = { truth = "yes" }
+pos = "noun"
+reading = "jí"
+gloss = "origin; arising of suffering"
+
+[[term]]
+word = "道"
+meta = { truth = "yes" }
+pos = "noun"
+reading = "dào"
+gloss = "path"
+
+[[term]]
+word = "智"
+meta = { goal = "yes" }
+pos = "noun"
+reading = "zhì"
+gloss = "knowledge"
+
+[[term]]
+word = "心"
+meta = { being = "yes" }
+pos = "noun"
+reading = "xīn"
+gloss = "mind; heart"
+
+[[term]]
+word = "世"
+pos = "noun"
+reading = "shì"
+gloss = "age; period of time"
+
+[[term]]
+word = "佛"
+meta = { being = "yes" }
+pos = "noun"
+reading = "fó"
+gloss = "buddha"
+
+[[term]]
+word = "咒"
+meta = { teaching = "yes" }
+pos = "noun"
+reading = "zhòu"
+gloss = "mantra; spell"
+
+[[term]]
+word = "時"
+pos = "noun"
+reading = "shí"
+gloss = "time; when"
+
+# Verbs (intransitive unless trans = true)
+[[term]]
+word = "生"
+meta = { process = "yes" }
+pos = "verb"
+reading = "shēng"
+gloss = "arise; be born"
+
+[[term]]
+word = "滅"
+meta = { process = "yes" }
+pos = "verb"
+reading = "miè"
+gloss = "cease; cessation"
+
+[[term]]
+word = "垢"
+meta = { process = "yes" }
+pos = "verb"
+reading = "gòu"
+gloss = "become defiled"
+
+[[term]]
+word = "淨"
+meta = { process = "yes" }
+pos = "verb"
+reading = "jìng"
+gloss = "become pure"
+
+[[term]]
+word = "增"
+meta = { process = "yes" }
+pos = "verb"
+reading = "zēng"
+gloss = "increase"
+
+[[term]]
+word = "減"
+meta = { process = "yes" }
+pos = "verb"
+reading = "jiǎn"
+gloss = "decrease"
+
+[[term]]
+word = "異"
+pos = "verb"
+reading = "yì"
+gloss = "differ from"
+trans = true
+
+[[term]]
+word = "度"
+meta = { takes = "affliction" }
+pos = "verb"
+reading = "dù"
+gloss = "cross over; deliver from"
+trans = true
+
+[[term]]
+word = "得"
+meta = { takes = "goal" }
+pos = "verb"
+reading = "dé"
+gloss = "attain"
+trans = true
+
+[[term]]
+word = "依"
+meta = { takes = "support" }
+pos = "verb"
+reading = "yī"
+gloss = "rely on"
+trans = true
+
+[[term]]
+word = "有"
+pos = "verb"
+reading = "yǒu"
+gloss = "have; there is"
+trans = true
+
+[[term]]
+word = "如"
+pos = "verb"
+reading = "rú"
+gloss = "resemble; be like"
+trans = true
+
+[[term]]
+word = "知"
+meta = { takes = "teaching" }
+pos = "verb"
+reading = "zhī"
+gloss = "know"
+trans = true
+
+[[term]]
+word = "除"
+meta = { takes = "affliction" }
+pos = "verb"
+reading = "chú"
+gloss = "remove"
+trans = true
+
+[[term]]
+word = "說"
+meta = { takes = "teaching" }
+pos = "verb"
+reading = "shuō"
+gloss = "speak; teach"
+trans = true
+
+[[term]]
+word = "曰"
+pos = "verb"
+reading = "yuē"
+gloss = "say"
+
+# Adjectives (stative words used before nouns)
+[[term]]
+word = "深"
+pos = "adjective"
+reading = "shēn"
+gloss = "deep; deeply"
+
+[[term]]
+word = "大"
+pos = "adjective"
+reading = "dà"
+gloss = "great"
+
+[[term]]
+word = "神"
+pos = "adjective"
+reading = "shén"
+gloss = "divine; spiritual"
+
+[[term]]
+word = "明"
+pos = "adjective"
+reading = "míng"
+gloss = "bright; illuminating"
+
+[[term]]
+word = "虛"
+pos = "adjective"
+reading = "xū"
+gloss = "false; empty"
+
+# Numbers
+[[term]]
+word = "五"
+pos = "other"
+reading = "wǔ"
+gloss = "five"
+
+[[term]]
+word = "三"
+pos = "other"
+reading = "sān"
+gloss = "three"

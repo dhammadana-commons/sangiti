@@ -11,6 +11,10 @@ Every generated item records which sources it came from, so credits and licence 
 | VRI Chaṭṭha Saṅgāyana (tipitaka.org XML) | Not used | Unclear | Avoid unless the licence is clarified. |
 | [Digital Corpus of Sanskrit](https://github.com/OliverHellwig/sanskrit) (Oliver Hellwig; CoNLL-U, pinned commit 8aeed5a) | Sanskrit target texts (next: Bodhicaryāvatāra, all 10 chapters), lemmas, morphology | CC BY 4.0 | Credit Oliver Hellwig, DCS. Fetched by `ingest/scripts/fetch-sanskrit.sh`; never committed. |
 | [Cologne Digital Sanskrit Dictionaries](https://github.com/sanskrit-lexicon/csl-orig): Macdonell, *A Practical Sanskrit Dictionary* (1893), `v02/md` (pinned commit cf53a42) | Sanskrit English glosses | Digitisation CC BY-NC-SA 3.0 (© The Sanskrit Library and Thomas Malten; repo CC BY-SA 4.0); the 1893 book is public domain | Sanskrit items carry NC and SA. Credit as the header asks. |
+| [CBETA](https://cbeta.org/en/copyright) TEI P5 edition ([cbeta-org/xml-p5](https://github.com/cbeta-org/xml-p5), pinned commit 7a838f6): Taishō no. 251, Xuanzang's Heart Sūtra | Classical Chinese target text, frequencies, reading extracts | CC BY-NC-SA 4.0 | Non-profit use only. Credit CBETA and keep its notice and version information with anything redistributed. The editorial punctuation is CBETA's. Reading extracts store the clauses of the sūtra (the whole text is 260 characters), which the licence allows with attribution. Fetched by `ingest/scripts/fetch-chinese.sh`; never committed. Some CBETA collections (e.g. Yin Shun, Taixu) are outside CC: check before adding texts. |
+| [UD-Kanbun](https://github.com/KoichiYasuoka/UD-Kanbun) 3.4.9 (Koichi Yasuoka) | Chinese word segmentation and part-of-speech tags, English glosses as a fallback | MIT (code); model trained on UD Classical Chinese Kyoto (CC BY-SA 4.0) | Build time only (Python, `ingest/scripts/lzh-annotate.py`). Its output is corrected by our terms file; the treebank itself is not used. |
+| [pypinyin](https://github.com/mozillazg/python-pinyin) 0.55.0 | Mandarin readings (pinyin) as a fallback | MIT | Build time only. Readings for every taught word are set in `ingest/languages/lzh-terms.toml`. |
+| Saṅgīti terms file `ingest/languages/lzh-terms.toml` | Chinese word merges, parts of speech, readings, English glosses, semantic classes | Ours (CC BY-NC-SA 4.0 with the items) | AI-drafted, own wording, nothing copied from a dictionary. Proposals until a scholar reviews them. |
 | Pāli Practice (QotoQot / DhammaBytes) | Not used; prior art only | CC BY-NC-SA (to confirm) | Don't reuse its code. |
 
 Fetched data goes in `data/` (git-ignored).
@@ -24,6 +28,7 @@ used, restated in our own words. See [docs/course-spec.md](docs/course-spec.md).
 | Curriculum | Order follows | Status of that book |
 | --- | --- | --- |
 | `pli-desilva-mn` | Lily de Silva, *Pali Primer* (VRI, 2008 e-text) | All rights reserved: order only |
+| `lzh-kieschnick-heart` | John Kieschnick, *A Primer in Chinese Buddhist Writings*, vol. 1 (Stanford, 2019 PDF) | Free PDF, no licence stated: order only. Lesson 8 (者) swapped for 即是/亦, which the Heart Sūtra uses |
 
 Script and pronunciation lessons (`[[script]]` in each language pack) and lesson
 explanations are our own writing.

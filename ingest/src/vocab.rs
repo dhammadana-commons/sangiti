@@ -109,6 +109,9 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
     // Surface forms of words already chosen: a second lemma that shares them (DCS has both
     // dṛś and paś for paśyati) would teach the same word twice.
     let mut taken_forms: HashSet<String> = HashSet::new();
+    // Function words named by a lesson (`words = [...]`) are kept for that lesson, not
+    // picked earlier by frequency.
+    let named: HashSet<&str> = c.lesson.iter().flat_map(|l| l.vocab.iter().flat_map(|r| r.words.iter().map(String::as_str))).collect();
     let mut out = Vec::new();
     for lesson in &c.lesson {
         let mut new = Vec::new();
@@ -119,6 +122,7 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
             let mut ranked: Vec<(u64, usize)> = order
                 .iter()
                 .filter(|&&i| exclusion(&lemmas[i], rule).is_none() && !chosen.contains(&i))
+                .filter(|&&i| !rule.words.is_empty() || !named.contains(lemmas[i].citation.as_str()))
                 .map(|&i| (taught_forms_count(lesson, &lemmas[i], i, morph, stats).unwrap_or(1), i))
                 .collect();
             ranked.sort_by(|a, b| (b.0 > 0).cmp(&(a.0 > 0))); // stable: keeps root-frequency order

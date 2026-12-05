@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/logo/dhammadana-logo.svg" width="180" alt="Dhammadāna logo: the Dhamma wheel over an open book in an open hand"></p>
+
 # Saṅgīti
 
 *Saṅgīti* (Pāli: "reciting together") is the name of the councils where the Buddha's disciples recited the teaching together and checked it, so that it was handed down intact. This repo does the same job for courses: it holds the course database, runs the ingestion engine that builds candidate lessons from the Buddhist texts, and gives scholars a small web UI to review, correct and extend them. Every change is made by a signed-in reviewer and attributed to them.
@@ -23,6 +25,8 @@ Publishing approved items as versioned lesson packs for Bahussuta comes after th
 - **AI proposes, the verifier checks, scholars decide.** AI runs in the ingestion engine at build time only.
 - **Open record.** Reviews are exported regularly to a public Git repo and published as versioned Zenodo snapshots with DOIs, the citable record.
 - Collect the minimum personal data (UK GDPR).
+
+Logo, colours and icons for every Dhammadāna product: [docs/brand.md](docs/brand.md).
 
 How a course is meant to teach someone to read a text, and how we will know it works: [docs/pedagogy.md](docs/pedagogy.md).
 

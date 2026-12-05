@@ -1,6 +1,7 @@
 # Seeds the "Load approved seeds" workflow applies to the live database when they change.
 # Listing a file here is the approval to load it live. Thomas approved loading each Pāli
-# canon course as it ships (2026-12-05). Other courses are loaded by hand until listed.
+# canon course as it ships (2026-12-05), the Dhammapada included. Other courses are
+# loaded by hand until listed. Editing this file reloads every listed seed.
 pli-desilva-dn.sql
 pli-bridge-mn-dn.sql
 pli-desilva-sn.sql

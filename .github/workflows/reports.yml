@@ -1,0 +1,44 @@
+name: File problem reports
+
+# Turns reports sent from Bahussuta and the studio (db table public.reports) into GitHub
+# issues. See scripts/file-reports.sh for routing and docs/reports.md for setup.
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours; private-repo Actions minutes are limited
+  workflow_dispatch:
+  pull_request:
+    paths: ["scripts/file-reports.sh", ".github/workflows/reports.yml"]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: file-reports
+  cancel-in-progress: false
+
+jobs:
+  file:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dry run on a sample report
+        if: github.event_name == 'pull_request'
+        run: REPORTS_FILE=scripts/sample-reports.json DRY_RUN=1 CROSS_REPO=1 scripts/file-reports.sh
+      - name: File new reports
+        if: github.event_name != 'pull_request'
+        env:
+          SUPABASE_URL: https://iaxohimkaenwydlzivij.supabase.co
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          CROSS_TOKEN: ${{ secrets.REPORTS_GITHUB_TOKEN }}
+          OWN_TOKEN: ${{ github.token }}
+          GH_OWNER: ${{ github.repository_owner }}
+          FALLBACK_REPO: ${{ github.event.repository.name }}
+        run: |
+          if [ -z "$SUPABASE_SECRET_KEY" ]; then
+            echo "::warning::SUPABASE_SECRET_KEY is not set, so reports can't be read yet (docs/reports.md)."
+            exit 0
+          fi
+          if [ -n "$CROSS_TOKEN" ]; then export GH_TOKEN="$CROSS_TOKEN" CROSS_REPO=1; else export GH_TOKEN="$OWN_TOKEN" CROSS_REPO=0; fi
+          scripts/file-reports.sh

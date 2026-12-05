@@ -63,6 +63,30 @@ source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/an"
 
 [[text]]
+id = "suttacentral:ud"
+title = "Udāna"
+subtitle = "Inspired Utterances: 80 discourses"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/ud"
+
+[[text]]
+id = "suttacentral:iti"
+title = "Itivuttaka"
+subtitle = "So It Was Said: 112 discourses"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/iti"
+
+[[text]]
+id = "suttacentral:vinaya"
+title = "Vinaya Piṭaka"
+subtitle = "The monastic law: rules, their origin stories, and the procedures of the Saṅgha"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/pitaka/vinaya"
+
+[[text]]
 id = "suttacentral:dhp"
 title = "Dhammapada"
 subtitle = "Verses on the Dhamma: 423 verses in 26 chapters"

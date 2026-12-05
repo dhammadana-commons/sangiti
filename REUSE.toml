@@ -1,5 +1,13 @@
 version = 1
 
+# Default for everything, code included (Thomas, 2026-12-05). The more specific
+# annotations below come later and win for their paths.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Dhammadāna Commons contributors"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
 [[annotations]]
 path = "ingest/items/pali/**"
 precedence = "aggregate"
@@ -24,5 +32,3 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "Bahussuta contributors; Classical Tibetan Corpus (Garrett, Hill, Rode, Solmsdorf, Wangyal, SOAS)"
 SPDX-License-Identifier = "CC-BY-4.0"
 
-# Code licence (AGPL-3.0-only or MIT) is undecided. Add an annotation for
-# all code and the matching text in LICENSES/ before the repo goes public.

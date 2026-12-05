@@ -1,0 +1,60 @@
+name: Load approved seeds into the live database
+
+# Applies db/seed/*.sql files listed in db/seed/live.txt to Saṅgīti's Supabase database
+# when they change on main (or when they are newly listed). Listing a seed in live.txt is
+# the approval to load it: only list a course whose live load the owner has approved.
+# Seeds are idempotent and keep review state (see db/README.md), so a reload is safe.
+#
+# Setup (once): add the repository secret SUPABASE_DB_URL, the "Session pooler" connection
+# string from Supabase (Connect > Session pooler; IPv4, which GitHub runners need).
+on:
+  push:
+    branches: [main]
+    paths: ["db/seed/**"]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Reload every seed in live.txt, not only changed ones"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: load-seeds
+  cancel-in-progress: false
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Load changed seeds
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.all }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::warning::SUPABASE_DB_URL is not set, so no seed was loaded (see the comment at the top of this workflow)."
+            exit 0
+          fi
+          sudo apt-get install -y -qq postgresql-client >/dev/null
+          changed=$(git diff --name-only HEAD^ HEAD -- db/seed || true)
+          newly=$(git diff HEAD^ HEAD -- db/seed/live.txt | sed -n 's/^+\([^+#][^ ]*\.sql\)$/db\/seed\/\1/p')
+          loaded=0
+          while read -r f; do
+            f="${f%%#*}"; f="$(echo "$f" | xargs)"
+            [ -z "$f" ] && continue
+            path="db/seed/$f"
+            if [ "$ALL" = "true" ] || echo "$changed" | grep -qx "$path" || echo "$newly" | grep -qx "$path"; then
+              echo "::group::$f"
+              psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f "$path"
+              echo "::endgroup::"
+              loaded=$((loaded + 1))
+            fi
+          done < db/seed/live.txt
+          echo "Loaded $loaded seed(s)."

@@ -34,8 +34,8 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN |
 | Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Ready; verse, uses the verse reader |
 | Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Ready; verse, uses the verse reader |
-| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Ready to build |
-| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Ready to build |
+| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Course built, plus bridge from MN |
+| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Course built, plus bridge from MN |
 | Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Ready; verse, uses the verse reader |
 | Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Ready; verse, uses the verse reader |
 | Vimānavatthu | `kn/vv` | 12,363 | 87.3% | 924 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
@@ -45,20 +45,22 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Cariyāpiṭaka | `kn/cp` | 4,089 | 86.6% | 476 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Apadāna (theras) | `kn/tha-ap` | 65,510 | 86.9% | 5866 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
 | Apadāna (therīs) | `kn/thi-ap` | 13,276 | 86.7% | 1351 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
-| Mahāniddesa | `kn/mnd` | 78,823 | 86.0% | 3701 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
-| Cūḷaniddesa | `kn/cnd` | 53,460 | 84.0% | 2807 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
-| Paṭisambhidāmagga | `kn/ps` | 72,959 | 90.0% | 2785 | Gap: exegetical prose; unknown forms not yet inspected |
+| Mahāniddesa | `kn/mnd` | 76,032 | 93.2% | 2446 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Cūḷaniddesa | `kn/cnd` | 51,013 | 93.2% | 1741 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Paṭisambhidāmagga | `kn/ps` | 72,358 | 91.5% | 2406 | Gap: exegetical prose; unknown forms not yet inspected |
 | Nettippakaraṇa | `kn/ne` | 27,408 | 92.7% | 1267 | Gap: exegetical prose; unknown forms not yet inspected |
 | Peṭakopadesa | `kn/pe` | 32,854 | 91.0% | 2227 | Gap: exegetical prose; unknown forms not yet inspected |
 | Milindapañha | `kn/mil` | 70,317 | 91.9% | 4291 | Gap: exegetical prose; unknown forms not yet inspected |
-| Vinaya Piṭaka (all) | `vinaya` | 409,978 | 98.8% | 2050 | Ready to build; legal prose, own stage themes |
+| Vinaya Piṭaka (all) | `vinaya` | 409,978 | 98.8% | 2050 | Course built, plus bridge from MN |
 | Dhammasaṅgaṇī | `abhidhamma/ds` | 50,143 | 91.0% | 806 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Vibhaṅga | `abhidhamma/vb` | 74,692 | 90.6% | 1345 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Dhātukathā | `abhidhamma/dt` | 16,136 | 89.7% | 175 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Puggalapaññatti | `abhidhamma/pp` | 14,180 | 97.8% | 150 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Kathāvatthu | `abhidhamma/kv` | 73,563 | 94.0% | 1256 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
 | Yamaka | `abhidhamma/ya` | 173,646 | 95.9% | 398 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
-| Paṭṭhāna | `abhidhamma/patthana` | 379,318 | 79.7% | 2610 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Paṭṭhāna | `abhidhamma/patthana` | 376,794 | 80.5% | 2578 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+
+What the gaps are (from `unknown_tokens.csv`, written by `--reading-only`): the Jātaka and Apadāna verses fuse words by vowel sandhi (*adāsahaṃ* = *adāsiṃ ahaṃ*, *kadāhaṃ*, *buddhapūjāyidaṃ*); the Paṭṭhāna and other Abhidhamma books are mostly negated or *paccaya* compounds (*nahetu*, *atthipaccayena*). Both need a splitter that turns one written token into several words, e.g. from DPD's deconstructor. Bold markup (`<b>`) in the Niddesas, Paṭisambhidāmagga and Paṭṭhāna is now stripped (Niddesas 84–86% → 93%).
 
 Fetched data goes in `data/` (git-ignored).
 
@@ -74,6 +76,10 @@ used, restated in our own words. See [docs/course-spec.md](docs/course-spec.md).
 | `pli-desilva-dn` | Same sequence as `pli-desilva-mn` (inherited with `extends`) | All rights reserved: order only |
 | `pli-bridge-mn-dn` | No lessons: a bridge for graduates of `pli-desilva-mn` | n/a |
 | `pli-desilva-sn`, `pli-desilva-an` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-desilva-ud`, `pli-desilva-iti` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-desilva-vinaya` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-bridge-mn-vinaya` | No lessons: a bridge for graduates of `pli-desilva-mn` | n/a |
+| `pli-bridge-mn-ud`, `pli-bridge-mn-iti` | No lessons: bridges for graduates of `pli-desilva-mn` | n/a |
 | `pli-bridge-mn-sn`, `pli-bridge-mn-an` | No lessons: bridges for graduates of `pli-desilva-mn` | n/a |
 | `lzh-kieschnick-heart` | John Kieschnick, *A Primer in Chinese Buddhist Writings*, vol. 1 (Stanford, 2019 PDF) | Free PDF, no licence stated: order only. Lesson 8 (者) swapped for 即是/亦, which the Heart Sūtra uses |
 | `xct-mdzangs-blun` | H. A. Jäschke, *Tibetan Grammar* (2nd ed., Trübner, 1883; [Project Gutenberg #69207](https://www.gutenberg.org/ebooks/69207)): phonology, article, substantive and cases, verb. The finished verb is brought forward to lesson 1 so every lesson has sentences | Public domain: order only |

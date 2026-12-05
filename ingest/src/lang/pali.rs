@@ -99,6 +99,9 @@ impl BilaraCorpus {
             let mut segs: Vec<(String, String)> = map.into_iter().collect();
             segs.sort_by(|a, b| segment_key(&a.0).cmp(&segment_key(&b.0)));
             for (id, t) in segs {
+                // Some books (Niddesa, Paṭisambhidāmagga, Paṭṭhāna…) mark lemmas in bold with
+                // inline <b>…</b>; the tags are markup, not text.
+                let t = strip_tags(&t);
                 let (text_id, _) = id.split_once(':').with_context(|| format!("segment id without ':' : {id}"))?;
                 // Segments x:0 and x:0.n are titles and headings, not running text.
                 if id.split_once(':').map(|(_, n)| n == "0" || n.starts_with("0.")).unwrap_or(false) {
@@ -137,6 +140,23 @@ impl BilaraCorpus {
             },
         })
     }
+}
+
+fn strip_tags(s: &str) -> String {
+    if !s.contains('<') {
+        return s.to_string();
+    }
+    let mut out = String::with_capacity(s.len());
+    let mut depth = false;
+    for c in s.chars() {
+        match c {
+            '<' => depth = true,
+            '>' if depth => depth = false,
+            _ if !depth => out.push(c),
+            _ => {}
+        }
+    }
+    out
 }
 
 fn collect_root_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<()> {

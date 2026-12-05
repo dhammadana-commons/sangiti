@@ -1,0 +1,23 @@
+# Pāli course for reading the Vinaya Piṭaka (monastic law: Suttavibhaṅga, Khandhaka,
+# Parivāra and both Pātimokkhas).
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Vinaya's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-desilva-vinaya"
+title = "Pāli for the Vinaya Piṭaka"
+target_text = "suttacentral:vinaya"
+text_name = "the Vinaya"
+
+# Senses the Vinaya uses (DPD's first sense is another, or cut short). Added to MN's.
+[glosses]
+khiyyati = "complain"
+vatthu = "case; basis"
+"niṭṭhāti" = "be finished"
+"āpajjati" = "commit"
+samatha = "settlement"
+
+[reading]
+url = "https://suttacentral.net/{text}/en/brahmali#{segment}"

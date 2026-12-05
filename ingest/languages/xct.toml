@@ -17,6 +17,8 @@ scripts = ["Tibt"]
 # Items are written in Tibetan script; the app shows them as they are, with the Wylie from
 # `romanise` beneath (a longest-match lookup: syllables here).
 native_items = true
+# Tibetan glyphs read small at the Latin text size.
+font_scale = 1.35
 # Tibetan has no inflection for person or number and marks roles with particles; a word's
 # particle is part of its tile, so word order inside the answer is free as in other courses.
 fold = { "༌" = "་" }

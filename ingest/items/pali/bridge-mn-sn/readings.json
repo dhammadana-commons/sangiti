@@ -683,10 +683,175 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s1-sn51.12:4.1",
+      "id": "pli-bridge-mn-sn-r2-s1-sn12.14:2.12",
       "phase": 2,
       "unit": 1,
       "position": 5,
+      "segments": [
+        "sn12.14:2.12"
+      ],
+      "citation": "sn12.14:2.12",
+      "url": "https://suttacentral.net/sn12.14/en/sujato#sn12.14:2.12",
+      "pieces": [
+        {
+          "text": "Ime",
+          "form": "ime",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "accusative plural neuter"
+        },
+        {
+          "text": "dhamme",
+          "form": "dhamme",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "vocative singular feminine"
+        },
+        {
+          "text": "nappajānanti,",
+          "form": "nappajānanti",
+          "status": "known",
+          "lemma": "dpd:35708",
+          "headword": "nappajānāti",
+          "gloss": "do not know",
+          "grammar": "3rd person plural present",
+          "new": true
+        },
+        {
+          "text": "imesaṃ",
+          "form": "imesaṃ",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "dhammānaṃ",
+          "form": "dhammānaṃ",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "samudayaṃ",
+          "form": "samudayaṃ",
+          "status": "known",
+          "lemma": "dpd:89700",
+          "headword": "samudaya",
+          "gloss": "arising",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "nappajānanti,",
+          "form": "nappajānanti",
+          "status": "known",
+          "lemma": "dpd:35708",
+          "headword": "nappajānāti",
+          "gloss": "do not know",
+          "grammar": "3rd person plural present",
+          "new": true
+        },
+        {
+          "text": "imesaṃ",
+          "form": "imesaṃ",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "dhammānaṃ",
+          "form": "dhammānaṃ",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "nirodhaṃ",
+          "form": "nirodhaṃ",
+          "status": "known",
+          "lemma": "dpd:38062",
+          "headword": "nirujjhati",
+          "gloss": "dissolve",
+          "grammar": "1st person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "nappajānanti,",
+          "form": "nappajānanti",
+          "status": "known",
+          "lemma": "dpd:35708",
+          "headword": "nappajānāti",
+          "gloss": "do not know",
+          "grammar": "3rd person plural present",
+          "new": true
+        },
+        {
+          "text": "imesaṃ",
+          "form": "imesaṃ",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "dhammānaṃ",
+          "form": "dhammānaṃ",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "nirodhagāminiṃ",
+          "form": "nirodhagāminiṃ",
+          "status": "gloss",
+          "lemma": "dpd:38098",
+          "headword": "nirodhagāmī",
+          "gloss": "leading to the ending",
+          "grammar": "accusative singular feminine"
+        },
+        {
+          "text": "paṭipadaṃ",
+          "form": "paṭipadaṃ",
+          "status": "known",
+          "lemma": "dpd:40550",
+          "headword": "paṭipadā",
+          "gloss": "name for certain suttas",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "nappajānanti.",
+          "form": "nappajānanti",
+          "status": "known",
+          "lemma": "dpd:35708",
+          "headword": "nappajānāti",
+          "gloss": "do not know",
+          "grammar": "3rd person plural present",
+          "new": true
+        }
+      ],
+      "tokens": 16,
+      "known": 15,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s1-sn51.12:4.1",
+      "phase": 2,
+      "unit": 1,
+      "position": 6,
       "segments": [
         "sn51.12:4.1"
       ],
@@ -829,7 +994,7 @@
         {
           "text": "dhamme",
           "form": "dhamme",
-          "status": "gloss",
+          "status": "known",
           "lemma": "dpd:34635",
           "headword": "dhamma",
           "gloss": "teaching; thing",
@@ -879,20 +1044,20 @@
         }
       ],
       "tokens": 20,
-      "known": 19,
-      "glossed": 1,
+      "known": 20,
+      "glossed": 0,
       "occurrences": 3
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s1-sn46.4:3.5",
+      "id": "pli-bridge-mn-sn-r2-s2-sn55.38:1.2",
       "phase": 2,
-      "unit": 1,
-      "position": 6,
+      "unit": 2,
+      "position": 1,
       "segments": [
-        "sn46.4:3.5"
+        "sn55.38:1.2"
       ],
-      "citation": "sn46.4:3.5",
-      "url": "https://suttacentral.net/sn46.4/en/sujato#sn46.4:3.5",
+      "citation": "sn55.38:1.2",
+      "url": "https://suttacentral.net/sn55.38/en/sujato#sn55.38:1.2",
       "pieces": [
         {
           "text": "Evameva",
@@ -903,183 +1068,7 @@
           "gloss": "yes!"
         },
         {
-          "text": "khvāhaṃ,",
-          "form": "khvāhaṃ",
-          "status": "known",
-          "lemma": "dpd:23994",
-          "headword": "khvāhaṃ",
-          "gloss": "I indeed"
-        },
-        {
-          "text": "āvuso,",
-          "form": "āvuso",
-          "status": "known",
-          "lemma": "dpd:13147",
-          "headword": "āvuso",
-          "gloss": "sir"
-        },
-        {
-          "text": "imesaṃ",
-          "form": "imesaṃ",
-          "status": "known",
-          "lemma": "dpd:13779",
-          "headword": "ima",
-          "gloss": "this",
-          "grammar": "genitive plural neuter"
-        },
-        {
-          "text": "sattannaṃ",
-          "form": "sattannaṃ",
-          "status": "known",
-          "lemma": "dpd:57675",
-          "headword": "satta",
-          "gloss": "seven",
-          "grammar": "genitive plural x"
-        },
-        {
-          "text": "bojjhaṅgānaṃ",
-          "form": "bojjhaṅgānaṃ",
-          "status": "known",
-          "lemma": "dpd:48639",
-          "headword": "bojjhaṅga",
-          "gloss": "element of awakening",
-          "grammar": "genitive plural",
-          "new": true
-        },
-        {
-          "text": "yena",
-          "form": "yena",
-          "status": "known",
-          "lemma": "dpd:53444",
-          "headword": "ya",
-          "gloss": "whoever",
-          "grammar": "instrumental singular neuter"
-        },
-        {
-          "text": "yena",
-          "form": "yena",
-          "status": "known",
-          "lemma": "dpd:53444",
-          "headword": "ya",
-          "gloss": "whoever",
-          "grammar": "instrumental singular neuter"
-        },
-        {
-          "text": "bojjhaṅgena",
-          "form": "bojjhaṅgena",
-          "status": "known",
-          "lemma": "dpd:48639",
-          "headword": "bojjhaṅga",
-          "gloss": "element of awakening",
-          "grammar": "instrumental singular",
-          "new": true
-        },
-        {
-          "text": "ākaṅkhāmi",
-          "form": "ākaṅkhāmi",
-          "status": "known",
-          "lemma": "dpd:10988",
-          "headword": "ākaṅkhati",
-          "gloss": "wish",
-          "grammar": "1st person singular imperative"
-        },
-        {
-          "text": "pubbaṇhasamayaṃ",
-          "form": "pubbaṇhasamayaṃ",
-          "status": "known",
-          "lemma": "dpd:46853",
-          "headword": "pubbaṇhasamayaṃ",
-          "gloss": "early in the morning"
-        },
-        {
-          "text": "viharituṃ,",
-          "form": "viharituṃ",
-          "status": "known",
-          "lemma": "dpd:69662",
-          "headword": "viharati",
-          "gloss": "stay",
-          "grammar": "infinitive"
-        },
-        {
-          "text": "tena",
-          "form": "tena",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "instrumental singular neuter"
-        },
-        {
-          "text": "tena",
-          "form": "tena",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "instrumental singular neuter"
-        },
-        {
-          "text": "bojjhaṅgena",
-          "form": "bojjhaṅgena",
-          "status": "known",
-          "lemma": "dpd:48639",
-          "headword": "bojjhaṅga",
-          "gloss": "element of awakening",
-          "grammar": "instrumental singular",
-          "new": true
-        },
-        {
-          "text": "pubbaṇhasamayaṃ",
-          "form": "pubbaṇhasamayaṃ",
-          "status": "known",
-          "lemma": "dpd:46853",
-          "headword": "pubbaṇhasamayaṃ",
-          "gloss": "early in the morning"
-        },
-        {
-          "text": "viharāmi;",
-          "form": "viharāmi",
-          "status": "known",
-          "lemma": "dpd:69662",
-          "headword": "viharati",
-          "gloss": "stay",
-          "grammar": "1st person singular imperative"
-        }
-      ],
-      "tokens": 17,
-      "known": 17,
-      "glossed": 0,
-      "occurrences": 1
-    },
-    {
-      "id": "pli-bridge-mn-sn-r2-s2-sn42.9:3.9",
-      "phase": 2,
-      "unit": 2,
-      "position": 1,
-      "segments": [
-        "sn42.9:3.9"
-      ],
-      "citation": "sn42.9:3.9",
-      "url": "https://suttacentral.net/sn42.9/en/sujato#sn42.9:3.9",
-      "pieces": [
-        {
-          "text": "“Evaṃ,",
-          "form": "evaṃ",
-          "status": "known",
-          "lemma": "dpd:18135",
-          "headword": "evaṃ",
-          "gloss": "yes!"
-        },
-        {
-          "text": "bhante”ti",
-          "form": "bhanteti",
-          "status": "known",
-          "lemma": "dpd:49552",
-          "headword": "bhavant",
-          "gloss": "master"
-        },
-        {
-          "text": "kho",
+          "text": "kho,",
           "form": "kho",
           "status": "known",
           "lemma": "dpd:23967",
@@ -1087,240 +1076,170 @@
           "gloss": "and now"
         },
         {
-          "text": "asibandhakaputto",
-          "form": "asibandhakaputto",
-          "status": "name",
-          "lemma": "dpd:9747",
-          "headword": "asibandhakaputta",
-          "gloss": "name of a layman",
-          "grammar": "nominative singular"
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
         },
         {
-          "text": "gāmaṇi",
-          "form": "gāmaṇi",
+          "text": "ariyasāvakassa",
+          "form": "ariyasāvakassa",
           "status": "known",
-          "lemma": "dpd:24765",
-          "headword": "gāmaṇi",
-          "gloss": "chief",
-          "grammar": "vocative singular",
-          "new": true
-        },
-        {
-          "text": "nigaṇṭhassa",
-          "form": "nigaṇṭhassa",
-          "status": "known",
-          "lemma": "dpd:36845",
-          "headword": "nigaṇṭha",
-          "gloss": "epithet of Mahāvīra",
+          "lemma": "dpd:9022",
+          "headword": "ariyasāvaka",
+          "gloss": "disciple of the noble ones",
           "grammar": "genitive singular"
         },
         {
-          "text": "nāṭaputtassa",
-          "form": "nāṭaputtassa",
-          "status": "name",
-          "lemma": "dpd:36140",
-          "headword": "nāṭaputta",
-          "gloss": "family name of Mahavira",
-          "grammar": "genitive singular"
-        },
-        {
-          "text": "paṭissutvā",
-          "form": "paṭissutvā",
-          "status": "known",
-          "lemma": "dpd:40973",
-          "headword": "paṭissuṇāti",
-          "gloss": "agree",
-          "grammar": "absolutive"
-        },
-        {
-          "text": "uṭṭhāyāsanā",
-          "form": "uṭṭhāyāsanā",
-          "status": "known",
-          "lemma": "dpd:14535",
-          "headword": "uṭṭhāyāsanā",
-          "gloss": "rising from one's seat"
-        },
-        {
-          "text": "nigaṇṭhaṃ",
-          "form": "nigaṇṭhaṃ",
-          "status": "known",
-          "lemma": "dpd:36845",
-          "headword": "nigaṇṭha",
-          "gloss": "epithet of Mahāvīra",
-          "grammar": "accusative singular"
-        },
-        {
-          "text": "nāṭaputtaṃ",
-          "form": "nāṭaputtaṃ",
-          "status": "name",
-          "lemma": "dpd:36140",
-          "headword": "nāṭaputta",
-          "gloss": "family name of Mahavira",
-          "grammar": "accusative singular"
-        },
-        {
-          "text": "abhivādetvā",
-          "form": "abhivādetvā",
-          "status": "known",
-          "lemma": "dpd:8333",
-          "headword": "abhivādeti",
-          "gloss": "bow down",
-          "grammar": "absolutive"
-        },
-        {
-          "text": "padakkhiṇaṃ",
-          "form": "padakkhiṇaṃ",
-          "status": "known",
-          "lemma": "dpd:42065",
-          "headword": "padakkhiṇaṃ",
-          "gloss": "having gone around a person to the right out of respect"
-        },
-        {
-          "text": "katvā",
-          "form": "katvā",
-          "status": "known",
-          "lemma": "dpd:20560",
-          "headword": "karoti",
-          "gloss": "build",
-          "grammar": "absolutive"
-        },
-        {
-          "text": "yena",
-          "form": "yena",
+          "text": "yo",
+          "form": "yo",
           "status": "known",
           "lemma": "dpd:53444",
           "headword": "ya",
           "gloss": "whoever",
-          "grammar": "instrumental singular neuter"
+          "grammar": "nominative singular masculine"
         },
         {
-          "text": "bhagavā",
-          "form": "bhagavā",
+          "text": "ca",
+          "form": "ca",
           "status": "known",
-          "lemma": "dpd:49140",
-          "headword": "bhagavant",
-          "gloss": "the Blessed One",
-          "grammar": "vocative singular masculine"
+          "lemma": "dpd:25666",
+          "headword": "ca",
+          "gloss": "6th item in a numerical list"
         },
         {
-          "text": "tenupasaṅkami;",
-          "form": "tenupasaṅkami",
+          "text": "buddhe",
+          "form": "buddhe",
           "status": "known",
-          "lemma": "dpd:31236",
-          "headword": "tenupasaṅkami",
-          "gloss": "approached there",
-          "grammar": "2nd person singular aorist"
+          "lemma": "dpd:48500",
+          "headword": "bujjhati",
+          "gloss": "know",
+          "grammar": "vocative singular feminine past participle"
         },
         {
-          "text": "upasaṅkamitvā",
-          "form": "upasaṅkamitvā",
+          "text": "aveccappasādo,",
+          "form": "aveccappasādo",
           "status": "known",
-          "lemma": "dpd:16087",
-          "headword": "upasaṅkamati",
-          "gloss": "approach",
-          "grammar": "absolutive"
-        },
-        {
-          "text": "bhagavantaṃ",
-          "form": "bhagavantaṃ",
-          "status": "known",
-          "lemma": "dpd:49140",
-          "headword": "bhagavant",
-          "gloss": "the Blessed One",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "abhivādetvā",
-          "form": "abhivādetvā",
-          "status": "known",
-          "lemma": "dpd:8333",
-          "headword": "abhivādeti",
-          "gloss": "bow down",
-          "grammar": "absolutive"
-        },
-        {
-          "text": "ekamantaṃ",
-          "form": "ekamantaṃ",
-          "status": "gloss",
-          "lemma": "dpd:76684",
-          "headword": "ekamantaṃ",
-          "gloss": "solely"
-        },
-        {
-          "text": "nisīdi.",
-          "form": "nisīdi",
-          "status": "known",
-          "lemma": "dpd:88824",
-          "headword": "nisīdati",
-          "gloss": "sit down",
-          "grammar": "2nd person singular aorist"
-        },
-        {
-          "text": "Ekamantaṃ",
-          "form": "ekamantaṃ",
-          "status": "gloss",
-          "lemma": "dpd:76684",
-          "headword": "ekamantaṃ",
-          "gloss": "solely"
-        },
-        {
-          "text": "nisinno",
-          "form": "nisinno",
-          "status": "known",
-          "lemma": "dpd:88824",
-          "headword": "nisīdati",
-          "gloss": "sit down",
-          "grammar": "nominative singular masculine past participle"
-        },
-        {
-          "text": "kho",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
-        },
-        {
-          "text": "asibandhakaputto",
-          "form": "asibandhakaputto",
-          "status": "name",
-          "lemma": "dpd:9747",
-          "headword": "asibandhakaputta",
-          "gloss": "name of a layman",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "gāmaṇi",
-          "form": "gāmaṇi",
-          "status": "known",
-          "lemma": "dpd:24765",
-          "headword": "gāmaṇi",
-          "gloss": "chief",
-          "grammar": "vocative singular",
+          "lemma": "dpd:10777",
+          "headword": "aveccappasāda",
+          "gloss": "faith founded in understanding",
+          "grammar": "nominative singular",
           "new": true
         },
         {
-          "text": "bhagavantaṃ",
-          "form": "bhagavantaṃ",
+          "text": "yo",
+          "form": "yo",
           "status": "known",
-          "lemma": "dpd:49140",
-          "headword": "bhagavant",
-          "gloss": "the Blessed One",
-          "grammar": "accusative singular neuter"
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "nominative singular masculine"
         },
         {
-          "text": "etadavoca:",
-          "form": "etadavoca",
+          "text": "ca",
+          "form": "ca",
           "status": "known",
-          "lemma": "dpd:17868",
-          "headword": "etadavoca",
-          "gloss": "said this",
-          "grammar": "3rd person singular aorist middle (reflexive)"
+          "lemma": "dpd:25666",
+          "headword": "ca",
+          "gloss": "6th item in a numerical list"
+        },
+        {
+          "text": "dhamme",
+          "form": "dhamme",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "vocative singular feminine"
+        },
+        {
+          "text": "aveccappasādo,",
+          "form": "aveccappasādo",
+          "status": "known",
+          "lemma": "dpd:10777",
+          "headword": "aveccappasāda",
+          "gloss": "faith founded in understanding",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "yo",
+          "form": "yo",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dpd:25666",
+          "headword": "ca",
+          "gloss": "6th item in a numerical list"
+        },
+        {
+          "text": "saṅghe",
+          "form": "saṅghe",
+          "status": "name",
+          "lemma": "dpd:56991",
+          "headword": "saṅgha",
+          "gloss": "name of a privately awakened Buddha",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "aveccappasādo,",
+          "form": "aveccappasādo",
+          "status": "known",
+          "lemma": "dpd:10777",
+          "headword": "aveccappasāda",
+          "gloss": "faith founded in understanding",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "yāni",
+          "form": "yāni",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "accusative plural neuter"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dpd:25666",
+          "headword": "ca",
+          "gloss": "6th item in a numerical list"
+        },
+        {
+          "text": "ariyakantāni",
+          "form": "ariyakantāni",
+          "status": "gloss",
+          "lemma": "dpd:8982",
+          "headword": "ariyakanta",
+          "gloss": "pleasing to the noble ones",
+          "grammar": "vocative plural neuter"
+        },
+        {
+          "text": "sīlāni—",
+          "form": "sīlāni",
+          "status": "known",
+          "lemma": "dpd:63150",
+          "headword": "sīla",
+          "gloss": "precept",
+          "grammar": "vocative plural"
         }
       ],
-      "tokens": 25,
-      "known": 23,
-      "glossed": 2,
+      "tokens": 19,
+      "known": 18,
+      "glossed": 1,
       "occurrences": 1
     },
     {
@@ -1575,7 +1494,7 @@
         {
           "text": "dhamme",
           "form": "dhamme",
-          "status": "gloss",
+          "status": "known",
           "lemma": "dpd:34635",
           "headword": "dhamma",
           "gloss": "teaching; thing",
@@ -1702,7 +1621,7 @@
         {
           "text": "dhamme",
           "form": "dhamme",
-          "status": "gloss",
+          "status": "known",
           "lemma": "dpd:34635",
           "headword": "dhamma",
           "gloss": "teaching; thing",
@@ -1729,226 +1648,283 @@
         }
       ],
       "tokens": 20,
-      "known": 18,
-      "glossed": 2,
+      "known": 20,
+      "glossed": 0,
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s2-sn55.36:1.6",
+      "id": "pli-bridge-mn-sn-r2-s2-sn35.30:1.13",
       "phase": 2,
       "unit": 2,
       "position": 4,
       "segments": [
-        "sn55.36:1.6"
+        "sn35.30:1.13"
       ],
-      "citation": "sn55.36:1.6",
-      "url": "https://suttacentral.net/sn55.36/en/sujato#sn55.36:1.6",
+      "citation": "sn35.30:1.13",
+      "url": "https://suttacentral.net/sn35.30/en/sujato#sn35.30:1.13",
       "pieces": [
         {
-          "text": "‘yathārūpena",
-          "form": "yathārūpena",
-          "status": "known",
-          "lemma": "dpd:53676",
-          "headword": "yathārūpa",
-          "gloss": "of such form",
-          "grammar": "instrumental singular neuter"
+          "text": "Yampidaṃ",
+          "form": "yampidaṃ",
+          "status": "gloss",
+          "lemma": "dpd:53803",
+          "headword": "yampidaṃ",
+          "gloss": "anything"
         },
         {
-          "text": "kho",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
+          "text": "jivhāsamphassapaccayā",
+          "form": "jivhāsamphassapaccayā",
+          "status": "gloss",
+          "lemma": "dpd:28531",
+          "headword": "jivhāsamphassapaccayā",
+          "gloss": "dependent on contact with the tongue"
         },
         {
-          "text": "mayaṃ",
-          "form": "mayaṃ",
+          "text": "uppajjati",
+          "form": "uppajjati",
           "status": "known",
-          "lemma": "dpd:10868",
-          "headword": "ahaṃ",
-          "gloss": "I",
-          "grammar": "1st person nominative plural"
+          "lemma": "dpd:16538",
+          "headword": "uppajjati",
+          "gloss": "be tenable",
+          "grammar": "3rd person singular present"
         },
         {
-          "text": "buddhe",
-          "form": "buddhe",
+          "text": "vedayitaṃ",
+          "form": "vedayitaṃ",
           "status": "known",
-          "lemma": "dpd:48500",
-          "headword": "bujjhati",
-          "gloss": "know",
-          "grammar": "vocative singular feminine past participle"
-        },
-        {
-          "text": "aveccappasādena",
-          "form": "aveccappasādena",
-          "status": "known",
-          "lemma": "dpd:10777",
-          "headword": "aveccappasāda",
-          "gloss": "faith founded in understanding",
-          "grammar": "instrumental singular",
+          "lemma": "dpd:70307",
+          "headword": "vedayita",
+          "gloss": "which is felt",
+          "grammar": "vocative singular",
           "new": true
         },
         {
-          "text": "samannāgatā",
-          "form": "samannāgatā",
+          "text": "sukhaṃ",
+          "form": "sukhaṃ",
           "status": "known",
-          "lemma": "dpd:59404",
-          "headword": "samannāgata",
-          "gloss": "possessing",
-          "grammar": "vocative singular neuter"
+          "lemma": "dpd:89694",
+          "headword": "sukha",
+          "gloss": "happiness",
+          "grammar": "accusative singular neuter"
         },
         {
-          "text": "tato",
-          "form": "tato",
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "dukkhaṃ",
+          "form": "dukkhaṃ",
+          "status": "known",
+          "lemma": "dpd:32876",
+          "headword": "dukkha",
+          "gloss": "painful",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "adukkhamasukhaṃ",
+          "form": "adukkhamasukhaṃ",
+          "status": "known",
+          "lemma": "dpd:2911",
+          "headword": "adukkhamasukha",
+          "gloss": "neutral sensation",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "tampi",
+          "form": "tampi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññati,",
+          "form": "maññati",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "tasmimpi",
+          "form": "tasmimpi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññati,",
+          "form": "maññati",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "tatopi",
+          "form": "tatopi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññati,",
+          "form": "maññati",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "taṃ",
+          "form": "taṃ",
           "status": "known",
           "lemma": "dpd:29188",
           "headword": "ta",
           "gloss": "that",
-          "grammar": "ablative singular neuter"
+          "grammar": "accusative singular neuter"
         },
         {
-          "text": "cutā",
-          "form": "cutā",
+          "text": "meti",
+          "form": "meti",
           "status": "known",
-          "lemma": "dpd:26350",
-          "headword": "cavati",
-          "gloss": "pass away",
-          "grammar": "vocative singular neuter past participle"
+          "lemma": "dpd:10868",
+          "headword": "ahaṃ",
+          "gloss": "I"
         },
         {
-          "text": "idhūpapannā,",
-          "form": "idhūpapannā",
-          "status": "gloss",
-          "lemma": "dpd:89311",
-          "headword": "idhūpapanna",
-          "gloss": "born here",
-          "grammar": "vocative singular neuter"
-        },
-        {
-          "text": "ariyasāvakopi",
-          "form": "ariyasāvakopi",
+          "text": "na",
+          "form": "na",
           "status": "known",
-          "lemma": "dpd:9022",
-          "headword": "ariyasāvaka",
-          "gloss": "disciple of the noble ones"
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
         },
         {
-          "text": "tathārūpena",
-          "form": "tathārūpena",
+          "text": "maññati",
+          "form": "maññati",
           "status": "known",
-          "lemma": "dpd:29711",
-          "headword": "tathārūpa",
-          "gloss": "suitable",
-          "grammar": "instrumental singular neuter"
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular present"
         },
         {
-          "text": "buddhe",
-          "form": "buddhe",
-          "status": "known",
-          "lemma": "dpd:48500",
-          "headword": "bujjhati",
-          "gloss": "know",
-          "grammar": "vocative singular feminine past participle"
-        },
-        {
-          "text": "aveccappasādena",
-          "form": "aveccappasādena",
-          "status": "known",
-          "lemma": "dpd:10777",
-          "headword": "aveccappasāda",
-          "gloss": "faith founded in understanding",
-          "grammar": "instrumental singular",
-          "new": true
-        },
-        {
-          "text": "samannāgato",
-          "form": "samannāgato",
-          "status": "known",
-          "lemma": "dpd:59404",
-          "headword": "samannāgata",
-          "gloss": "possessing",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "ehīti",
-          "form": "ehīti",
-          "status": "known",
-          "lemma": "dpd:13779",
-          "headword": "ima",
-          "gloss": "this"
-        },
-        {
-          "text": "devānaṃ",
-          "form": "devānaṃ",
-          "status": "known",
-          "lemma": "dpd:34021",
-          "headword": "deva",
-          "gloss": "sky",
-          "grammar": "genitive plural"
-        },
-        {
-          "text": "santike’ti.",
-          "form": "santiketi",
-          "status": "known",
-          "lemma": "dpd:58263",
-          "headword": "santika",
-          "gloss": "giving peace"
+          "text": "…pe…",
+          "status": "none"
         }
       ],
-      "tokens": 17,
-      "known": 16,
-      "glossed": 1,
-      "occurrences": 1
+      "tokens": 23,
+      "known": 21,
+      "glossed": 2,
+      "occurrences": 2
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s2-sn22.86:1.6",
+      "id": "pli-bridge-mn-sn-r2-s2-sn35.30:1.18",
       "phase": 2,
       "unit": 2,
       "position": 5,
       "segments": [
-        "sn22.86:1.6"
+        "sn35.30:1.18"
       ],
-      "citation": "sn22.86:1.6",
-      "url": "https://suttacentral.net/sn22.86/en/sujato#sn22.86:1.6",
+      "citation": "sn35.30:1.18",
+      "url": "https://suttacentral.net/sn35.30/en/sujato#sn35.30:1.18",
       "pieces": [
         {
-          "text": "‘hoti",
-          "form": "hoti",
+          "text": "Yampidaṃ",
+          "form": "yampidaṃ",
+          "status": "gloss",
+          "lemma": "dpd:53803",
+          "headword": "yampidaṃ",
+          "gloss": "anything"
+        },
+        {
+          "text": "manosamphassapaccayā",
+          "form": "manosamphassapaccayā",
+          "status": "gloss",
+          "lemma": "dpd:51294",
+          "headword": "manosamphassapaccayā",
+          "gloss": "dependent on contact with the mind"
+        },
+        {
+          "text": "uppajjati",
+          "form": "uppajjati",
           "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
+          "lemma": "dpd:16538",
+          "headword": "uppajjati",
+          "gloss": "be tenable",
           "grammar": "3rd person singular present"
         },
         {
-          "text": "tathāgato",
-          "form": "tathāgato",
+          "text": "vedayitaṃ",
+          "form": "vedayitaṃ",
           "status": "known",
-          "lemma": "dpd:29667",
-          "headword": "tathāgata",
-          "gloss": "the Realized One",
-          "grammar": "nominative singular"
+          "lemma": "dpd:70307",
+          "headword": "vedayita",
+          "gloss": "which is felt",
+          "grammar": "vocative singular",
+          "new": true
         },
         {
-          "text": "paraṃ",
-          "form": "paraṃ",
+          "text": "sukhaṃ",
+          "form": "sukhaṃ",
           "status": "known",
-          "lemma": "dpd:42854",
-          "headword": "para",
-          "gloss": "other",
+          "lemma": "dpd:89694",
+          "headword": "sukha",
+          "gloss": "happiness",
           "grammar": "accusative singular neuter"
         },
         {
-          "text": "maraṇā’ti",
-          "form": "maraṇāti",
-          "status": "known",
-          "lemma": "dpd:51445",
-          "headword": "maraṇa",
-          "gloss": "death"
-        },
-        {
-          "text": "vā,",
+          "text": "vā",
           "form": "vā",
           "status": "known",
           "lemma": "dpd:78006",
@@ -1956,50 +1932,16 @@
           "gloss": "and"
         },
         {
-          "text": "‘na",
-          "form": "na",
+          "text": "dukkhaṃ",
+          "form": "dukkhaṃ",
           "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "hoti",
-          "form": "hoti",
-          "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "tathāgato",
-          "form": "tathāgato",
-          "status": "known",
-          "lemma": "dpd:29667",
-          "headword": "tathāgata",
-          "gloss": "the Realized One",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "paraṃ",
-          "form": "paraṃ",
-          "status": "known",
-          "lemma": "dpd:42854",
-          "headword": "para",
-          "gloss": "other",
+          "lemma": "dpd:32876",
+          "headword": "dukkha",
+          "gloss": "painful",
           "grammar": "accusative singular neuter"
         },
         {
-          "text": "maraṇā’ti",
-          "form": "maraṇāti",
-          "status": "known",
-          "lemma": "dpd:51445",
-          "headword": "maraṇa",
-          "gloss": "death"
-        },
-        {
-          "text": "vā,",
+          "text": "vā",
           "form": "vā",
           "status": "known",
           "lemma": "dpd:78006",
@@ -2007,21 +1949,29 @@
           "gloss": "and"
         },
         {
-          "text": "‘hoti",
-          "form": "hoti",
+          "text": "adukkhamasukhaṃ",
+          "form": "adukkhamasukhaṃ",
           "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:2911",
+          "headword": "adukkhamasukha",
+          "gloss": "neutral sensation",
+          "grammar": "vocative singular"
         },
         {
-          "text": "ca",
-          "form": "ca",
+          "text": "vā",
+          "form": "vā",
           "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "tampi",
+          "form": "tampi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
         },
         {
           "text": "na",
@@ -2032,72 +1982,21 @@
           "gloss": "surely?"
         },
         {
-          "text": "ca",
-          "form": "ca",
+          "text": "maññati,",
+          "form": "maññati",
           "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "hoti",
-          "form": "hoti",
-          "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
           "grammar": "3rd person singular present"
         },
         {
-          "text": "tathāgato",
-          "form": "tathāgato",
+          "text": "tasmimpi",
+          "form": "tasmimpi",
           "status": "known",
-          "lemma": "dpd:29667",
-          "headword": "tathāgata",
-          "gloss": "the Realized One",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "paraṃ",
-          "form": "paraṃ",
-          "status": "known",
-          "lemma": "dpd:42854",
-          "headword": "para",
-          "gloss": "other",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "maraṇā’ti",
-          "form": "maraṇāti",
-          "status": "known",
-          "lemma": "dpd:51445",
-          "headword": "maraṇa",
-          "gloss": "death"
-        },
-        {
-          "text": "vā,",
-          "form": "vā",
-          "status": "known",
-          "lemma": "dpd:78006",
-          "headword": "vā",
-          "gloss": "and"
-        },
-        {
-          "text": "‘neva",
-          "form": "neva",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "hoti",
-          "form": "hoti",
-          "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
         },
         {
           "text": "na",
@@ -2108,6 +2007,23 @@
           "gloss": "surely?"
         },
         {
+          "text": "maññati,",
+          "form": "maññati",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "tatopi",
+          "form": "tatopi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
           "text": "na",
           "form": "na",
           "status": "known",
@@ -2116,178 +2032,264 @@
           "gloss": "surely?"
         },
         {
-          "text": "hoti",
-          "form": "hoti",
+          "text": "maññati,",
+          "form": "maññati",
           "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
           "grammar": "3rd person singular present"
         },
         {
-          "text": "tathāgato",
-          "form": "tathāgato",
+          "text": "taṃ",
+          "form": "taṃ",
           "status": "known",
-          "lemma": "dpd:29667",
-          "headword": "tathāgata",
-          "gloss": "the Realized One",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "paraṃ",
-          "form": "paraṃ",
-          "status": "known",
-          "lemma": "dpd:42854",
-          "headword": "para",
-          "gloss": "other",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
           "grammar": "accusative singular neuter"
         },
         {
-          "text": "maraṇā’ti",
-          "form": "maraṇāti",
+          "text": "meti",
+          "form": "meti",
           "status": "known",
-          "lemma": "dpd:51445",
-          "headword": "maraṇa",
-          "gloss": "death"
+          "lemma": "dpd:10868",
+          "headword": "ahaṃ",
+          "gloss": "I"
         },
         {
-          "text": "vā”ti?",
-          "form": "vāti",
+          "text": "na",
+          "form": "na",
           "status": "known",
-          "lemma": "dpd:66766",
-          "headword": "vāti",
-          "gloss": "blow",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññati.",
+          "form": "maññati",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
           "grammar": "3rd person singular present"
         }
       ],
-      "tokens": 29,
-      "known": 29,
-      "glossed": 0,
-      "occurrences": 4
+      "tokens": 23,
+      "known": 21,
+      "glossed": 2,
+      "occurrences": 2
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s2-sn35.79:4.1",
+      "id": "pli-bridge-mn-sn-r2-s2-sn35.90:1.8",
       "phase": 2,
       "unit": 2,
       "position": 6,
       "segments": [
-        "sn35.79:4.1"
+        "sn35.90:1.8"
       ],
-      "citation": "sn35.79:4.1",
-      "url": "https://suttacentral.net/sn35.79/en/sujato#sn35.79:4.1",
+      "citation": "sn35.90:1.8",
+      "url": "https://suttacentral.net/sn35.90/en/sujato#sn35.90:1.8",
       "pieces": [
         {
-          "text": "“Avijjā",
-          "form": "avijjā",
-          "status": "known",
-          "lemma": "dpd:10520",
-          "headword": "avijjā",
-          "gloss": "ignorance",
-          "grammar": "vocative plural",
-          "new": true
-        },
-        {
-          "text": "kho,",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
-        },
-        {
-          "text": "bhikkhu,",
-          "form": "bhikkhu",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "eko",
-          "form": "eko",
-          "status": "known",
-          "lemma": "dpd:17380",
-          "headword": "eka",
-          "gloss": "one",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "dhammo",
-          "form": "dhammo",
+          "text": "Yampidaṃ",
+          "form": "yampidaṃ",
           "status": "gloss",
-          "lemma": "dpd:34635",
-          "headword": "dhamma",
-          "gloss": "teaching; thing",
-          "grammar": "nominative singular masculine"
+          "lemma": "dpd:53803",
+          "headword": "yampidaṃ",
+          "gloss": "anything"
         },
         {
-          "text": "yassa",
-          "form": "yassa",
-          "status": "known",
-          "lemma": "dpd:53444",
-          "headword": "ya",
-          "gloss": "whoever",
-          "grammar": "genitive singular neuter"
+          "text": "cakkhusamphassapaccayā",
+          "form": "cakkhusamphassapaccayā",
+          "status": "gloss",
+          "lemma": "dpd:25757",
+          "headword": "cakkhusamphassapaccayā",
+          "gloss": "dependent on contact with the eye"
         },
         {
-          "text": "pahānā",
-          "form": "pahānā",
-          "status": "known",
-          "lemma": "dpd:45077",
-          "headword": "pahāna",
-          "gloss": "giving up",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "bhikkhuno",
-          "form": "bhikkhuno",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "genitive singular"
-        },
-        {
-          "text": "avijjā",
-          "form": "avijjā",
-          "status": "known",
-          "lemma": "dpd:10520",
-          "headword": "avijjā",
-          "gloss": "ignorance",
-          "grammar": "vocative plural",
-          "new": true
-        },
-        {
-          "text": "pahīyati,",
-          "form": "pahīyati",
-          "status": "known",
-          "lemma": "dpd:74640",
-          "headword": "pahīyati",
-          "gloss": "decrease",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "vijjā",
-          "form": "vijjā",
-          "status": "known",
-          "lemma": "dpd:67616",
-          "headword": "vijjati",
-          "gloss": "be possible",
-          "grammar": "3rd person singular aorist middle (reflexive)"
-        },
-        {
-          "text": "uppajjatī”ti.",
-          "form": "uppajjatīti",
+          "text": "uppajjati",
+          "form": "uppajjati",
           "status": "known",
           "lemma": "dpd:16538",
           "headword": "uppajjati",
-          "gloss": "be tenable"
+          "gloss": "be tenable",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "vedayitaṃ",
+          "form": "vedayitaṃ",
+          "status": "known",
+          "lemma": "dpd:70307",
+          "headword": "vedayita",
+          "gloss": "which is felt",
+          "grammar": "vocative singular",
+          "new": true
+        },
+        {
+          "text": "sukhaṃ",
+          "form": "sukhaṃ",
+          "status": "known",
+          "lemma": "dpd:89694",
+          "headword": "sukha",
+          "gloss": "happiness",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "dukkhaṃ",
+          "form": "dukkhaṃ",
+          "status": "known",
+          "lemma": "dpd:32876",
+          "headword": "dukkha",
+          "gloss": "painful",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "adukkhamasukhaṃ",
+          "form": "adukkhamasukhaṃ",
+          "status": "known",
+          "lemma": "dpd:2911",
+          "headword": "adukkhamasukha",
+          "gloss": "neutral sensation",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "tampi",
+          "form": "tampi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññeyya,",
+          "form": "maññeyya",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular optative"
+        },
+        {
+          "text": "tasmimpi",
+          "form": "tasmimpi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññeyya,",
+          "form": "maññeyya",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular optative"
+        },
+        {
+          "text": "tatopi",
+          "form": "tatopi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññeyya,",
+          "form": "maññeyya",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular optative"
+        },
+        {
+          "text": "taṃ",
+          "form": "taṃ",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "meti",
+          "form": "meti",
+          "status": "known",
+          "lemma": "dpd:10868",
+          "headword": "ahaṃ",
+          "gloss": "I"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "maññeyya.",
+          "form": "maññeyya",
+          "status": "known",
+          "lemma": "dpd:50809",
+          "headword": "maññati",
+          "gloss": "consider",
+          "grammar": "3rd person singular optative"
         }
       ],
-      "tokens": 12,
-      "known": 11,
-      "glossed": 1,
+      "tokens": 23,
+      "known": 21,
+      "glossed": 2,
       "occurrences": 2
     },
     {
@@ -2613,10 +2615,776 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s3-sn54.13:16.3",
+      "id": "pli-bridge-mn-sn-r2-s3-sn42.9:3.9",
       "phase": 2,
       "unit": 3,
       "position": 3,
+      "segments": [
+        "sn42.9:3.9"
+      ],
+      "citation": "sn42.9:3.9",
+      "url": "https://suttacentral.net/sn42.9/en/sujato#sn42.9:3.9",
+      "pieces": [
+        {
+          "text": "“Evaṃ,",
+          "form": "evaṃ",
+          "status": "known",
+          "lemma": "dpd:18135",
+          "headword": "evaṃ",
+          "gloss": "yes!"
+        },
+        {
+          "text": "bhante”ti",
+          "form": "bhanteti",
+          "status": "known",
+          "lemma": "dpd:49552",
+          "headword": "bhavant",
+          "gloss": "master"
+        },
+        {
+          "text": "kho",
+          "form": "kho",
+          "status": "known",
+          "lemma": "dpd:23967",
+          "headword": "kho",
+          "gloss": "and now"
+        },
+        {
+          "text": "asibandhakaputto",
+          "form": "asibandhakaputto",
+          "status": "name",
+          "lemma": "dpd:9747",
+          "headword": "asibandhakaputta",
+          "gloss": "name of a layman",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "gāmaṇi",
+          "form": "gāmaṇi",
+          "status": "known",
+          "lemma": "dpd:24765",
+          "headword": "gāmaṇi",
+          "gloss": "chief",
+          "grammar": "vocative singular",
+          "new": true
+        },
+        {
+          "text": "nigaṇṭhassa",
+          "form": "nigaṇṭhassa",
+          "status": "known",
+          "lemma": "dpd:36845",
+          "headword": "nigaṇṭha",
+          "gloss": "epithet of Mahāvīra",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "nāṭaputtassa",
+          "form": "nāṭaputtassa",
+          "status": "name",
+          "lemma": "dpd:36140",
+          "headword": "nāṭaputta",
+          "gloss": "family name of Mahavira",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "paṭissutvā",
+          "form": "paṭissutvā",
+          "status": "known",
+          "lemma": "dpd:40973",
+          "headword": "paṭissuṇāti",
+          "gloss": "agree",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "uṭṭhāyāsanā",
+          "form": "uṭṭhāyāsanā",
+          "status": "known",
+          "lemma": "dpd:14535",
+          "headword": "uṭṭhāyāsanā",
+          "gloss": "rising from one's seat"
+        },
+        {
+          "text": "nigaṇṭhaṃ",
+          "form": "nigaṇṭhaṃ",
+          "status": "known",
+          "lemma": "dpd:36845",
+          "headword": "nigaṇṭha",
+          "gloss": "epithet of Mahāvīra",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "nāṭaputtaṃ",
+          "form": "nāṭaputtaṃ",
+          "status": "name",
+          "lemma": "dpd:36140",
+          "headword": "nāṭaputta",
+          "gloss": "family name of Mahavira",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "abhivādetvā",
+          "form": "abhivādetvā",
+          "status": "known",
+          "lemma": "dpd:8333",
+          "headword": "abhivādeti",
+          "gloss": "bow down",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "padakkhiṇaṃ",
+          "form": "padakkhiṇaṃ",
+          "status": "known",
+          "lemma": "dpd:42065",
+          "headword": "padakkhiṇaṃ",
+          "gloss": "having gone around a person to the right out of respect"
+        },
+        {
+          "text": "katvā",
+          "form": "katvā",
+          "status": "known",
+          "lemma": "dpd:20560",
+          "headword": "karoti",
+          "gloss": "build",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "yena",
+          "form": "yena",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "bhagavā",
+          "form": "bhagavā",
+          "status": "known",
+          "lemma": "dpd:49140",
+          "headword": "bhagavant",
+          "gloss": "the Blessed One",
+          "grammar": "vocative singular masculine"
+        },
+        {
+          "text": "tenupasaṅkami;",
+          "form": "tenupasaṅkami",
+          "status": "known",
+          "lemma": "dpd:31236",
+          "headword": "tenupasaṅkami",
+          "gloss": "approached there",
+          "grammar": "2nd person singular aorist"
+        },
+        {
+          "text": "upasaṅkamitvā",
+          "form": "upasaṅkamitvā",
+          "status": "known",
+          "lemma": "dpd:16087",
+          "headword": "upasaṅkamati",
+          "gloss": "approach",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "bhagavantaṃ",
+          "form": "bhagavantaṃ",
+          "status": "known",
+          "lemma": "dpd:49140",
+          "headword": "bhagavant",
+          "gloss": "the Blessed One",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "abhivādetvā",
+          "form": "abhivādetvā",
+          "status": "known",
+          "lemma": "dpd:8333",
+          "headword": "abhivādeti",
+          "gloss": "bow down",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ekamantaṃ",
+          "form": "ekamantaṃ",
+          "status": "gloss",
+          "lemma": "dpd:76684",
+          "headword": "ekamantaṃ",
+          "gloss": "solely"
+        },
+        {
+          "text": "nisīdi.",
+          "form": "nisīdi",
+          "status": "known",
+          "lemma": "dpd:88824",
+          "headword": "nisīdati",
+          "gloss": "sit down",
+          "grammar": "2nd person singular aorist"
+        },
+        {
+          "text": "Ekamantaṃ",
+          "form": "ekamantaṃ",
+          "status": "gloss",
+          "lemma": "dpd:76684",
+          "headword": "ekamantaṃ",
+          "gloss": "solely"
+        },
+        {
+          "text": "nisinno",
+          "form": "nisinno",
+          "status": "known",
+          "lemma": "dpd:88824",
+          "headword": "nisīdati",
+          "gloss": "sit down",
+          "grammar": "nominative singular masculine past participle"
+        },
+        {
+          "text": "kho",
+          "form": "kho",
+          "status": "known",
+          "lemma": "dpd:23967",
+          "headword": "kho",
+          "gloss": "and now"
+        },
+        {
+          "text": "asibandhakaputto",
+          "form": "asibandhakaputto",
+          "status": "name",
+          "lemma": "dpd:9747",
+          "headword": "asibandhakaputta",
+          "gloss": "name of a layman",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "gāmaṇi",
+          "form": "gāmaṇi",
+          "status": "known",
+          "lemma": "dpd:24765",
+          "headword": "gāmaṇi",
+          "gloss": "chief",
+          "grammar": "vocative singular",
+          "new": true
+        },
+        {
+          "text": "bhagavantaṃ",
+          "form": "bhagavantaṃ",
+          "status": "known",
+          "lemma": "dpd:49140",
+          "headword": "bhagavant",
+          "gloss": "the Blessed One",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "etadavoca:",
+          "form": "etadavoca",
+          "status": "known",
+          "lemma": "dpd:17868",
+          "headword": "etadavoca",
+          "gloss": "said this",
+          "grammar": "3rd person singular aorist middle (reflexive)"
+        }
+      ],
+      "tokens": 25,
+      "known": 23,
+      "glossed": 2,
+      "occurrences": 1
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s3-sn45.77:1.5",
+      "phase": 2,
+      "unit": 3,
+      "position": 4,
+      "segments": [
+        "sn45.77:1.5"
+      ],
+      "citation": "sn45.77:1.5",
+      "url": "https://suttacentral.net/sn45.77/en/sujato#sn45.77:1.5",
+      "pieces": [
+        {
+          "text": "Idha,",
+          "form": "idha",
+          "status": "known",
+          "lemma": "dpd:13688",
+          "headword": "idha",
+          "gloss": "in this teaching"
+        },
+        {
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "bhikkhu",
+          "form": "bhikkhu",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "sammādiṭṭhiṃ",
+          "form": "sammādiṭṭhiṃ",
+          "status": "known",
+          "lemma": "dpd:60801",
+          "headword": "sammādiṭṭhi",
+          "gloss": "having right view",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "bhāveti",
+          "form": "bhāveti",
+          "status": "known",
+          "lemma": "dpd:49849",
+          "headword": "bhāveti",
+          "gloss": "cultivate",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "vivekanissitaṃ",
+          "form": "vivekanissitaṃ",
+          "status": "known",
+          "lemma": "dpd:69618",
+          "headword": "vivekanissita",
+          "gloss": "based on seclusion",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "…pe…",
+          "status": "none"
+        },
+        {
+          "text": "sammāsamādhiṃ",
+          "form": "sammāsamādhiṃ",
+          "status": "known",
+          "lemma": "dpd:60841",
+          "headword": "sammāsamādhi",
+          "gloss": "having perfect stability of mind",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "bhāveti",
+          "form": "bhāveti",
+          "status": "known",
+          "lemma": "dpd:49849",
+          "headword": "bhāveti",
+          "gloss": "cultivate",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "vivekanissitaṃ",
+          "form": "vivekanissitaṃ",
+          "status": "known",
+          "lemma": "dpd:69618",
+          "headword": "vivekanissita",
+          "gloss": "based on seclusion",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "virāganissitaṃ",
+          "form": "virāganissitaṃ",
+          "status": "known",
+          "lemma": "dpd:68879",
+          "headword": "virāganissita",
+          "gloss": "based on fading of desire",
+          "grammar": "accusative singular neuter",
+          "new": true
+        },
+        {
+          "text": "nirodhanissitaṃ",
+          "form": "nirodhanissitaṃ",
+          "status": "known",
+          "lemma": "dpd:38108",
+          "headword": "nirodhanissita",
+          "gloss": "based on ending",
+          "grammar": "accusative singular neuter",
+          "new": true
+        },
+        {
+          "text": "vossaggapariṇāmiṃ.",
+          "form": "vossaggapariṇāmiṃ",
+          "status": "known",
+          "lemma": "dpd:70644",
+          "headword": "vossaggapariṇāmī",
+          "gloss": "developing into complete relinquishment",
+          "grammar": "vocative singular neuter",
+          "new": true
+        }
+      ],
+      "tokens": 12,
+      "known": 12,
+      "glossed": 0,
+      "occurrences": 9
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s3-sn45.155:1.5",
+      "phase": 2,
+      "unit": 3,
+      "position": 5,
+      "segments": [
+        "sn45.155:1.5"
+      ],
+      "citation": "sn45.155:1.5",
+      "url": "https://suttacentral.net/sn45.155/en/sujato#sn45.155:1.5",
+      "pieces": [
+        {
+          "text": "Idha,",
+          "form": "idha",
+          "status": "known",
+          "lemma": "dpd:13688",
+          "headword": "idha",
+          "gloss": "in this teaching"
+        },
+        {
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "bhikkhu",
+          "form": "bhikkhu",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "sammādiṭṭhiṃ",
+          "form": "sammādiṭṭhiṃ",
+          "status": "known",
+          "lemma": "dpd:60801",
+          "headword": "sammādiṭṭhi",
+          "gloss": "having right view",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "bhāveti",
+          "form": "bhāveti",
+          "status": "known",
+          "lemma": "dpd:49849",
+          "headword": "bhāveti",
+          "gloss": "cultivate",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "…pe…",
+          "status": "none"
+        },
+        {
+          "text": "sammāsamādhiṃ",
+          "form": "sammāsamādhiṃ",
+          "status": "known",
+          "lemma": "dpd:60841",
+          "headword": "sammāsamādhi",
+          "gloss": "having perfect stability of mind",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "bhāveti",
+          "form": "bhāveti",
+          "status": "known",
+          "lemma": "dpd:49849",
+          "headword": "bhāveti",
+          "gloss": "cultivate",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "vivekanissitaṃ",
+          "form": "vivekanissitaṃ",
+          "status": "known",
+          "lemma": "dpd:69618",
+          "headword": "vivekanissita",
+          "gloss": "based on seclusion",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "virāganissitaṃ",
+          "form": "virāganissitaṃ",
+          "status": "known",
+          "lemma": "dpd:68879",
+          "headword": "virāganissita",
+          "gloss": "based on fading of desire",
+          "grammar": "accusative singular neuter",
+          "new": true
+        },
+        {
+          "text": "nirodhanissitaṃ",
+          "form": "nirodhanissitaṃ",
+          "status": "known",
+          "lemma": "dpd:38108",
+          "headword": "nirodhanissita",
+          "gloss": "based on ending",
+          "grammar": "accusative singular neuter",
+          "new": true
+        },
+        {
+          "text": "vossaggapariṇāmiṃ",
+          "form": "vossaggapariṇāmiṃ",
+          "status": "known",
+          "lemma": "dpd:70644",
+          "headword": "vossaggapariṇāmī",
+          "gloss": "developing into complete relinquishment",
+          "grammar": "vocative singular neuter",
+          "new": true
+        },
+        {
+          "text": "…",
+          "status": "none"
+        }
+      ],
+      "tokens": 11,
+      "known": 11,
+      "glossed": 0,
+      "occurrences": 7
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s3-sn51.7:2.6",
+      "phase": 2,
+      "unit": 3,
+      "position": 6,
+      "segments": [
+        "sn51.7:2.6"
+      ],
+      "citation": "sn51.7:2.6",
+      "url": "https://suttacentral.net/sn51.7/en/sujato#sn51.7:2.6",
+      "pieces": [
+        {
+          "text": "Ye",
+          "form": "ye",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "accusative plural neuter"
+        },
+        {
+          "text": "hi",
+          "form": "hi",
+          "status": "known",
+          "lemma": "dpd:71213",
+          "headword": "hi",
+          "gloss": "because"
+        },
+        {
+          "text": "keci,",
+          "form": "keci",
+          "status": "known",
+          "lemma": "dpd:19253",
+          "headword": "kaci",
+          "gloss": "someone",
+          "grammar": "accusative plural masculine"
+        },
+        {
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "atītamaddhānaṃ",
+          "form": "atītamaddhānaṃ",
+          "status": "gloss",
+          "lemma": "dpd:2404",
+          "headword": "atītamaddhānaṃ",
+          "gloss": "in the past"
+        },
+        {
+          "text": "bhikkhū",
+          "form": "bhikkhū",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "āsavānaṃ",
+          "form": "āsavānaṃ",
+          "status": "known",
+          "lemma": "dpd:12814",
+          "headword": "āsava",
+          "gloss": "extract",
+          "grammar": "genitive plural"
+        },
+        {
+          "text": "khayā",
+          "form": "khayā",
+          "status": "known",
+          "lemma": "dpd:23520",
+          "headword": "khaya",
+          "gloss": "wearing away",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "anāsavaṃ",
+          "form": "anāsavaṃ",
+          "status": "name",
+          "lemma": "dpd:4054",
+          "headword": "anāsava",
+          "gloss": "name of a privately awakened Buddha",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "cetovimuttiṃ",
+          "form": "cetovimuttiṃ",
+          "status": "known",
+          "lemma": "dpd:27156",
+          "headword": "cetovimuttī",
+          "gloss": "mentally liberated",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "paññāvimuttiṃ",
+          "form": "paññāvimuttiṃ",
+          "status": "known",
+          "lemma": "dpd:40112",
+          "headword": "paññāvimuttī",
+          "gloss": "liberated by wisdom",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "diṭṭheva",
+          "form": "diṭṭheva",
+          "status": "known",
+          "lemma": "dpd:32480",
+          "headword": "diṭṭhi",
+          "gloss": "wrong view"
+        },
+        {
+          "text": "dhamme",
+          "form": "dhamme",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "vocative singular feminine"
+        },
+        {
+          "text": "sayaṃ",
+          "form": "sayaṃ",
+          "status": "known",
+          "lemma": "dpd:60945",
+          "headword": "sayati",
+          "gloss": "lie down",
+          "grammar": "1st person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "sacchikatvā",
+          "form": "sacchikatvā",
+          "status": "known",
+          "lemma": "dpd:57188",
+          "headword": "sacchikaroti",
+          "gloss": "know for oneself",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "upasampajja",
+          "form": "upasampajja",
+          "status": "known",
+          "lemma": "dpd:80055",
+          "headword": "upasampajjati",
+          "grammar": "1st person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "vihariṃsu",
+          "form": "vihariṃsu",
+          "status": "known",
+          "lemma": "dpd:69662",
+          "headword": "viharati",
+          "gloss": "stay",
+          "grammar": "3rd person plural aorist"
+        },
+        {
+          "text": "sabbe",
+          "form": "sabbe",
+          "status": "known",
+          "lemma": "dpd:58773",
+          "headword": "sabba",
+          "gloss": "whole",
+          "grammar": "accusative plural neuter"
+        },
+        {
+          "text": "te",
+          "form": "te",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
+          "grammar": "accusative plural neuter"
+        },
+        {
+          "text": "imesaṃyeva",
+          "form": "imesaṃyeva",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this"
+        },
+        {
+          "text": "catunnaṃ",
+          "form": "catunnaṃ",
+          "status": "known",
+          "lemma": "dpd:25849",
+          "headword": "catu",
+          "gloss": "four",
+          "grammar": "genitive plural neuter"
+        },
+        {
+          "text": "iddhipādānaṃ",
+          "form": "iddhipādānaṃ",
+          "status": "known",
+          "lemma": "dpd:13657",
+          "headword": "iddhipāda",
+          "gloss": "basis for success",
+          "grammar": "genitive plural"
+        },
+        {
+          "text": "bhāvitattā",
+          "form": "bhāvitattā",
+          "status": "name",
+          "lemma": "dpd:49837",
+          "headword": "bhāvitatta",
+          "gloss": "name of a privately awakened Buddha",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "bahulīkatattā.",
+          "form": "bahulīkatattā",
+          "status": "known",
+          "lemma": "dpd:48191",
+          "headword": "bahulīkatatta",
+          "gloss": "fact of having practised often",
+          "grammar": "vocative plural",
+          "new": true
+        }
+      ],
+      "tokens": 23,
+      "known": 22,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s4-sn54.13:16.3",
+      "phase": 2,
+      "unit": 4,
+      "position": 1,
       "segments": [
         "sn54.13:16.3"
       ],
@@ -2786,331 +3554,10 @@
       "occurrences": 4
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s3-sn46.1:1.12",
-      "phase": 2,
-      "unit": 3,
-      "position": 4,
-      "segments": [
-        "sn46.1:1.12"
-      ],
-      "citation": "sn46.1:1.12",
-      "url": "https://suttacentral.net/sn46.1/en/sujato#sn46.1:1.12",
-      "pieces": [
-        {
-          "text": "Upekkhāsambojjhaṅgaṃ",
-          "form": "upekkhāsambojjhaṅgaṃ",
-          "status": "known",
-          "lemma": "dpd:16462",
-          "headword": "upekkhāsambojjhaṅga",
-          "gloss": "equanimity as an element of awakening",
-          "grammar": "accusative singular",
-          "new": true
-        },
-        {
-          "text": "bhāveti",
-          "form": "bhāveti",
-          "status": "known",
-          "lemma": "dpd:49849",
-          "headword": "bhāveti",
-          "gloss": "cultivate",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "vivekanissitaṃ",
-          "form": "vivekanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:69618",
-          "headword": "vivekanissita",
-          "gloss": "based on seclusion",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "virāganissitaṃ",
-          "form": "virāganissitaṃ",
-          "status": "known",
-          "lemma": "dpd:68879",
-          "headword": "virāganissita",
-          "gloss": "based on fading of desire",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "nirodhanissitaṃ",
-          "form": "nirodhanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:38108",
-          "headword": "nirodhanissita",
-          "gloss": "based on ending",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "vossaggapariṇāmiṃ.",
-          "form": "vossaggapariṇāmiṃ",
-          "status": "known",
-          "lemma": "dpd:70644",
-          "headword": "vossaggapariṇāmī",
-          "gloss": "developing into complete relinquishment",
-          "grammar": "vocative singular neuter",
-          "new": true
-        }
-      ],
-      "tokens": 6,
-      "known": 6,
-      "glossed": 0,
-      "occurrences": 19
-    },
-    {
-      "id": "pli-bridge-mn-sn-r2-s3-sn45.77:1.5",
-      "phase": 2,
-      "unit": 3,
-      "position": 5,
-      "segments": [
-        "sn45.77:1.5"
-      ],
-      "citation": "sn45.77:1.5",
-      "url": "https://suttacentral.net/sn45.77/en/sujato#sn45.77:1.5",
-      "pieces": [
-        {
-          "text": "Idha,",
-          "form": "idha",
-          "status": "known",
-          "lemma": "dpd:13688",
-          "headword": "idha",
-          "gloss": "in this teaching"
-        },
-        {
-          "text": "bhikkhave,",
-          "form": "bhikkhave",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "bhikkhu",
-          "form": "bhikkhu",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "sammādiṭṭhiṃ",
-          "form": "sammādiṭṭhiṃ",
-          "status": "known",
-          "lemma": "dpd:60801",
-          "headword": "sammādiṭṭhi",
-          "gloss": "having right view",
-          "grammar": "vocative singular neuter"
-        },
-        {
-          "text": "bhāveti",
-          "form": "bhāveti",
-          "status": "known",
-          "lemma": "dpd:49849",
-          "headword": "bhāveti",
-          "gloss": "cultivate",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "vivekanissitaṃ",
-          "form": "vivekanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:69618",
-          "headword": "vivekanissita",
-          "gloss": "based on seclusion",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "…pe…",
-          "status": "none"
-        },
-        {
-          "text": "sammāsamādhiṃ",
-          "form": "sammāsamādhiṃ",
-          "status": "known",
-          "lemma": "dpd:60841",
-          "headword": "sammāsamādhi",
-          "gloss": "having perfect stability of mind",
-          "grammar": "vocative singular neuter"
-        },
-        {
-          "text": "bhāveti",
-          "form": "bhāveti",
-          "status": "known",
-          "lemma": "dpd:49849",
-          "headword": "bhāveti",
-          "gloss": "cultivate",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "vivekanissitaṃ",
-          "form": "vivekanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:69618",
-          "headword": "vivekanissita",
-          "gloss": "based on seclusion",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "virāganissitaṃ",
-          "form": "virāganissitaṃ",
-          "status": "known",
-          "lemma": "dpd:68879",
-          "headword": "virāganissita",
-          "gloss": "based on fading of desire",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "nirodhanissitaṃ",
-          "form": "nirodhanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:38108",
-          "headword": "nirodhanissita",
-          "gloss": "based on ending",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "vossaggapariṇāmiṃ.",
-          "form": "vossaggapariṇāmiṃ",
-          "status": "known",
-          "lemma": "dpd:70644",
-          "headword": "vossaggapariṇāmī",
-          "gloss": "developing into complete relinquishment",
-          "grammar": "vocative singular neuter",
-          "new": true
-        }
-      ],
-      "tokens": 12,
-      "known": 12,
-      "glossed": 0,
-      "occurrences": 9
-    },
-    {
-      "id": "pli-bridge-mn-sn-r2-s3-sn43.12:10.10",
-      "phase": 2,
-      "unit": 3,
-      "position": 6,
-      "segments": [
-        "sn43.12:10.10"
-      ],
-      "citation": "sn43.12:10.10",
-      "url": "https://suttacentral.net/sn43.12/en/sujato#sn43.12:10.10",
-      "pieces": [
-        {
-          "text": "Upekkhāsambojjhaṅgaṃ",
-          "form": "upekkhāsambojjhaṅgaṃ",
-          "status": "known",
-          "lemma": "dpd:16462",
-          "headword": "upekkhāsambojjhaṅga",
-          "gloss": "equanimity as an element of awakening",
-          "grammar": "accusative singular",
-          "new": true
-        },
-        {
-          "text": "bhāveti",
-          "form": "bhāveti",
-          "status": "known",
-          "lemma": "dpd:49849",
-          "headword": "bhāveti",
-          "gloss": "cultivate",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "vivekanissitaṃ",
-          "form": "vivekanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:69618",
-          "headword": "vivekanissita",
-          "gloss": "based on seclusion",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "virāganissitaṃ",
-          "form": "virāganissitaṃ",
-          "status": "known",
-          "lemma": "dpd:68879",
-          "headword": "virāganissita",
-          "gloss": "based on fading of desire",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "nirodhanissitaṃ",
-          "form": "nirodhanissitaṃ",
-          "status": "known",
-          "lemma": "dpd:38108",
-          "headword": "nirodhanissita",
-          "gloss": "based on ending",
-          "grammar": "accusative singular neuter",
-          "new": true
-        },
-        {
-          "text": "vossaggapariṇāmiṃ.",
-          "form": "vossaggapariṇāmiṃ",
-          "status": "known",
-          "lemma": "dpd:70644",
-          "headword": "vossaggapariṇāmī",
-          "gloss": "developing into complete relinquishment",
-          "grammar": "vocative singular neuter",
-          "new": true
-        },
-        {
-          "text": "Ayaṃ",
-          "form": "ayaṃ",
-          "status": "known",
-          "lemma": "dpd:13779",
-          "headword": "ima",
-          "gloss": "this",
-          "grammar": "nominative singular feminine"
-        },
-        {
-          "text": "vuccati,",
-          "form": "vuccati",
-          "status": "known",
-          "lemma": "dpd:69965",
-          "headword": "vuccati",
-          "gloss": "be said to be",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "bhikkhave,",
-          "form": "bhikkhave",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "asaṅkhatagāmimaggo",
-          "form": "asaṅkhatagāmimaggo",
-          "status": "gloss",
-          "lemma": "dpd:9321",
-          "headword": "asaṅkhatagāmimagga",
-          "gloss": "path going to the unconditioned",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "…pe….",
-          "status": "none"
-        }
-      ],
-      "tokens": 10,
-      "known": 9,
-      "glossed": 1,
-      "occurrences": 1
-    },
-    {
       "id": "pli-bridge-mn-sn-r2-s4-sn54.13:17.6",
       "phase": 2,
       "unit": 4,
-      "position": 1,
+      "position": 2,
       "segments": [
         "sn54.13:17.6"
       ],
@@ -3283,7 +3730,7 @@
       "id": "pli-bridge-mn-sn-r2-s4-sn35.30:1.6",
       "phase": 2,
       "unit": 4,
-      "position": 2,
+      "position": 3,
       "segments": [
         "sn35.30:1.6"
       ],
@@ -3416,7 +3863,7 @@
       "id": "pli-bridge-mn-sn-r2-s4-sn35.30:1.16",
       "phase": 2,
       "unit": 4,
-      "position": 3,
+      "position": 4,
       "segments": [
         "sn35.30:1.16"
       ],
@@ -3549,7 +3996,7 @@
       "id": "pli-bridge-mn-sn-r2-s4-sn35.90:1.6",
       "phase": 2,
       "unit": 4,
-      "position": 4,
+      "position": 5,
       "segments": [
         "sn35.90:1.6"
       ],
@@ -3682,7 +4129,7 @@
       "id": "pli-bridge-mn-sn-r2-s4-sn35.234:4.3",
       "phase": 2,
       "unit": 4,
-      "position": 5,
+      "position": 6,
       "segments": [
         "sn35.234:4.3"
       ],
@@ -3896,241 +4343,6 @@
           "lemma": "dpd:25770",
           "headword": "cakkhuviññāṇa",
           "gloss": "seeing",
-          "grammar": "vocative singular",
-          "new": true
-        },
-        {
-          "text": "paññāyethā”ti?",
-          "form": "paññāyethāti",
-          "status": "known",
-          "lemma": "dpd:40076",
-          "headword": "paññāyati",
-          "gloss": "happen"
-        }
-      ],
-      "tokens": 23,
-      "known": 21,
-      "glossed": 2,
-      "occurrences": 1
-    },
-    {
-      "id": "pli-bridge-mn-sn-r2-s4-sn35.234:6.3",
-      "phase": 2,
-      "unit": 4,
-      "position": 6,
-      "segments": [
-        "sn35.234:6.3"
-      ],
-      "citation": "sn35.234:6.3",
-      "url": "https://suttacentral.net/sn35.234/en/sujato#sn35.234:6.3",
-      "pieces": [
-        {
-          "text": "“Yo",
-          "form": "yo",
-          "status": "known",
-          "lemma": "dpd:53444",
-          "headword": "ya",
-          "gloss": "whoever",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "cāvuso,",
-          "form": "cāvuso",
-          "status": "known",
-          "lemma": "dpd:26506",
-          "headword": "cāvuso",
-          "gloss": "and friend"
-        },
-        {
-          "text": "hetu,",
-          "form": "hetu",
-          "status": "known",
-          "lemma": "dpd:71436",
-          "headword": "hetu",
-          "gloss": "root-cause",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "yo",
-          "form": "yo",
-          "status": "known",
-          "lemma": "dpd:53444",
-          "headword": "ya",
-          "gloss": "whoever",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "ca",
-          "form": "ca",
-          "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "paccayo",
-          "form": "paccayo",
-          "status": "name",
-          "lemma": "dpd:76343",
-          "headword": "paccaya",
-          "gloss": "name of an arahant monk",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "manoviññāṇassa",
-          "form": "manoviññāṇassa",
-          "status": "known",
-          "lemma": "dpd:51304",
-          "headword": "manoviññāṇa",
-          "gloss": "thinking and knowing",
-          "grammar": "genitive singular",
-          "new": true
-        },
-        {
-          "text": "uppādāya,",
-          "form": "uppādāya",
-          "status": "known",
-          "lemma": "dpd:16654",
-          "headword": "uppāda",
-          "gloss": "sudden event",
-          "grammar": "dative singular"
-        },
-        {
-          "text": "so",
-          "form": "so",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "ca",
-          "form": "ca",
-          "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "hetu,",
-          "form": "hetu",
-          "status": "known",
-          "lemma": "dpd:71436",
-          "headword": "hetu",
-          "gloss": "root-cause",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "so",
-          "form": "so",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "ca",
-          "form": "ca",
-          "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "paccayo",
-          "form": "paccayo",
-          "status": "name",
-          "lemma": "dpd:76343",
-          "headword": "paccaya",
-          "gloss": "name of an arahant monk",
-          "grammar": "nominative singular"
-        },
-        {
-          "text": "sabbena",
-          "form": "sabbena",
-          "status": "known",
-          "lemma": "dpd:58773",
-          "headword": "sabba",
-          "gloss": "whole",
-          "grammar": "instrumental singular neuter"
-        },
-        {
-          "text": "sabbaṃ",
-          "form": "sabbaṃ",
-          "status": "known",
-          "lemma": "dpd:58773",
-          "headword": "sabba",
-          "gloss": "whole",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "sabbathā",
-          "form": "sabbathā",
-          "status": "gloss",
-          "lemma": "dpd:58852",
-          "headword": "sabbathā",
-          "gloss": "in every way"
-        },
-        {
-          "text": "sabbaṃ",
-          "form": "sabbaṃ",
-          "status": "known",
-          "lemma": "dpd:58773",
-          "headword": "sabba",
-          "gloss": "whole",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "aparisesaṃ",
-          "form": "aparisesaṃ",
-          "status": "gloss",
-          "lemma": "dpd:6440",
-          "headword": "aparisesa",
-          "gloss": "without remainder",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "nirujjheyya,",
-          "form": "nirujjheyya",
-          "status": "known",
-          "lemma": "dpd:38062",
-          "headword": "nirujjhati",
-          "gloss": "dissolve",
-          "grammar": "3rd person singular optative"
-        },
-        {
-          "text": "api",
-          "form": "api",
-          "status": "known",
-          "lemma": "dpd:6663",
-          "headword": "api",
-          "gloss": "too"
-        },
-        {
-          "text": "nu",
-          "form": "nu",
-          "status": "known",
-          "lemma": "dpd:38666",
-          "headword": "nu",
-          "gloss": "was I?"
-        },
-        {
-          "text": "kho",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
-        },
-        {
-          "text": "manoviññāṇaṃ",
-          "form": "manoviññāṇaṃ",
-          "status": "known",
-          "lemma": "dpd:51304",
-          "headword": "manoviññāṇa",
-          "gloss": "thinking and knowing",
           "grammar": "vocative singular",
           "new": true
         },
@@ -6102,10 +6314,267 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s6-sn55.13:5.1",
+      "id": "pli-bridge-mn-sn-r2-s6-sn41.2:2.1",
       "phase": 2,
       "unit": 6,
       "position": 2,
+      "segments": [
+        "sn41.2:2.1",
+        "sn41.2:2.2"
+      ],
+      "citation": "sn41.2:2.1–2.2",
+      "url": "https://suttacentral.net/sn41.2/en/sujato#sn41.2:2.1",
+      "pieces": [
+        {
+          "text": "Atha",
+          "form": "atha",
+          "status": "known",
+          "lemma": "dpd:2795",
+          "headword": "atha",
+          "gloss": "but"
+        },
+        {
+          "text": "kho",
+          "form": "kho",
+          "status": "known",
+          "lemma": "dpd:23967",
+          "headword": "kho",
+          "gloss": "and now"
+        },
+        {
+          "text": "citto",
+          "form": "citto",
+          "status": "known",
+          "lemma": "dpd:26558",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "gahapati",
+          "form": "gahapati",
+          "status": "known",
+          "lemma": "dpd:24654",
+          "headword": "gahapati",
+          "gloss": "householder",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "yena",
+          "form": "yena",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "therā",
+          "form": "therā",
+          "status": "known",
+          "lemma": "dpd:31612",
+          "headword": "thera",
+          "gloss": "firm",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "bhikkhū",
+          "form": "bhikkhū",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "tenupasaṅkami;",
+          "form": "tenupasaṅkami",
+          "status": "known",
+          "lemma": "dpd:31236",
+          "headword": "tenupasaṅkami",
+          "gloss": "approached there",
+          "grammar": "2nd person singular aorist"
+        },
+        {
+          "text": "upasaṅkamitvā",
+          "form": "upasaṅkamitvā",
+          "status": "known",
+          "lemma": "dpd:16087",
+          "headword": "upasaṅkamati",
+          "gloss": "approach",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "there",
+          "form": "there",
+          "status": "known",
+          "lemma": "dpd:31612",
+          "headword": "thera",
+          "gloss": "firm",
+          "grammar": "vocative singular feminine"
+        },
+        {
+          "text": "bhikkhū",
+          "form": "bhikkhū",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "abhivādetvā",
+          "form": "abhivādetvā",
+          "status": "known",
+          "lemma": "dpd:8333",
+          "headword": "abhivādeti",
+          "gloss": "bow down",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ekamantaṃ",
+          "form": "ekamantaṃ",
+          "status": "gloss",
+          "lemma": "dpd:76684",
+          "headword": "ekamantaṃ",
+          "gloss": "solely"
+        },
+        {
+          "text": "nisīdi.",
+          "form": "nisīdi",
+          "status": "known",
+          "lemma": "dpd:88824",
+          "headword": "nisīdati",
+          "gloss": "sit down",
+          "grammar": "2nd person singular aorist"
+        },
+        {
+          "text": "Ekamantaṃ",
+          "form": "ekamantaṃ",
+          "status": "gloss",
+          "lemma": "dpd:76684",
+          "headword": "ekamantaṃ",
+          "gloss": "solely"
+        },
+        {
+          "text": "nisinno",
+          "form": "nisinno",
+          "status": "known",
+          "lemma": "dpd:88824",
+          "headword": "nisīdati",
+          "gloss": "sit down",
+          "grammar": "nominative singular masculine past participle"
+        },
+        {
+          "text": "kho",
+          "form": "kho",
+          "status": "known",
+          "lemma": "dpd:23967",
+          "headword": "kho",
+          "gloss": "and now"
+        },
+        {
+          "text": "citto",
+          "form": "citto",
+          "status": "known",
+          "lemma": "dpd:26558",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "gahapati",
+          "form": "gahapati",
+          "status": "known",
+          "lemma": "dpd:24654",
+          "headword": "gahapati",
+          "gloss": "householder",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "āyasmantaṃ",
+          "form": "āyasmantaṃ",
+          "status": "known",
+          "lemma": "dpd:12242",
+          "headword": "āyasmant",
+          "gloss": "venerable",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "theraṃ",
+          "form": "theraṃ",
+          "status": "known",
+          "lemma": "dpd:31612",
+          "headword": "thera",
+          "gloss": "firm",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "etadavoca:",
+          "form": "etadavoca",
+          "status": "known",
+          "lemma": "dpd:17868",
+          "headword": "etadavoca",
+          "gloss": "said this",
+          "grammar": "3rd person singular aorist middle (reflexive)"
+        },
+        {
+          "text": "“‘dhātunānattaṃ,",
+          "form": "dhātunānattaṃ",
+          "status": "known",
+          "lemma": "dpd:35053",
+          "headword": "dhātunānatta",
+          "gloss": "diversity of the states",
+          "grammar": "vocative singular",
+          "new": true
+        },
+        {
+          "text": "dhātunānattan’ti,",
+          "form": "dhātunānattanti",
+          "status": "known",
+          "lemma": "dpd:35053",
+          "headword": "dhātunānatta",
+          "gloss": "diversity of the states",
+          "new": true
+        },
+        {
+          "text": "bhante",
+          "form": "bhante",
+          "status": "known",
+          "lemma": "dpd:49552",
+          "headword": "bhavant",
+          "gloss": "master",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "thera,",
+          "form": "thera",
+          "status": "known",
+          "lemma": "dpd:31612",
+          "headword": "thera",
+          "gloss": "firm",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "vuccati.",
+          "form": "vuccati",
+          "status": "known",
+          "lemma": "dpd:69965",
+          "headword": "vuccati",
+          "gloss": "be said to be",
+          "grammar": "3rd person singular present"
+        }
+      ],
+      "tokens": 27,
+      "known": 25,
+      "glossed": 2,
+      "occurrences": 2
+    },
+    {
+      "id": "pli-bridge-mn-sn-r2-s6-sn55.13:5.1",
+      "phase": 2,
+      "unit": 6,
+      "position": 3,
       "segments": [
         "sn55.13:5.1",
         "sn55.13:5.2"
@@ -6509,7 +6978,7 @@
       "id": "pli-bridge-mn-sn-r2-s6-sn46.56:4.4",
       "phase": 2,
       "unit": 6,
-      "position": 3,
+      "position": 4,
       "segments": [
         "sn46.56:4.4",
         "sn46.56:4.5"
@@ -6680,238 +7149,6 @@
       "tokens": 18,
       "known": 17,
       "glossed": 1,
-      "occurrences": 1
-    },
-    {
-      "id": "pli-bridge-mn-sn-r2-s6-sn47.51-62:2.5",
-      "phase": 2,
-      "unit": 6,
-      "position": 4,
-      "segments": [
-        "sn47.51-62:2.5",
-        "sn47.51-62:2.6"
-      ],
-      "citation": "sn47.51-62:2.5–2.6",
-      "url": "https://suttacentral.net/sn47.51-62/en/sujato#sn47.51-62:2.5",
-      "pieces": [
-        {
-          "text": "Dhammesu",
-          "form": "dhammesu",
-          "status": "known",
-          "lemma": "dpd:35000",
-          "headword": "dhammesu",
-          "gloss": "among doctrines grasped after evaluation"
-        },
-        {
-          "text": "dhammānupassī",
-          "form": "dhammānupassī",
-          "status": "known",
-          "lemma": "dpd:34955",
-          "headword": "dhammānupassī",
-          "gloss": "observing phenomena",
-          "grammar": "vocative plural neuter",
-          "new": true
-        },
-        {
-          "text": "viharati",
-          "form": "viharati",
-          "status": "known",
-          "lemma": "dpd:69662",
-          "headword": "viharati",
-          "gloss": "stay",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "ātāpī",
-          "form": "ātāpī",
-          "status": "known",
-          "lemma": "dpd:11470",
-          "headword": "ātāpī",
-          "gloss": "avid",
-          "grammar": "vocative plural neuter"
-        },
-        {
-          "text": "sampajāno",
-          "form": "sampajāno",
-          "status": "known",
-          "lemma": "dpd:60224",
-          "headword": "sampajāna",
-          "gloss": "clearly aware",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "satimā,",
-          "form": "satimā",
-          "status": "known",
-          "lemma": "dpd:57642",
-          "headword": "satimant",
-          "gloss": "having a good memory",
-          "grammar": "vocative singular masculine"
-        },
-        {
-          "text": "vineyya",
-          "form": "vineyya",
-          "status": "known",
-          "lemma": "dpd:78623",
-          "headword": "vineti",
-          "gloss": "remove",
-          "grammar": "vocative singular neuter future passive participle"
-        },
-        {
-          "text": "loke",
-          "form": "loke",
-          "status": "known",
-          "lemma": "dpd:55975",
-          "headword": "loka",
-          "gloss": "world of experience",
-          "grammar": "locative singular"
-        },
-        {
-          "text": "abhijjhādomanassaṃ.",
-          "form": "abhijjhādomanassaṃ",
-          "status": "known",
-          "lemma": "dpd:7658",
-          "headword": "abhijjhādomanassa",
-          "gloss": "covetousness and depression",
-          "grammar": "accusative singular"
-        },
-        {
-          "text": "Evaṃ",
-          "form": "evaṃ",
-          "status": "known",
-          "lemma": "dpd:18135",
-          "headword": "evaṃ",
-          "gloss": "yes!"
-        },
-        {
-          "text": "kho,",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23967",
-          "headword": "kho",
-          "gloss": "and now"
-        },
-        {
-          "text": "bhikkhave,",
-          "form": "bhikkhave",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "bhikkhu",
-          "form": "bhikkhu",
-          "status": "known",
-          "lemma": "dpd:49885",
-          "headword": "bhikkhu",
-          "gloss": "monk",
-          "grammar": "vocative singular"
-        },
-        {
-          "text": "cattāro",
-          "form": "cattāro",
-          "status": "known",
-          "lemma": "dpd:25849",
-          "headword": "catu",
-          "gloss": "four",
-          "grammar": "accusative plural masculine"
-        },
-        {
-          "text": "satipaṭṭhāne",
-          "form": "satipaṭṭhāne",
-          "status": "known",
-          "lemma": "dpd:57626",
-          "headword": "satipaṭṭhāna",
-          "gloss": "attending mindfully",
-          "grammar": "locative singular"
-        },
-        {
-          "text": "bhāvento",
-          "form": "bhāvento",
-          "status": "known",
-          "lemma": "dpd:49849",
-          "headword": "bhāveti",
-          "gloss": "cultivate",
-          "grammar": "vocative plural neuter present participle"
-        },
-        {
-          "text": "cattāro",
-          "form": "cattāro",
-          "status": "known",
-          "lemma": "dpd:25849",
-          "headword": "catu",
-          "gloss": "four",
-          "grammar": "accusative plural masculine"
-        },
-        {
-          "text": "satipaṭṭhāne",
-          "form": "satipaṭṭhāne",
-          "status": "known",
-          "lemma": "dpd:57626",
-          "headword": "satipaṭṭhāna",
-          "gloss": "attending mindfully",
-          "grammar": "locative singular"
-        },
-        {
-          "text": "bahulīkaronto",
-          "form": "bahulīkaronto",
-          "status": "known",
-          "lemma": "dpd:48195",
-          "headword": "bahulīkaroti",
-          "gloss": "practice often",
-          "grammar": "nominative plural masculine present participle"
-        },
-        {
-          "text": "nibbānaninno",
-          "form": "nibbānaninno",
-          "status": "known",
-          "lemma": "dpd:37580",
-          "headword": "nibbānaninna",
-          "gloss": "slanting to Nibbāna",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "hoti",
-          "form": "hoti",
-          "status": "known",
-          "lemma": "dpd:71485",
-          "headword": "hoti",
-          "gloss": "be",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "nibbānapoṇo",
-          "form": "nibbānapoṇo",
-          "status": "known",
-          "lemma": "dpd:37592",
-          "headword": "nibbānapoṇa",
-          "gloss": "sloping to Nibbāna",
-          "grammar": "nominative singular masculine"
-        },
-        {
-          "text": "nibbānapabbhāro”ti",
-          "form": "nibbānapabbhāroti",
-          "status": "known",
-          "lemma": "dpd:37586",
-          "headword": "nibbānapabbhāra",
-          "gloss": "slanting to Nibbāna"
-        },
-        {
-          "text": "vitthāretabbaṃ.",
-          "form": "vitthāretabbaṃ",
-          "status": "known",
-          "lemma": "dpd:67944",
-          "headword": "vitthāreti",
-          "gloss": "spread out, explains, expands",
-          "grammar": "accusative singular neuter future passive participle",
-          "new": true
-        }
-      ],
-      "tokens": 24,
-      "known": 24,
-      "glossed": 0,
       "occurrences": 1
     },
     {
@@ -8269,19 +8506,128 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s7-sn35.31:1.17",
+      "id": "pli-bridge-mn-sn-r2-s7-sn35.25:1.7",
       "phase": 2,
       "unit": 7,
       "position": 5,
       "segments": [
-        "sn35.31:1.17",
-        "sn35.31:1.18"
+        "sn35.25:1.7",
+        "sn35.25:1.8"
       ],
-      "citation": "sn35.31:1.17–1.18",
-      "url": "https://suttacentral.net/sn35.31/en/sujato#sn35.31:1.17",
+      "citation": "sn35.25:1.7–1.8",
+      "url": "https://suttacentral.net/sn35.25/en/sujato#sn35.25:1.7",
       "pieces": [
         {
-          "text": "Manoviññāṇaṃ",
+          "text": "Kāyo",
+          "form": "kāyo",
+          "status": "known",
+          "lemma": "dpd:19159",
+          "headword": "ka",
+          "gloss": "who?; what?",
+          "grammar": "accusative plural feminine"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "pariññā",
+          "form": "pariññā",
+          "status": "known",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbo",
+          "form": "pahātabbo",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "…",
+          "status": "none"
+        },
+        {
+          "text": "mano",
+          "form": "mano",
+          "status": "known",
+          "lemma": "dpd:51099",
+          "headword": "manas",
+          "gloss": "mind",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "pariññā",
+          "form": "pariññā",
+          "status": "known",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbo,",
+          "form": "pahātabbo",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "dhammā",
+          "form": "dhammā",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "vocative singular neuter"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "pariññā",
+          "form": "pariññā",
+          "status": "known",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbā,",
+          "form": "pahātabbā",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "vocative singular neuter future passive participle"
+        },
+        {
+          "text": "manoviññāṇaṃ",
           "form": "manoviññāṇaṃ",
           "status": "known",
           "lemma": "dpd:51304",
@@ -8290,51 +8636,69 @@
           "grammar": "vocative singular"
         },
         {
-          "text": "na",
-          "form": "na",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "maññati,",
-          "form": "maññati",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
         },
         {
-          "text": "manosamphassaṃ",
-          "form": "manosamphassaṃ",
+          "text": "pahātabbaṃ,",
+          "form": "pahātabbaṃ",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "accusative singular neuter future passive participle"
+        },
+        {
+          "text": "manosamphasso",
+          "form": "manosamphasso",
           "status": "known",
           "lemma": "dpd:51289",
           "headword": "manosamphassa",
           "gloss": "contact with the mind",
-          "grammar": "accusative singular",
+          "grammar": "nominative singular",
           "new": true
         },
         {
-          "text": "na",
-          "form": "na",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "maññati.",
-          "form": "maññati",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
         },
         {
-          "text": "Yampidaṃ",
+          "text": "pahātabbo,",
+          "form": "pahātabbo",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "yampidaṃ",
           "form": "yampidaṃ",
           "status": "gloss",
           "lemma": "dpd:53803",
@@ -8427,269 +8791,383 @@
           "gloss": "that"
         },
         {
-          "text": "na",
-          "form": "na",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "maññati,",
-          "form": "maññati",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
         },
         {
-          "text": "tasmimpi",
-          "form": "tasmimpi",
+          "text": "pahātabbaṃ.",
+          "form": "pahātabbaṃ",
           "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that"
-        },
-        {
-          "text": "na",
-          "form": "na",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "maññati,",
-          "form": "maññati",
-          "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "tatopi",
-          "form": "tatopi",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that"
-        },
-        {
-          "text": "na",
-          "form": "na",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "maññati,",
-          "form": "maññati",
-          "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
-        },
-        {
-          "text": "taṃ",
-          "form": "taṃ",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "meti",
-          "form": "meti",
-          "status": "known",
-          "lemma": "dpd:10868",
-          "headword": "ahaṃ",
-          "gloss": "I"
-        },
-        {
-          "text": "na",
-          "form": "na",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "maññati.",
-          "form": "maññati",
-          "status": "known",
-          "lemma": "dpd:50809",
-          "headword": "maññati",
-          "gloss": "consider",
-          "grammar": "3rd person singular present"
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "accusative singular neuter future passive participle"
         }
       ],
-      "tokens": 29,
-      "known": 27,
+      "tokens": 34,
+      "known": 32,
       "glossed": 2,
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-sn-r2-s7-sn3.18:9.3",
+      "id": "pli-bridge-mn-sn-r2-s7-sn35.25:1.8",
       "phase": 2,
       "unit": 7,
       "position": 6,
       "segments": [
-        "sn3.18:9.3",
-        "sn3.18:10.1"
+        "sn35.25:1.8",
+        "sn35.25:1.9"
       ],
-      "citation": "sn3.18:9.3–10.1",
-      "url": "https://suttacentral.net/sn3.18/en/sujato#sn3.18:9.3",
+      "citation": "sn35.25:1.8–1.9",
+      "url": "https://suttacentral.net/sn35.25/en/sujato#sn35.25:1.8",
       "pieces": [
         {
-          "text": "Handa",
-          "form": "handa",
+          "text": "Mano",
+          "form": "mano",
           "status": "known",
-          "lemma": "dpd:70990",
-          "headword": "handa",
-          "gloss": "come on!"
+          "lemma": "dpd:51099",
+          "headword": "manas",
+          "gloss": "mind",
+          "grammar": "accusative singular"
         },
         {
-          "text": "mayampi",
-          "form": "mayampi",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:10868",
-          "headword": "ahaṃ",
-          "gloss": "I"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "appamattā",
-          "form": "appamattā",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:74969",
-          "headword": "appamatta",
-          "gloss": "wary",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbo,",
+          "form": "pahātabbo",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "dhammā",
+          "form": "dhammā",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
           "grammar": "vocative singular neuter"
         },
         {
-          "text": "viharāma,",
-          "form": "viharāma",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:69662",
-          "headword": "viharati",
-          "gloss": "stay",
-          "grammar": "1st person plural imperative"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "appamādaṃ",
-          "form": "appamādaṃ",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:6981",
-          "headword": "appamāda",
-          "gloss": "alertness",
-          "grammar": "accusative singular",
-          "new": true
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
         },
         {
-          "text": "upanissāyā’ti.",
-          "form": "upanissāyāti",
+          "text": "pahātabbā,",
+          "form": "pahātabbā",
           "status": "known",
-          "lemma": "dpd:15822",
-          "headword": "upanissāya",
-          "gloss": "nearby"
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "vocative singular neuter future passive participle"
         },
         {
-          "text": "Appamattassa",
-          "form": "appamattassa",
+          "text": "manoviññāṇaṃ",
+          "form": "manoviññāṇaṃ",
           "status": "known",
-          "lemma": "dpd:74969",
-          "headword": "appamatta",
-          "gloss": "wary",
-          "grammar": "genitive singular neuter"
-        },
-        {
-          "text": "te,",
-          "form": "te",
-          "status": "known",
-          "lemma": "dpd:29188",
-          "headword": "ta",
-          "gloss": "that",
-          "grammar": "accusative plural neuter"
-        },
-        {
-          "text": "mahārāja,",
-          "form": "mahārāja",
-          "status": "known",
-          "lemma": "dpd:51909",
-          "headword": "mahārāja",
-          "gloss": "great king",
+          "lemma": "dpd:51304",
+          "headword": "manoviññāṇa",
+          "gloss": "thinking and knowing",
           "grammar": "vocative singular"
         },
         {
-          "text": "viharato",
-          "form": "viharato",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:69662",
-          "headword": "viharati",
-          "gloss": "stay",
-          "grammar": "genitive singular neuter present participle"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "appamādaṃ",
-          "form": "appamādaṃ",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:6981",
-          "headword": "appamāda",
-          "gloss": "alertness",
-          "grammar": "accusative singular",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbaṃ,",
+          "form": "pahātabbaṃ",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "accusative singular neuter future passive participle"
+        },
+        {
+          "text": "manosamphasso",
+          "form": "manosamphasso",
+          "status": "known",
+          "lemma": "dpd:51289",
+          "headword": "manosamphassa",
+          "gloss": "contact with the mind",
+          "grammar": "nominative singular",
           "new": true
         },
         {
-          "text": "upanissāya,",
-          "form": "upanissāya",
+          "text": "abhiññā",
+          "form": "abhiññā",
           "status": "known",
-          "lemma": "dpd:15822",
-          "headword": "upanissāya",
-          "gloss": "nearby"
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
         },
         {
-          "text": "khattiyānampi",
-          "form": "khattiyānampi",
+          "text": "pariññā",
+          "form": "pariññā",
           "status": "known",
-          "lemma": "dpd:23382",
-          "headword": "khattiya",
-          "gloss": "prince"
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
         },
         {
-          "text": "anuyantānaṃ",
-          "form": "anuyantānaṃ",
+          "text": "pahātabbo,",
+          "form": "pahātabbo",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "yampidaṃ",
+          "form": "yampidaṃ",
           "status": "gloss",
-          "lemma": "dpd:82982",
-          "headword": "anuyāti",
-          "gloss": "follow",
-          "grammar": "genitive plural neuter present participle"
+          "lemma": "dpd:53803",
+          "headword": "yampidaṃ",
+          "gloss": "anything"
         },
         {
-          "text": "evaṃ",
-          "form": "evaṃ",
-          "status": "known",
-          "lemma": "dpd:18135",
-          "headword": "evaṃ",
-          "gloss": "yes!"
+          "text": "manosamphassapaccayā",
+          "form": "manosamphassapaccayā",
+          "status": "gloss",
+          "lemma": "dpd:51294",
+          "headword": "manosamphassapaccayā",
+          "gloss": "dependent on contact with the mind"
         },
         {
-          "text": "bhavissati:",
-          "form": "bhavissati",
+          "text": "uppajjati",
+          "form": "uppajjati",
           "status": "known",
-          "lemma": "dpd:49535",
-          "headword": "bhavati",
-          "gloss": "exist",
-          "grammar": "3rd person singular future"
+          "lemma": "dpd:16538",
+          "headword": "uppajjati",
+          "gloss": "be tenable",
+          "grammar": "3rd person singular present"
+        },
+        {
+          "text": "vedayitaṃ",
+          "form": "vedayitaṃ",
+          "status": "known",
+          "lemma": "dpd:70307",
+          "headword": "vedayita",
+          "gloss": "which is felt",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "sukhaṃ",
+          "form": "sukhaṃ",
+          "status": "known",
+          "lemma": "dpd:89694",
+          "headword": "sukha",
+          "gloss": "happiness",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "dukkhaṃ",
+          "form": "dukkhaṃ",
+          "status": "known",
+          "lemma": "dpd:32876",
+          "headword": "dukkha",
+          "gloss": "painful",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "adukkhamasukhaṃ",
+          "form": "adukkhamasukhaṃ",
+          "status": "known",
+          "lemma": "dpd:2911",
+          "headword": "adukkhamasukha",
+          "gloss": "neutral sensation",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "tampi",
+          "form": "tampi",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "pariññā",
+          "form": "pariññā",
+          "status": "known",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahātabbaṃ.",
+          "form": "pahātabbaṃ",
+          "status": "known",
+          "lemma": "dpd:39683",
+          "headword": "pajahati",
+          "gloss": "give up",
+          "grammar": "accusative singular neuter future passive participle"
+        },
+        {
+          "text": "Ayaṃ",
+          "form": "ayaṃ",
+          "status": "known",
+          "lemma": "dpd:13779",
+          "headword": "ima",
+          "gloss": "this",
+          "grammar": "nominative singular feminine"
+        },
+        {
+          "text": "kho,",
+          "form": "kho",
+          "status": "known",
+          "lemma": "dpd:23967",
+          "headword": "kho",
+          "gloss": "and now"
+        },
+        {
+          "text": "bhikkhave,",
+          "form": "bhikkhave",
+          "status": "known",
+          "lemma": "dpd:49885",
+          "headword": "bhikkhu",
+          "gloss": "monk",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "sabbaṃ",
+          "form": "sabbaṃ",
+          "status": "known",
+          "lemma": "dpd:58773",
+          "headword": "sabba",
+          "gloss": "whole",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "abhiññā",
+          "form": "abhiññā",
+          "status": "known",
+          "lemma": "dpd:7640",
+          "headword": "abhijānāti",
+          "grammar": "gerund"
+        },
+        {
+          "text": "pariññā",
+          "form": "pariññā",
+          "status": "known",
+          "lemma": "dpd:43401",
+          "headword": "pariññā",
+          "gloss": "complete comprehension",
+          "grammar": "vocative plural"
+        },
+        {
+          "text": "pahānāya",
+          "form": "pahānāya",
+          "status": "known",
+          "lemma": "dpd:45077",
+          "headword": "pahāna",
+          "gloss": "giving up",
+          "grammar": "dative singular"
+        },
+        {
+          "text": "dhammo”ti.",
+          "form": "dhammoti",
+          "status": "known",
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing"
         }
       ],
-      "tokens": 16,
-      "known": 15,
-      "glossed": 1,
-      "occurrences": 4
+      "tokens": 38,
+      "known": 36,
+      "glossed": 2,
+      "occurrences": 1
     },
     {
       "id": "pli-bridge-mn-sn-r2-s8-sn22.82:4.3",
@@ -9171,9 +9649,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34635",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular neuter"
         },
         {
           "text": "suṇāti,",
@@ -9802,10 +10281,10 @@
           "text": "attaṃ",
           "form": "attaṃ",
           "status": "known",
-          "lemma": "dpd:89702",
-          "headword": "atta",
-          "gloss": "body",
-          "grammar": "accusative singular"
+          "lemma": "dpd:11499",
+          "headword": "ādadāti",
+          "gloss": "take",
+          "grammar": "accusative singular neuter past participle"
         },
         {
           "text": "vā",
@@ -10220,73 +10699,73 @@
     {
       "phase": 2,
       "unit": 0,
-      "lemmas_known": 639,
-      "token_share": 0.6415261161480803,
-      "readable_segments": 1993,
+      "lemmas_known": 636,
+      "token_share": 0.6484059538423281,
+      "readable_segments": 2091,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 1,
-      "lemmas_known": 654,
-      "token_share": 0.6576224891355403,
-      "readable_segments": 2222,
+      "lemmas_known": 651,
+      "token_share": 0.6650075587430777,
+      "readable_segments": 2341,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 2,
-      "lemmas_known": 669,
-      "token_share": 0.666286427023592,
-      "readable_segments": 2350,
+      "lemmas_known": 666,
+      "token_share": 0.6733991450528717,
+      "readable_segments": 2460,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 3,
-      "lemmas_known": 684,
-      "token_share": 0.673545188652807,
-      "readable_segments": 2467,
+      "lemmas_known": 681,
+      "token_share": 0.681277605200731,
+      "readable_segments": 2597,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 4,
-      "lemmas_known": 699,
-      "token_share": 0.6798526933202815,
-      "readable_segments": 2565,
+      "lemmas_known": 696,
+      "token_share": 0.6871667146900126,
+      "readable_segments": 2697,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 5,
-      "lemmas_known": 714,
-      "token_share": 0.6852444651449187,
-      "readable_segments": 2698,
+      "lemmas_known": 711,
+      "token_share": 0.6925584865146498,
+      "readable_segments": 2839,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 6,
-      "lemmas_known": 729,
-      "token_share": 0.6899968028292988,
-      "readable_segments": 2760,
+      "lemmas_known": 726,
+      "token_share": 0.6972792472044492,
+      "readable_segments": 2907,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 7,
-      "lemmas_known": 744,
-      "token_share": 0.6941610189896151,
-      "readable_segments": 2843,
+      "lemmas_known": 741,
+      "token_share": 0.7011395347919274,
+      "readable_segments": 3003,
       "segments": 20981
     },
     {
       "phase": 2,
       "unit": 8,
-      "lemmas_known": 759,
-      "token_share": 0.6978831572258032,
-      "readable_segments": 2905,
+      "lemmas_known": 756,
+      "token_share": 0.7048616730281154,
+      "readable_segments": 3074,
       "segments": 20981
     }
   ],
@@ -10370,6 +10849,14 @@
           "reading": true
         },
         {
+          "count": 59.0,
+          "gloss": "craving",
+          "headword": "taṇhā",
+          "lemma": "dpd:29346",
+          "pos": "noun",
+          "reading": true
+        },
+        {
           "count": 173.0,
           "gloss": "element of awakening",
           "headword": "bojjhaṅga",
@@ -10382,6 +10869,14 @@
           "gloss": "desire",
           "headword": "rāga",
           "lemma": "dpd:54789",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 111.0,
+          "gloss": "arising",
+          "headword": "uppāda",
+          "lemma": "dpd:16653",
           "pos": "noun",
           "reading": true
         },
@@ -10400,7 +10895,15 @@
           "lemma": "dpd:48500",
           "pos": "verb",
           "reading": true
-        },
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "New words 2",
+      "explain": "15 more words of the Saṃyutta, chosen for the passages they open up.",
+      "follows": null,
+      "words": [
         {
           "count": 202.0,
           "gloss": "which is felt",
@@ -10414,22 +10917,6 @@
           "gloss": "attending mindfully",
           "headword": "satipaṭṭhāna",
           "lemma": "dpd:57625",
-          "pos": "noun",
-          "reading": true
-        }
-      ]
-    },
-    {
-      "number": 2,
-      "title": "New words 2",
-      "explain": "15 more words of the Saṃyutta, chosen for the passages they open up.",
-      "follows": null,
-      "words": [
-        {
-          "count": 192.0,
-          "gloss": "covetousness and depression",
-          "headword": "abhijjhādomanassa",
-          "lemma": "dpd:7658",
           "pos": "noun",
           "reading": true
         },
@@ -10536,14 +11023,6 @@
           "lemma": "dpd:4922",
           "pos": "adjective",
           "reading": true
-        },
-        {
-          "count": 137.0,
-          "gloss": "chief",
-          "headword": "gāmaṇi",
-          "lemma": "dpd:24765",
-          "pos": "noun",
-          "reading": true
         }
       ]
     },
@@ -10553,6 +11032,14 @@
       "explain": "15 more words of the Saṃyutta, chosen for the passages they open up.",
       "follows": null,
       "words": [
+        {
+          "count": 137.0,
+          "gloss": "chief",
+          "headword": "gāmaṇi",
+          "lemma": "dpd:24765",
+          "pos": "noun",
+          "reading": true
+        },
         {
           "count": 136.0,
           "gloss": "ninth",
@@ -10664,14 +11151,6 @@
           "lemma": "dpd:70644",
           "pos": "adjective",
           "reading": true
-        },
-        {
-          "count": 116.0,
-          "gloss": "equanimity as an element of awakening",
-          "headword": "upekkhāsambojjhaṅga",
-          "lemma": "dpd:16462",
-          "pos": "noun",
-          "reading": true
         }
       ]
     },
@@ -10681,6 +11160,14 @@
       "explain": "15 more words of the Saṃyutta, chosen for the passages they open up.",
       "follows": null,
       "words": [
+        {
+          "count": 116.0,
+          "gloss": "equanimity as an element of awakening",
+          "headword": "upekkhāsambojjhaṅga",
+          "lemma": "dpd:16462",
+          "pos": "noun",
+          "reading": true
+        },
         {
           "count": 116.0,
           "gloss": "seeing",
@@ -10710,14 +11197,6 @@
           "gloss": "one hundredth",
           "headword": "satima",
           "lemma": "dpd:57639",
-          "pos": "adjective",
-          "reading": true
-        },
-        {
-          "count": 56.0,
-          "gloss": "mindful",
-          "headword": "satimant",
-          "lemma": "dpd:57641",
           "pos": "adjective",
           "reading": true
         },
@@ -10939,14 +11418,6 @@
       "words": [
         {
           "count": 85.0,
-          "gloss": "observing phenomena",
-          "headword": "dhammānupassī",
-          "lemma": "dpd:34955",
-          "pos": "adjective",
-          "reading": true
-        },
-        {
-          "count": 85.0,
           "gloss": "grief, wailing, pain, suffering and trouble",
           "headword": "sokaparidevadukkhadomanassupāyāsā",
           "lemma": "dpd:65101",
@@ -11056,6 +11527,14 @@
           "lemma": "dpd:38615",
           "pos": "noun",
           "reading": true
+        },
+        {
+          "count": 25.0,
+          "gloss": "protect",
+          "headword": "rakkhati",
+          "lemma": "dpd:54351",
+          "pos": "verb",
+          "reading": true
         }
       ]
     },
@@ -11065,14 +11544,6 @@
       "explain": "15 more words of the Saṃyutta, chosen for the passages they open up.",
       "follows": null,
       "words": [
-        {
-          "count": 25.0,
-          "gloss": "protect",
-          "headword": "rakkhati",
-          "lemma": "dpd:54351",
-          "pos": "verb",
-          "reading": true
-        },
         {
           "count": 75.0,
           "gloss": "wearing away of suffering",
@@ -11158,6 +11629,14 @@
           "gloss": "ending of acquisition",
           "headword": "upādānanirodha",
           "lemma": "dpd:16326",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 18.0,
+          "gloss": "rock",
+          "headword": "pabbata",
+          "lemma": "dpd:42495",
           "pos": "noun",
           "reading": true
         },

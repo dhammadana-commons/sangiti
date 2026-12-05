@@ -1861,6 +1861,16 @@ bhagavant = "the Blessed One"
 "bhāsita" = "spoken"
 ka = "who?; what?"
 
+[vocabulary]
+# DPD also has proper names spelt like these (a palace called Dhamma, a deity Jantu,
+# Taṇhā daughter of Māra); in the suttas they are the common nouns. Without this they
+# were silently left out of the vocabulary. Inherited by every course that extends this.
+allow_name_homonyms = ["dhamma", "citta", "taṇhā", "jantu", "pabbata"]
+# Lemmas the frequency count credits with another word's tokens: vāti "blow" takes vā
+# "or"; atta 2.1 "taken up" takes atta "self"; ku "earth", maṃ "weal", so 1.2 and aṭṭhi 2.1
+# "intention" take the pronouns and aṭṭhi "bone".
+exclude = ["vāti", "atta 2.1", "ku", "maṃ", "so 1.2", "aṭṭhi 2.1"]
+
 # ------------------------------------------------------------------ reading
 # Phase one: after each lesson, MN sentences the learner can already read (every word
 # taught or at most `max_glossed` glossed, and at least `known_share` of words known).

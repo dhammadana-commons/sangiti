@@ -13,19 +13,19 @@ Bridge for graduates of `pli-desilva-mn` (Pāli for the Majjhima Nikāya): no gr
 
 - Tokens: 11287
 - Lemmatised: 11145 (98.7%)
-- Words known from the prior course: 658 lemma ids
+- Words known from the prior course: 657 lemma ids
 
 ## Coverage
 
 | Unit | Words known | Running words readable | Readable sentences | Passages |
 | ---: | ---: | ---: | ---: | ---: |
-| 0 | 639 | 60.1% | 68 of 1608 | 0 |
-| 1 | 654 | 62.9% | 83 of 1608 | 6 |
-| 2 | 669 | 64.2% | 88 of 1608 | 6 |
-| 3 | 684 | 65.4% | 100 of 1608 | 6 |
-| 4 | 699 | 66.5% | 110 of 1608 | 6 |
-| 5 | 714 | 67.5% | 121 of 1608 | 6 |
-| 6 | 729 | 68.3% | 129 of 1608 | 6 |
+| 0 | 636 | 60.5% | 75 of 1608 | 0 |
+| 1 | 651 | 63.3% | 90 of 1608 | 6 |
+| 2 | 666 | 64.6% | 99 of 1608 | 6 |
+| 3 | 681 | 65.9% | 110 of 1608 | 6 |
+| 4 | 696 | 67.0% | 121 of 1608 | 6 |
+| 5 | 711 | 68.0% | 132 of 1608 | 6 |
+| 6 | 726 | 68.9% | 140 of 1608 | 6 |
 
 Unit 0 is the starting point: what a graduate of the prior course can already read.
 
@@ -35,15 +35,15 @@ suta (what is heard), sutā (daughter), ekadhamma (one single thing), moha (illu
 
 ### Unit 2: New words 2
 
-evaṃbhūta (like this), pāṭibhoga (guarantor), saṃsandati (interact), samayati (calm down), kudācanaṃ (at some time), chaṭṭha (sixth), sattama (seventh), virocati (shine brightly), punāyāti (come again), jana (man), bujjhati (know), appaṭivirata (not abstained), ottāpī (not shameless), kalyāṇadhamma (good-natured), kāyaduccarita (physical misconduct)
+taṇhā (craving), evaṃbhūta (like this), pāṭibhoga (guarantor), saṃsandati (interact), samayati (calm down), kudācanaṃ (at some time), chaṭṭha (sixth), sattama (seventh), virocati (shine brightly), punāyāti (come again), jana (man), bujjhati (know), appaṭivirata (not abstained), ottāpī (not shameless), kalyāṇadhamma (good-natured)
 
 ### Unit 3: New words 3
 
-devamanussā (gods and human beings), navama (ninth), nibbānadhātu (condition of being liberated), pariyādinnacitta (mentally overwhelmed), makkha (depreciating), manoduccarita (mental misconduct), vacīduccarita (bad speech), saṃsarati (wander on), esanā (searching), parijānāti (know full well), appa (few), avijjā (ignorance), kāmavitakka (sensual thought), nāñña (not another), puññakiriyavatthu (basis for good deeds)
+kāyaduccarita (physical misconduct), devamanussā (gods and human beings), navama (ninth), nibbānadhātu (condition of being liberated), pariyādinnacitta (mentally overwhelmed), makkha (depreciating), manoduccarita (mental misconduct), vacīduccarita (bad speech), saṃsarati (wander on), esanā (searching), parijānāti (know full well), appa (few), avijjā (ignorance), kāmavitakka (sensual thought), nāñña (not another)
 
 ### Unit 4: New words 4
 
-byāpādavitakka (malevolent thought), vagga (disunited), vihiṃsāvitakka (thought of harming), puñña (merit), pāpa (evil), jāgara (awake), ve (indeed), pajā (offspring), anavajja (irreproachable), aparijānanta (not completely comprehending), āraddhavīriya (energetic), kalyāṇādhimuttika (with good disposition), kodha (anger), gameti (make go), devasadda (shout of the devas)
+puññakiriyavatthu (basis for good deeds), byāpādavitakka (malevolent thought), vagga (disunited), vihiṃsāvitakka (thought of harming), puñña (merit), pāpa (evil), jāgara (awake), pajā (offspring), anavajja (irreproachable), aparijānanta (not completely comprehending), āraddhavīriya (energetic), kalyāṇādhimuttika (with good disposition), kodha (anger), gameti (make go), devasadda (shout of the devas)
 
 ### Unit 5: New words 5
 

@@ -56,6 +56,13 @@
         "pos": "noun"
       },
       {
+        "count": 142.0,
+        "gloss": "teaching; thing",
+        "headword": "dhamma",
+        "lemma": "dpd:34626",
+        "pos": "noun"
+      },
+      {
         "count": 328.0,
         "gloss": "home",
         "headword": "āvāsa",
@@ -74,13 +81,6 @@
         "gloss": "body",
         "headword": "kāya",
         "lemma": "dpd:21131",
-        "pos": "noun"
-      },
-      {
-        "count": 194.0,
-        "gloss": "settlement",
-        "headword": "samatha",
-        "lemma": "dpd:59296",
         "pos": "noun"
       },
       {
@@ -165,12 +165,12 @@
       {
         "cells": [
           [
-            "ārāmo",
-            "ārāmā / ārāmāse"
+            "samatho",
+            "samathā / samathāse"
           ],
           [
-            "ārāmaṃ",
-            "ārāme"
+            "samathaṃ",
+            "samathe"
           ]
         ],
         "col_feature": "number",
@@ -178,9 +178,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "pleasure",
-        "headword": "ārāma",
-        "lemma": "dpd:12461",
+        "gloss": "settlement",
+        "headword": "samatha",
+        "lemma": "dpd:59296",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -191,6 +191,13 @@
     ],
     "topic": "a-stem masculine nouns, accusative singular and plural (direct object, goal of motion)",
     "words": [
+      {
+        "count": 194.0,
+        "gloss": "settlement",
+        "headword": "samatha",
+        "lemma": "dpd:59296",
+        "pos": "noun"
+      },
       {
         "count": 167.0,
         "gloss": "pleasure",
@@ -217,13 +224,6 @@
         "gloss": "Buddha",
         "headword": "buddha",
         "lemma": "dpd:48511",
-        "pos": "noun"
-      },
-      {
-        "count": 101.0,
-        "gloss": "dwelling",
-        "headword": "vihāra",
-        "lemma": "dpd:69685",
         "pos": "noun"
       },
       {
@@ -308,16 +308,16 @@
       {
         "cells": [
           [
-            "pātimokkho",
-            "pātimokkhā / pātimokkhāse"
+            "vihāro",
+            "vihārā / vihārāse"
           ],
           [
-            "pātimokkhaṃ",
-            "pātimokkhe"
+            "vihāraṃ",
+            "vihāre"
           ],
           [
-            "pātimokkhā / pātimokkhena",
-            "pātimokkhebhi / pātimokkhehi"
+            "vihārā / vihārena",
+            "vihārebhi / vihārehi"
           ]
         ],
         "col_feature": "number",
@@ -325,9 +325,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "precepts for Buddhist monastics",
-        "headword": "pātimokkha",
-        "lemma": "dpd:45428",
+        "gloss": "dwelling",
+        "headword": "vihāra",
+        "lemma": "dpd:69685",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -339,6 +339,13 @@
     ],
     "topic": "a-stem masculine nouns, instrumental singular and plural (means; accompaniment with saddhiṃ)",
     "words": [
+      {
+        "count": 101.0,
+        "gloss": "dwelling",
+        "headword": "vihāra",
+        "lemma": "dpd:69685",
+        "pos": "noun"
+      },
       {
         "count": 8.0,
         "gloss": "precepts for Buddhist monastics",
@@ -365,13 +372,6 @@
         "gloss": "rain",
         "headword": "vassa",
         "lemma": "dpd:66528",
-        "pos": "noun"
-      },
-      {
-        "count": 337.0,
-        "gloss": "master",
-        "headword": "ayya",
-        "lemma": "dpd:8815",
         "pos": "noun"
       },
       {
@@ -456,20 +456,20 @@
       {
         "cells": [
           [
-            "samaṇo",
-            "samaṇā / samaṇāse"
+            "ayyo",
+            "ayyā / ayyāse"
           ],
           [
-            "samaṇaṃ",
-            "samaṇe"
+            "ayyaṃ",
+            "ayye"
           ],
           [
-            "samaṇā / samaṇena",
-            "samaṇebhi / samaṇehi"
+            "ayyā / ayyena",
+            "ayyebhi / ayyehi"
           ],
           [
-            "samaṇato / samaṇamhā / samaṇasmā / samaṇā",
-            "samaṇato / samaṇebhi / samaṇehi"
+            "ayyato / ayyamhā / ayyasmā / ayyā",
+            "ayyato / ayyebhi / ayyehi"
           ]
         ],
         "col_feature": "number",
@@ -477,9 +477,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "ascetic",
-        "headword": "samaṇa",
-        "lemma": "dpd:59177",
+        "gloss": "master",
+        "headword": "ayya",
+        "lemma": "dpd:8815",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -492,6 +492,13 @@
     ],
     "topic": "a-stem masculine nouns, ablative singular and plural (motion away, cause)",
     "words": [
+      {
+        "count": 337.0,
+        "gloss": "master",
+        "headword": "ayya",
+        "lemma": "dpd:8815",
+        "pos": "noun"
+      },
       {
         "count": 152.0,
         "gloss": "ascetic",
@@ -518,13 +525,6 @@
         "gloss": "time",
         "headword": "kāla",
         "lemma": "dpd:21392",
-        "pos": "noun"
-      },
-      {
-        "count": 63.0,
-        "gloss": "teacher",
-        "headword": "ācariya",
-        "lemma": "dpd:11288",
         "pos": "noun"
       },
       {
@@ -609,24 +609,24 @@
       {
         "cells": [
           [
-            "dutiyo",
-            "dutiyā / dutiyāse"
+            "ācariyo",
+            "ācariyā / ācariyāse"
           ],
           [
-            "dutiyaṃ",
-            "dutiye"
+            "ācariyaṃ",
+            "ācariye"
           ],
           [
-            "dutiyā / dutiyena",
-            "dutiyebhi / dutiyehi"
+            "ācariyā / ācariyena",
+            "ācariyebhi / ācariyehi"
           ],
           [
-            "dutiyato / dutiyamhā / dutiyasmā / dutiyā",
-            "dutiyato / dutiyebhi / dutiyehi"
+            "ācariyato / ācariyamhā / ācariyasmā / ācariyā",
+            "ācariyato / ācariyebhi / ācariyehi"
           ],
           [
-            "dutiyassa / dutiyāya",
-            "dutiyānaṃ"
+            "ācariyassa / ācariyāya",
+            "ācariyānaṃ"
           ]
         ],
         "col_feature": "number",
@@ -634,9 +634,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "second consonant of each vagga",
-        "headword": "dutiya",
-        "lemma": "dpd:33116",
+        "gloss": "teacher",
+        "headword": "ācariya",
+        "lemma": "dpd:11288",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -650,6 +650,13 @@
     ],
     "topic": "a-stem masculine nouns, dative singular and plural (recipient, purpose)",
     "words": [
+      {
+        "count": 63.0,
+        "gloss": "teacher",
+        "headword": "ācariya",
+        "lemma": "dpd:11288",
+        "pos": "noun"
+      },
       {
         "count": 123.0,
         "gloss": "second consonant of each vagga",
@@ -676,13 +683,6 @@
         "gloss": "chapter",
         "headword": "vagga",
         "lemma": "dpd:65523",
-        "pos": "noun"
-      },
-      {
-        "count": 45.0,
-        "gloss": "action",
-        "headword": "payoga",
-        "lemma": "dpd:42826",
         "pos": "noun"
       },
       {
@@ -767,28 +767,28 @@
       {
         "cells": [
           [
-            "upāsako",
-            "upāsakā / upāsakāse"
+            "payogo",
+            "payogā / payogāse"
           ],
           [
-            "upāsakaṃ",
-            "upāsake"
+            "payogaṃ",
+            "payoge"
           ],
           [
-            "upāsakā / upāsakena",
-            "upāsakebhi / upāsakehi"
+            "payogā / payogena",
+            "payogebhi / payogehi"
           ],
           [
-            "upāsakato / upāsakamhā / upāsakasmā / upāsakā",
-            "upāsakato / upāsakebhi / upāsakehi"
+            "payogato / payogamhā / payogasmā / payogā",
+            "payogato / payogebhi / payogehi"
           ],
           [
-            "upāsakassa / upāsakāya",
-            "upāsakānaṃ"
+            "payogassa / payogāya",
+            "payogānaṃ"
           ],
           [
-            "upāsakassa",
-            "upāsakāna / upāsakānaṃ"
+            "payogassa",
+            "payogāna / payogānaṃ"
           ]
         ],
         "col_feature": "number",
@@ -796,9 +796,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "lay disciple",
-        "headword": "upāsaka",
-        "lemma": "dpd:16404",
+        "gloss": "action",
+        "headword": "payoga",
+        "lemma": "dpd:42826",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -813,6 +813,13 @@
     ],
     "topic": "a-stem masculine nouns, genitive singular and plural (possession, relation)",
     "words": [
+      {
+        "count": 45.0,
+        "gloss": "action",
+        "headword": "payoga",
+        "lemma": "dpd:42826",
+        "pos": "noun"
+      },
       {
         "count": 222.0,
         "gloss": "lay disciple",
@@ -839,13 +846,6 @@
         "gloss": "Brahman",
         "headword": "brāhmaṇa",
         "lemma": "dpd:49033",
-        "pos": "noun"
-      },
-      {
-        "count": 200.0,
-        "gloss": "sick person",
-        "headword": "gilāna",
-        "lemma": "dpd:24951",
         "pos": "noun"
       },
       {
@@ -930,32 +930,32 @@
       {
         "cells": [
           [
-            "gāmo",
-            "gāmā / gāmāse"
+            "gilāno",
+            "gilānā / gilānāse"
           ],
           [
-            "gāmaṃ",
-            "gāme"
+            "gilānaṃ",
+            "gilāne"
           ],
           [
-            "gāmā / gāmena",
-            "gāmebhi / gāmehi"
+            "gilānā / gilānena",
+            "gilānebhi / gilānehi"
           ],
           [
-            "gāmato / gāmamhā / gāmasmā / gāmā",
-            "gāmato / gāmebhi / gāmehi"
+            "gilānato / gilānamhā / gilānasmā / gilānā",
+            "gilānato / gilānebhi / gilānehi"
           ],
           [
-            "gāmassa / gāmāya",
-            "gāmānaṃ"
+            "gilānassa / gilānāya",
+            "gilānānaṃ"
           ],
           [
-            "gāmassa",
-            "gāmāna / gāmānaṃ"
+            "gilānassa",
+            "gilānāna / gilānānaṃ"
           ],
           [
-            "gāmamhi / gāmasmiṃ / gāme",
-            "gāmesu"
+            "gilānamhi / gilānasmiṃ / gilāne",
+            "gilānesu"
           ]
         ],
         "col_feature": "number",
@@ -963,9 +963,9 @@
           "sg",
           "pl"
         ],
-        "gloss": "village",
-        "headword": "gāma",
-        "lemma": "dpd:24742",
+        "gloss": "sick person",
+        "headword": "gilāna",
+        "lemma": "dpd:24951",
         "row_feature": "case",
         "rows": [
           "nom",
@@ -981,6 +981,13 @@
     ],
     "topic": "a-stem masculine nouns, locative singular and plural (place, time, topic)",
     "words": [
+      {
+        "count": 200.0,
+        "gloss": "sick person",
+        "headword": "gilāna",
+        "lemma": "dpd:24951",
+        "pos": "noun"
+      },
       {
         "count": 101.0,
         "gloss": "village",
@@ -1007,13 +1014,6 @@
         "gloss": "ball",
         "headword": "piṇḍa",
         "lemma": "dpd:46041",
-        "pos": "noun"
-      },
-      {
-        "count": 90.0,
-        "gloss": "probation",
-        "headword": "parivāsa",
-        "lemma": "dpd:44285",
         "pos": "noun"
       },
       {
@@ -1183,10 +1183,10 @@
         "pos": "noun"
       },
       {
-        "count": 0.0,
-        "gloss": "taking up",
-        "headword": "atta",
-        "lemma": "dpd:2435",
+        "count": 56.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dpd:26555",
         "pos": "noun"
       },
       {
@@ -1239,14 +1239,6 @@
         "pos": "particle"
       },
       {
-        "count": 1189.0,
-        "gloss": "give",
-        "headword": "dadāti",
-        "lemma": "dpd:31832",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 734.0,
         "gloss": "belonging to the group of six",
         "headword": "chabbaggiya",
@@ -1255,11 +1247,19 @@
         "reading": true
       },
       {
-        "count": 617.0,
-        "gloss": "who?; what?",
-        "headword": "ka",
-        "lemma": "dpd:19159",
+        "count": 7.0,
+        "gloss": "me; my",
+        "headword": "me",
+        "lemma": "dpd:53168",
         "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 1189.0,
+        "gloss": "give",
+        "headword": "dadāti",
+        "lemma": "dpd:31832",
+        "pos": "verb",
         "reading": true
       }
     ]
@@ -1383,10 +1383,10 @@
         "reading": true
       },
       {
-        "count": 7.0,
-        "gloss": "me; my",
-        "headword": "me",
-        "lemma": "dpd:53168",
+        "count": 617.0,
+        "gloss": "who?; what?",
+        "headword": "ka",
+        "lemma": "dpd:19159",
         "pos": "pronoun",
         "reading": true
       },
@@ -1459,10 +1459,10 @@
         "pos": "noun"
       },
       {
-        "count": 20.0,
-        "gloss": "place",
-        "headword": "ṭhāna",
-        "lemma": "dpd:29032",
+        "count": 90.0,
+        "gloss": "probation",
+        "headword": "parivāsa",
+        "lemma": "dpd:44285",
         "pos": "noun"
       },
       {
@@ -1515,26 +1515,26 @@
         "pos": "particle"
       },
       {
-        "count": 661.0,
-        "gloss": "how many?",
-        "headword": "kati",
-        "lemma": "dpd:19695",
-        "pos": "pronoun",
-        "reading": true
-      },
-      {
-        "count": 82.0,
-        "gloss": "consider",
-        "headword": "dhāreti",
-        "lemma": "dpd:35131",
-        "pos": "verb",
-        "reading": true
-      },
-      {
         "count": 195.0,
         "gloss": "other",
         "headword": "añña",
         "lemma": "dpd:80675",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 9.0,
+        "gloss": "abbreviation of nissaggiya in doggerel vinaya verse",
+        "headword": "nissaggi",
+        "lemma": "dpd:81956",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 661.0,
+        "gloss": "how many?",
+        "headword": "kati",
+        "lemma": "dpd:19695",
         "pos": "pronoun",
         "reading": true
       }
@@ -1589,6 +1589,13 @@
     "topic": "present participle (-nta, -māna), masculine and neuter",
     "words": [
       {
+        "count": 20.0,
+        "gloss": "place",
+        "headword": "ṭhāna",
+        "lemma": "dpd:29032",
+        "pos": "noun"
+      },
+      {
         "count": 57.0,
         "gloss": "affair",
         "headword": "pakaraṇa",
@@ -1614,13 +1621,6 @@
         "gloss": "assistant",
         "headword": "parikkhāra",
         "lemma": "dpd:43236",
-        "pos": "noun"
-      },
-      {
-        "count": 155.0,
-        "gloss": "fortified town",
-        "headword": "pura",
-        "lemma": "dpd:46945",
         "pos": "noun"
       },
       {
@@ -1681,11 +1681,11 @@
         "reading": true
       },
       {
-        "count": 9.0,
-        "gloss": "abbreviation of nissaggiya in doggerel vinaya verse",
-        "headword": "nissaggi",
-        "lemma": "dpd:81956",
-        "pos": "adjective",
+        "count": 379.0,
+        "gloss": "know",
+        "headword": "jānāti",
+        "lemma": "dpd:79971",
+        "pos": "verb",
         "reading": true
       },
       {
@@ -1737,6 +1737,13 @@
     "topic": "present tense, all persons",
     "words": [
       {
+        "count": 155.0,
+        "gloss": "fortified town",
+        "headword": "pura",
+        "lemma": "dpd:46945",
+        "pos": "noun"
+      },
+      {
         "count": 75.0,
         "gloss": "messenger",
         "headword": "dūta",
@@ -1762,13 +1769,6 @@
         "gloss": "deity",
         "headword": "deva",
         "lemma": "dpd:34018",
-        "pos": "noun"
-      },
-      {
-        "count": 48.0,
-        "gloss": "owner",
-        "headword": "sāmika",
-        "lemma": "dpd:62361",
         "pos": "noun"
       },
       {
@@ -1837,11 +1837,11 @@
         "reading": true
       },
       {
-        "count": 379.0,
-        "gloss": "know",
-        "headword": "jānāti",
-        "lemma": "dpd:79971",
-        "pos": "verb",
+        "count": 747.0,
+        "gloss": "three",
+        "headword": "ti",
+        "lemma": "dpd:30430",
+        "pos": "other",
         "reading": true
       }
     ]
@@ -1916,6 +1916,13 @@
     "topic": "present tense of other verb classes (-eti, -oti, -āti)",
     "words": [
       {
+        "count": 48.0,
+        "gloss": "owner",
+        "headword": "sāmika",
+        "lemma": "dpd:62361",
+        "pos": "noun"
+      },
+      {
         "count": 135.0,
         "gloss": "first consonant of each vagga",
         "headword": "paṭhama",
@@ -1927,13 +1934,6 @@
         "gloss": "foe",
         "headword": "diṭṭha",
         "lemma": "dpd:32431",
-        "pos": "noun"
-      },
-      {
-        "count": 128.0,
-        "gloss": "medicine",
-        "headword": "bhesajja",
-        "lemma": "dpd:50322",
         "pos": "noun"
       },
       {
@@ -2000,14 +2000,6 @@
         "pos": "particle"
       },
       {
-        "count": 747.0,
-        "gloss": "three",
-        "headword": "ti",
-        "lemma": "dpd:30430",
-        "pos": "other",
-        "reading": true
-      },
-      {
         "count": 98.0,
         "gloss": "one",
         "headword": "eka",
@@ -2020,6 +2012,14 @@
         "gloss": "be settled",
         "headword": "sammati",
         "lemma": "dpd:60720",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 82.0,
+        "gloss": "consider",
+        "headword": "dhāreti",
+        "lemma": "dpd:35131",
         "pos": "verb",
         "reading": true
       }
@@ -2064,6 +2064,13 @@
     "topic": "future tense",
     "words": [
       {
+        "count": 128.0,
+        "gloss": "medicine",
+        "headword": "bhesajja",
+        "lemma": "dpd:50322",
+        "pos": "noun"
+      },
+      {
         "count": 63.0,
         "gloss": "life",
         "headword": "jīvita",
@@ -2089,13 +2096,6 @@
         "gloss": "beauty",
         "headword": "vaṇṇa",
         "lemma": "dpd:65894",
-        "pos": "noun"
-      },
-      {
-        "count": 122.0,
-        "gloss": "bed",
-        "headword": "mañca",
-        "lemma": "dpd:50773",
         "pos": "noun"
       },
       {
@@ -2213,6 +2213,13 @@
     "words": [
       {
         "count": 122.0,
+        "gloss": "bed",
+        "headword": "mañca",
+        "lemma": "dpd:50773",
+        "pos": "noun"
+      },
+      {
+        "count": 122.0,
         "gloss": "higher ordained monk",
         "headword": "upasampanna",
         "lemma": "dpd:16133",
@@ -2237,13 +2244,6 @@
         "gloss": "chair",
         "headword": "pīṭha",
         "lemma": "dpd:46342",
-        "pos": "noun"
-      },
-      {
-        "count": 113.0,
-        "gloss": "excrement",
-        "headword": "uccāra",
-        "lemma": "dpd:14304",
         "pos": "noun"
       },
       {
@@ -2296,14 +2296,6 @@
         "pos": "particle"
       },
       {
-        "count": 1.0,
-        "gloss": "preaches the Dhamma",
-        "headword": "dhammaṃ",
-        "lemma": "dpd:34930",
-        "pos": "particle",
-        "reading": true
-      },
-      {
         "count": 366.0,
         "gloss": "line of verse",
         "headword": "vācā",
@@ -2317,6 +2309,14 @@
         "headword": "siyā",
         "lemma": "dpd:62983",
         "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 521.0,
+        "gloss": "what?",
+        "headword": "katama",
+        "lemma": "dpd:19645",
+        "pos": "pronoun",
         "reading": true
       }
     ]
@@ -2360,6 +2360,13 @@
     "topic": "imperative",
     "words": [
       {
+        "count": 113.0,
+        "gloss": "excrement",
+        "headword": "uccāra",
+        "lemma": "dpd:14304",
+        "pos": "noun"
+      },
+      {
         "count": 22.0,
         "gloss": "sight",
         "headword": "dassana",
@@ -2385,13 +2392,6 @@
         "gloss": "dwelling",
         "headword": "agāra",
         "lemma": "dpd:526",
-        "pos": "noun"
-      },
-      {
-        "count": 53.0,
-        "gloss": "youngster",
-        "headword": "kumāra",
-        "lemma": "dpd:22385",
         "pos": "noun"
       },
       {
@@ -2444,6 +2444,14 @@
         "pos": "particle"
       },
       {
+        "count": 676.0,
+        "gloss": "four",
+        "headword": "catu",
+        "lemma": "dpd:25849",
+        "pos": "other",
+        "reading": true
+      },
+      {
         "count": 401.0,
         "gloss": "if it is not troublesome for you",
         "headword": "sace",
@@ -2452,19 +2460,11 @@
         "reading": true
       },
       {
-        "count": 521.0,
-        "gloss": "what?",
-        "headword": "katama",
-        "lemma": "dpd:19645",
-        "pos": "pronoun",
-        "reading": true
-      },
-      {
-        "count": 676.0,
-        "gloss": "four",
-        "headword": "catu",
-        "lemma": "dpd:25849",
-        "pos": "other",
+        "count": 194.0,
+        "gloss": "good time",
+        "headword": "pattakalla",
+        "lemma": "dpd:41857",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -2509,6 +2509,13 @@
     "words": [
       {
         "count": 53.0,
+        "gloss": "youngster",
+        "headword": "kumāra",
+        "lemma": "dpd:22385",
+        "pos": "noun"
+      },
+      {
+        "count": 53.0,
         "gloss": "asexual",
         "headword": "paṇḍaka",
         "lemma": "dpd:41593",
@@ -2533,13 +2540,6 @@
         "gloss": "giving",
         "headword": "dāna",
         "lemma": "dpd:32253",
-        "pos": "noun"
-      },
-      {
-        "count": 52.0,
-        "gloss": "wholesome",
-        "headword": "kusala",
-        "lemma": "dpd:22622",
         "pos": "noun"
       },
       {
@@ -2781,11 +2781,11 @@
         "reading": true
       },
       {
-        "count": 194.0,
-        "gloss": "good time",
-        "headword": "pattakalla",
-        "lemma": "dpd:41857",
-        "pos": "noun",
+        "count": 561.0,
+        "gloss": "six",
+        "headword": "cha",
+        "lemma": "dpd:27264",
+        "pos": "other",
         "reading": true
       }
     ]
@@ -2853,6 +2853,13 @@
         "pos": "noun"
       },
       {
+        "count": 52.0,
+        "gloss": "wholesome",
+        "headword": "kusala",
+        "lemma": "dpd:22622",
+        "pos": "noun"
+      },
+      {
         "count": 98.0,
         "gloss": "one",
         "headword": "eka",
@@ -2864,13 +2871,6 @@
         "gloss": "sandals",
         "headword": "upāhanā",
         "lemma": "dpd:16441",
-        "pos": "noun"
-      },
-      {
-        "count": 32.0,
-        "gloss": "space between",
-        "headword": "antara",
-        "lemma": "dpd:5676",
         "pos": "noun"
       },
       {
@@ -3160,18 +3160,18 @@
         "reading": true
       },
       {
-        "count": 381.0,
-        "gloss": "emission of semen",
-        "headword": "sukkavissaṭṭhi",
-        "lemma": "dpd:63425",
-        "pos": "noun",
+        "count": 2.0,
+        "gloss": "five powers",
+        "headword": "pañca",
+        "lemma": "dpd:39752",
+        "pos": "particle",
         "reading": true
       },
       {
-        "count": 379.0,
-        "gloss": "volitional",
-        "headword": "sañcetanika",
-        "lemma": "dpd:57302",
+        "count": 1011.0,
+        "gloss": "possessing",
+        "headword": "samannāgata",
+        "lemma": "dpd:59404",
         "pos": "adjective",
         "reading": true
       }
@@ -3310,27 +3310,27 @@
         "pos": "particle"
       },
       {
-        "count": 182.0,
-        "gloss": "unconcealed",
-        "headword": "appaṭicchanna",
-        "lemma": "dpd:6818",
+        "count": 129.0,
+        "gloss": "unordained",
+        "headword": "anupasampanna",
+        "lemma": "dpd:78042",
         "pos": "adjective",
         "reading": true
       },
       {
-        "count": 140.0,
-        "gloss": "concealed for five days",
-        "headword": "pañcāhappaṭicchanna",
-        "lemma": "dpd:82543",
-        "pos": "adjective",
+        "count": 384.0,
+        "gloss": "householder",
+        "headword": "gahapati",
+        "lemma": "dpd:24654",
+        "pos": "noun",
         "reading": true
       },
       {
-        "count": 55.0,
-        "gloss": "for six days",
-        "headword": "chārattaṃ",
-        "lemma": "dpd:27612",
-        "pos": "particle",
+        "count": 1054.0,
+        "gloss": "non-offence",
+        "headword": "anāpatti",
+        "lemma": "dpd:3983",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -3370,6 +3370,13 @@
     "words": [
       {
         "count": 32.0,
+        "gloss": "space between",
+        "headword": "antara",
+        "lemma": "dpd:5676",
+        "pos": "noun"
+      },
+      {
+        "count": 32.0,
         "gloss": "passing away",
         "headword": "accaya",
         "lemma": "dpd:950",
@@ -3394,13 +3401,6 @@
         "gloss": "afternoon",
         "headword": "vikāla",
         "lemma": "dpd:67159",
-        "pos": "noun"
-      },
-      {
-        "count": 90.0,
-        "gloss": "quarrel",
-        "headword": "vivāda",
-        "lemma": "dpd:69572",
         "pos": "noun"
       },
       {
@@ -3453,14 +3453,6 @@
         "pos": "particle"
       },
       {
-        "count": 1011.0,
-        "gloss": "possessing",
-        "headword": "samannāgata",
-        "lemma": "dpd:59404",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
         "count": 388.0,
         "gloss": "with five factors",
         "headword": "pañcahaṅgehi",
@@ -3473,6 +3465,14 @@
         "gloss": "indoors",
         "headword": "antaraghara",
         "lemma": "dpd:5681",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 296.0,
+        "gloss": "disrespect",
+        "headword": "anādariya",
+        "lemma": "dpd:3955",
         "pos": "noun",
         "reading": true
       }
@@ -3517,6 +3517,13 @@
     "topic": "causative verbs",
     "words": [
       {
+        "count": 90.0,
+        "gloss": "quarrel",
+        "headword": "vivāda",
+        "lemma": "dpd:69572",
+        "pos": "noun"
+      },
+      {
         "count": 89.0,
         "gloss": "elder",
         "headword": "thera",
@@ -3535,13 +3542,6 @@
         "gloss": "mouth",
         "headword": "mukha",
         "lemma": "dpd:52758",
-        "pos": "noun"
-      },
-      {
-        "count": 87.0,
-        "gloss": "son",
-        "headword": "putta",
-        "lemma": "dpd:46624",
         "pos": "noun"
       },
       {
@@ -3601,14 +3601,6 @@
         "pos": "particle"
       },
       {
-        "count": 296.0,
-        "gloss": "disrespect",
-        "headword": "anādariya",
-        "lemma": "dpd:3955",
-        "pos": "noun",
-        "reading": true
-      },
-      {
         "count": 105.0,
         "gloss": "healthy person",
         "headword": "agilāna",
@@ -3617,11 +3609,19 @@
         "reading": true
       },
       {
-        "count": 170.0,
-        "gloss": "that, I",
-        "headword": "sohaṃ",
-        "lemma": "dpd:65435",
-        "pos": "particle",
+        "count": 6.0,
+        "gloss": "later",
+        "headword": "apara",
+        "lemma": "dpd:80375",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 381.0,
+        "gloss": "emission of semen",
+        "headword": "sukkavissaṭṭhi",
+        "lemma": "dpd:63425",
+        "pos": "noun",
         "reading": true
       }
     ]
@@ -3774,27 +3774,27 @@
         "pos": "particle"
       },
       {
-        "count": 6.0,
-        "gloss": "later",
-        "headword": "apara",
-        "lemma": "dpd:80375",
+        "count": 379.0,
+        "gloss": "volitional",
+        "headword": "sañcetanika",
+        "lemma": "dpd:57302",
         "pos": "adjective",
         "reading": true
       },
       {
-        "count": 2.0,
-        "gloss": "five powers",
-        "headword": "pañca",
-        "lemma": "dpd:39752",
-        "pos": "particle",
+        "count": 182.0,
+        "gloss": "unconcealed",
+        "headword": "appaṭicchanna",
+        "lemma": "dpd:6818",
+        "pos": "adjective",
         "reading": true
       },
       {
-        "count": 384.0,
-        "gloss": "householder",
-        "headword": "gahapati",
-        "lemma": "dpd:24654",
-        "pos": "noun",
+        "count": 55.0,
+        "gloss": "for six days",
+        "headword": "chārattaṃ",
+        "lemma": "dpd:27612",
+        "pos": "particle",
         "reading": true
       }
     ]
@@ -3947,19 +3947,19 @@
         "pos": "particle"
       },
       {
-        "count": 1054.0,
-        "gloss": "non-offence",
-        "headword": "anāpatti",
-        "lemma": "dpd:3983",
-        "pos": "noun",
+        "count": 140.0,
+        "gloss": "concealed for five days",
+        "headword": "pañcāhappaṭicchanna",
+        "lemma": "dpd:82543",
+        "pos": "adjective",
         "reading": true
       },
       {
-        "count": 129.0,
-        "gloss": "unordained",
-        "headword": "anupasampanna",
-        "lemma": "dpd:78042",
-        "pos": "adjective",
+        "count": 170.0,
+        "gloss": "that, I",
+        "headword": "sohaṃ",
+        "lemma": "dpd:65435",
+        "pos": "particle",
         "reading": true
       },
       {
@@ -4301,18 +4301,18 @@
         "reading": true
       },
       {
-        "count": 49.0,
-        "gloss": "giving peace",
-        "headword": "santika",
-        "lemma": "dpd:58263",
-        "pos": "adjective",
-        "reading": true
-      },
-      {
         "count": 69.0,
         "gloss": "student",
         "headword": "saddhivihārika",
         "lemma": "dpd:89723",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 244.0,
+        "gloss": "legal act of expulsion",
+        "headword": "ukkhepanīyakamma",
+        "lemma": "dpd:14128",
         "pos": "noun",
         "reading": true
       }
@@ -4466,27 +4466,27 @@
         "pos": "particle"
       },
       {
-        "count": 201.0,
-        "gloss": "both",
-        "headword": "ubha",
-        "lemma": "dpd:16814",
-        "pos": "pronoun",
-        "reading": true
-      },
-      {
-        "count": 244.0,
-        "gloss": "legal act of expulsion",
-        "headword": "ukkhepanīyakamma",
-        "lemma": "dpd:14128",
-        "pos": "noun",
-        "reading": true
-      },
-      {
         "count": 34.0,
         "gloss": "not seeing",
         "headword": "adassana",
         "lemma": "dpd:80945",
         "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 49.0,
+        "gloss": "giving peace",
+        "headword": "santika",
+        "lemma": "dpd:58263",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 201.0,
+        "gloss": "both",
+        "headword": "ubha",
+        "lemma": "dpd:16814",
+        "pos": "pronoun",
         "reading": true
       }
     ]
@@ -4769,17 +4769,17 @@
         "pos": "adjective"
       },
       {
+        "count": 87.0,
+        "gloss": "son",
+        "headword": "putta",
+        "lemma": "dpd:46624",
+        "pos": "noun"
+      },
+      {
         "count": 88.0,
         "gloss": "admonishing",
         "headword": "samanubhāsanā",
         "lemma": "dpd:59357",
-        "pos": "noun"
-      },
-      {
-        "count": 87.0,
-        "gloss": "fringe",
-        "headword": "dasā",
-        "lemma": "dpd:32081",
         "pos": "noun"
       },
       {
@@ -4797,6 +4797,14 @@
         "pos": "particle"
       },
       {
+        "count": 313.0,
+        "gloss": "verdict in the presence",
+        "headword": "sammukhāvinaya",
+        "lemma": "dpd:60887",
+        "pos": "noun",
+        "reading": true
+      },
+      {
         "count": 107.0,
         "gloss": "connected to the body",
         "headword": "kāyapaṭibaddha",
@@ -4810,14 +4818,6 @@
         "headword": "yassāyasmato",
         "lemma": "dpd:82737",
         "pos": "particle",
-        "reading": true
-      },
-      {
-        "count": 68.0,
-        "gloss": "not amendable",
-        "headword": "appaṭikamma",
-        "lemma": "dpd:6798",
-        "pos": "adjective",
         "reading": true
       }
     ]
@@ -4926,6 +4926,13 @@
         "pos": "pronoun"
       },
       {
+        "count": 87.0,
+        "gloss": "fringe",
+        "headword": "dasā",
+        "lemma": "dpd:32081",
+        "pos": "noun"
+      },
+      {
         "count": 42.0,
         "gloss": "father",
         "headword": "tāta",
@@ -4944,13 +4951,6 @@
         "gloss": "unity",
         "headword": "samagga",
         "lemma": "dpd:74369",
-        "pos": "noun"
-      },
-      {
-        "count": 14.0,
-        "gloss": "aversion",
-        "headword": "dosa",
-        "lemma": "dpd:34211",
         "pos": "noun"
       },
       {
@@ -4996,19 +4996,19 @@
         "pos": "particle"
       },
       {
+        "count": 68.0,
+        "gloss": "not amendable",
+        "headword": "appaṭikamma",
+        "lemma": "dpd:6798",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
         "count": 302.0,
         "gloss": "seven",
         "headword": "satta",
         "lemma": "dpd:57675",
         "pos": "other",
-        "reading": true
-      },
-      {
-        "count": 313.0,
-        "gloss": "verdict in the presence",
-        "headword": "sammukhāvinaya",
-        "lemma": "dpd:60887",
-        "pos": "noun",
         "reading": true
       },
       {
@@ -5084,6 +5084,13 @@
         "pos": "pronoun"
       },
       {
+        "count": 14.0,
+        "gloss": "aversion",
+        "headword": "dosa",
+        "lemma": "dpd:34211",
+        "pos": "noun"
+      },
+      {
         "count": 81.0,
         "gloss": "giving up",
         "headword": "paṭinissagga",
@@ -5102,13 +5109,6 @@
         "gloss": "duty",
         "headword": "karaṇīya",
         "lemma": "dpd:20465",
-        "pos": "noun"
-      },
-      {
-        "count": 40.0,
-        "gloss": "blame",
-        "headword": "anuvāda",
-        "lemma": "dpd:5401",
         "pos": "noun"
       },
       {
@@ -5170,11 +5170,11 @@
         "reading": true
       },
       {
-        "count": 0.0,
-        "gloss": "lawfully",
-        "headword": "dhammena",
-        "lemma": "dpd:34996",
-        "pos": "particle",
+        "count": 231.0,
+        "gloss": "woman",
+        "headword": "mātugāma",
+        "lemma": "dpd:52216",
+        "pos": "noun",
         "reading": true
       }
     ]

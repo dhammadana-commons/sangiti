@@ -15,3 +15,4 @@ pli-bridge-mn-iti.sql
 pli-desilva-vinaya.sql
 pli-bridge-mn-vinaya.sql
 pli-desilva-dhp.sql
+pli-desilva-mn.sql

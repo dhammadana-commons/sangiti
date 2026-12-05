@@ -670,10 +670,245 @@
       "occurrences": 1
     },
     {
-      "id": "pli-bridge-mn-vinaya-r2-s1-pli-tv-kd8:1.25.3",
+      "id": "pli-bridge-mn-vinaya-r2-s1-pli-tv-kd17:3.2.17",
       "phase": 2,
       "unit": 1,
       "position": 4,
+      "segments": [
+        "pli-tv-kd17:3.2.17"
+      ],
+      "citation": "pli-tv-kd17:3.2.17",
+      "url": "https://suttacentral.net/pli-tv-kd17/en/brahmali#pli-tv-kd17:3.2.17",
+      "pieces": [
+        {
+          "text": "“pubbe",
+          "form": "pubbe",
+          "status": "known",
+          "lemma": "dpd:46822",
+          "headword": "pubba",
+          "gloss": "initial",
+          "grammar": "vocative singular feminine"
+        },
+        {
+          "text": "devadattassa",
+          "form": "devadattassa",
+          "status": "name",
+          "lemma": "dpd:34062",
+          "headword": "devadatta",
+          "gloss": "name of a monk",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "aññā",
+          "form": "aññā",
+          "status": "known",
+          "lemma": "dpd:80675",
+          "headword": "añña",
+          "gloss": "other",
+          "grammar": "accusative plural feminine"
+        },
+        {
+          "text": "pakati",
+          "form": "pakati",
+          "status": "gloss",
+          "lemma": "dpd:38970",
+          "headword": "pakati",
+          "gloss": "primordial nature",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "ahosi,",
+          "form": "ahosi",
+          "status": "known",
+          "lemma": "dpd:71485",
+          "headword": "hoti",
+          "gloss": "be",
+          "grammar": "2nd person singular aorist"
+        },
+        {
+          "text": "idāni",
+          "form": "idāni",
+          "status": "known",
+          "lemma": "dpd:13634",
+          "headword": "idāni",
+          "gloss": "now"
+        },
+        {
+          "text": "aññā",
+          "form": "aññā",
+          "status": "known",
+          "lemma": "dpd:80675",
+          "headword": "añña",
+          "gloss": "other",
+          "grammar": "accusative plural feminine"
+        },
+        {
+          "text": "pakati,",
+          "form": "pakati",
+          "status": "gloss",
+          "lemma": "dpd:38970",
+          "headword": "pakati",
+          "gloss": "primordial nature",
+          "grammar": "vocative singular"
+        },
+        {
+          "text": "yaṃ",
+          "form": "yaṃ",
+          "status": "known",
+          "lemma": "dpd:53444",
+          "headword": "ya",
+          "gloss": "whoever",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "devadatto",
+          "form": "devadatto",
+          "status": "name",
+          "lemma": "dpd:34062",
+          "headword": "devadatta",
+          "gloss": "name of a monk",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "kareyya",
+          "form": "kareyya",
+          "status": "known",
+          "lemma": "dpd:20560",
+          "headword": "karoti",
+          "gloss": "build",
+          "grammar": "3rd person singular optative"
+        },
+        {
+          "text": "kāyena",
+          "form": "kāyena",
+          "status": "known",
+          "lemma": "dpd:82969",
+          "headword": "kāya",
+          "gloss": "embodiment",
+          "grammar": "instrumental singular"
+        },
+        {
+          "text": "vācāya,",
+          "form": "vācāya",
+          "status": "known",
+          "lemma": "dpd:66693",
+          "headword": "vācā",
+          "gloss": "line of verse",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dpd:35346",
+          "headword": "na",
+          "gloss": "surely?"
+        },
+        {
+          "text": "tena",
+          "form": "tena",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "buddho",
+          "form": "buddho",
+          "status": "known",
+          "lemma": "dpd:48511",
+          "headword": "buddha",
+          "gloss": "Buddha",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "dhammo",
+          "form": "dhammo",
+          "status": "known",
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "saṅgho",
+          "form": "saṅgho",
+          "status": "name",
+          "lemma": "dpd:56991",
+          "headword": "saṅgha",
+          "gloss": "name of a privately awakened Buddha",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dpd:78006",
+          "headword": "vā",
+          "gloss": "and"
+        },
+        {
+          "text": "daṭṭhabbo,",
+          "form": "daṭṭhabbo",
+          "status": "known",
+          "lemma": "dpd:31747",
+          "headword": "daṭṭhabba",
+          "gloss": "can be seen",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "devadattova",
+          "form": "devadattova",
+          "status": "name",
+          "lemma": "dpd:34062",
+          "headword": "devadatta",
+          "gloss": "name of a monk"
+        },
+        {
+          "text": "tena",
+          "form": "tena",
+          "status": "known",
+          "lemma": "dpd:29188",
+          "headword": "ta",
+          "gloss": "that",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "daṭṭhabbo”ti—",
+          "form": "daṭṭhabboti",
+          "status": "known",
+          "lemma": "dpd:31747",
+          "headword": "daṭṭhabba",
+          "gloss": "can be seen"
+        }
+      ],
+      "tokens": 21,
+      "known": 19,
+      "glossed": 2,
+      "occurrences": 3
+    },
+    {
+      "id": "pli-bridge-mn-vinaya-r2-s1-pli-tv-kd8:1.25.3",
+      "phase": 2,
+      "unit": 1,
+      "position": 5,
       "segments": [
         "pli-tv-kd8:1.25.3"
       ],
@@ -914,7 +1149,7 @@
       "id": "pli-bridge-mn-vinaya-r2-s1-pli-tv-bu-vb-pc84:3.4",
       "phase": 2,
       "unit": 1,
-      "position": 5,
+      "position": 6,
       "segments": [
         "pli-tv-bu-vb-pc84:3.4"
       ],
@@ -1137,118 +1372,6 @@
       "tokens": 24,
       "known": 22,
       "glossed": 2,
-      "occurrences": 1
-    },
-    {
-      "id": "pli-bridge-mn-vinaya-r2-s1-pli-tv-kd1:40.3.2",
-      "phase": 2,
-      "unit": 1,
-      "position": 6,
-      "segments": [
-        "pli-tv-kd1:40.3.2"
-      ],
-      "citation": "pli-tv-kd1:40.3.2",
-      "url": "https://suttacentral.net/pli-tv-kd1/en/brahmali#pli-tv-kd1:40.3.2",
-      "pieces": [
-        {
-          "text": "“kiṃ",
-          "form": "kiṃ",
-          "status": "known",
-          "lemma": "dpd:19159",
-          "headword": "ka",
-          "gloss": "who?; what?",
-          "grammar": "accusative singular neuter"
-        },
-        {
-          "text": "nu",
-          "form": "nu",
-          "status": "known",
-          "lemma": "dpd:38666",
-          "headword": "nu",
-          "gloss": "was I?"
-        },
-        {
-          "text": "kho,",
-          "form": "kho",
-          "status": "known",
-          "lemma": "dpd:23966",
-          "headword": "kho",
-          "gloss": "indeed"
-        },
-        {
-          "text": "bhaṇe,",
-          "form": "bhaṇe",
-          "status": "known",
-          "lemma": "dpd:49228",
-          "headword": "bhaṇati",
-          "gloss": "preach",
-          "grammar": "1st person singular optative"
-        },
-        {
-          "text": "itthannāmo",
-          "form": "itthannāmo",
-          "status": "known",
-          "lemma": "dpd:13543",
-          "headword": "itthannāma",
-          "gloss": "called so-and-so",
-          "grammar": "nominative singular masculine",
-          "new": true
-        },
-        {
-          "text": "ca",
-          "form": "ca",
-          "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "itthannāmo",
-          "form": "itthannāmo",
-          "status": "known",
-          "lemma": "dpd:13543",
-          "headword": "itthannāma",
-          "gloss": "called so-and-so",
-          "grammar": "nominative singular masculine",
-          "new": true
-        },
-        {
-          "text": "ca",
-          "form": "ca",
-          "status": "known",
-          "lemma": "dpd:25666",
-          "headword": "ca",
-          "gloss": "6th item in a numerical list"
-        },
-        {
-          "text": "yodhā",
-          "form": "yodhā",
-          "status": "gloss",
-          "lemma": "dpd:54290",
-          "headword": "yodha",
-          "gloss": "soldier",
-          "grammar": "vocative plural"
-        },
-        {
-          "text": "na",
-          "form": "na",
-          "status": "known",
-          "lemma": "dpd:35346",
-          "headword": "na",
-          "gloss": "surely?"
-        },
-        {
-          "text": "dissantī”ti?",
-          "form": "dissantīti",
-          "status": "known",
-          "lemma": "dpd:90202",
-          "headword": "deti",
-          "gloss": "give"
-        }
-      ],
-      "tokens": 11,
-      "known": 10,
-      "glossed": 1,
       "occurrences": 1
     },
     {
@@ -6386,9 +6509,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular"
         },
         {
           "text": "vā",
@@ -8410,9 +8534,10 @@
           "text": "dhammaṃ",
           "form": "dhammaṃ",
           "status": "known",
-          "lemma": "dpd:34930",
-          "headword": "dhammaṃ",
-          "gloss": "preaches the Dhamma"
+          "lemma": "dpd:34640",
+          "headword": "dhamma",
+          "gloss": "teaching; thing",
+          "grammar": "accusative singular"
         },
         {
           "text": "vā",
@@ -9059,73 +9184,73 @@
     {
       "phase": 2,
       "unit": 0,
-      "lemmas_known": 639,
-      "token_share": 0.5295771968251956,
-      "readable_segments": 1066,
+      "lemmas_known": 636,
+      "token_share": 0.5320944050656377,
+      "readable_segments": 1081,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 1,
-      "lemmas_known": 654,
-      "token_share": 0.5728600071223334,
-      "readable_segments": 1340,
+      "lemmas_known": 651,
+      "token_share": 0.5753772153627755,
+      "readable_segments": 1382,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 2,
-      "lemmas_known": 669,
-      "token_share": 0.5938440599251668,
-      "readable_segments": 1593,
+      "lemmas_known": 666,
+      "token_share": 0.5963612681656089,
+      "readable_segments": 1639,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 3,
-      "lemmas_known": 684,
-      "token_share": 0.6065008366302582,
-      "readable_segments": 1686,
+      "lemmas_known": 681,
+      "token_share": 0.6090180448707003,
+      "readable_segments": 1734,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 4,
-      "lemmas_known": 699,
-      "token_share": 0.6179258399231178,
-      "readable_segments": 1819,
+      "lemmas_known": 696,
+      "token_share": 0.62044304816356,
+      "readable_segments": 1870,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 5,
-      "lemmas_known": 714,
-      "token_share": 0.6266848465039587,
-      "readable_segments": 1937,
+      "lemmas_known": 711,
+      "token_share": 0.6292020547444009,
+      "readable_segments": 1988,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 6,
-      "lemmas_known": 729,
-      "token_share": 0.6348706515959393,
-      "readable_segments": 2086,
+      "lemmas_known": 726,
+      "token_share": 0.6373878598363815,
+      "readable_segments": 2142,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 7,
-      "lemmas_known": 744,
-      "token_share": 0.6413734395504149,
-      "readable_segments": 2222,
+      "lemmas_known": 741,
+      "token_share": 0.643890647790857,
+      "readable_segments": 2279,
       "segments": 37824
     },
     {
       "phase": 2,
       "unit": 8,
-      "lemmas_known": 759,
-      "token_share": 0.6477298781885857,
-      "readable_segments": 2330,
+      "lemmas_known": 756,
+      "token_share": 0.650247086429028,
+      "readable_segments": 2387,
       "segments": 37824
     }
   ],

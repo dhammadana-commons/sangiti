@@ -95,6 +95,38 @@ icon = "🪷"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/dhp"
 
+[[text]]
+id = "suttacentral:snp"
+title = "Sutta Nipāta"
+subtitle = "The Sutta Collection: early discourses in verse"
+icon = "🪷"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/snp"
+
+[[text]]
+id = "suttacentral:thag"
+title = "Theragāthā"
+subtitle = "Verses of the Senior Monks"
+icon = "🪷"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/thag"
+
+[[text]]
+id = "suttacentral:thig"
+title = "Therīgāthā"
+subtitle = "Verses of the Senior Nuns"
+icon = "🪷"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/thig"
+
+[[text]]
+id = "suttacentral:kp"
+title = "Khuddakapāṭha"
+subtitle = "The Short Passages: nine texts for recitation"
+icon = "🪷"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/kp"
+
 # ---------------------------------------------------------------- script lessons
 # Pāli has been written in many scripts; this course uses the standard romanisation.
 # These lessons teach what its letters and marks sound like. Descriptions are our own

@@ -38,6 +38,14 @@ icon = "☸"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/mn"
 
+[[text]]
+id = "suttacentral:dn"
+title = "Dīgha Nikāya"
+subtitle = "The Long Discourses: 34 suttas"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/dn"
+
 # ---------------------------------------------------------------- script lessons
 # Pāli has been written in many scripts; this course uses the standard romanisation.
 # These lessons teach what its letters and marks sound like. Descriptions are our own

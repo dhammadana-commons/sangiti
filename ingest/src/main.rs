@@ -1,4 +1,4 @@
-use anyhow::{bail, Result};
+use anyhow::{bail, Context, Result};
 use clap::{Parser, Subcommand};
 use sangiti_ingest::curriculum::Curriculum;
 use sangiti_ingest::freq::{analyse_corpus, vocabulary};
@@ -347,8 +347,18 @@ fn build(
 
     eprintln!("analysing {} segments…", corpus.segments().len());
     let stats = analyse_corpus(corpus, orth, morph);
+    if let Some(b) = &c.bridge {
+        return write_bridge(c, b, corpus, orth, morph, &stats, &sources, out);
+    }
     let vocab = vocab::select(c, morph, &stats);
     if READING_ONLY.load(std::sync::atomic::Ordering::Relaxed) {
+        eprintln!(
+            "lemmatised {} of {} tokens ({:.1}%), {} distinct unknown forms",
+            stats.known,
+            stats.tokens,
+            100.0 * stats.known as f64 / stats.tokens.max(1) as f64,
+            stats.unknown.len()
+        );
         std::fs::create_dir_all(out)?;
         if let Some(r) = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
             std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
@@ -407,6 +417,48 @@ fn build(
     output::write_report(out, &c.title, &c.sequence_credit, &sources, &stats, corpus.segments().len(), &summaries, &vocab, morph)?;
     if let Some(r) = &readings {
         output::append_reading_report(out, r)?;
+    }
+    eprintln!("wrote {}", out.display());
+    Ok(())
+}
+
+/// A bridge course: readings only (its units are reading stages), plus a short report.
+#[allow(clippy::too_many_arguments)]
+fn write_bridge(
+    c: &Curriculum,
+    b: &sangiti_ingest::reading::BridgeSpec,
+    corpus: &dyn Corpus,
+    orth: &dyn Orthography,
+    morph: &dyn sangiti_ingest::morph::Morphology,
+    stats: &sangiti_ingest::freq::CorpusStats,
+    sources: &[SourceInfo],
+    out: &std::path::Path,
+) -> Result<()> {
+    use std::fmt::Write as _;
+    let r = sangiti_ingest::reading::build(c, corpus, orth, morph, stats, &[]).context("bridge needs [reading]")?;
+    std::fs::create_dir_all(out)?;
+    std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
+    let mut rep = String::new();
+    writeln!(rep, "# Ingestion report: {}\n", c.title)?;
+    writeln!(rep, "Bridge for graduates of `{}` ({}): no grammar lessons; {} units of {} words new to them, each with readings.\n", b.prior, b.prior_title, b.units, b.new_words)?;
+    writeln!(rep, "## Sources\n\n| Source | Version | Licence |\n| --- | --- | --- |")?;
+    for s in sources {
+        writeln!(rep, "| {} | `{}` | {} |", s.name, s.version, s.licence)?;
+    }
+    writeln!(rep, "\n## Target text\n\n- Tokens: {}\n- Lemmatised: {} ({:.1}%)\n- Words known from the prior course: {} lemma ids\n", stats.tokens, stats.known, 100.0 * stats.known as f64 / stats.tokens.max(1) as f64, b.known.len())?;
+    writeln!(rep, "## Coverage\n\n| Unit | Words known | Running words readable | Readable sentences | Passages |\n| ---: | ---: | ---: | ---: | ---: |")?;
+    for cv in &r.coverage {
+        let n = r.extracts.iter().filter(|e| e.phase == cv.phase && e.unit == cv.unit).count();
+        writeln!(rep, "| {} | {} | {:.1}% | {} of {} | {} |", cv.unit, cv.lemmas_known, 100.0 * cv.token_share, cv.readable_segments, cv.segments, n)?;
+    }
+    writeln!(rep, "\nUnit 0 is the starting point: what a graduate of the prior course can already read.")?;
+    for st in &r.stages {
+        let words: Vec<String> = st.words.iter().map(|w| format!("{} ({})", w["headword"].as_str().unwrap_or(""), w["gloss"].as_str().unwrap_or(""))).collect();
+        writeln!(rep, "\n### Unit {}: {}\n\n{}", st.number, st.title, words.join(", "))?;
+    }
+    std::fs::write(out.join("report.md"), rep)?;
+    for cv in &r.coverage {
+        eprintln!("bridge {:>2}: {:>4} lemmas {:5.1}% words {:>5} sentences", cv.unit, cv.lemmas_known, 100.0 * cv.token_share, cv.readable_segments);
     }
     eprintln!("wrote {}", out.display());
     Ok(())

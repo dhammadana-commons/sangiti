@@ -175,6 +175,14 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
     if c.order_source.title.trim().is_empty() || c.order_source.licence.trim().is_empty() {
         err.push(format!("{}: [order_source] needs title and licence", c.id));
     }
+    if c.bridge.is_some() {
+        // A bridge teaches no lessons: it needs its reading units and nothing else.
+        let stages = fs::read_to_string(items_dir.join("readings.json")).ok().and_then(|t| serde_json::from_str::<Value>(&t).ok()).and_then(|r| r["stages"].as_array().map(|a| a.len())).unwrap_or(0);
+        if stages == 0 {
+            err.push(format!("{}: bridge has no reading units in {}/readings.json (rebuild)", c.id, items_dir.display()));
+        }
+        return (err, warn);
+    }
     for l in &c.lesson {
         if l.explain.as_deref().map(str::trim).unwrap_or("").is_empty() {
             err.push(format!("{} lesson {}: no explain text", c.id, l.number));
@@ -250,7 +258,9 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
     if !errors.is_empty() {
         anyhow::bail!("course does not meet docs/course-spec.md:\n  {}", errors.join("\n  "));
     }
-    let jsonl = fs::read_to_string(items_dir.join("items.jsonl"))?;
+    // A bridge has no items of its own; its readings carry the prior course's licence.
+    let jsonl_dir = c.bridge.as_ref().map(|b| b.prior_dir.as_path()).unwrap_or(items_dir);
+    let jsonl = fs::read_to_string(jsonl_dir.join("items.jsonl"))?;
     // A curriculum's licence follows its items' (which follow their sources).
     let licence = jsonl
         .lines()
@@ -295,6 +305,11 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
         "insert into public.curricula (id, language_id, text_id, title, credit, licence, order_source) values ({}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set title = excluded.title, credit = excluded.credit, licence = excluded.licence, order_source = excluded.order_source, updated_at = now();",
         q(&c.id), q(&c.language), q(&c.target_text), q(&c.title), q(&c.sequence_credit), q(licence), qj(&order)
     )?;
+    if c.bridge.is_some() {
+        reading_sql(&mut s, c, items_dir)?;
+        writeln!(s, "commit;")?;
+        return Ok(s);
+    }
     // Teaching sections (lessons.json from the build), keyed by lesson number.
     let intros: Vec<Value> = fs::read_to_string(items_dir.join("lessons.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
     for l in &c.lesson {
@@ -370,7 +385,7 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
 fn reading_sql(s: &mut String, c: &Curriculum, items_dir: &Path) -> Result<()> {
     let Ok(text) = fs::read_to_string(items_dir.join("readings.json")) else { return Ok(()) };
     let r: Value = serde_json::from_str(&text).context("readings.json")?;
-    if let Some(o) = c.reading.as_ref().and_then(|x| x.order_source.as_ref()) {
+    if let Some(o) = c.reading.as_ref().and_then(|x| x.order_source.as_ref()).filter(|_| c.bridge.is_none()) {
         writeln!(s, "update public.curricula set reading_order_source = {} where id = {};", qj(&serde_json::to_value(o)?), q(&c.id))?;
     }
     for st in r["stages"].as_array().into_iter().flatten() {

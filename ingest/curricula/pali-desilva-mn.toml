@@ -10,6 +10,7 @@ language = "pli"
 title = "Pāli for the Majjhima Nikāya"
 sequence_credit = "grammar sequence after Lily de Silva, Pali Primer (VRI); order only, nothing copied."
 target_text = "suttacentral:mn"
+text_name = "the Majjhima"
 items_per_direction = 30
 
 # ------------------------------------------------------------------ lesson 1
@@ -238,7 +239,7 @@ topic = "a-stem masculine nouns, dative singular and plural (recipient, purpose)
 explain = """
 The *dative* marks **to whom** or **for whom** something is done, and also **for what purpose**. For -a nouns the singular ends in **-āya** or **-assa**, the plural in **-ānaṃ**.
 
-*-assa* and *-ānaṃ* are also the genitive endings (next lesson), so a word like *purisassa* can be "to the man" or "of the man". In the Majjhima the purpose dative in **-āya** is very common: *hitāya* "for the welfare", *dukkhassa antakiriyāya* "for making an end of suffering".
+*-assa* and *-ānaṃ* are also the genitive endings (next lesson), so a word like *purisassa* can be "to the man" or "of the man". In {text_name} the purpose dative in **-āya** is very common: *hitāya* "for the welfare", *dukkhassa antakiriyāya* "for making an end of suffering".
 """
 
 [[lesson.table]]
@@ -348,7 +349,7 @@ topic = "a-stem masculine nouns, locative singular and plural (place, time, topi
 explain = """
 The *locative* says **where** or **when**: "in", "on", "at", "among". For -a nouns the singular ends in **-e**, **-asmiṃ** or **-amhi**, the plural in **-esu**.
 
-*vihāre viharati* "he lives in the dwelling"; *samaye* "at the time". The Majjhima also uses the locative for **about what**: *dhammesu* "regarding things". Note that singular *-e* looks like the accusative plural; the verb usually settles it.
+*vihāre viharati* "he lives in the dwelling"; *samaye* "at the time". {Text_name} also uses the locative for **about what**: *dhammesu* "regarding things". Note that singular *-e* looks like the accusative plural; the verb usually settles it.
 """
 
 [[lesson.table]]
@@ -458,7 +459,7 @@ topic = "absolutive (gerund): -tvā, -itvā, -ya"
 explain = """
 The *absolutive* (also called gerund) describes an action finished **before** the main verb, by the same person: *gāmaṃ gantvā bhikkhuṃ passati* "having gone to the village, he sees the monk". It never changes its ending.
 
-It is made with **-tvā** or **-itvā** on the root (*gantvā*, *passitvā*), or **-ya** after a prefix (*upasaṅkamma* "having approached", *ādāya* "having taken"). Each absolutive takes its own object in the accusative. The Majjhima strings several together: *upasaṅkamitvā abhivādetvā ekamantaṃ nisīdi* "having approached and bowed, he sat to one side".
+It is made with **-tvā** or **-itvā** on the root (*gantvā*, *passitvā*), or **-ya** after a prefix (*upasaṅkamma* "having approached", *ādāya* "having taken"). Each absolutive takes its own object in the accusative. {Text_name} strings several together: *upasaṅkamitvā abhivādetvā ekamantaṃ nisīdi* "having approached and bowed, he sat to one side".
 """
 
 [[lesson.table]]
@@ -620,7 +621,7 @@ So far every verb has been third person. The full present tense adds endings for
 - 2nd person: **-asi** "you", **-atha** "you all" (*gacchasi*, *gacchatha*)
 - 3rd person: **-ati**, **-anti**, as before
 
-Because the ending already says who acts, Pāli usually leaves out the pronoun: *passāmi* is simply "I see". The Majjhima's most famous verb form is a first person: *evaṃ me sutaṃ*… and the Buddha's *desessāmi* "I will teach" (next lessons).
+Because the ending already says who acts, Pāli usually leaves out the pronoun: *passāmi* is simply "I see". {Text_name}'s most famous verb form is a first person: *evaṃ me sutaṃ*… and the Buddha's *desessāmi* "I will teach" (next lessons).
 """
 
 [[lesson.table]]
@@ -743,7 +744,7 @@ The *future* inserts **-ss-** (usually **-iss-**) between the base and the prese
 | 2nd | -issasi | -issatha |
 | 1st | -issāmi | -issāma |
 
-A few common verbs have short futures: *hoti* → *hessati* / *bhavissati*, *karoti* → *karissati*. The Buddha's *taṃ suṇātha… bhāsissāmi* "listen to it… I shall speak" opens many Majjhima suttas.
+A few common verbs have short futures: *hoti* → *hessati* / *bhavissati*, *karoti* → *karissati*. The Buddha's *taṃ suṇātha… bhāsissāmi* "listen to it… I shall speak" opens many suttas.
 """
 
 [[lesson.table]]
@@ -801,7 +802,7 @@ The *optative* expresses what **should**, **would** or **might** happen: advice,
 | 2nd | -eyyāsi | -eyyātha |
 | 1st | -eyyāmi | -eyyāma |
 
-The Majjhima uses it constantly in similes and hypotheticals: *seyyathāpi puriso… gaccheyya* "just as if a man were to go…". *Siyā* "might be" is the optative of *atthi*.
+{Text_name} uses it constantly in similes and hypotheticals: *seyyathāpi puriso… gaccheyya* "just as if a man were to go…". *Siyā* "might be" is the optative of *atthi*.
 """
 
 [[lesson.table]]
@@ -856,7 +857,7 @@ The *imperative* gives **commands, requests and blessings**. The second person i
 
 The third person **-atu / -antu** means "let him / let them": *sabbe sattā sukhitā hontu* "may all beings be happy". The first person plural **-āma** means "let us".
 
-In the Majjhima the Buddha's commands are usually addressed with a vocative: *suṇātha, bhikkhave* "listen, monks!".
+In {text_name} the Buddha's commands are usually addressed with a vocative: *suṇātha, bhikkhave* "listen, monks!".
 """
 
 [[lesson.table]]
@@ -907,7 +908,7 @@ slots = [
 number = 17
 topic = "past tense (aorist)"
 explain = """
-Narrative in the Majjhima is told in the *aorist*, the simple past: *upasaṅkami* "he approached", *nisīdi* "he sat down", *avoca* "he said".
+Narrative in {text_name} is told in the *aorist*, the simple past: *upasaṅkami* "he approached", *nisīdi* "he sat down", *avoca* "he said".
 
 Most verbs form it with an **a-** prefix (often dropped) and **-i** endings:
 
@@ -1198,7 +1199,7 @@ topic = "future passive participle: -tabba, -anīya"
 explain = """
 The *future passive participle* says what **should** or **must** be done: *kātabba* "to be done", *bhāvetabba* "to be developed", *karaṇīya* "what should be done". It ends in **-tabba** (often **-itabba**) or **-anīya** and agrees with its noun.
 
-The doer goes in the instrumental: *dhammo bhikkhunā sotabbo* "the teaching should be heard by the monk". The Majjhima's lists of what is "to be abandoned" (*pahātabba*) and "to be developed" (*bhāvetabba*) are built on this form.
+The doer goes in the instrumental: *dhammo bhikkhunā sotabbo* "the teaching should be heard by the monk". {Text_name}'s lists of what is "to be abandoned" (*pahātabba*) and "to be developed" (*bhāvetabba*) are built on this form.
 """
 
 [[lesson.table]]
@@ -1252,7 +1253,7 @@ topic = "causative verbs"
 explain = """
 A *causative* verb means **to make or let someone do** something. It is formed with **-e-** / **-aya-** or **-āpe-** / **-āpaya-**, often with a strengthened root vowel: *bhavati* "becomes" → *bhāveti* "develops" (makes become); *pacati* "cooks" → *pāceti* / *pācāpeti* "has cooked".
 
-Causatives conjugate like **-eti** verbs (lesson 13). Several of the Majjhima's key verbs are causatives used as ordinary verbs: *bhāveti* "develops", *deseti* "teaches", *pāpeti* "brings to".
+Causatives conjugate like **-eti** verbs (lesson 13). Several of {text_name}'s key verbs are causatives used as ordinary verbs: *bhāveti* "develops", *deseti* "teaches", *pāpeti* "brings to".
 """
 
 [[lesson.table]]
@@ -1302,7 +1303,7 @@ Feminines in **-u**, like *dhātu* "element" and *rajju* "rope", follow the patt
 | nominative, accusative | -u, -uṃ (acc.) | -uyo, -ū |
 | instr., abl., dat., gen., loc. | -uyā | -ūhi, -ūnaṃ, -ūsu |
 
-*dhātu* is common in the Majjhima's analyses: *cha dhātuyo* "the six elements".
+*dhātu* is common in {text_name}'s analyses: *cha dhātuyo* "the six elements".
 """
 
 [[lesson.table]]
@@ -1468,7 +1469,7 @@ slots = [
 number = 27
 topic = "u- and ū-stem masculine nouns"
 explain = """
-Masculines in **-u** include one of the Majjhima's commonest words, *bhikkhu* "monk", and *hetu* "cause". Their endings parallel the -i masculines:
+Masculines in **-u** include one of {text_name}'s commonest words, *bhikkhu* "monk", and *hetu* "cause". Their endings parallel the -i masculines:
 
 | | singular | plural |
 |---|---|---|
@@ -1532,7 +1533,7 @@ topic = "agent and kinship nouns in -ar (-u)"
 explain = """
 Nouns for **doers** and **family members** have two stems, one in **-u** and one in **-ar**: *satthu* / *satthar* "teacher", *pitu* / *pitar* "father", *mātu* / *mātar* "mother".
 
-The nominative singular ends in **-ā**: *satthā* "the teacher", *pitā*, *mātā*. The other cases use the -ar stem (*satthāraṃ* acc.) or the -u stem (*satthu*, *satthuno* gen.). *Satthā* is how the Buddha is often called in the Majjhima: *satthā me* "my teacher".
+The nominative singular ends in **-ā**: *satthā* "the teacher", *pitā*, *mātā*. The other cases use the -ar stem (*satthāraṃ* acc.) or the -u stem (*satthu*, *satthuno* gen.). *Satthā* is how the Buddha is often called in {text_name}: *satthā me* "my teacher".
 """
 
 [[lesson.table]]
@@ -1585,7 +1586,7 @@ topic = "i- and u-stem neuter nouns"
 explain = """
 Neuters in **-i** (*aṭṭhi* "bone", *akkhi* "eye") and in **-u** (*cakkhu* "eye", *āyu* "life span") decline like the masculines of the same vowel, except in the nominative and accusative: singular **-i / -u** (or **-iṃ / -uṃ**), plural **-īni / -ūni**.
 
-*cakkhu* is one of the six senses that run through the Majjhima: *cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṃ* "dependent on the eye and forms, eye-consciousness arises".
+*cakkhu* is one of the six senses that run through {text_name}: *cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṃ* "dependent on the eye and forms, eye-consciousness arises".
 """
 
 [[lesson.table]]
@@ -1777,7 +1778,7 @@ The demonstratives **ta-** "that, the, he/she/it" and **ima-** "this" have three
 - **so** (masc.), **sā** (fem.), **taṃ** (neut.) "that"; plural **te**, **tā**, **tāni**
 - **ayaṃ** (masc. and fem.), **idaṃ** (neut.) "this"; plural **ime**, **imā**, **imāni**
 
-Placed before a noun they work like English "that" or "this": *so bhikkhu* "that monk". On their own they are the third person pronouns: *so gacchati* "he goes". The Majjhima opens nearly every reply with *tena hi* "well then" (instrumental of *ta*) and refers back with *taṃ* "that".
+Placed before a noun they work like English "that" or "this": *so bhikkhu* "that monk". On their own they are the third person pronouns: *so gacchati* "he goes". {Text_name} opens nearly every reply with *tena hi* "well then" (instrumental of *ta*) and refers back with *taṃ* "that".
 
 Relative pronouns (*yo*, *yā*, *yaṃ* "who, which") and the relative–correlative sentence (*yo… so…*) are met in the reading passages of phase two.
 """
@@ -1894,7 +1895,7 @@ known_share = 0.9
 passages = 6
 prefer = []
 explain = """
-The Majjhima repeats itself on purpose: openings (*evaṃ me sutaṃ*), stock descriptions and refrains recur across suttas, often word for word. The first readings are single sentences like these, chosen because they come back again and again, so each one you can read pays off many times.
+{Text_name} repeats itself on purpose: openings (*evaṃ me sutaṃ*), stock descriptions and refrains recur across suttas, often word for word. The first readings are single sentences like these, chosen because they come back again and again, so each one you can read pays off many times.
 
 Read each sentence aloud first. Find the verb (it usually comes last), then its subject in the nominative, then everything else by its case ending. Tap a word only after you have tried it.
 
@@ -1930,7 +1931,7 @@ known_share = 0.88
 passages = 6
 prefer = ["kiṃ", "ko", "kathaṃ", "kuto", "nu", "kacci"]
 explain = """
-Many Majjhima passages are questions and answers. Questions start with *kiṃ*, *ko*, *kathaṃ*, *kuto* or contain *nu kho*; answers often repeat the question's words. Readings now span two segments, so read the question first and use it to predict the answer.
+Many passages in {text_name} are questions and answers. Questions start with *kiṃ*, *ko*, *kathaṃ*, *kuto* or contain *nu kho*; answers often repeat the question's words. Readings now span two segments, so read the question first and use it to predict the answer.
 """
 
 [[reading.stage]]
@@ -2050,7 +2051,7 @@ known_share = 0.84
 passages = 6
 prefer = ["seyyathāpi", "evameva"]
 explain = """
-The Majjhima's similes open with *seyyathāpi* "just as" and close with *evam eva kho* "in just the same way". The image is usually in the optative ("as if a man were to…"); the *conditional* (*abhavissa* "would have been") also appears. Read the image, then the point it makes.
+{Text_name}'s similes open with *seyyathāpi* "just as" and close with *evam eva kho* "in just the same way". The image is usually in the optative ("as if a man were to…"); the *conditional* (*abhavissa* "would have been") also appears. Read the image, then the point it makes.
 """
 
 [[reading.stage]]

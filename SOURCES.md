@@ -21,6 +21,45 @@ Every generated item records which sources it came from, so credits and licence 
 | Nathan Hill, *A Lexicon of Tibetan Verb Stems* (2010), digital version in tibetan-nlp | Not used | No licence (published book) | Avoid. |
 | Pāli Practice (QotoQot / DhammaBytes) | Not used; prior art only | CC BY-NC-SA (to confirm) | Don't reuse its code. |
 
+
+## Pāli canon coverage
+
+Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, same pinned commit and CC0 terms as above), so one source and one set of conditions covers the whole canon. The VRI Chaṭṭha Saṅgāyana edition is not needed and stays unused. "Lemmatised" is the share of running words the engine resolves to a DPD headword (measured 2026-12-05 with DPD at the pinned commit). Below about 95% a course would teach from a skewed frequency count, so those texts are listed as gaps until the unknown forms are handled. The Dhammapada has its own course.
+
+| Text | Folder | Words | Lemmatised | Distinct unknown forms | Status |
+| --- | --- | ---: | ---: | ---: | --- |
+| Majjhima Nikāya | `mn` | 239,565 | 99.0% | 710 | Course live |
+| Dīgha Nikāya | `dn` | 139,930 | 99.1% | 484 | Ready to build |
+| Saṃyutta Nikāya | `sn` | 253,349 | 99.2% | 855 | Ready to build |
+| Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Ready to build |
+| Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Ready; verse, uses the verse reader |
+| Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Ready; verse, uses the verse reader |
+| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Ready to build |
+| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Ready to build |
+| Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Ready; verse, uses the verse reader |
+| Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Ready; verse, uses the verse reader |
+| Vimānavatthu | `kn/vv` | 12,363 | 87.3% | 924 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Petavatthu | `kn/pv` | 10,384 | 91.3% | 681 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Jātaka (verses) | `kn/ja` | 87,030 | 87.6% | 8089 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Buddhavaṃsa | `kn/bv` | 10,426 | 88.0% | 860 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Cariyāpiṭaka | `kn/cp` | 4,089 | 86.6% | 476 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Apadāna (theras) | `kn/tha-ap` | 65,510 | 86.9% | 5866 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Apadāna (therīs) | `kn/thi-ap` | 13,276 | 86.7% | 1351 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Mahāniddesa | `kn/mnd` | 78,823 | 86.0% | 3701 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Cūḷaniddesa | `kn/cnd` | 53,460 | 84.0% | 2807 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
+| Paṭisambhidāmagga | `kn/ps` | 72,959 | 90.0% | 2785 | Gap: exegetical prose; unknown forms not yet inspected |
+| Nettippakaraṇa | `kn/ne` | 27,408 | 92.7% | 1267 | Gap: exegetical prose; unknown forms not yet inspected |
+| Peṭakopadesa | `kn/pe` | 32,854 | 91.0% | 2227 | Gap: exegetical prose; unknown forms not yet inspected |
+| Milindapañha | `kn/mil` | 70,317 | 91.9% | 4291 | Gap: exegetical prose; unknown forms not yet inspected |
+| Vinaya Piṭaka (all) | `vinaya` | 409,978 | 98.8% | 2050 | Ready to build; legal prose, own stage themes |
+| Dhammasaṅgaṇī | `abhidhamma/ds` | 50,143 | 91.0% | 806 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Vibhaṅga | `abhidhamma/vb` | 74,692 | 90.6% | 1345 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Dhātukathā | `abhidhamma/dt` | 16,136 | 89.7% | 175 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Puggalapaññatti | `abhidhamma/pp` | 14,180 | 97.8% | 150 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Kathāvatthu | `abhidhamma/kv` | 73,563 | 94.0% | 1256 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Yamaka | `abhidhamma/ya` | 173,646 | 95.9% | 398 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+| Paṭṭhāna | `abhidhamma/patthana` | 379,318 | 79.7% | 2610 | Gap: Abhidhamma lists and abbreviated repetitions; reading model needs rethinking |
+
 Fetched data goes in `data/` (git-ignored).
 
 ## Lesson order
@@ -32,6 +71,8 @@ used, restated in our own words. See [docs/course-spec.md](docs/course-spec.md).
 | Curriculum | Order follows | Status of that book |
 | --- | --- | --- |
 | `pli-desilva-mn` | Lily de Silva, *Pali Primer* (VRI, 2008 e-text) | All rights reserved: order only |
+| `pli-desilva-dn` | Same sequence as `pli-desilva-mn` (inherited with `extends`) | All rights reserved: order only |
+| `pli-bridge-mn-dn` | No lessons: a bridge for graduates of `pli-desilva-mn` | n/a |
 | `lzh-kieschnick-heart` | John Kieschnick, *A Primer in Chinese Buddhist Writings*, vol. 1 (Stanford, 2019 PDF) | Free PDF, no licence stated: order only. Lesson 8 (者) swapped for 即是/亦, which the Heart Sūtra uses |
 | `xct-mdzangs-blun` | H. A. Jäschke, *Tibetan Grammar* (2nd ed., Trübner, 1883; [Project Gutenberg #69207](https://www.gutenberg.org/ebooks/69207)): phonology, article, substantive and cases, verb. The finished verb is brought forward to lesson 1 so every lesson has sentences | Public domain: order only |
 | `san-bodhicaryavatara` | E. D. Perry, *A Sanskrit Primer* (Ginn, 1885), lessons I–XIV; imperfect and passive skipped (the text barely uses them), optative and pronouns added after | Public domain: order only |

@@ -88,6 +88,25 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
 - [ ] **Source text in extracts**: extracts store the words of the passages they show.
       Only do this for a text whose licence allows redistribution (check `SOURCES.md`).
 
+## 4a. More texts in the same language
+
+- [ ] **Reuse the lesson sequence**: a curriculum for another text of a language that
+      already has a course sets `extends = "<other>.toml"` and overrides only `id`,
+      `title`, `target_text` and `text_name`. Tables merge key by key, anything else is
+      replaced. Vocabulary, sentences and readings still come from the new text's own
+      frequencies. Teaching text names the text with `{text_name}` / `{Text_name}`, so
+      write explanations that hold for every text that inherits them (check a claim like
+      "X is common in {text_name}" against each new text before inheriting it).
+- [ ] **Bridge for graduates**: a learner who finished one course doesn't redo 32
+      lessons for the next text. A bridge curriculum (`[bridge]`: prior course id, title
+      and build directory) has no lessons of its own: it starts from everything the prior
+      course taught and adds units of the new text's commonest unknown words (frequency
+      first, homonyms counted together, no names or sandhi entries), each followed by
+      readings. It is built and seeded like a course and shown in the app as a second
+      choice for the text. **Enforced**: a bridge must have reading units.
+- [ ] **Coverage first**: check the new text's lemmatisation share before building
+      (`SOURCES.md`, "Pāli canon coverage"); below about 95%, fix the unknown forms first.
+
 ## 5. Language pack
 
 - [ ] **Icon**: an SVG using `currentColor`. **Enforced.**

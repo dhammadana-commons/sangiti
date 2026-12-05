@@ -10,8 +10,8 @@ DPD_COMMIT=2cbc27e7bdb44bb57a12d1474132a0e177d6153b   # digitalpalidictionary/dp
 
 if [ ! -d bilara-data ]; then
   git clone --filter=blob:none --no-checkout https://github.com/suttacentral/bilara-data
-  git -C bilara-data sparse-checkout set root/pli/ms/sutta/mn
 fi
+git -C bilara-data sparse-checkout set root/pli/ms   # the whole canon: sutta, vinaya, abhidhamma
 git -C bilara-data fetch --depth 1 origin "$SC_COMMIT" && git -C bilara-data checkout -q "$SC_COMMIT"
 
 if [ ! -d dpd-db ]; then

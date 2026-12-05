@@ -116,12 +116,27 @@ impl Morphology for ParadigmMorphology {
     }
 
     fn generate(&self, lemma: usize, want: &Features) -> Vec<String> {
-        let inherent = &self.lemmas[lemma].inherent;
-        self.paradigm(lemma)
-            .into_iter()
-            .filter(|(_, f)| features_match(f, want, inherent))
-            .map(|(form, _)| form)
-            .collect()
+        let l = &self.lemmas[lemma];
+        let inherent = &l.inherent;
+        if l.uninflected {
+            return if features_match(inherent, want, inherent) { vec![l.citation.clone()] } else { Vec::new() };
+        }
+        // Same as filtering `paradigm()`, without building the whole table: a row's
+        // features are the lemma's inherent ones overlaid with the row's own.
+        let key = l.meta.get("paradigm").unwrap_or(&l.class);
+        let Some(rows) = self.paradigms.get(key) else { return Vec::new() };
+        let mut out = Vec::new();
+        for row in rows {
+            let ok = want.iter().all(|(k, v)| row.features.get(k).or_else(|| inherent.get(k)) == Some(v)) && row.features.keys().all(|k| want.contains_key(k) || inherent.contains_key(k));
+            if !ok {
+                continue;
+            }
+            let Some(Some(stem)) = self.stems[lemma].get(row.stem) else { continue };
+            for e in &row.endings {
+                out.push(format!("{stem}{e}"));
+            }
+        }
+        out
     }
 
     fn paradigm(&self, lemma: usize) -> Vec<(String, Features)> {

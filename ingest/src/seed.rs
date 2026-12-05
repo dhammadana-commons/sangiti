@@ -188,15 +188,34 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
         }
     }
     let mut counts: std::collections::BTreeMap<(u64, bool), usize> = Default::default();
+    // Cumulative vocabulary: per lesson, (sentence items, items mixing a new and an earlier word).
+    let mut mixing: std::collections::BTreeMap<u64, (usize, usize)> = Default::default();
     for line in fs::read_to_string(items_dir.join("items.jsonl")).unwrap_or_default().lines() {
         if let Ok(v) = serde_json::from_str::<Value>(line) {
             let to_en = v["direction"].as_str().map(|d| d.ends_with("->en")).unwrap_or(false);
             *counts.entry((v["lesson"].as_u64().unwrap_or(0), to_en)).or_default() += 1;
+            if !v["template"].as_str().unwrap_or("").starts_with("grammar:") {
+                let slots = v["slots"].as_array().cloned().unwrap_or_default();
+                // Literals and articles are fixed words, not vocabulary.
+                let word = |s: &Value| !(s["fixed"].as_bool().unwrap_or(false) || s["features"].as_object().map(|f| f.is_empty()).unwrap_or(true));
+                let has_new = slots.iter().any(|s| word(s) && s["new_in_lesson"].as_bool().unwrap_or(false));
+                let has_old = slots.iter().any(|s| word(s) && !s["new_in_lesson"].as_bool().unwrap_or(false));
+                let e = mixing.entry(v["lesson"].as_u64().unwrap_or(0)).or_default();
+                e.0 += 1;
+                e.1 += (has_new && has_old) as usize;
+            }
             // Every word form shown to a learner must occur in the target text.
             let unattested = v["verification"]["checks"].as_array().into_iter().flatten().any(|k| k["name"] == "form attested" && k["ok"] == false);
             if unattested {
                 err.push(format!("{} item {}: uses a form the target text never has ({})", c.id, v["id"].as_str().unwrap_or("?"), v["answer"].as_str().unwrap_or("")));
             }
+        }
+    }
+    // From the second lesson on, sentences mix new and earlier words (course-spec §3).
+    let first = c.lesson.iter().map(|l| l.number as u64).min().unwrap_or(0);
+    for (lesson, (n, mixed)) in &mixing {
+        if *lesson > first && *mixed < (*n).min(8) {
+            err.push(format!("{} lesson {lesson}: only {mixed} of {n} sentences mix new and earlier words (need at least {})", c.id, (*n).min(8)));
         }
     }
     for l in &c.lesson {
@@ -312,6 +331,51 @@ pub fn seed_sql(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> Result
         q(&c.id),
         if ids.is_empty() { "''".to_string() } else { ids.join(", ") }
     )?;
+    reading_sql(&mut s, c, items_dir)?;
     writeln!(s, "commit;")?;
     Ok(s)
+}
+
+/// Reading phase (db/migrations/0005_readings.sql): stages, extracts and coverage from
+/// `readings.json`. Extracts a scholar rejected or corrected are kept as they are.
+fn reading_sql(s: &mut String, c: &Curriculum, items_dir: &Path) -> Result<()> {
+    let Ok(text) = fs::read_to_string(items_dir.join("readings.json")) else { return Ok(()) };
+    let r: Value = serde_json::from_str(&text).context("readings.json")?;
+    if let Some(o) = c.reading.as_ref().and_then(|x| x.order_source.as_ref()) {
+        writeln!(s, "update public.curricula set reading_order_source = {} where id = {};", qj(&serde_json::to_value(o)?), q(&c.id))?;
+    }
+    for st in r["stages"].as_array().into_iter().flatten() {
+        writeln!(
+            s,
+            "insert into public.reading_stages (curriculum_id, number, title, explain, follows, words) values ({}, {}, {}, {}, {}, {})\n  on conflict (curriculum_id, number) do update set title = excluded.title, follows = excluded.follows, words = excluded.words,\n  explain = case when reading_stages.intro_status = 'corrected' then reading_stages.explain else excluded.explain end,\n  intro_status = case when reading_stages.intro_status = 'corrected' then 'corrected' when reading_stages.explain is distinct from excluded.explain then 'proposed' else reading_stages.intro_status end;",
+            q(&c.id), st["number"], q(st["title"].as_str().unwrap_or("")), q(st["explain"].as_str().unwrap_or("")), qo(&st["follows"].as_str().map(str::to_string)), qj(&st["words"])
+        )?;
+    }
+    writeln!(s, "delete from public.reading_stages where curriculum_id = {} and number > {};", q(&c.id), r["stages"].as_array().map(|a| a.len()).unwrap_or(0))?;
+    let mut ids = Vec::new();
+    for e in r["extracts"].as_array().into_iter().flatten() {
+        let id = e["id"].as_str().unwrap_or_default();
+        ids.push(q(id));
+        writeln!(
+            s,
+            "insert into public.readings (id, curriculum_id, phase, unit, position, segments, citation, url, pieces, tokens, known, glossed, occurrences)\n  values ({}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {})\n  on conflict (id) do update set phase = excluded.phase, unit = excluded.unit, position = excluded.position, segments = excluded.segments, citation = excluded.citation, url = excluded.url, pieces = excluded.pieces, tokens = excluded.tokens, known = excluded.known, glossed = excluded.glossed, occurrences = excluded.occurrences\n    where readings.status not in ('corrected', 'rejected');",
+            q(id), q(&c.id), e["phase"], e["unit"], e["position"], qj(&e["segments"]), q(e["citation"].as_str().unwrap_or("")), q(e["url"].as_str().unwrap_or("")),
+            qj(&e["pieces"]), e["tokens"], e["known"], e["glossed"], e["occurrences"]
+        )?;
+    }
+    writeln!(
+        s,
+        "delete from public.readings where curriculum_id = {} and status = 'proposed' and id not in ({});",
+        q(&c.id),
+        if ids.is_empty() { "''".to_string() } else { ids.join(", ") }
+    )?;
+    writeln!(s, "delete from public.coverage where curriculum_id = {};", q(&c.id))?;
+    for cv in r["coverage"].as_array().into_iter().flatten() {
+        writeln!(
+            s,
+            "insert into public.coverage values ({}, {}, {}, {}, {}, {}, {});",
+            q(&c.id), cv["phase"], cv["unit"], cv["lemmas_known"], cv["token_share"], cv["readable_segments"], cv["segments"]
+        )?;
+    }
+    Ok(())
 }

@@ -27,7 +27,13 @@ Every course must meet [docs/course-spec.md](../docs/course-spec.md); `check` an
 
 Outputs (committed, CC BY-NC-SA 4.0 for Pāli): `items.jsonl` (one item per line), `review.csv`
 (spreadsheet review with decision columns), `vocabulary.csv`, `lemma_frequency.csv`,
-`unknown_tokens.csv`, `lessons.json` (teaching sections: explanation, paradigm tables, new words), `report.md` (sources, versions, coverage, per-lesson counts).
+`unknown_tokens.csv`, `lessons.json` (teaching sections: explanation, paradigm tables, new words), `readings.json` (reading extracts, reading stages and coverage, when the curriculum has `[reading]`), `report.md` (sources, versions, coverage, per-lesson counts, reading coverage).
+
+The Pāli reading stages follow the New Pali Course's order, profiled from its readings (kept outside the repo):
+
+```
+cargo run --release -p colophon-ingest -- pali-profile --text npc-readings.txt --dpd data/dpd-db
+```
 
 Assumptions about inputs and what the engine guarantees: [docs/ingestion-contract.md](docs/ingestion-contract.md).
 
@@ -37,6 +43,7 @@ Assumptions about inputs and what the engine guarantees: [docs/ingestion-contrac
 - `src/freq.rs`: lemmatisation, frequency (EM over ambiguous tokens), noun–verb co-occurrence.
 - `src/vocab.rs`: per-lesson vocabulary by frequency, limited to taught classes.
 - `src/generate.rs`: template filling, verification, items in both directions.
+- `src/reading.rs`: reading extracts the learner can read after each lesson and stage, and coverage.
 - `src/english.rs`: minimal English inflection for glosses.
 - `src/lang/<lang>.rs`: one adapter per language (sources, orthography, lexicon).
 - `curricula/`: one TOML per course.

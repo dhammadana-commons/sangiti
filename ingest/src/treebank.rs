@@ -60,7 +60,7 @@ impl TreebankCorpus {
             }
             let cite = a.get(cite_attr).cloned().unwrap_or_default();
             let k = *index.entry(cite.clone()).or_insert_with(|| {
-                segments.push(Segment { text_id: text_id.into(), segment_id: format!("{text_id}:{cite}"), text: String::new() });
+                segments.push(Segment { text_id: text_id.into(), segment_id: format!("{text_id}:{cite}"), text: String::new(), display: None });
                 segments.len() - 1
             });
             let seg = &mut segments[k];

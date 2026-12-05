@@ -2,7 +2,7 @@
 //! build exercise items in both directions.
 
 use crate::curriculum::{bind, Curriculum, Lesson, Template, PERSON_VALUES, VARIABLE_VALUES};
-use crate::english::{capitalise, first_singular, plural_noun, plural_present, subject_pronouns, third_singular};
+use crate::english::{capitalise, plural_noun, render_verb, subject_pronouns};
 use crate::freq::{CorpusStats, ROLE_FEATURE};
 use crate::model::{Features, Pos};
 use crate::morph::{features_match, Morphology};
@@ -22,6 +22,30 @@ pub struct FilledSlot {
     pub accepted_forms: Vec<String>,
     pub english: String,
     pub new_in_lesson: bool,
+    /// A fixed word (literal or article), not vocabulary: doesn't count as an earlier word.
+    #[serde(default)]
+    pub fixed: bool,
+}
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum EnKind {
+    /// Noun with an article ("the man").
+    Noun,
+    /// Noun without one (vocative: "monks, …").
+    Bare,
+    /// Adjective placed before its noun.
+    Attach,
+    /// Demonstrative placed before its noun, in place of the article.
+    Det,
+    Plain,
+}
+
+struct EnSlot {
+    text: String,
+    alts: Vec<String>,
+    plural: bool,
+    kind: EnKind,
+    agree: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -119,6 +143,10 @@ pub struct Generator<'a> {
     pub licence: String,
     pub target_lang: String,
     pub ending_cache: std::cell::RefCell<HashMap<(String, String), Vec<u64>>>,
+    /// How often each lemma has been used in exercises so far, across lessons: earlier
+    /// words that have been practised least come back first.
+    pub review: std::cell::RefCell<HashMap<usize, u32>>,
+    pub form_cache: std::cell::RefCell<HashMap<(usize, String), (Vec<String>, String)>>,
 }
 
 impl<'a> Generator<'a> {
@@ -135,6 +163,19 @@ impl<'a> Generator<'a> {
     fn find_article(&self) -> Option<usize> {
         let lemmas = self.morph.lemmas();
         (0..lemmas.len()).filter(|&i| lemmas[i].pos == Pos::Article).max_by(|&a, &b| self.stats.lemma_count[a].total_cmp(&self.stats.lemma_count[b]))
+    }
+
+    /// Forms of a lemma for a feature bundle and the canonical one, memoised (paradigms of
+    /// verbs with their participles are large, and templates ask the same bundles often).
+    fn forms_cached(&self, lemma: usize, want: &Features) -> (Vec<String>, String) {
+        let key = (lemma, crate::model::features_label(want));
+        if let Some(v) = self.form_cache.borrow().get(&key) {
+            return v.clone();
+        }
+        let forms = self.morph.generate(lemma, want);
+        let form = if forms.is_empty() { String::new() } else { self.canonical(lemma, want, &forms) };
+        self.form_cache.borrow_mut().insert(key, (forms.clone(), form.clone()));
+        (forms, form)
     }
 
     /// Pick the canonical form among alternative endings: the ending most used across the
@@ -239,8 +280,9 @@ impl<'a> Generator<'a> {
         let mut slots = Vec::new();
         let mut checks = Vec::new();
         let mut ok = true;
-        let mut english: HashMap<String, (String, String, bool)> = HashMap::new(); // slot -> (text, sg|pl, is_noun)
-        let mut accusatives: Vec<String> = Vec::new();
+        let mut english: HashMap<String, EnSlot> = HashMap::new();
+        let mut accusatives: Vec<(String, Option<String>)> = Vec::new();
+        let mut verb_bases: HashMap<String, String> = HashMap::new();
         // `{subj:V}` in the English pattern: the pronoun implied by verb slot V's person
         // and number (Sanskrit and Latin drop subject pronouns).
         let mut subjects: HashMap<String, Vec<&'static str>> = HashMap::new();
@@ -255,7 +297,7 @@ impl<'a> Generator<'a> {
                     accepted.extend(lit.accept.iter().cloned());
                     let n = self.stats.form_count.get(&lit.headword).copied().unwrap_or(0);
                     checks.push(Check { name: "form attested".into(), ok: n > 0, detail: format!("{}: {n}× in target text", lit.headword) });
-                    english.insert(slot.name.clone(), (lit.english.clone(), lit.english.clone(), false));
+                    english.insert(slot.name.clone(), EnSlot { text: lit.english.clone(), alts: vec![lit.english.clone()], plural: false, kind: EnKind::Plain, agree: None });
                     slots.push(FilledSlot {
                         slot: slot.name.clone(),
                         lemma_id: lemmas[i].id.clone(),
@@ -265,11 +307,12 @@ impl<'a> Generator<'a> {
                         accepted_forms: accepted,
                         english: lit.english.clone(),
                         new_in_lesson: false,
+                        fixed: true,
                     });
                     continue;
                 }
                 (None, Some(l)) => l,
-                (None, None) if slot.pos == Some(Pos::Article) => {
+                (None, None) if slot.pos == Some(Pos::Article) && slot.agree.is_some() => {
                     // Agreement: case and number from the noun slot, gender from the noun.
                     let head = slot.agree.as_deref().and_then(|a| slots.iter().find(|f: &&FilledSlot| f.slot == a))?;
                     let noun = lemmas.iter().position(|l| l.id == head.lemma_id)?;
@@ -292,37 +335,68 @@ impl<'a> Generator<'a> {
                         accepted_forms: forms,
                         english: String::new(),
                         new_in_lesson: false,
+                        fixed: true,
                     });
                     continue;
                 }
                 (None, None) => return None,
             };
-            let want = bind(&slot.features, vars);
-            let forms = self.morph.generate(lemma, &want);
+            let mut want = bind(&slot.features, vars);
+            if let Some(a) = slot.agree.as_deref() {
+                // Agreement (participles, adjectives): case and number from the noun slot,
+                // gender from the noun itself.
+                let head = slots.iter().find(|f: &&FilledSlot| f.slot == a)?;
+                let noun = lemmas.iter().position(|l| l.id == head.lemma_id)?;
+                for k in ["case", "number"] {
+                    if let Some(v) = head.features.get(k) {
+                        want.insert(k.into(), v.clone());
+                    }
+                }
+                if let Some(g) = lemmas[noun].inherent.get("gender") {
+                    want.insert("gender".into(), g.clone());
+                }
+            }
+            let (forms, form) = self.forms_cached(lemma, &want);
             if forms.is_empty() {
                 return None;
             }
-            let form = self.canonical(lemma, &want, &forms);
             ok &= self.verify_slot(lemma, &want, &form, &mut checks);
             let gloss = lemmas[lemma].glosses[0].clone();
             let plural = want.get("number").map(|n| n == "pl").unwrap_or(false);
-            let is_noun = lemmas[lemma].pos == Pos::Noun;
+            let pos = lemmas[lemma].pos;
             let person = want.get("person").map(String::as_str).unwrap_or("3rd");
-            let rendered = match (is_noun, plural) {
-                (true, false) => gloss.clone(),
-                (true, true) => plural_noun(&gloss),
-                // Verb glosses are base forms ("go"); English marks only the 3rd singular.
-                (false, false) if person == "1st" => first_singular(&gloss),
-                (false, false) if person == "2nd" => plural_present(&gloss),
-                (false, false) => third_singular(&gloss),
-                (false, true) => plural_present(&gloss),
+            let kind = match pos {
+                Pos::Noun if want.get(ROLE_FEATURE).map(|c| c == "voc").unwrap_or(false) => EnKind::Bare,
+                Pos::Noun => EnKind::Noun,
+                Pos::Adjective if slot.agree.is_some() => EnKind::Attach,
+                Pos::Pronoun if slot.agree.is_some() => EnKind::Det,
+                _ => EnKind::Plain,
             };
-            if !is_noun && want.contains_key("person") {
+            let renderings: Vec<String> = match (pos, plural) {
+                (Pos::Noun, false) => vec![gloss.clone()],
+                (Pos::Noun, true) => vec![plural_noun(&gloss)],
+                (Pos::Pronoun, _) if want.contains_key("person") => {
+                    vec![crate::english::personal_pronoun(person, want.get("case").map(String::as_str).unwrap_or("nom"), plural)]
+                }
+                (Pos::Pronoun, true) if slot.agree.is_some() => vec![match gloss.as_str() {
+                    "this" => "these".to_string(),
+                    "that" => "those".to_string(),
+                    g => g.to_string(),
+                }],
+                (Pos::Verb, _) => {
+                    verb_bases.insert(slot.name.clone(), gloss.clone());
+                    render_verb(&gloss, &want)
+                }
+                _ => vec![gloss.clone()],
+            };
+            let rendered = renderings[0].clone();
+            let finite_present = pos == Pos::Verb && want.contains_key("person") && !matches!(want.get("tense").map(String::as_str), Some("imp"));
+            if finite_present {
                 subjects.insert(slot.name.clone(), subject_pronouns(person, plural));
             }
-            english.insert(slot.name.clone(), (rendered.clone(), String::from(if plural { "pl" } else { "sg" }), is_noun));
-            if want.get(ROLE_FEATURE).map(|c| c == "acc").unwrap_or(false) {
-                accusatives.push(slot.name.clone());
+            english.insert(slot.name.clone(), EnSlot { text: rendered.clone(), alts: renderings, plural, kind, agree: slot.agree.clone() });
+            if want.get(ROLE_FEATURE).map(|c| c == "acc").unwrap_or(false) && pos == Pos::Noun {
+                accusatives.push((slot.name.clone(), slot.object_of.clone()));
             }
             slots.push(FilledSlot {
                 slot: slot.name.clone(),
@@ -333,14 +407,34 @@ impl<'a> Generator<'a> {
                 accepted_forms: forms,
                 english: rendered,
                 new_in_lesson: new.contains(&lemma),
+                fixed: false,
             });
         }
-        // English needs a preposition before some verbs' objects (gacchati + acc: "goes to").
-        let verb_gloss = slots.iter().zip(&t.slots).find(|(_, s)| s.pos == Some(Pos::Verb)).map(|(f, _)| f.english.clone());
-        let preposition = verb_gloss.as_deref().and_then(crate::english::object_preposition);
-        if let Some(p) = preposition {
-            if !accusatives.is_empty() {
+        // English needs a preposition before some verbs' objects (gacchati + acc: "goes to"),
+        // decided by the verb each object belongs to.
+        let first_verb = t.slots.iter().find(|s| s.pos == Some(Pos::Verb)).map(|s| s.name.clone());
+        let mut prepositions: HashMap<String, &'static str> = HashMap::new();
+        for (name, of) in &accusatives {
+            let verb = of.clone().or_else(|| first_verb.clone());
+            if let Some(p) = verb.and_then(|v| verb_bases.get(&v).cloned()).as_deref().and_then(crate::english::object_preposition) {
+                prepositions.insert(name.clone(), p);
                 checks.push(Check { name: "english preposition".into(), ok: true, detail: format!("object rendered with \"{p}\"") });
+            }
+        }
+        // Agreeing adjectives go before their noun in English ("the wise man").
+        // Demonstratives replace the noun's article ("that man").
+        let attach: Vec<(String, String, bool)> = english
+            .iter()
+            .filter(|(_, e)| matches!(e.kind, EnKind::Attach | EnKind::Det))
+            .filter_map(|(_, e)| Some((e.agree.clone()?, e.text.clone(), e.kind == EnKind::Det)))
+            .collect();
+        for (head, adj, det) in attach {
+            if let Some(h) = english.get_mut(&head) {
+                h.text = format!("{adj} {}", h.text);
+                h.alts = h.alts.iter().map(|a| format!("{adj} {a}")).collect();
+                if det && h.kind == EnKind::Noun {
+                    h.kind = EnKind::Bare;
+                }
             }
         }
         // Target-language sentence in canonical order.
@@ -349,23 +443,31 @@ impl<'a> Generator<'a> {
         // English: nouns take "the"; variants allow "a" (sg) or no article (pl).
         let mut variants: Vec<String> = vec![t.english.clone()];
         let mut canonical = t.english.clone();
-        for (name, (text, number, is_noun)) in &english {
+        for (name, e) in &english {
+            // {be:X} / {was:X}: the copula agreeing with slot X.
+            for (ph, sg, pl) in [(format!("{{be:{name}}}"), "is", "are"), (format!("{{was:{name}}}"), "was", "were")] {
+                let w = if e.plural { pl } else { sg };
+                canonical = canonical.replace(&ph, w);
+                variants = variants.into_iter().map(|v| v.replace(&ph, w)).collect();
+            }
             let ph = format!("{{{name}}}");
-            if *is_noun {
-                let prep = match preposition {
-                    Some(p) if accusatives.contains(name) => format!("{p} "),
-                    _ => String::new(),
-                };
-                canonical = canonical.replace(&ph, &format!("{prep}the {text}"));
-                let alts: Vec<String> = if number == "sg" {
-                    vec![format!("{prep}the {text}"), format!("{prep}a {text}")]
-                } else {
-                    vec![format!("{prep}the {text}"), format!("{prep}{text}")]
-                };
-                variants = variants.iter().flat_map(|v| alts.iter().map(|a| v.replace(&ph, a))).collect();
-            } else {
-                canonical = canonical.replace(&ph, text);
-                variants = variants.into_iter().map(|v| v.replace(&ph, text)).collect();
+            match e.kind {
+                EnKind::Noun => {
+                    let prep = prepositions.get(name).map(|p| format!("{p} ")).unwrap_or_default();
+                    let text = &e.text;
+                    canonical = canonical.replace(&ph, &format!("{prep}the {text}"));
+                    let alts: Vec<String> = if !e.plural {
+                        vec![format!("{prep}the {text}"), format!("{prep}a {text}")]
+                    } else {
+                        vec![format!("{prep}the {text}"), format!("{prep}{text}")]
+                    };
+                    variants = variants.iter().flat_map(|v| alts.iter().map(|a| v.replace(&ph, a))).collect();
+                }
+                EnKind::Attach | EnKind::Det => {}
+                _ => {
+                    canonical = canonical.replace(&ph, &e.text);
+                    variants = variants.iter().flat_map(|v| e.alts.iter().map(|a| v.replace(&ph, a))).collect();
+                }
             }
         }
         for (name, prons) in &subjects {
@@ -373,6 +475,7 @@ impl<'a> Generator<'a> {
             canonical = canonical.replace(&ph, prons[0]);
             variants = variants.iter().flat_map(|v| prons.iter().map(|p| v.replace(&ph, p))).collect();
         }
+        variants.truncate(64);
         let canonical = capitalise(&canonical);
         let mut english_variants: Vec<String> = variants.iter().map(|v| capitalise(v)).collect();
         english_variants.sort();
@@ -417,24 +520,47 @@ impl<'a> Generator<'a> {
     fn candidates(&self, lesson: &Lesson, earlier: &[&Lesson], v: &LessonVocab) -> Vec<Sentence> {
         let lemmas = self.morph.lemmas();
         let new: HashSet<usize> = v.new.iter().copied().collect();
+        let uses = self.review.borrow();
         let mut out = Vec::new();
-        let templates = lesson.template.iter().map(|t| (t, true)).chain(earlier.iter().flat_map(|l| l.template.iter().map(|t| (t, false))));
+        // Earlier templates keep earlier grammar in practice: the last three lessons', plus
+        // every fourth lesson further back, so long courses stay fast.
+        let n_earlier = earlier.len();
+        let earlier_templates = earlier
+            .iter()
+            .enumerate()
+            .filter(|(k, _)| n_earlier - k <= 3 || (n_earlier - k) % 4 == 0)
+            .flat_map(|(_, l)| l.template.iter().map(|t| (t, false)));
+        let templates = lesson.template.iter().map(|t| (t, true)).chain(earlier_templates);
         for (t, current) in templates {
-            let pools: Vec<Vec<Option<usize>>> = t
+            // Per slot: this lesson's new words plus earlier words, the least practised first
+            // (then the most frequent), so every word learnt keeps coming back for review.
+            let full: Vec<(Vec<usize>, Vec<usize>)> = t
                 .slots
                 .iter()
                 .map(|s| {
-                    if s.literal.is_some() || s.pos == Some(Pos::Article) {
-                        vec![None]
-                    } else {
-                        v.cumulative
-                            .iter()
-                            .copied()
-                            .filter(|&i| Some(lemmas[i].pos) == s.pos && meta_matches(&lemmas[i], &s.require_meta))
-                            .map(Some)
-                            .collect()
+                    if s.literal.is_some() || (s.pos == Some(Pos::Article) && s.agree.is_some()) {
+                        return (Vec::new(), Vec::new());
                     }
+                    let fits = |i: &usize| Some(lemmas[*i].pos) == s.pos && meta_matches(&lemmas[*i], &s.require_meta);
+                    let fresh: Vec<usize> = v.new.iter().copied().filter(fits).collect();
+                    let mut old: Vec<usize> = v.cumulative.iter().copied().filter(|i| !new.contains(i)).filter(fits).collect();
+                    old.sort_by(|&a, &b| {
+                        uses.get(&a).unwrap_or(&0).cmp(uses.get(&b).unwrap_or(&0)).then(self.stats.lemma_count[b].total_cmp(&self.stats.lemma_count[a]))
+                    });
+                    (fresh, old)
                 })
+                .collect();
+            let fixed = |k: usize| t.slots[k].literal.is_some() || (t.slots[k].pos == Some(Pos::Article) && t.slots[k].agree.is_some());
+            let n_bind = bindings(&variables(t)).len().max(1);
+            let mut cap = 14usize;
+            let size = |cap: usize| -> usize {
+                (0..full.len()).filter(|&k| !fixed(k)).map(|k| full[k].0.len() + full[k].1.len().min(cap)).product::<usize>() * n_bind
+            };
+            while cap > 2 && size(cap) > 20_000 {
+                cap -= 1;
+            }
+            let pools: Vec<Vec<Option<usize>>> = (0..full.len())
+                .map(|k| if fixed(k) { vec![None] } else { full[k].0.iter().chain(full[k].1.iter().take(cap)).copied().map(Some).collect() })
                 .collect();
             if pools.iter().any(|p| p.is_empty()) {
                 continue;
@@ -486,13 +612,15 @@ impl<'a> Generator<'a> {
             eprintln!("lesson {}: {n_mixed} of {} sentences mix new and earlier words", lesson.number, pool.len().max(n_mixed));
         }
         let need = per_direction * 2;
+        let review = self.review.borrow().clone();
         let mut uses: HashMap<usize, u32> = HashMap::new();
         let mut picked: Vec<Sentence> = Vec::new();
         while picked.len() < need && !pool.is_empty() {
             let best = (0..pool.len())
                 .max_by(|&a, &b| {
                     let key = |s: &Sentence| {
-                        let penalty: f64 = s.lemmas.iter().map(|l| *uses.get(l).unwrap_or(&0) as f64).sum();
+                        let penalty: f64 = s.lemmas.iter().map(|l| *uses.get(l).unwrap_or(&0) as f64).sum::<f64>()
+                            + 0.2 * s.lemmas.iter().filter(|l| !new.contains(l)).map(|l| *review.get(l).unwrap_or(&0) as f64).sum::<f64>();
                         // Forms the text actually uses come first, then attested pairings, then
                         // current-lesson templates, then variety. Unattested forms only fill
                         // a lesson that has too few attested sentences (and are flagged).
@@ -509,6 +637,14 @@ impl<'a> Generator<'a> {
                 *uses.entry(*l).or_default() += 1;
             }
             picked.push(s);
+        }
+        {
+            let mut r = self.review.borrow_mut();
+            for s in &picked {
+                for l in &s.lemmas {
+                    *r.entry(*l).or_default() += 1;
+                }
+            }
         }
         let drills = self.grammar_drills(lesson.number, &picked, v, per_direction / 3);
         // Alternate directions; if there are too few distinct sentences, reuse them in the other direction.
@@ -715,7 +851,7 @@ impl<'a> Generator<'a> {
 /// "accusative singular" (same order as the studio: person, case, number, gender, tense,
 /// mood, voice). Inherent features (a noun's gender) are left out.
 pub fn describe(f: &Features, inherent: &Features) -> String {
-    const ORDER: [&str; 8] = ["person", "case", "number", "gender", "tense", "mood", "voice", "degree"];
+    const ORDER: [&str; 9] = ["person", "case", "number", "gender", "tense", "mood", "voice", "degree", "form"];
     let label = |k: &str, v: &str| -> String {
         match (k, v) {
             ("person", "1") | ("person", "1st") => "1st person".into(),
@@ -747,7 +883,14 @@ pub fn describe(f: &Features, inherent: &Features) -> String {
             (_, "pass") => "passive".into(),
             (_, "masc") => "masculine".into(),
             (_, "fem") => "feminine".into(),
-            (_, "neut") => "neuter".into(),
+            (_, "neut") | ("gender", "nt") => "neuter".into(),
+            ("form", "abs") => "absolutive".into(),
+            ("voice", "reflx") => "middle (reflexive)".into(),
+            ("form", "inf") => "infinitive".into(),
+            ("form", "ger") => "gerund".into(),
+            ("form", "prp") => "present participle".into(),
+            ("form", "pp") => "past participle".into(),
+            ("form", "ptp") => "future passive participle".into(),
             (_, other) => other.to_string(),
         }
     };

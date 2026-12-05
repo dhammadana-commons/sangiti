@@ -28,7 +28,7 @@ concurrency:
 jobs:
   load:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,6 +43,7 @@ jobs:
             exit 0
           fi
           sudo apt-get install -y -qq postgresql-client >/dev/null
+          pip install -q "psycopg[binary]==3.2.*"
           # Check the connection first and say what is wrong (host, port and user only; never
           # the password) as an annotation, which shows without signing in to read logs.
           where=$(python3 -c 'import os,urllib.parse as u;p=u.urlparse(os.environ["SUPABASE_DB_URL"]);print(f"{p.scheme}://{p.username}@{p.hostname}:{p.port}{p.path}")' 2>/dev/null || echo "an unparseable URL")
@@ -63,7 +64,9 @@ jobs:
             path="db/seed/$f"
             if [ "$ALL" = "true" ] || echo "$changed" | grep -qx "$path" || echo "$newly" | grep -qx "$path"; then
               echo "::group::$f"
-              if ! psql "$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -q -f "$path" 2> err.txt; then
+              # One round trip per file: psql sends each of a seed's ~10,000 statements
+              # separately, which takes ~6 minutes per course through the pooler.
+              if ! python3 -c 'import os,sys,psycopg; c=psycopg.connect(os.environ["SUPABASE_DB_URL"], autocommit=True); c.execute(open(sys.argv[1], encoding="utf-8").read())' "$path" 2> err.txt; then
                 echo "::error::$f failed: $(tail -c 600 err.txt | tr '\n' ' ')"
                 exit 3
               fi

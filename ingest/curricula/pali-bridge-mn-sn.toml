@@ -1,0 +1,20 @@
+# Bridge from the Majjhima course to the Saṃyutta Nikāya.
+#
+# For learners who finished "Pāli for the Majjhima Nikāya": no grammar lessons again, only
+# the Saṃyutta's words that the Majjhima course didn't teach, in units chosen for the passages
+# they open up, each followed by readings. The lessons inherited below are not taught; they
+# only say which grammar the learner already knows.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-bridge-mn-sn"
+title = "Saṃyutta Nikāya, after the Majjhima course"
+target_text = "suttacentral:sn"
+text_name = "the Saṃyutta"
+
+[bridge]
+prior = "pli-desilva-mn"
+prior_title = "Pāli for the Majjhima Nikāya"
+prior_items = "../items/pali/desilva-mn"
+units = 8
+new_words = 15
+passages = 6

@@ -10,6 +10,17 @@ cargo run --release -p sangiti-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
+Other Pāli texts reuse the Majjhima lesson sequence (`extends`) and read any folder of
+the canon with `--collection` (a path under `root/pli/ms`: `dn`, `sn`, `kn/snp`,
+`vinaya`, `abhidhamma/ds`). A bridge for Majjhima graduates is built the same way:
+
+```
+cargo run --release -p sangiti-ingest -- pali --curriculum curricula/pali-desilva-dn.toml \
+  --suttacentral data/bilara-data --collection dn --dpd data/dpd-db --out items/pali/desilva-dn
+cargo run --release -p sangiti-ingest -- pali --curriculum curricula/pali-bridge-mn-dn.toml \
+  --suttacentral data/bilara-data --collection dn --dpd data/dpd-db --out items/pali/bridge-mn-dn
+```
+
 Sanskrit (Buddhist texts; the Bodhicaryāvatāra demo course, 11 lessons and 3 reading stages; sources from `scripts/fetch-sanskrit.sh`):
 
 ```

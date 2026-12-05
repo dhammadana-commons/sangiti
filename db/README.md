@@ -23,7 +23,7 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 | --- | --- |
 | `languages` | name, native name, icon, `input` (scripts, in-app keyboard, answer folds), `archived` |
 | `texts` | target texts per language, with icon, `archived` |
-| `curricula`, `lessons` | lesson sequence for a text |
+| `curricula`, `lessons` | lesson sequence for a text; `curricula.store_ready` for store builds |
 | `vocabulary` | new words per lesson |
 | `items` | exercises; `status` proposed / approved / corrected / rejected |
 | `scholars` | academic accounts and roles |
@@ -41,3 +41,11 @@ A review takes effect when it is inserted: triggers (`apply_item_review`, `apply
 ## Archived courses
 
 `languages.archived` and `texts.archived` (migration 0006) hide a language or text from learners without deleting it; editors and admins still see it. Latin, Greek, the Bhagavad Gītā and the Yoga Sūtras are archived (see [docs/archive.md](../docs/archive.md)), and so is the Sanskrit language row until a Buddhist Sanskrit course is seeded. After loading `seed/san-bodhicaryavatara.sql`, un-hide Sanskrit with `update public.languages set archived = false where id = 'san';`.
+
+## Store-ready courses
+
+`curricula.store_ready` (migration 0007) marks a course as ready for the app stores. Bahussuta's store builds (Play Store, App Store) only ask for flagged courses; preview APKs show the whole library. Every course starts unflagged, and only an admin can flip the flag, in the studio's course page (who and when go in `store_ready_by` and `store_ready_at`; re-seeding never touches it). The key is the same public key in both channels, so this decides what store builds fetch, not who can read what.
+
+`course_readiness` (view) gives each course's review coverage: live items and how many are approved or corrected, lessons and how many have reviewed teaching notes, readings and how many are reviewed. It informs the admin's decision and does not gate it. Suggested bar before flagging: every live item, lesson note and reading reviewed (no `proposed` left), and the course `published`.
+
+Tests: `psql -f db/tests/supabase_stub.sql -f db/migrations/000*.sql -f db/tests/store_ready.sql` on a scratch local Postgres.

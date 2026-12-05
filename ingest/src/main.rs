@@ -41,45 +41,6 @@ enum Cmd {
         #[arg(long)]
         reading_only: bool,
     },
-    /// Build lesson items for a Latin curriculum from a TEI-CTS text and Whitaker's WORDS.
-    Latin {
-        #[arg(long)]
-        curriculum: PathBuf,
-        /// TEI XML of the target text (Perseus / OGL, CTS divisions)
-        #[arg(long)]
-        tei: PathBuf,
-        /// Text id used in segment ids, e.g. phi0448.phi001
-        #[arg(long)]
-        text_id: String,
-        /// Citation leaf subtype, e.g. section
-        #[arg(long, default_value = "section")]
-        leaf: String,
-        /// whitakers-words checkout
-        #[arg(long)]
-        words: PathBuf,
-        #[arg(long)]
-        out: PathBuf,
-    },
-    /// Build lesson items for an Ancient Greek curriculum from an annotated treebank text
-    /// (GLAUx / AGDT XML) and Dodson's lexicon for glosses.
-    Greek {
-        #[arg(long)]
-        curriculum: PathBuf,
-        /// Treebank XML of the target text, e.g. GLAUx xml/0032-006.xml
-        #[arg(long)]
-        treebank: PathBuf,
-        /// Text id used in segment ids, e.g. tlg0032.tlg006
-        #[arg(long)]
-        text_id: String,
-        /// Word attribute holding the citation leaf
-        #[arg(long, default_value = "div_section")]
-        cite_attr: String,
-        /// dodson.xml from biblicalhumanities/Dodson-Greek-Lexicon
-        #[arg(long)]
-        dodson: PathBuf,
-        #[arg(long)]
-        out: PathBuf,
-    },
     /// Build lesson items for a Sanskrit curriculum from Digital Corpus of Sanskrit
     /// CoNLL-U files and Macdonell's dictionary (Cologne `md.txt`) for glosses.
     Sanskrit {
@@ -142,48 +103,6 @@ fn main() -> Result<()> {
         Cmd::Pali { curriculum, suttacentral, collection, dpd, out, reading_only } => {
             READING_ONLY.store(reading_only, std::sync::atomic::Ordering::Relaxed);
             pali(curriculum, suttacentral, collection, dpd, out)
-        }
-        Cmd::Latin { curriculum, tei, text_id, leaf, words, out } => {
-            let c = Curriculum::load(&curriculum)?;
-            if c.language != "lat" {
-                bail!("curriculum language is {}, this command builds Latin", c.language);
-            }
-            let orth = colophon_ingest::lang::latin::LatinOrthography;
-            let info = SourceInfo {
-                id: format!("perseus:{text_id}"),
-                name: format!("Perseus Digital Library TEI, {text_id}"),
-                licence: "CC-BY-SA-4.0".into(),
-                version: colophon_ingest::lang::pali::git_head(tei.parent().unwrap_or(std::path::Path::new("."))).unwrap_or_else(|| "unknown".into()),
-                conditions: "Attribution and share-alike: derived items carry CC BY-SA 4.0.".into(),
-            };
-            eprintln!("loading corpus…");
-            let corpus = colophon_ingest::tei::TeiCorpus::load(&tei, &text_id, &leaf, info, &orth)?;
-            eprintln!("loading Whitaker's WORDS…");
-            let mut ww = colophon_ingest::lang::latin::WhitakerLexicon::load(&words, &orth)?;
-            let sources = vec![corpus.info(), ww.info.clone()];
-            build(&c, &corpus, &orth, &mut ww.morphology, Vec::new(), sources, "CC-BY-SA-4.0", &out)
-        }
-        Cmd::Greek { curriculum, treebank, text_id, cite_attr, dodson, out } => {
-            let c = Curriculum::load(&curriculum)?;
-            if c.language != "grc" {
-                bail!("curriculum language is {}, this command builds Ancient Greek", c.language);
-            }
-            let orth = colophon_ingest::lang::greek::GreekOrthography;
-            let repo = treebank.parent().and_then(|p| p.parent()).unwrap_or(std::path::Path::new("."));
-            let info = SourceInfo {
-                id: format!("glaux:{text_id}"),
-                name: format!("GLAUx annotated corpus (Perseus text), {text_id}"),
-                licence: "CC-BY-SA-4.0".into(),
-                version: colophon_ingest::lang::pali::git_head(repo).unwrap_or_else(|| "unknown".into()),
-                conditions: "Attribution and share-alike: derived items carry CC BY-SA 4.0. Lemmas and morphology are automatic annotations.".into(),
-            };
-            eprintln!("loading treebank…");
-            let corpus = colophon_ingest::treebank::TreebankCorpus::load(&treebank, &text_id, &cite_attr, info, &orth)?;
-            eprintln!("building lexicon from {} tokens…", corpus.tokens.len());
-            let mut lex = colophon_ingest::lang::greek::GreekLexicon::from_treebank(&corpus.tokens, &dodson, &orth)?;
-            let untagged = std::mem::take(&mut lex.token_forms);
-            let sources = vec![corpus.info(), lex.info.clone()];
-            build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-SA-4.0", &out)
         }
         Cmd::Sanskrit { curriculum, target, target_filter, text_id, lexicon_dir, md, out } => {
             use colophon_ingest::conllu::ConlluCorpus;

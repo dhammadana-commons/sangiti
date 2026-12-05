@@ -52,21 +52,9 @@ vowels = { "अ" = "a", "आ" = "ā", "इ" = "i", "ई" = "ī", "उ" = "u", "�
 signs = { "ा" = "ā", "ि" = "i", "ी" = "ī", "ु" = "u", "ू" = "ū", "ृ" = "ṛ", "ॄ" = "ṝ", "ॢ" = "ḷ", "े" = "e", "ै" = "ai", "ो" = "o", "ौ" = "au" }
 marks = { "ं" = "ṃ", "ँ" = "m̐", "ः" = "ḥ", "ऽ" = "'", "।" = ".", "॥" = ".", "़" = "" }
 
-[[text]]
-id = "dcs:bhg"
-title = "Bhagavad Gītā"
-subtitle = "Kṛṣṇa's teaching to Arjuna, Mahābhārata 6.23–40, 18 chapters"
-icon = "🏹"
-source = "Digital Corpus of Sanskrit (Oliver Hellwig), lemmatised and tagged (CC BY 4.0)"
-url = "https://github.com/OliverHellwig/sanskrit"
-
-[[text]]
-id = "dcs:ys"
-title = "Yoga Sūtras"
-subtitle = "Patañjali's 195 aphorisms on yoga, 4 chapters"
-icon = "🧘"
-source = "Digital Corpus of Sanskrit (Oliver Hellwig), lemmatised and tagged (CC BY 4.0)"
-url = "https://github.com/OliverHellwig/sanskrit"
+# Buddhist Sanskrit texts only. Next candidate: Śāntideva's Bodhicaryāvatāra
+# (DCS has all 10 chapters lemmatised and tagged, CC BY 4.0). The Bhagavad Gītā and
+# Yoga Sūtras courses were archived on 2026-12-05; see docs/archive.md.
 
 # ---------------------------------------------------------------- script lessons
 # Devanāgarī, the script Sanskrit is usually printed in. Courses use IAST romanisation

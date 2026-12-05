@@ -8,7 +8,7 @@ Stylus, the learner app, only downloads the approved, published lesson packs.
 
 | Path | What it does | Status |
 | --- | --- | --- |
-| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase; Latin, Greek, Sanskrit courses |
+| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase. Sanskrit engine kept for Buddhist Sanskrit (Bodhicaryāvatāra next) |
 | `db/` | Database schema, access policies, migrations; academic sign-in and roles | Later |
 | `studio/` | Web/mobile UI for scholars to accept, reject, correct and author items | Later; spreadsheet review for now |
 

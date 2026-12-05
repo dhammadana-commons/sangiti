@@ -7,18 +7,6 @@ SPDX-FileCopyrightText = "Stylus contributors; Digital Pāḷi Dictionary (Bhikk
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
 [[annotations]]
-path = "ingest/items/latin/**"
-precedence = "aggregate"
-SPDX-FileCopyrightText = "Stylus contributors; Perseus Digital Library; William Whitaker (Whitaker's Words)"
-SPDX-License-Identifier = "CC-BY-SA-4.0"
-
-[[annotations]]
-path = "ingest/items/greek/**"
-precedence = "aggregate"
-SPDX-FileCopyrightText = "Stylus contributors; GLAUx (Alek Keersmaekers); Perseus Digital Library"
-SPDX-License-Identifier = "CC-BY-SA-4.0"
-
-[[annotations]]
 path = "ingest/items/sanskrit/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "Stylus contributors; Digital Corpus of Sanskrit (Oliver Hellwig); Cologne Digital Sanskrit Dictionaries (Macdonell)"

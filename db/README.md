@@ -21,8 +21,8 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 
 | Table | What |
 | --- | --- |
-| `languages` | name, native name, icon, `input` (scripts, in-app keyboard, answer folds) |
-| `texts` | target texts per language, with icon |
+| `languages` | name, native name, icon, `input` (scripts, in-app keyboard, answer folds), `archived` |
+| `texts` | target texts per language, with icon, `archived` |
 | `curricula`, `lessons` | lesson sequence for a text |
 | `vocabulary` | new words per lesson |
 | `items` | exercises; `status` proposed / approved / corrected / rejected |
@@ -37,3 +37,7 @@ Apply with `psql "$DATABASE_URL" -f db/migrations/0001_init.sql -f db/seed/pli-d
 | `coverage` | per lesson and stage: share of the text's running words readable, readable segments |
 
 A review takes effect when it is inserted: triggers (`apply_item_review`, `apply_lesson_review`) set the status, or apply the correction, as the table owner. So scholars can review without being able to edit content directly, and the change still lands in the history under their id. Re-seeding never overwrites a corrected or rejected item, or a corrected explanation.
+
+## Archived courses
+
+`languages.archived` and `texts.archived` (migration 0006) hide a language or text from learners without deleting it; editors and admins still see it. Latin, Greek, the Bhagavad Gītā and the Yoga Sūtras are archived (see [docs/archive.md](../docs/archive.md)), and so is the Sanskrit language row until a Buddhist Sanskrit course is seeded.

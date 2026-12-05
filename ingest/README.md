@@ -10,16 +10,14 @@ cargo run --release -p colophon-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
-Sanskrit (two courses share the lexicon; see `scripts/fetch-sanskrit.sh`):
+Sanskrit (Buddhist texts; next is the Bodhicaryāvatāra, not built yet; see `scripts/fetch-sanskrit.sh`):
 
 ```
 D=data/sanskrit/dcs/dcs/data/conllu/files
-cargo run --release -p colophon-ingest -- sanskrit --curriculum curricula/sanskrit-bhagavad-gita.toml \
-  --target "$D/Mahābhārata" --target-filter BhaGī --text-id bhg \
-  --lexicon-dir "$D/Yogasūtra" --lexicon-dir "$D/Yogasūtrabhāṣya" --lexicon-dir "$D/Haṭhayogapradīpikā" \
-  --md data/sanskrit/csl-orig/v02/md/md.txt --out items/sanskrit/bhagavad-gita
-cargo run --release -p colophon-ingest -- check --language languages/san.toml \
-  --curriculum curricula/sanskrit-bhagavad-gita.toml --items items/sanskrit/bhagavad-gita
+cargo run --release -p colophon-ingest -- sanskrit --curriculum curricula/sanskrit-bodhicaryavatara.toml \
+  --target "$D/Bodhicaryāvatāra" --text-id boca \
+  --lexicon-dir "$D/Śikṣāsamuccaya" \
+  --md data/sanskrit/csl-orig/v02/md/md.txt --out items/sanskrit/bodhicaryavatara
 ```
 
 Every course must meet [docs/course-spec.md](../docs/course-spec.md); `check` and

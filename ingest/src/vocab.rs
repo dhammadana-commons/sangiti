@@ -6,7 +6,7 @@ use crate::generate::{bindings, variables};
 use crate::freq::CorpusStats;
 use crate::model::{Lemma, Pos};
 use crate::morph::Morphology;
-use std::collections::{BTreeMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 
 #[derive(Debug, Clone)]
 pub struct LessonVocab {
@@ -68,8 +68,18 @@ fn taught(lesson: &Lesson, lemma: &Lemma, i: usize, morph: &dyn Morphology) -> (
         for slot in t.slots.iter().filter(|s| s.literal.is_none() && s.pos == Some(lemma.pos) && meta_matches(lemma, &s.require_meta)) {
             any = true;
             for b in bindings(&variables(t)) {
-                for f in morph.generate(i, &bind(&slot.features, &b)) {
-                    seen.insert(f);
+                let want = bind(&slot.features, &b);
+                if slot.agree.is_some() {
+                    // Case, number and gender come from the noun at build time: any will do.
+                    for (f, have) in morph.paradigm(i) {
+                        if want.iter().all(|(k, v)| have.get(k) == Some(v)) {
+                            seen.insert(f);
+                        }
+                    }
+                } else {
+                    for f in morph.generate(i, &want) {
+                        seen.insert(f);
+                    }
                 }
             }
         }
@@ -79,8 +89,15 @@ fn taught(lesson: &Lesson, lemma: &Lemma, i: usize, morph: &dyn Morphology) -> (
 
 pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Vec<LessonVocab> {
     let lemmas = morph.lemmas();
+    // Homonyms (dhamma 1.01, 1.02… in DPD) share their tokens, so the corpus count is split
+    // between them; a word's rank is the total over its homonyms of the same part of speech.
+    let mut group_total: HashMap<(&str, Pos), f64> = HashMap::new();
+    for (i, l) in lemmas.iter().enumerate() {
+        *group_total.entry((l.citation.as_str(), l.pos)).or_default() += stats.lemma_count[i];
+    }
+    let rank = |i: usize| group_total[&(lemmas[i].citation.as_str(), lemmas[i].pos)];
     let mut order: Vec<usize> = (0..lemmas.len()).filter(|&i| stats.lemma_count[i] > 0.0).collect();
-    order.sort_by(|&a, &b| stats.lemma_count[b].total_cmp(&stats.lemma_count[a]).then(a.cmp(&b)));
+    order.sort_by(|&a, &b| rank(b).total_cmp(&rank(a)).then(stats.lemma_count[b].total_cmp(&stats.lemma_count[a])).then(a.cmp(&b)));
     let mut chosen: Vec<usize> = Vec::new();
     // A citation form shared with a proper name (ānanda "joy" / Ānanda) is excluded: the
     // corpus counts can't tell the homonyms apart, and the name usually dominates.
@@ -97,6 +114,7 @@ pub fn select(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats) -> Ve
             // attested exercises here, and comes back in the lesson that teaches its forms.
             let mut ranked: Vec<(u64, usize)> = order
                 .iter()
+                .filter(|&&i| exclusion(&lemmas[i], rule).is_none() && !chosen.contains(&i))
                 .map(|&i| (taught_forms_count(lesson, &lemmas[i], i, morph, stats).unwrap_or(1), i))
                 .collect();
             ranked.sort_by(|a, b| (b.0 > 0).cmp(&(a.0 > 0))); // stable: keeps root-frequency order

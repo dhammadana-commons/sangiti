@@ -27,6 +27,8 @@ impl Orthography for PaliOrthography {
         s.split(|c: char| c.is_whitespace() || matches!(c, '-' | '—' | '–' | '/'))
             .map(|w| w.chars().filter(|c| c.is_alphabetic()).collect::<String>())
             .filter(|w| !w.is_empty())
+            // "pe" (peyyāla) marks an abbreviated repetition in the edition, not a word.
+            .filter(|w| w != "pe" && w != "pa")
             .collect()
     }
 
@@ -92,7 +94,7 @@ impl BilaraCorpus {
                 if id.split_once(':').map(|(_, n)| n.starts_with("0.")).unwrap_or(false) {
                     continue;
                 }
-                segments.push(Segment { text_id: text_id.to_string(), segment_id: id.clone(), text: orth.normalise(&t) });
+                segments.push(Segment { text_id: text_id.to_string(), segment_id: id.clone(), text: orth.normalise(&t), display: Some(t.nfc().collect::<String>().replace('ṁ', "ṃ").trim().to_string()) });
             }
         }
         let version = git_head(root).unwrap_or_else(|| "unknown".into());
@@ -213,7 +215,7 @@ impl DpdLexicon {
                 col("id")?, col("lemma_1")?, col("pos")?, col("meaning_1")?, col("meaning_2")?, col("stem")?,
                 col("pattern")?, col("trans")?, col("plus_case")?, col("inflections_api_ca_eva_iti")?,
             );
-            let (c_grammar, c_compound) = (col("grammar")?, col("compound_type")?);
+            let (c_grammar, c_compound, c_root) = (col("grammar")?, col("compound_type")?, col("root_key")?);
             for rec in rdr.records() {
                 let rec = rec?;
                 let g = |i: usize| rec.get(i).unwrap_or("");
@@ -222,7 +224,7 @@ impl DpdLexicon {
                 let (pos, inherent) = dpd_pos(g(c_pos));
                 let m1 = g(c_m1);
                 let first_gloss = m1.split(';').next().unwrap_or("");
-                let is_name = first_gloss.contains("name of") || first_gloss.contains("proper name");
+                let is_name = first_gloss.contains("name of") || first_gloss.contains("proper name") || first_gloss.contains("family name") || first_gloss.contains("clan name");
                 let stem_raw = g(c_stem);
                 let grammar = g(c_grammar);
                 let dpd_pos = g(c_pos);
@@ -246,9 +248,21 @@ impl DpdLexicon {
                     meta.insert("compound".into(), "yes".into());
                 }
                 if not_a_word { meta.insert("not_a_word".into(), "yes".into()); }
+                if !g(c_root).is_empty() { meta.insert("root".into(), g(c_root).to_string()); }
+                if !grammar.is_empty() { meta.insert("grammar".into(), grammar.to_string()); }
+                if grammar.split(|c: char| c == ',' || c.is_whitespace()).any(|w| w == "caus") {
+                    meta.insert("causative".into(), "yes".into());
+                }
                 let idx = lemmas.len();
                 for f in g(c_api).split(',').filter(|f| !f.is_empty()) {
                     enclitic_forms.push((orth.normalise(f), idx));
+                }
+                // A headword that is one inflected form of another word ("bhante: voc sg of
+                // bhadanta") is still that word on the page: map the form to it, without
+                // features, so readers can gloss it.
+                if is_form_entry(grammar) && !m1.is_empty() && !grammar.contains("in comps") {
+                    enclitic_forms.push((citation.clone(), idx));
+                    meta.insert("form_entry".into(), "yes".into());
                 }
                 lemmas.push(Lemma {
                     id: format!("dpd:{}", g(c_id)),
@@ -276,6 +290,8 @@ impl DpdLexicon {
                 stems.push(vec![Some(stem)]);
             }
         }
+        let mut paradigms = paradigms;
+        merge_derived_forms(&mut lemmas, &mut stems, &mut paradigms);
         let version = git_head(root).unwrap_or_else(|| "unknown".into());
         Ok(Self {
             morphology: ParadigmMorphology::new(lemmas, stems, paradigms),
@@ -288,6 +304,90 @@ impl DpdLexicon {
                 conditions: "Non-commercial, share-alike: everything derived from DPD inherits CC BY-NC-SA 4.0.".into(),
             },
         })
+    }
+}
+
+/// DPD gives each non-finite form and aorist of a verb its own headword ("gantvā: abs of
+/// gacchati", "gacchanta: prp of gacchati", "agamāsi: aor of gacchati"). A learner meets them
+/// as forms of one verb, and frequency is counted by root, so they are folded into the
+/// present-tense verb's paradigm with a `form` feature (abs, inf, ger, prp, pp, ptp) or
+/// their own `tense` (aor), and the separate headwords stop being words of their own.
+fn merge_derived_forms(lemmas: &mut [Lemma], stems: &mut [Vec<Option<String>>], paradigms: &mut HashMap<String, Vec<ParadigmRow>>) {
+    const KINDS: [&str; 13] = ["abs", "inf", "ger", "aor", "imperf", "perf", "cond", "opt", "imp", "fut", "prp", "pp", "ptp"];
+    let mut parents: HashMap<String, Vec<usize>> = HashMap::new();
+    for (i, l) in lemmas.iter().enumerate() {
+        if l.meta.get("dpd_pos").map(String::as_str) == Some("pr") && !l.meta.contains_key("not_a_word") && !l.class.is_empty() {
+            parents.entry(l.citation.clone()).or_default().push(i);
+        }
+    }
+    let mut children: BTreeMap<usize, Vec<(usize, &'static str)>> = BTreeMap::new();
+    for (i, l) in lemmas.iter().enumerate() {
+        let Some(kind) = l.meta.get("dpd_pos").and_then(|p| KINDS.iter().find(|k| **k == p.as_str())) else { continue };
+        if l.meta.contains_key("not_a_word") && !l.uninflected && l.class.is_empty() {
+            continue;
+        }
+        let grammar = l.meta.get("grammar").cloned().unwrap_or_default();
+        // "aor of gacchati", "pp of karoti, in comps" (compound-only forms stay out).
+        let Some(parent) = grammar.split(',').find_map(|part| {
+            let w: Vec<&str> = part.split_whitespace().collect();
+            (w.len() == 3 && w[0] == *kind && w[1] == "of").then(|| w[2].to_string())
+        }) else { continue };
+        if grammar.contains("in comps") {
+            continue;
+        }
+        let Some(ps) = parents.get(&parent) else { continue };
+        let root = l.meta.get("root");
+        for &p in ps {
+            if root.is_some() && lemmas[p].meta.get("root").is_some() && lemmas[p].meta.get("root") != root {
+                continue;
+            }
+            children.entry(p).or_default().push((i, kind));
+        }
+    }
+    let mut folded: Vec<(usize, String)> = Vec::new();
+    for (p, kids) in children {
+        let Some(base) = paradigms.get(&lemmas[p].class).cloned() else { continue };
+        let mut rows = base;
+        let mut seen: std::collections::HashSet<(String, String)> = Default::default();
+        for (c, kind) in kids {
+            let child = &lemmas[c];
+            let extra: Vec<ParadigmRow> = if child.uninflected {
+                vec![ParadigmRow { endings: vec![child.citation.clone()], features: Features::new(), stem: 0 }]
+            } else {
+                paradigms.get(&child.class).cloned().unwrap_or_default()
+            };
+            let Some(child_stem) = stems[c].first().cloned().flatten() else { continue };
+            let stem_text = if child.uninflected { String::new() } else { child_stem };
+            let idx = match stems[p].iter().position(|s| s.as_deref() == Some(stem_text.as_str())) {
+                Some(k) if k > 0 => k,
+                _ => {
+                    stems[p].push(Some(stem_text.clone()));
+                    stems[p].len() - 1
+                }
+            };
+            for mut r in extra {
+                if !matches!(kind, "aor" | "imperf" | "perf" | "cond" | "opt" | "imp" | "fut") {
+                    r.features.insert("form".into(), kind.to_string());
+                }
+                r.endings.retain(|e| seen.insert((format!("{stem_text}{e}"), crate::model::features_label(&r.features))));
+                if r.endings.is_empty() {
+                    continue;
+                }
+                r.stem = idx;
+                rows.push(r);
+            }
+            folded.push((c, lemmas[p].id.clone()));
+        }
+        let key = format!("dpd-derived:{}", lemmas[p].id);
+        lemmas[p].meta.insert("paradigm".into(), key.clone());
+        paradigms.insert(key, rows);
+    }
+    for (c, parent) in folded {
+        let l = &mut lemmas[c];
+        l.meta.insert("derived_of".into(), parent);
+        l.meta.insert("not_a_word".into(), "yes".into());
+        l.class.clear();
+        l.uninflected = false;
     }
 }
 

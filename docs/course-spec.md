@@ -48,8 +48,13 @@ Use this list when adding a language or a text. Items marked **enforced** make
       text. **Enforced** (a "form attested" check that fails stops `seed-sql`).
 - [ ] **Cumulative vocabulary**: from lesson 2 on, every sentence exercise uses at
       least one new word and at least one word from an earlier lesson, so all vocabulary
-      learnt keeps being practised (new-word-only sentences fill in only when the text
-      supports fewer than 8 mixed ones).
+      learnt keeps being practised. Earlier words are drawn least-practised first across
+      the whole course, and earlier lessons' templates keep coming back. **Enforced**: a
+      lesson fails `check` when fewer than 8 of its sentences (or all of them, if it has
+      fewer) mix new and earlier words.
+- [ ] **Word forms of one verb belong to it**: absolutives, infinitives, participles and
+      past tenses that a dictionary lists as headwords of their own are folded into their
+      verb (frequency counts the whole root; lessons teach them as forms of it).
 - [ ] **Pure grammar drills**: each lesson adds "produce the form" (`grammar:produce`,
       headword + description → form) and "parse the form" (`grammar:parse`, form → choose
       the description) items for attested forms the lesson uses, new words first.
@@ -59,7 +64,31 @@ Use this list when adding a language or a text. Items marked **enforced** make
 - [ ] **Distractor tiles** are near misses: other forms of the same word that differ
       in one or two features (case, number, person), never random words.
 
-## 4. Language pack
+## 4. Reading the text (phase two)
+
+Exercises use sentences we build; the reading phase shows the target text itself. Set it
+up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
+[pedagogy.md](pedagogy.md)):
+
+- [ ] **Extracts after each lesson**: the engine offers the text's segments that have
+      just become readable. A segment is readable when no word is unanalysable, at least
+      `known_share` (default 90%) of its words are known (lemma taught **and** only taught
+      grammar in its form), and at most `max_glossed` (default 2) are glossed. Repeated
+      wordings are offered once, with their count.
+- [ ] **Reading stages** after the last lesson (`[[reading.stage]]`): each adds reading
+      vocabulary chosen to unlock the most passages, newly unlocked grammar
+      (`unlock = ["tense=cond"]`), longer passages (`segments`), and prefers passages
+      showing its theme (`prefer`). Stage order follows a graded reader where one exists
+      (`[reading.order_source]`, order only, derived with `pali-profile` or equivalent).
+- [ ] **Coverage**: `report.md` and the `coverage` table record, after each lesson and
+      stage, the share of the text's running words the learner can read and the number of
+      readable segments. The app shows it on the path.
+- [ ] **Link to a translation**: `url` with `{text}` and `{segment}` placeholders, so the
+      learner can check their reading.
+- [ ] **Source text in extracts**: extracts store the words of the passages they show.
+      Only do this for a text whose licence allows redistribution (check `SOURCES.md`).
+
+## 5. Language pack
 
 - [ ] **Icon**: an SVG using `currentColor`. **Enforced.**
 - [ ] **Catalogue entry**: name, native name, sort order, and a `[[text]]` entry for
@@ -79,7 +108,7 @@ Use this list when adding a language or a text. Items marked **enforced** make
       prompts in the native script, with romanisation beneath as a help only. All script
       lessons, including clusters and whole-word reading, come before lesson 1.
 
-## 5. Checks and review
+## 6. Checks and review
 
 - [ ] **Deterministic verification**: every generated form must re-analyse to the
       intended lemma and features; failures never become items. No AI at runtime; any
@@ -90,8 +119,9 @@ Use this list when adding a language or a text. Items marked **enforced** make
       spaced repetition, offline caching, teaching screens and script drills all run
       from the data above. If a new language needs app code, that's a bug in the spec.
 
-## 6. Shipping
+## 7. Shipping
 
 - [ ] `report.md` reviewed (coverage, flagged items, vocabulary).
-- [ ] Seed SQL regenerated (`seed-sql`) and loaded into Supabase.
+- [ ] Seed SQL regenerated (`seed-sql`, includes readings when `readings.json` exists)
+      and loaded into Supabase (migrations up to `0005_readings.sql` applied first).
 - [ ] The language appears in the app without a new APK.

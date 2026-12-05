@@ -8,7 +8,7 @@ Stylus, the learner app, only downloads the approved, published lesson packs.
 
 | Path | What it does | Status |
 | --- | --- | --- |
-| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Current milestone (Pāli lessons 1–3) |
+| `ingest/` | Ingestion engine: sources → candidate items → verifier → database | Pāli: 32 lessons plus a reading phase; Latin, Greek, Sanskrit courses |
 | `db/` | Database schema, access policies, migrations; academic sign-in and roles | Later |
 | `studio/` | Web/mobile UI for scholars to accept, reject, correct and author items | Later; spreadsheet review for now |
 
@@ -21,6 +21,8 @@ Publishing approved items as versioned lesson packs for Stylus comes after the s
 - **AI proposes, the verifier checks, scholars decide.** AI runs in the ingestion engine at build time only.
 - **Open record.** Reviews are exported regularly to a public Git repo and published as versioned Zenodo snapshots with DOIs, the citable record.
 - Collect the minimum personal data (UK GDPR).
+
+How a course is meant to teach someone to read a text, and how we will know it works: [docs/pedagogy.md](docs/pedagogy.md).
 
 ## Licences
 

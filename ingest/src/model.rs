@@ -66,6 +66,9 @@ pub struct Segment {
     pub segment_id: String,
     /// Normalised text (see `Orthography`).
     pub text: String,
+    /// The text as the edition prints it (capitals, punctuation), for showing to learners.
+    #[serde(default)]
+    pub display: Option<String>,
 }
 
 /// Provenance for anything the pipeline reads. Every item carries the ids of its sources.

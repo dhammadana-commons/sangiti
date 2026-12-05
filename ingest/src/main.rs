@@ -37,6 +37,9 @@ enum Cmd {
         dpd: PathBuf,
         #[arg(long)]
         out: PathBuf,
+        /// Only rebuild readings.json (vocabulary is still selected; no exercises written).
+        #[arg(long)]
+        reading_only: bool,
     },
     /// Build lesson items for a Latin curriculum from a TEI-CTS text and Whitaker's WORDS.
     Latin {
@@ -100,6 +103,16 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Profile a graded reader's grammar chapter by chapter (order only), to set the
+    /// phase-two reading stages. `--text` has the reader's lines with `## <chapter>` markers.
+    PaliProfile {
+        #[arg(long)]
+        text: PathBuf,
+        #[arg(long)]
+        dpd: PathBuf,
+        #[arg(long, default_value_t = 3)]
+        min: u32,
+    },
     /// Check a course against docs/course-spec.md (the checks seed-sql also runs).
     Check {
         #[arg(long)]
@@ -126,7 +139,10 @@ enum Cmd {
 
 fn main() -> Result<()> {
     match Cli::parse().cmd {
-        Cmd::Pali { curriculum, suttacentral, collection, dpd, out } => pali(curriculum, suttacentral, collection, dpd, out),
+        Cmd::Pali { curriculum, suttacentral, collection, dpd, out, reading_only } => {
+            READING_ONLY.store(reading_only, std::sync::atomic::Ordering::Relaxed);
+            pali(curriculum, suttacentral, collection, dpd, out)
+        }
         Cmd::Latin { curriculum, tei, text_id, leaf, words, out } => {
             let c = Curriculum::load(&curriculum)?;
             if c.language != "lat" {
@@ -205,6 +221,21 @@ fn main() -> Result<()> {
             let sources = vec![corpus.info(), lex.info.clone()];
             build(&c, &corpus, &orth, &mut lex.morphology, untagged, sources, "CC-BY-NC-SA-4.0", &out)
         }
+        Cmd::PaliProfile { text, dpd, min } => {
+            let orth = PaliOrthography;
+            let raw = std::fs::read_to_string(&text)?;
+            let mut lex = DpdLexicon::load(&dpd, &orth)?;
+            let mut words: HashSet<String> = HashSet::new();
+            for line in raw.lines() {
+                for w in orth.tokenise(&orth.normalise(line)) {
+                    words.extend(orth.unsandhi(&w));
+                    words.insert(w);
+                }
+            }
+            lex.morphology.build_index(&words);
+            print!("{}", colophon_ingest::reading::profile(&raw, &orth, &lex.morphology, min));
+            Ok(())
+        }
         Cmd::Check { language, curriculum, items } => {
             let lang = colophon_ingest::seed::LanguageFile::load(&language)?;
             let c = Curriculum::load(&curriculum)?;
@@ -233,6 +264,8 @@ fn main() -> Result<()> {
         }
     }
 }
+
+static READING_ONLY: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
 
 fn pali(curriculum: PathBuf, suttacentral: PathBuf, collection: String, dpd: PathBuf, out: PathBuf) -> Result<()> {
     let c = Curriculum::load(&curriculum)?;
@@ -288,6 +321,17 @@ fn build(
     eprintln!("analysing {} segments…", corpus.segments().len());
     let stats = analyse_corpus(corpus, orth, morph);
     let vocab = vocab::select(c, morph, &stats);
+    if READING_ONLY.load(std::sync::atomic::Ordering::Relaxed) {
+        std::fs::create_dir_all(out)?;
+        if let Some(r) = colophon_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
+            std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
+            for cv in &r.coverage {
+                let n = r.extracts.iter().filter(|e| e.phase == cv.phase && e.unit == cv.unit).count();
+                eprintln!("{} {:>2}: {:>3} lemmas {:5.1}% words {:>5} sentences, {n} extracts", cv.phase, cv.unit, cv.lemmas_known, 100.0 * cv.token_share, cv.readable_segments);
+            }
+        }
+        return Ok(());
+    }
 
     let gen = Generator {
         curriculum: c,
@@ -297,6 +341,8 @@ fn build(
         licence: licence.into(),
         target_lang: c.language.clone(),
         ending_cache: Default::default(),
+        review: Default::default(),
+        form_cache: Default::default(),
     };
     let per_dir = if c.items_per_direction == 0 { 30 } else { c.items_per_direction };
     let mut summaries = Vec::new();
@@ -312,10 +358,28 @@ fn build(
     std::fs::create_dir_all(out)?;
     output::write_items(out, &all)?;
     output::write_vocab(out, &vocab, morph, &stats)?;
-    let intros = colophon_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
+    let readings = colophon_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
+    let mut intros = colophon_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
+    if let (Some(r), Some(list)) = (&readings, intros.as_array_mut()) {
+        // Reading words join the lesson's new words (flashcards and matching), marked as
+        // for reading so the app and reviewers can tell them from drilled vocabulary.
+        for l in list.iter_mut() {
+            let n = l["number"].as_u64().unwrap_or(0) as u32;
+            if let (Some(extra), Some(words)) = (r.lesson_words.get(&n), l["words"].as_array_mut()) {
+                words.extend(extra.iter().cloned());
+            }
+        }
+    }
     std::fs::write(out.join("lessons.json"), serde_json::to_string_pretty(&intros)? + "\n")?;
     output::write_frequency(out, morph, &stats, 2000)?;
+    if let Some(r) = &readings {
+        std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(r)? + "\n")?;
+        eprintln!("readings: {} extracts", r.extracts.len());
+    }
     output::write_report(out, &c.title, &c.sequence_credit, &sources, &stats, corpus.segments().len(), &summaries, &vocab, morph)?;
+    if let Some(r) = &readings {
+        output::append_reading_report(out, r)?;
+    }
     eprintln!("wrote {}", out.display());
     Ok(())
 }

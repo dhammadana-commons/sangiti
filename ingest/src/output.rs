@@ -147,3 +147,16 @@ pub fn write_report(
     fs::write(dir.join("report.md"), r)?;
     Ok(())
 }
+
+/// Reading phase section of `report.md`: coverage after each lesson and stage.
+pub fn append_reading_report(dir: &Path, r: &crate::reading::Readings) -> Result<()> {
+    let mut md = String::from("\n## Reading the text\n\nAfter each lesson (phase one) and reading stage (phase two): share of the text's running words the learner can read, and distinct sentences readable under the extract rules.\n\n| Phase | After | Words known | Running words readable | Readable sentences | Extracts offered |\n| --- | --- | --- | --- | --- | --- |\n");
+    for c in &r.coverage {
+        let n = r.extracts.iter().filter(|e| e.phase == c.phase && e.unit == c.unit).count();
+        let unit = if c.phase == 1 { format!("lesson {}", c.unit) } else { format!("stage {}", c.unit) };
+        let _ = writeln!(md, "| {} | {unit} | {} | {:.1}% | {} of {} | {n} |", c.phase, c.lemmas_known, 100.0 * c.token_share, c.readable_segments, c.segments);
+    }
+    let mut f = fs::OpenOptions::new().append(true).open(dir.join("report.md"))?;
+    f.write_all(md.as_bytes())?;
+    Ok(())
+}

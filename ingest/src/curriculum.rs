@@ -25,6 +25,9 @@ pub struct Curriculum {
     /// (a dictionary's first sense is often not the one the text uses).
     #[serde(default)]
     pub glosses: BTreeMap<String, String>,
+    /// Reading extracts from the target text (phase one after each lesson, phase two stages).
+    #[serde(default)]
+    pub reading: Option<crate::reading::ReadingSpec>,
     /// Remaining lessons in sequence: topics only, not yet encoded.
     #[serde(default)]
     pub outline: Vec<OutlineEntry>,
@@ -130,6 +133,10 @@ pub struct Slot {
     /// noun's "the" already covers them).
     #[serde(default)]
     pub agree: Option<String>,
+    /// For an accusative noun slot: the verb slot it is the object of (default: the first
+    /// verb slot). Decides the English preposition ("goes to the village").
+    #[serde(default)]
+    pub object_of: Option<String>,
     /// Fixed word (e.g. a postposition), looked up by headword and verified like any form.
     #[serde(default)]
     pub literal: Option<Literal>,
@@ -167,12 +174,22 @@ impl Curriculum {
                     if s.literal.is_none() && s.pos.is_none() {
                         bail!("lesson {} template {} slot {}: needs pos or literal", l.number, t.id, s.name);
                     }
-                    if s.pos == Some(Pos::Article) {
-                        let Some(a) = &s.agree else { bail!("lesson {} template {} slot {}: article needs agree", l.number, t.id, s.name) };
+                    if s.pos == Some(Pos::Article) && s.agree.is_none() {
+                        bail!("lesson {} template {} slot {}: article needs agree", l.number, t.id, s.name);
+                    }
+                    if let Some(a) = &s.agree {
                         let before = t.slots.iter().take_while(|x| x.name != s.name).any(|x| &x.name == a && x.pos == Some(Pos::Noun));
                         if !before {
                             bail!("lesson {} template {} slot {}: agree must name an earlier noun slot", l.number, t.id, s.name);
                         }
+                    }
+                    if let Some(o) = &s.object_of {
+                        if !t.slots.iter().any(|x| &x.name == o && x.pos == Some(Pos::Verb)) {
+                            bail!("lesson {} template {} slot {}: object_of must name a verb slot", l.number, t.id, s.name);
+                        }
+                    }
+                    // Articles add no English; agreeing adjectives attach to their noun's English.
+                    if s.pos == Some(Pos::Article) || (matches!(s.pos, Some(Pos::Adjective) | Some(Pos::Pronoun)) && s.agree.is_some()) {
                         continue;
                     }
                     if !t.english.contains(&format!("{{{}}}", s.name)) && !t.english.contains(&format!("{{subj:{}}}", s.name)) {

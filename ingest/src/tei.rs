@@ -51,7 +51,7 @@ impl TeiCorpus {
                         cite.push(&n);
                         let text = orth.normalise(&text);
                         if !text.trim().is_empty() {
-                            segments.push(Segment { text_id: text_id.to_string(), segment_id: format!("{text_id}:{}", cite.join(".")), text });
+                            segments.push(Segment { text_id: text_id.to_string(), segment_id: format!("{text_id}:{}", cite.join(".")), text, display: None });
                         }
                         pos = end + "</div>".len();
                     } else {

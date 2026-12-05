@@ -81,7 +81,7 @@ impl ConlluCorpus {
                             (false, "" | "1") => format!("{text_id}:{chapter}.{counter}"),
                             (false, s) => format!("{text_id}:{chapter}.{counter}.{s}"),
                         };
-                        segments.push(Segment { text_id: text_id.into(), segment_id: id, text: String::new() });
+                        segments.push(Segment { text_id: text_id.into(), segment_id: id, text: String::new(), display: None });
                         segments.len() - 1
                     });
                     let misc = kv(cols[9]);

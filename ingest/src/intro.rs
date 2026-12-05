@@ -14,7 +14,8 @@ const ORDER: &[&str] = &[
     "1st", "2nd", "3rd",
     "sg", "du", "pl",
     "masc", "fem", "neut", "common",
-    "pres", "impf", "fut", "aor", "perf", "plup", "futp",
+    "pres", "pr", "impf", "fut", "aor", "perf", "plup", "futp", "imp", "opt",
+    "abs", "inf", "ger", "prp", "pp", "ptp", "nt",
     "act", "mid", "midpass", "pass", "dep",
 ];
 
@@ -29,7 +30,15 @@ fn example(spec: &TableSpec, morph: &dyn Morphology, stats: &CorpusStats, new: &
         return (0..l.len()).filter(|&i| &l[i].citation == e && l[i].pos == spec.pos).max_by(|&a, &b| stats.lemma_count[a].total_cmp(&stats.lemma_count[b]));
     }
     let fits = |i: usize| l[i].pos == spec.pos && spec.class.as_ref().map(|c| &l[i].class == c).unwrap_or(true) && !l[i].is_name && !l[i].glosses.is_empty();
-    new.iter().copied().find(|&i| fits(i)).or_else(|| (0..l.len()).filter(|&i| fits(i)).max_by(|&a, &b| stats.lemma_count[a].total_cmp(&stats.lemma_count[b])))
+    // The example must actually have forms under the table's filter (not every verb
+    // of a class has, say, a future passive participle).
+    let has = |i: usize| spec.filter.is_empty() || morph.paradigm(i).iter().any(|(_, f)| spec.filter.iter().all(|(k, v)| f.get(k) == Some(v)));
+    if let Some(i) = new.iter().copied().find(|&i| fits(i) && has(i)) {
+        return Some(i);
+    }
+    let mut all: Vec<usize> = (0..l.len()).filter(|&i| fits(i)).collect();
+    all.sort_by(|&a, &b| stats.lemma_count[b].total_cmp(&stats.lemma_count[a]));
+    all.into_iter().find(|&i| has(i))
 }
 
 /// One table as JSON: {title, lemma, headword, gloss, rows, cols, cells}. Cells hold
@@ -51,8 +60,10 @@ pub fn table(spec: &TableSpec, morph: &dyn Morphology, stats: &CorpusStats, new:
         v.dedup();
         v
     };
+    // cols = "-": a single column (e.g. one absolutive and one infinitive per verb).
+    let single = spec.cols == "-";
     let rows = values(&spec.rows, &spec.row_values);
-    let cols = values(&spec.cols, &spec.col_values);
+    let cols = if single { vec![String::new()] } else { values(&spec.cols, &spec.col_values) };
     if rows.is_empty() || cols.is_empty() {
         return None;
     }
@@ -63,11 +74,12 @@ pub fn table(spec: &TableSpec, morph: &dyn Morphology, stats: &CorpusStats, new:
                 .map(|c| {
                     let mut forms: Vec<String> = paradigm
                         .iter()
-                        .filter(|(_, f)| f.get(&spec.rows) == Some(r) && f.get(&spec.cols) == Some(c))
+                        .filter(|(_, f)| f.get(&spec.rows) == Some(r) && (single || f.get(&spec.cols) == Some(c)))
                         .filter(|(_, f)| f.keys().all(|k| k == &spec.rows || k == &spec.cols || spec.filter.contains_key(k) || lemma.inherent.contains_key(k)))
                         .map(|(form, _)| form.clone())
                         .collect();
-                    forms.dedup();
+                    let mut seen = std::collections::HashSet::new();
+                    forms.retain(|f| seen.insert(f.clone()));
                     forms.join(" / ")
                 })
                 .collect()

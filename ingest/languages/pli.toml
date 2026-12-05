@@ -78,6 +78,14 @@ icon = "☸"
 source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
 url = "https://suttacentral.net/iti"
 
+[[text]]
+id = "suttacentral:vinaya"
+title = "Vinaya Piṭaka"
+subtitle = "The monastic law: rules, their origin stories, and the procedures of the Saṅgha"
+icon = "☸"
+source = "SuttaCentral bilara-data, Mahāsaṅgīti root text"
+url = "https://suttacentral.net/pitaka/vinaya"
+
 # ---------------------------------------------------------------- script lessons
 # Pāli has been written in many scripts; this course uses the standard romanisation.
 # These lessons teach what its letters and marks sound like. Descriptions are our own

@@ -1,0 +1,2001 @@
+﻿rank,headword,lemma id,pos,class,gloss,count,segments
+1,na,dcs:na,particle,,not,525.00,435
+2,tad,dcs:tad,pronoun,demonstrative pron,that,479.85,418
+3,ca,dcs:ca,particle,,and,421.00,358
+4,api,dcs:api,particle,,also,295.00,282
+5,mad,dcs:mad,pronoun,personal pron,I,289.98,265
+6,ka,dcs:ka,pronoun,interrogative pron,who,234.33,215
+7,eva,dcs:eva,particle,,just,205.00,195
+8,yad,dcs:yad,pronoun,relative pron,which,190.48,178
+9,idam,dcs:idam,pronoun,demonstrative pron,this,163.00,154
+10,kṛ,dcs:kṛ,verb,other,do,161.01,157
+11,as,dcs:as,verb,other,be,159.99,150
+12,sarva,dcs:sarva,pronoun,,all,152.00,146
+13,bhū,dcs:bhū,verb,thematic act,become,137.98,131
+14,duḥkha,dcs:duḥkha,noun,a neut,suffering,117.00,107
+15,citta,dcs:citta,noun,a neut,mind,106.00,103
+16,ādi,dcs:ādi,noun,vowel masc,beginning,102.00,91
+17,ātman,dcs:ātman,noun,consonant masc,self,102.00,95
+18,iti,dcs:iti,particle,,thus,96.00,96
+19,evam,dcs:evam,particle,,thus,92.00,90
+20,tu,dcs:tu,particle,,but,86.00,86
+21,artha,dcs:artha,noun,a masc,purpose,85.00,83
+22,anya,dcs:anya,pronoun,,other,83.00,79
+23,sattva,dcs:sattva,noun,a masc,being,83.00,82
+24,sukha,dcs:sukha,noun,a neut,happiness,83.00,75
+25,kāya,dcs:kāya,noun,a masc,body,72.00,68
+26,ced,dcs:ced,particle,,if,64.00,62
+27,etad,dcs:etad,pronoun,demonstrative pron,this,64.00,61
+28,yathā,dcs:yathā,particle,,as,63.00,61
+29,yadi,dcs:yadi,particle,,if,60.00,60
+30,sva,dcs:sva,adjective,,own,59.00,59
+31,tathā,dcs:tathā,particle,,so,59.00,57
+32,vā,dcs:vā,particle,,or,57.00,50
+33,katham,dcs:katham,particle,,how,56.00,54
+34,dṛś,dcs:dṛś,verb,thematic act,see,55.36,57
+35,hi,dcs:hi,particle,,for,55.00,55
+36,a,dcs:a,particle,,idam,52.00,51
+37,tva,dcs:tva,noun,a neut,,51.00,63
+38,sthā,dcs:sthā,verb,thematic act,stand,51.00,50
+39,kaścit,dcs:kaścit,pronoun,,someone,47.00,46
+40,para,dcs:para,pronoun,,other,46.00,45
+41,pāpa,dcs:pāpa,noun,a neut,wrongdoing,44.00,43
+42,tatra,dcs:tatra,particle,,there,40.00,37
+43,tvad,dcs:tvad,pronoun,personal pron,you,39.68,108
+44,punar,dcs:punar,particle,,again,39.00,36
+45,vat,dcs:vat,particle,,understand,39.00,39
+46,iṣ,dcs:iṣ,verb,thematic act,wish,38.69,37
+47,bodhi,dcs:bodhi,noun,vowel fem,awakening,38.00,36
+48,gam,dcs:gam,verb,thematic act,go,37.00,37
+49,jagant,dcs:jagant,noun,consonant neut,world,36.00,35
+50,karman,dcs:karman,noun,consonant neut,action,36.00,34
+51,loka,dcs:loka,noun,a masc,world,36.00,35
+52,jan,dcs:jan,verb,thematic mid,be born,35.00,34
+53,kleśa,dcs:kleśa,noun,a masc,affliction,35.00,33
+54,yā,dcs:yā,verb,other,go,35.00,35
+55,guṇa,dcs:guṇa,noun,a masc,good quality,34.00,33
+56,mahat,dcs:mahat,adjective,,great,34.00,34
+57,bhaya,dcs:bhaya,noun,a neut,fear,33.00,32
+58,eka,dcs:eka,adjective,,one,33.00,31
+59,hetu,dcs:hetu,noun,vowel masc,cause,33.00,31
+60,jñā,dcs:jñā,verb,other,know,32.00,30
+61,puṇya,dcs:puṇya,noun,a neut,merit,32.00,32
+62,buddha,dcs:buddha,noun,a masc,Buddha,31.00,27
+63,atra,dcs:atra,particle,,here,30.00,29
+64,vyathā,dcs:vyathā,noun,ā fem,pain,29.00,27
+65,han,dcs:han,verb,other,kill,28.00,25
+66,kutas,dcs:kutas,particle,,from where,28.00,26
+67,tadā,dcs:tadā,particle,,then,28.00,28
+68,prāp,dcs:prāp,verb,other,obtain,27.00,27
+69,vac,dcs:vac,verb,other,say,27.00,27
+70,yadā,dcs:yadā,particle,,when,27.00,27
+71,bhāva,dcs:bhāva,noun,a masc,existence,26.00,24
+72,manas,dcs:manas,noun,consonant neut,mind,26.00,26
+73,kāma,dcs:kāma,noun,a masc,desire,25.91,23
+74,dā,dcs:dā,verb,other,give,25.00,24
+75,grah,dcs:grah,verb,other,take,25.00,25
+76,iva,dcs:iva,particle,,like,24.00,24
+77,naraka,dcs:naraka,noun,a masc,hell,24.00,24
+78,phala,dcs:phala,noun,a neut,fruit,24.00,24
+79,tāvat,dcs:tāvat,particle,,so long,24.00,23
+80,bahu,dcs:bahu,adjective,,abundant,23.00,22
+81,sama,dcs:sama,pronoun,,equal,23.00,21
+82,atas,dcs:atas,particle,,hence,22.00,21
+83,atha,dcs:atha,particle,,now,22.00,22
+84,māna,dcs:māna,noun,a masc,pride,22.00,20
+85,sadā,dcs:sadā,particle,,always,22.00,22
+86,adya,dcs:adya,particle,,today,21.00,21
+87,dharma,dcs:dharma,noun,a masc,teaching,21.00,20
+88,hita,dcs:hita,noun,a neut,benefit,21.00,20
+89,jina,dcs:jina,noun,a masc,victor,21.00,21
+90,yuj,dcs:yuj,verb,other,be fit,21.00,21
+91,pūrva,dcs:pūrva,pronoun,,earlier,20.40,21
+92,māyā,dcs:māyā,noun,ā fem,illusion,20.00,20
+93,priya,dcs:priya,adjective,,dear,20.00,20
+94,rakṣ,dcs:rakṣ,verb,thematic act,protect,20.00,20
+95,su,dcs:su,particle,,press out,20.00,15
+96,tyaj,dcs:tyaj,verb,other,give up,20.00,20
+97,yāvat,dcs:yāvat,particle,,as long as,20.00,19
+98,bala,dcs:bala,noun,a neut,strength,19.00,17
+99,jñāna,dcs:jñāna,noun,a neut,knowledge,19.00,17
+100,kṣaṇa,dcs:kṣaṇa,noun,a masc,moment,19.00,18
+101,labh,dcs:labh,verb,other,obtain,19.00,19
+102,abhāva,dcs:abhāva,noun,a masc,non-existence,18.00,18
+103,adas,dcs:adas,pronoun,demonstrative pron,that,18.00,17
+104,amedhya,dcs:amedhya,noun,a neut,filth,18.00,17
+105,bhāvay,dcs:bhāvay,verb,thematic act,cultivate,18.00,18
+106,doṣa,dcs:doṣa,noun,a masc,fault,18.00,18
+107,śatru,dcs:śatru,noun,vowel masc,enemy,18.00,17
+108,bodhisattva,dcs:bodhisattva,noun,a masc,bodhisattva,17.00,17
+109,nātha,dcs:nātha,noun,a masc,protector,17.00,16
+110,pratyaya,dcs:pratyaya,noun,a masc,condition,17.00,17
+111,paś,dcs:paś,verb,thematic act,see,16.64,22
+112,diś,dcs:diś,noun,consonant fem,direction,16.00,16
+113,dveṣa,dcs:dveṣa,noun,a masc,hatred,16.00,14
+114,jana,dcs:jana,noun,a masc,person,16.00,15
+115,kuśala,dcs:kuśala,noun,a neut,wholesome act,16.00,15
+116,nanu,dcs:nanu,particle,,surely,16.00,16
+117,pramā,dcs:pramā,verb,other,measure,16.00,16
+118,prīti,dcs:prīti,noun,vowel fem,joy,16.00,14
+119,vid,dcs:vid,verb,other,know,16.00,16
+120,yatas,dcs:yatas,particle,,since,16.00,16
+121,icchā,dcs:icchā,noun,ā fem,wish,15.00,15
+122,kup,dcs:kup,verb,thematic act,be angry,15.00,14
+123,kāla,dcs:kāla,noun,a masc,time,15.00,15
+124,naś,dcs:naś,verb,thematic act,perish,15.00,15
+125,pūjay,dcs:pūjay,verb,thematic act,worship,15.00,15
+126,rūpa,dcs:rūpa,noun,a neut,form,15.00,13
+127,tatas,dcs:tatas,particle,,then,15.00,15
+128,utpad,dcs:utpad,verb,thematic mid,arise,15.00,14
+129,nitya,dcs:nitya,adjective,,inward,14.80,16
+130,mātra,dcs:mātra,noun,a neut,measure,14.54,15
+131,alpa,dcs:alpa,adjective,,small,14.00,13
+132,bāla,dcs:bāla,noun,a masc,fool,14.00,13
+133,lābha,dcs:lābha,noun,a masc,gain,14.00,14
+134,mṛ,dcs:mṛ,verb,other,die,14.00,13
+135,parārtha,dcs:parārtha,noun,a masc,others' welfare,14.00,14
+136,rati,dcs:rati,noun,vowel fem,delight,14.00,13
+137,ratna,dcs:ratna,noun,a neut,jewel,14.00,14
+138,saṃsāra,dcs:saṃsāra,noun,a masc,cycle of rebirth,14.00,14
+139,yatra,dcs:yatra,particle,,where,14.00,12
+140,āgam,dcs:āgam,verb,other,come,14.00,13
+141,gandha,dcs:gandha,noun,a masc,fragrance,13.00,12
+142,iha,dcs:iha,particle,,here,13.00,13
+143,kara,dcs:kara,noun,a masc,hand,13.00,13
+144,muc,dcs:muc,verb,thematic act,release,13.00,13
+145,pūjā,dcs:pūjā,noun,ā fem,worship,13.00,13
+146,sambhava,dcs:sambhava,noun,a masc,origin,13.00,13
+147,sidh,dcs:sidh,verb,thematic act,succeed,13.00,11
+148,tattva,dcs:tattva,noun,a neut,reality,13.00,13
+149,vara,dcs:vara,adjective,,best,13.00,13
+150,vedanā,dcs:vedanā,noun,ā fem,feeling,13.00,12
+151,vinā,dcs:vinā,particle,,without,13.00,12
+152,īkṣ,dcs:īkṣ,verb,thematic mid,look,13.00,13
+153,śubha,dcs:śubha,adjective,,splendid,13.00,13
+154,abhyāsa,dcs:abhyāsa,noun,a masc,practice,12.00,12
+155,anubhū,dcs:anubhū,verb,thematic act,experience,12.00,11
+156,apara,dcs:apara,pronoun,,another,12.00,12
+157,arthin,dcs:arthin,adjective,,,12.00,10
+158,avasthā,dcs:avasthā,noun,ā fem,state,12.00,12
+159,gati,dcs:gati,noun,vowel fem,destiny,12.00,12
+160,kalpa,dcs:kalpa,noun,a masc,aeon,12.00,12
+161,kārin,dcs:kārin,adjective,,making,12.00,12
+162,saha,dcs:saha,particle,,with,12.00,12
+163,sampad,dcs:sampad,noun,consonant fem,perfection,12.00,12
+164,satya,dcs:satya,noun,a neut,truth,12.00,11
+165,smṛti,dcs:smṛti,noun,vowel fem,mindfulness,12.00,12
+166,tṛṣṇā,dcs:tṛṣṇā,noun,ā fem,craving,12.00,11
+167,vastu,dcs:vastu,noun,vowel neut,thing,12.00,12
+168,vaśa,dcs:vaśa,noun,a masc,control,12.00,11
+169,vicāra,dcs:vicāra,noun,a masc,investigation,12.00,12
+170,upama,dcs:upama,adjective,,uppermost,11.40,12
+171,maya,dcs:maya,adjective,,formed,11.02,61
+172,bhava,dcs:bhava,noun,a masc,existence,11.00,11
+173,bhī,dcs:bhī,verb,other,fear,11.00,11
+174,buddhi,dcs:buddhi,noun,vowel fem,understanding,11.00,10
+175,durgati,dcs:durgati,noun,vowel fem,bad rebirth,11.00,10
+176,durlabha,dcs:durlabha,adjective,,hard to obtain,11.00,11
+177,jīvita,dcs:jīvita,noun,a neut,life,11.00,10
+178,kadā,dcs:kadā,particle,,when,11.00,11
+179,moha,dcs:moha,noun,a masc,delusion,11.00,11
+180,muhur,dcs:muhur,particle,,repeatedly,11.00,6
+181,muni,dcs:muni,noun,vowel masc,sage,11.00,11
+182,mā,dcs:mā,particle,,do not,11.00,8
+183,māṃsa,dcs:māṃsa,noun,a neut,flesh,11.00,11
+184,mṛtyu,dcs:mṛtyu,noun,vowel masc,death,11.00,11
+185,sukhin,dcs:sukhin,adjective,,feeling pleasure,11.00,11
+186,yatna,dcs:yatna,noun,a masc,effort,11.00,11
+187,āgama,dcs:āgama,noun,a masc,scripture,11.00,11
+188,īdṛśa,dcs:īdṛśa,adjective,,,11.00,11
+189,śabda,dcs:śabda,noun,a masc,sound,11.00,10
+190,śikṣā,dcs:śikṣā,noun,ā fem,training,11.00,11
+191,śūnyatā,dcs:śūnyatā,noun,ā fem,emptiness,11.00,11
+192,sugata,dcs:sugata,noun,a masc,Sugata (a buddha),10.75,10
+193,anyatra,dcs:anyatra,particle,,anya,10.00,10
+194,asat,dcs:asat,adjective,,non-existent,10.00,10
+195,aśuci,dcs:aśuci,adjective,,impure,10.00,10
+196,bhuj,dcs:bhuj,verb,other,enjoy,10.00,10
+197,caryā,dcs:caryā,noun,ā fem,conduct,10.00,10
+198,enad,dcs:enad,pronoun,demonstrative pron,him,10.00,9
+199,hā,dcs:hā,verb,other,abandon,10.00,10
+200,kopa,dcs:kopa,noun,a masc,anger,10.00,10
+201,kṛpā,dcs:kṛpā,noun,ā fem,compassion,10.00,10
+202,megha,dcs:megha,noun,a masc,cloud,10.00,10
+203,nihan,dcs:nihan,verb,other,kill,10.00,10
+204,nāraka,dcs:nāraka,noun,a masc,hell-being,10.00,10
+205,parigraha,dcs:parigraha,noun,a masc,possession,10.00,9
+206,sarvatra,dcs:sarvatra,particle,,everywhere,10.00,10
+207,saukhya,dcs:saukhya,noun,a neut,well-being,10.00,10
+208,saṃvṛti,dcs:saṃvṛti,noun,vowel fem,conventional truth,10.00,10
+209,strī,dcs:strī,noun,vowel fem,woman,10.00,10
+210,svabhāva,dcs:svabhāva,noun,a masc,intrinsic nature,10.00,10
+211,tathāgata,dcs:tathāgata,noun,a masc,Tathāgata,10.00,10
+212,vāray,dcs:vāray,verb,thematic act,prevent,10.00,10
+213,ākāśa,dcs:ākāśa,noun,a masc,space,10.00,10
+214,āpad,dcs:āpad,noun,consonant fem,misfortune,10.00,10
+215,āśaya,dcs:āśaya,noun,a masc,intention,10.00,10
+216,śastra,dcs:śastra,noun,a neut,weapon,10.00,10
+217,śata,dcs:śata,adjective,,a hundred,10.00,10
+218,vad,dcs:vad,verb,other,speak,9.73,11
+219,man,dcs:man,verb,other,think,9.71,10
+220,śru,dcs:śru,verb,other,hear,9.70,10
+221,tā,dcs:tā,noun,ā fem,,9.33,75
+222,cira,dcs:cira,adjective,,long,9.12,10
+223,aṃśa,dcs:aṃśa,noun,a masc,part,9.00,8
+224,bheda,dcs:bheda,noun,a masc,breaking,9.00,8
+225,bādh,dcs:bādh,verb,thematic mid,harm,9.00,9
+226,dehin,dcs:dehin,noun,consonant masc,embodied being,9.00,9
+227,dṛṣṭi,dcs:dṛṣṭi,noun,vowel masc,view,9.00,9
+228,kāṣṭha,dcs:kāṣṭha,noun,a neut,wood,9.00,9
+229,lābhin,dcs:lābhin,adjective,,obtaining,9.00,9
+230,mati,dcs:mati,noun,vowel fem,thought,9.00,9
+231,nara,dcs:nara,noun,a masc,man,9.00,9
+232,pat,dcs:pat,verb,thematic act,fall,9.00,9
+233,puruṣa,dcs:puruṣa,noun,a masc,man,9.00,9
+234,putra,dcs:putra,noun,a masc,son,9.00,8
+235,stuti,dcs:stuti,noun,vowel fem,praise,9.00,9
+236,trāsa,dcs:trāsa,noun,a masc,terror,9.00,9
+237,viśeṣa,dcs:viśeṣa,noun,a masc,difference,9.00,9
+238,āyus,dcs:āyus,noun,consonant neut,lifespan,9.00,9
+239,āyā,dcs:āyā,verb,other,come,9.00,8
+240,śrama,dcs:śrama,noun,a masc,toil,9.00,9
+241,kṣamā,dcs:kṣamā,noun,ā fem,patience,8.61,9
+242,anekadhā,dcs:anekadhā,particle,,,8.00,8
+243,antara,dcs:antara,adjective,,intimate,8.00,8
+244,anyathā,dcs:anyathā,particle,,otherwise,8.00,8
+245,aṇu,dcs:aṇu,noun,vowel masc,atom,8.00,6
+246,bandh,dcs:bandh,verb,other,bind,8.00,8
+247,bhūmi,dcs:bhūmi,noun,vowel fem,earth,8.00,8
+248,duḥkhita,dcs:duḥkhita,adjective,,suffering,8.00,8
+249,dāsa,dcs:dāsa,noun,a masc,servant,8.00,7
+250,dīrgha,dcs:dīrgha,adjective,,long,8.00,8
+251,kila,dcs:kila,particle,,indeed,8.00,7
+252,kriyā,dcs:kriyā,noun,ā fem,making,8.00,7
+253,kṣaya,dcs:kṣaya,noun,a masc,destruction,8.00,8
+254,maraṇa,dcs:maraṇa,noun,a neut,dying,8.00,8
+255,nidrā,dcs:nidrā,noun,ā fem,sleep,8.00,8
+256,prajñā,dcs:prajñā,noun,ā fem,wisdom,8.00,8
+257,prasāda,dcs:prasāda,noun,a masc,serene faith,8.00,8
+258,puṣpa,dcs:puṣpa,noun,a neut,flower,8.00,8
+259,sah,dcs:sah,verb,other,endure,8.00,7
+260,siddhi,dcs:siddhi,noun,vowel fem,accomplishment,8.00,8
+261,smṛ,dcs:smṛ,verb,other,remember,8.00,7
+262,stu,dcs:stu,verb,other,,8.00,8
+263,sādhay,dcs:sādhay,verb,other,,8.00,8
+264,sāmagrī,dcs:sāmagrī,noun,vowel fem,assemblage of causes,8.00,8
+265,utpāda,dcs:utpāda,noun,a masc,arising,8.00,8
+266,vicāray,dcs:vicāray,verb,other,,8.00,6
+267,vihṛ,dcs:vihṛ,verb,other,,8.00,8
+268,yaśas,dcs:yaśas,noun,consonant neut,fame,8.00,7
+269,ācar,dcs:ācar,verb,thematic act,practise,8.00,8
+270,ādara,dcs:ādara,noun,a masc,respect,8.00,8
+271,ārta,dcs:ārta,adjective,,fallen into,8.00,7
+272,āśraya,dcs:āśraya,noun,a masc,leaning on,8.00,8
+273,nāma,dcs:nāma,particle,,,7.50,15
+274,nāman,dcs:nāman,noun,consonant masc,name,7.50,15
+275,kārya,dcs:kārya,noun,a neut,task,7.28,13
+276,an,dcs:an,particle,,breathe,7.00,7
+277,anartha,dcs:anartha,noun,a masc,disadvantage,7.00,7
+278,anitya,dcs:anitya,adjective,,transient,7.00,6
+279,anyadīya,dcs:anyadīya,adjective,,belonging to another,7.00,7
+280,apakārin,dcs:apakārin,adjective,,,7.00,7
+281,apriya,dcs:apriya,adjective,,displeasing,7.00,7
+282,asthi,dcs:asthi,noun,vowel neut,bone,7.00,7
+283,ati,dcs:ati,particle,,over,7.00,7
+284,bandhu,dcs:bandhu,noun,vowel masc,relative,7.00,7
+285,chanda,dcs:chanda,noun,a masc,will,7.00,7
+286,cheda,dcs:cheda,noun,a masc,one who cuts down,7.00,7
+287,gaṇa,dcs:gaṇa,noun,a masc,host,7.00,6
+288,ghora,dcs:ghora,adjective,,awful,7.00,7
+289,gṛdhra,dcs:gṛdhra,noun,a masc,,7.00,7
+290,hasta,dcs:hasta,noun,a masc,hand,7.00,7
+291,i,dcs:i,verb,other,go,7.00,7
+292,janman,dcs:janman,noun,consonant neut,birth,7.00,7
+293,kadācana,dcs:kadācana,particle,,,7.00,7
+294,kalpay,dcs:kalpay,verb,other,,7.00,7
+295,kevala,dcs:kevala,adjective,,exclusively proper to,7.00,7
+296,kutra,dcs:kutra,particle,,ka,7.00,7
+297,māray,dcs:māray,verb,other,,7.00,6
+298,nirūpay,dcs:nirūpay,verb,other,,7.00,7
+299,nivāray,dcs:nivāray,verb,other,,7.00,7
+300,nāśay,dcs:nāśay,verb,thematic act,,7.00,7
+301,nī,dcs:nī,verb,other,lead,7.00,7
+302,paścāt,dcs:paścāt,particle,,afterwards,7.00,7
+303,pitṛ,dcs:pitṛ,noun,vowel masc,father,7.00,7
+304,prakṛti,dcs:prakṛti,noun,vowel fem,nature,7.00,7
+305,pravṛt,dcs:pravṛt,verb,thematic mid,be set in motion,7.00,7
+306,pṛthak,dcs:pṛthak,particle,,separately,7.00,6
+307,rakṣā,dcs:rakṣā,noun,ā fem,protection,7.00,7
+308,satkāra,dcs:satkāra,noun,a masc,,7.00,7
+309,spṛś,dcs:spṛś,verb,other,touch,7.00,7
+310,suta,dcs:suta,noun,a masc,son,7.00,7
+311,svapna,dcs:svapna,noun,a masc,dream,7.00,7
+312,svayam,dcs:svayam,particle,,oneself,7.00,7
+313,svārtha,dcs:svārtha,noun,a masc,own affair cause,7.00,6
+314,sūtra,dcs:sūtra,noun,a neut,sūtra,7.00,6
+315,tala,dcs:tala,noun,a neut,surface,7.00,6
+316,vighna,dcs:vighna,noun,a masc,,7.00,7
+317,viveka,dcs:viveka,noun,a masc,solitude,7.00,7
+318,vyādhi,dcs:vyādhi,noun,vowel masc,illness,7.00,7
+319,yogin,dcs:yogin,noun,consonant masc,,7.00,7
+320,ākāra,dcs:ākāra,noun,a masc,aspect,7.00,7
+321,ātmaja,dcs:ātmaja,noun,a masc,,7.00,7
+322,śakti,dcs:śakti,noun,vowel fem,ability,7.00,7
+323,nirvṛta,dcs:nirvṛta,adjective,,,6.83,7
+324,cetanā,dcs:cetanā,noun,ā fem,intention,6.72,7
+325,yat,dcs:yat,particle,,dispose in order,6.47,67
+326,dṛḍha,dcs:dṛḍha,adjective,,firm immovable object,6.17,7
+327,acetana,dcs:acetana,adjective,,senseless,6.00,6
+328,adhunā,dcs:adhunā,particle,,now,6.00,6
+329,agni,dcs:agni,noun,vowel masc,fire,6.00,6
+330,agra,dcs:agra,noun,a neut,tip,6.00,6
+331,ananta,dcs:ananta,adjective,,endless,6.00,6
+332,anvita,dcs:anvita,adjective,,accompanied by,6.00,6
+333,bhaiṣajya,dcs:bhaiṣajya,noun,a neut,healing effect,6.00,6
+334,buddhatva,dcs:buddhatva,noun,a neut,,6.00,6
+335,bīja,dcs:bīja,noun,a neut,seed,6.00,5
+336,cetas,dcs:cetas,noun,consonant neut,mind,6.00,6
+337,cintā,dcs:cintā,noun,ā fem,thought,6.00,6
+338,dah,dcs:dah,verb,thematic mid,burn,6.00,6
+339,darśana,dcs:darśana,noun,a neut,seeing,6.00,5
+340,daurmanasya,dcs:daurmanasya,noun,a neut,dejection,6.00,6
+341,dayā,dcs:dayā,noun,ā fem,sympathy,6.00,6
+342,deśay,dcs:deśay,verb,other,,6.00,6
+343,ghāta,dcs:ghāta,noun,a masc,blow,6.00,6
+344,kathay,dcs:kathay,verb,other,,6.00,6
+345,krodha,dcs:krodha,noun,a masc,anger,6.00,6
+346,kṣetra,dcs:kṣetra,noun,a neut,field,6.00,5
+347,manorama,dcs:manorama,adjective,,,6.00,6
+348,mañjughoṣa,dcs:mañjughoṣa,noun,a masc,,6.00,6
+349,muh,dcs:muh,verb,other,be deluded,6.00,6
+350,mukha,dcs:mukha,noun,a neut,,6.00,6
+351,mūla,dcs:mūla,noun,a neut,,6.00,6
+352,mṛṣā,dcs:mṛṣā,particle,,falsely,6.00,5
+353,ogha,dcs:ogha,noun,a masc,stream,6.00,6
+354,parityaj,dcs:parityaj,verb,other,abandon,6.00,6
+355,prakup,dcs:prakup,verb,thematic act,become angry,6.00,6
+356,pratimā,dcs:pratimā,noun,ā fem,likeness,6.00,5
+357,pāda,dcs:pāda,noun,a masc,foot,6.00,6
+358,ripu,dcs:ripu,noun,vowel masc,enemy,6.00,6
+359,saddharma,dcs:saddharma,noun,a masc,,6.00,6
+360,sakala,dcs:sakala,adjective,,consisting of parts,6.00,6
+361,saṃsarga,dcs:saṃsarga,noun,a masc,,6.00,6
+362,sev,dcs:sev,verb,thematic mid,serve,6.00,6
+363,sneha,dcs:sneha,noun,a masc,attachment,6.00,5
+364,suhṛd,dcs:suhṛd,noun,consonant masc,,6.00,6
+365,sāgara,dcs:sāgara,noun,a masc,ocean,6.00,6
+366,tadvat,dcs:tadvat,particle,,,6.00,6
+367,tulya,dcs:tulya,adjective,,balancing,6.00,6
+368,utsāha,dcs:utsāha,noun,a masc,power,6.00,6
+369,utsṛj,dcs:utsṛj,verb,other,give up,6.00,6
+370,uttama,dcs:uttama,adjective,,highest,6.00,6
+371,vaidya,dcs:vaidya,noun,a masc,physician,6.00,6
+372,vana,dcs:vana,noun,a neut,forest,6.00,6
+373,viṣa,dcs:viṣa,noun,a neut,poison,6.00,6
+374,vrata,dcs:vrata,noun,a neut,vow,6.00,5
+375,vyasana,dcs:vyasana,noun,a neut,calamity,6.00,6
+376,vākya,dcs:vākya,noun,a neut,speech,6.00,6
+377,vṛkṣa,dcs:vṛkṣa,noun,a masc,tree,6.00,6
+378,vṛt,dcs:vṛt,verb,thematic mid,exist,6.00,6
+379,vṛthak,dcs:vṛthak,particle,,,6.00,6
+380,vṛṣṭi,dcs:vṛṣṭi,noun,vowel fem,rain,6.00,5
+381,yadvat,dcs:yadvat,particle,,in what manner,6.00,6
+382,ārabh,dcs:ārabh,verb,other,begin,6.00,5
+383,āsāday,dcs:āsāday,verb,other,,6.00,6
+384,āśri,dcs:āśri,verb,other,attach to,6.00,6
+385,śak,dcs:śak,verb,other,be able,6.00,6
+386,śaraṇa,dcs:śaraṇa,noun,a neut,refuge,6.00,6
+387,śiras,dcs:śiras,noun,consonant neut,head,6.00,6
+388,śoka,dcs:śoka,noun,a masc,grief,6.00,6
+389,śoṇita,dcs:śoṇita,noun,a neut,blood,6.00,6
+390,śīghra,dcs:śīghra,adjective,,quick,6.00,6
+391,śūnya,dcs:śūnya,adjective,,empty,6.00,6
+392,car,dcs:car,verb,thematic act,wander,5.79,6
+393,vṛdh,dcs:vṛdh,verb,thematic mid,increase,5.79,6
+394,kṣama,dcs:kṣama,adjective,,patient,5.39,6
+395,adhvan,dcs:adhvan,noun,consonant masc,road,5.00,5
+396,aneka,dcs:aneka,pronoun,,more than one,5.00,5
+397,apanī,dcs:apanī,verb,other,take away,5.00,5
+398,apāya,dcs:apāya,noun,a masc,departure,5.00,5
+399,avarṇa,dcs:avarṇa,noun,a masc,reproach,5.00,5
+400,avīci,dcs:avīci,noun,vowel masc,,5.00,5
+401,ayukta,dcs:ayukta,adjective,,unyoked,5.00,5
+402,bandhana,dcs:bandhana,noun,a neut,binding,5.00,5
+403,bhid,dcs:bhid,verb,other,split,5.00,5
+404,candana,dcs:candana,noun,a neut,sandal tree,5.00,5
+405,chid,dcs:chid,verb,other,cut,5.00,5
+406,cintay,dcs:cintay,verb,other,,5.00,5
+407,deva,dcs:deva,noun,a masc,god,5.00,5
+408,durbala,dcs:durbala,adjective,,weak,5.00,5
+409,duṣkara,dcs:duṣkara,adjective,,hard to do,5.00,5
+410,dvaya,dcs:dvaya,noun,a neut,,5.00,5
+411,dvi,dcs:dvi,adjective,,two,5.00,5
+412,dāna,dcs:dāna,noun,a neut,giving,5.00,5
+413,dīpa,dcs:dīpa,noun,a masc,lamp,5.00,4
+414,guru,dcs:guru,noun,vowel masc,teacher,5.00,5
+415,gṛha,dcs:gṛha,noun,a neut,house,5.00,4
+416,jala,dcs:jala,noun,a neut,water,5.00,5
+417,janay,dcs:janay,verb,other,,5.00,4
+418,ji,dcs:ji,verb,other,conquer,5.00,4
+419,kalpanā,dcs:kalpanā,noun,ā fem,,5.00,5
+420,kaścana,dcs:kaścana,pronoun,,,5.00,5
+421,kva,dcs:kva,particle,,ka,5.00,5
+422,kṛtāñjali,dcs:kṛtāñjali,adjective,,,5.00,5
+423,mada,dcs:mada,noun,a masc,hilarity,5.00,5
+424,mahāyāna,dcs:mahāyāna,noun,a neut,,5.00,5
+425,manoratha,dcs:manoratha,noun,a masc,,5.00,5
+426,mitra,dcs:mitra,noun,a masc,companion,5.00,5
+427,mohay,dcs:mohay,verb,other,,5.00,5
+428,mudhā,dcs:mudhā,particle,,in vain,5.00,5
+429,mukti,dcs:mukti,noun,vowel fem,release,5.00,5
+430,mānuṣya,dcs:mānuṣya,noun,a neut,human condition nature,5.00,5
+431,mārga,dcs:mārga,noun,a masc,path,5.00,5
+432,nind,dcs:nind,verb,other,blame,5.00,5
+433,nirvāṇa,dcs:nirvāṇa,noun,a neut,,5.00,4
+434,nivṛt,dcs:nivṛt,verb,thematic mid,turn back,5.00,5
+435,niyam,dcs:niyam,verb,other,stop,5.00,5
+436,nīca,dcs:nīca,adjective,,low,5.00,5
+437,nīla,dcs:nīla,adjective,,swarthy,5.00,4
+438,paratra,dcs:paratra,particle,,in the other world,5.00,5
+439,paṇḍita,dcs:paṇḍita,noun,a masc,scholar,5.00,5
+440,pramāṇa,dcs:pramāṇa,noun,a neut,measure,5.00,4
+441,prapāta,dcs:prapāta,noun,a masc,,5.00,5
+442,prasū,dcs:prasū,verb,thematic act,,5.00,5
+443,prayatna,dcs:prayatna,noun,a masc,,5.00,5
+444,puras,dcs:puras,particle,,forward,5.00,5
+445,ramya,dcs:ramya,adjective,,pleasant,5.00,5
+446,rāga,dcs:rāga,noun,a masc,colouring,5.00,5
+447,sambandha,dcs:sambandha,noun,a masc,,5.00,5
+448,saṃtāna,dcs:saṃtāna,noun,a masc,continuity,5.00,5
+449,stambha,dcs:stambha,noun,a masc,prop,5.00,5
+450,stha,dcs:stha,adjective,,standing,5.00,5
+451,sthiti,dcs:sthiti,noun,vowel fem,standing,5.00,4
+452,susthita,dcs:susthita,adjective,,,5.00,5
+453,svāmin,dcs:svāmin,noun,consonant masc,owner,5.00,5
+454,trāṇa,dcs:trāṇa,noun,a neut,protection,5.00,5
+455,tuṣṭi,dcs:tuṣṭi,noun,vowel fem,satisfaction,5.00,5
+456,upasthā,dcs:upasthā,verb,thematic act,attend on,5.00,5
+457,uta,dcs:uta,particle,,and,5.00,5
+458,utsava,dcs:utsava,noun,a masc,undertaking,5.00,5
+459,vairin,dcs:vairin,noun,consonant masc,,5.00,5
+460,vastra,dcs:vastra,noun,a masc,dress,5.00,5
+461,vicintay,dcs:vicintay,verb,other,,5.00,5
+462,vikṣepa,dcs:vikṣepa,noun,a masc,scattering about,5.00,5
+463,vraṇa,dcs:vraṇa,noun,a neut,sore,5.00,4
+464,vyaya,dcs:vyaya,noun,a masc,destruction,5.00,5
+465,ācāra,dcs:ācāra,noun,a masc,behaviour,5.00,5
+466,āpatti,dcs:āpatti,noun,vowel fem,occurrence,5.00,5
+467,ārogya,dcs:ārogya,noun,a neut,diseaselessness,5.00,5
+468,ārādhana,dcs:ārādhana,noun,a neut,,5.00,5
+469,āyāsa,dcs:āyāsa,noun,a masc,exertion,5.00,5
+470,āśā,dcs:āśā,noun,ā fem,in the expectation hope of,5.00,5
+471,udi,dcs:udi,verb,other,go up,4.27,7
+472,acintya,dcs:acintya,adjective,,inconceivable,4.00,3
+473,adhiṣṭhā,dcs:adhiṣṭhā,verb,other,,4.00,4
+474,ah,dcs:ah,verb,other,speak,4.00,4
+475,ahaṃkāra,dcs:ahaṃkāra,noun,a masc,self-consciousness,4.00,4
+476,ajña,dcs:ajña,adjective,,ignorant,4.00,4
+477,andha,dcs:andha,adjective,,blind,4.00,4
+478,anumud,dcs:anumud,verb,other,rejoice with,4.00,4
+479,anyonya,dcs:anyonya,pronoun,,one another,4.00,4
+480,apakāra,dcs:apakāra,noun,a masc,,4.00,4
+481,apekṣ,dcs:apekṣ,verb,thematic mid,,4.00,4
+482,apūrva,dcs:apūrva,adjective,,unprecedented,4.00,4
+483,ari,dcs:ari,noun,vowel masc,enemy,4.00,4
+484,arjana,dcs:arjana,noun,a neut,,4.00,4
+485,asamprajanya,dcs:asamprajanya,adjective,,,4.00,4
+486,astitva,dcs:astitva,noun,a neut,,4.00,4
+487,avatāra,dcs:avatāra,noun,a masc,,4.00,4
+488,aśubha,dcs:aśubha,noun,a neut,ill-favoured,4.00,4
+489,bhakṣay,dcs:bhakṣay,verb,other,,4.00,4
+490,bhāga,dcs:bhāga,noun,a masc,portion,4.00,4
+491,bhūyas,dcs:bhūyas,particle,,more,4.00,4
+492,brū,dcs:brū,verb,other,say,4.00,3
+493,budh,dcs:budh,verb,other,awake,4.00,4
+494,bādhā,dcs:bādhā,noun,ā fem,,4.00,4
+495,cakṣus,dcs:cakṣus,noun,consonant neut,eye,4.00,4
+496,carman,dcs:carman,noun,consonant neut,hide,4.00,4
+497,catur,dcs:catur,adjective,,four,4.00,3
+498,caura,dcs:caura,noun,a masc,,4.00,4
+499,daridra,dcs:daridra,adjective,,strolling,4.00,4
+500,dhārā,dcs:dhārā,noun,ā fem,torrent,4.00,4
+501,duḥkhin,dcs:duḥkhin,adjective,,suffering,4.00,4
+502,duḥsthita,dcs:duḥsthita,adjective,,,4.00,4
+503,ekaika,dcs:ekaika,pronoun,,one each time,4.00,4
+504,gagana,dcs:gagana,noun,a neut,,4.00,4
+505,gaurava,dcs:gaurava,noun,a neut,heaviness,4.00,4
+506,gūtha,dcs:gūtha,noun,a masc,,4.00,4
+507,itara,dcs:itara,pronoun,,other,4.00,4
+508,jāti,dcs:jāti,noun,vowel fem,birth,4.00,4
+509,jīv,dcs:jīv,verb,other,live,4.00,4
+510,jīvin,dcs:jīvin,adjective,,living,4.00,3
+511,kalaha,dcs:kalaha,noun,a masc,dispute,4.00,4
+512,kartṛ,dcs:kartṛ,noun,vowel masc,doer,4.00,4
+513,kathaṃcid,dcs:kathaṃcid,particle,,,4.00,4
+514,kaṅkāla,dcs:kaṅkāla,noun,a masc,,4.00,4
+515,koṭi,dcs:koṭi,noun,vowel fem,curved tip,4.00,4
+516,kula,dcs:kula,noun,a neut,herd,4.00,4
+517,kuṭṭima,dcs:kuṭṭima,noun,a neut,levelled floor,4.00,4
+518,kvacid,dcs:kvacid,particle,,,4.00,4
+519,kāmin,dcs:kāmin,noun,consonant masc,,4.00,4
+520,kāray,dcs:kāray,verb,other,,4.00,4
+521,kāraṇa,dcs:kāraṇa,noun,a neut,,4.00,4
+522,kṣudh,dcs:kṣudh,noun,consonant masc,be hungry,4.00,4
+523,kṣānti,dcs:kṣānti,noun,vowel fem,,4.00,4
+524,manda,dcs:manda,adjective,,slow,4.00,4
+525,manojña,dcs:manojña,adjective,,,4.00,4
+526,mantra,dcs:mantra,noun,a masc,,4.00,4
+527,mithyā,dcs:mithyā,particle,,wrongly,4.00,4
+528,mud,dcs:mud,verb,other,be merry glad,4.00,4
+529,munīndra,dcs:munīndra,noun,a masc,chief of ascetics,4.00,4
+530,māhātmya,dcs:māhātmya,noun,a neut,,4.00,4
+531,mānasa,dcs:mānasa,noun,a masc,relating to produced from the mind,4.00,4
+532,mānin,dcs:mānin,adjective,,assuming,4.00,4
+533,mṛdu,dcs:mṛdu,adjective,,soft,4.00,4
+534,nirbhaya,dcs:nirbhaya,adjective,,fearless,4.00,4
+535,niḥsṛ,dcs:niḥsṛ,verb,other,flow go out,4.00,4
+536,nāyaka,dcs:nāyaka,noun,a masc,guide,4.00,4
+537,paraspara,dcs:paraspara,pronoun,,each other,4.00,4
+538,paryanta,dcs:paryanta,noun,a masc,,4.00,4
+539,parātman,dcs:parātman,noun,consonant masc,supreme soul,4.00,3
+540,parāyat,dcs:parāyat,verb,other,,4.00,4
+541,paṭa,dcs:paṭa,noun,a masc,woven stuff,4.00,4
+542,pradā,dcs:pradā,verb,other,,4.00,4
+543,prasañj,dcs:prasañj,verb,other,provide with,4.00,4
+544,pratipakṣa,dcs:pratipakṣa,noun,a masc,opposite side,4.00,4
+545,prāmodya,dcs:prāmodya,noun,a neut,,4.00,4
+546,pāla,dcs:pāla,noun,a masc,watchman,4.00,4
+547,pīḍay,dcs:pīḍay,verb,other,,4.00,4
+548,rakṣay,dcs:rakṣay,verb,other,,4.00,3
+549,ram,dcs:ram,verb,thematic mid,delight,4.00,4
+550,sahasra,dcs:sahasra,adjective,,thousand,4.00,4
+551,sammoha,dcs:sammoha,noun,a masc,,4.00,4
+552,satatam,dcs:satatam,particle,,,4.00,4
+553,satkṛ,dcs:satkṛ,verb,other,,4.00,4
+554,saṃkhyā,dcs:saṃkhyā,noun,ā fem,number,4.00,4
+555,sthaulya,dcs:sthaulya,noun,a neut,stoutness,4.00,3
+556,sura,dcs:sura,noun,a masc,good,4.00,4
+557,sādhana,dcs:sādhana,noun,a neut,subduing,4.00,4
+558,sādhu,dcs:sādhu,noun,vowel masc,good,4.00,4
+559,sāra,dcs:sāra,noun,a neut,driving away,4.00,4
+560,sāṃpratam,dcs:sāṃpratam,particle,,,4.00,4
+561,sūkṣmatā,dcs:sūkṣmatā,noun,ā fem,,4.00,4
+562,tamas,dcs:tamas,noun,consonant neut,darkness,4.00,4
+563,tap,dcs:tap,verb,other,be warm hot,4.00,4
+564,trailokya,dcs:trailokya,noun,a neut,the three worlds,4.00,4
+565,tyāga,dcs:tyāga,noun,a masc,abandonment,4.00,4
+566,tīvra,dcs:tīvra,adjective,,sharp,4.00,4
+567,ubhaya,dcs:ubhaya,adjective,,desirous of both,4.00,4
+568,ucita,dcs:ucita,adjective,,,4.00,4
+569,udaya,dcs:udaya,noun,a fem,rising,4.00,4
+570,ujjvala,dcs:ujjvala,adjective,,brilliant,4.00,4
+571,upaci,dcs:upaci,verb,other,,4.00,4
+572,upadrava,dcs:upadrava,noun,a masc,mischance,4.00,4
+573,upajan,dcs:upajan,verb,thematic mid,be born,4.00,4
+574,upakārin,dcs:upakārin,adjective,,,4.00,4
+575,upalabh,dcs:upalabh,verb,other,catch,4.00,4
+576,upapad,dcs:upapad,verb,thematic mid,come to,4.00,4
+577,uṣṇa,dcs:uṣṇa,noun,a neut,heat,4.00,3
+578,vadha,dcs:vadha,noun,a masc,vanquisher,4.00,4
+579,vah,dcs:vah,verb,thematic act,carry,4.00,4
+580,vahni,dcs:vahni,noun,vowel masc,drawer,4.00,4
+581,vand,dcs:vand,verb,other,praise,4.00,4
+582,varāka,dcs:varāka,adjective,,wretched,4.00,4
+583,vega,dcs:vega,noun,a masc,shock,4.00,4
+584,vibhūṣaṇa,dcs:vibhūṣaṇa,noun,a neut,ornament,4.00,4
+585,vimuc,dcs:vimuc,verb,other,undo,4.00,4
+586,vividha,dcs:vividha,adjective,,,4.00,4
+587,viṣāda,dcs:viṣāda,noun,a masc,relaxation,4.00,4
+588,vādin,dcs:vādin,adjective,,saying,4.00,4
+589,vāsanā,dcs:vāsanā,noun,ā fem,,4.00,3
+590,vāñch,dcs:vāñch,verb,thematic act,desire,4.00,4
+591,vīrya,dcs:vīrya,noun,a neut,heroism as a price,4.00,3
+592,vṛddhi,dcs:vṛddhi,noun,vowel fem,growth,4.00,4
+593,yama,dcs:yama,noun,a masc,rein,4.00,4
+594,yamadūta,dcs:yamadūta,noun,a masc,,4.00,4
+595,yuddha,dcs:yuddha,noun,a neut,fight,4.00,3
+596,ādya,dcs:ādya,adjective,,to be eaten,4.00,4
+597,ālamb,dcs:ālamb,verb,other,cling hold on to,4.00,4
+598,ālasya,dcs:ālasya,noun,a neut,idleness,4.00,4
+599,ārādhay,dcs:ārādhay,verb,other,,4.00,4
+600,īśa,dcs:īśa,noun,a masc,owner,4.00,4
+601,īśvara,dcs:īśvara,noun,a masc,,4.00,3
+602,śakya,dcs:śakya,adjective,,possible,4.00,4
+603,śam,dcs:śam,verb,other,,4.00,4
+604,śamana,dcs:śamana,adjective,,allaying,4.00,4
+605,śayyā,dcs:śayyā,noun,ā fem,couch,4.00,3
+606,śikṣ,dcs:śikṣ,verb,other,,4.00,4
+607,śiva,dcs:śiva,noun,a neut,prosperity,4.00,4
+608,śreṣṭha,dcs:śreṣṭha,adjective,,fairest,4.00,4
+609,śuc,dcs:śuc,verb,thematic act,grieve,4.00,4
+610,śīla,dcs:śīla,noun,a masc,abandonment of morality integrity,4.00,4
+611,śīta,dcs:śīta,noun,a masc,cool,4.00,4
+612,śītala,dcs:śītala,adjective,,cool,4.00,4
+613,śūla,dcs:śūla,noun,a neut,roasting spit,4.00,4
+614,śūra,dcs:śūra,noun,a masc,hero,4.00,4
+615,kṛta,dcs:kṛta,noun,a neut,deed,3.71,29
+616,mātṛ,dcs:mātṛ,noun,vowel fem,mother,3.67,4
+617,sugati,dcs:sugati,noun,vowel fem,,3.25,4
+618,sukhita,dcs:sukhita,adjective,,sukhaya,3.25,4
+619,abhaya,dcs:abhaya,noun,a neut,security,3.00,3
+620,abhiniveśa,dcs:abhiniveśa,noun,a masc,proneness to,3.00,3
+621,abhyas,dcs:abhyas,verb,other,,3.00,3
+622,adṛṣṭa,dcs:adṛṣṭa,adjective,,unseen,3.00,3
+623,aikya,dcs:aikya,noun,a neut,oneness,3.00,3
+624,akurvat,dcs:akurvat,adjective,,,3.00,3
+625,akṣaya,dcs:akṣaya,adjective,,imperishable,3.00,3
+626,amara,dcs:amara,noun,a masc,god,3.00,3
+627,anapekṣa,dcs:anapekṣa,adjective,,regardless,3.00,3
+628,anekaśas,dcs:anekaśas,particle,,,3.00,3
+629,aniṣṭa,dcs:aniṣṭa,adjective,,displeasing,3.00,3
+630,antar,dcs:antar,particle,,within,3.00,3
+631,antra,dcs:antra,noun,a neut,entrails,3.00,3
+632,anyatas,dcs:anyatas,particle,,anya,3.00,3
+633,apagam,dcs:apagam,verb,other,go away,3.00,3
+634,aparādh,dcs:aparādh,verb,thematic act,offend,3.00,3
+635,arṇava,dcs:arṇava,noun,a masc,,3.00,3
+636,asaṃbhava,dcs:asaṃbhava,noun,a masc,destruction,3.00,3
+637,asi,dcs:asi,noun,vowel masc,sword,3.00,3
+638,atyanta,dcs:atyanta,adjective,,lasting to the end,3.00,3
+639,atyaya,dcs:atyaya,noun,a masc,passing away,3.00,2
+640,ave,dcs:ave,verb,other,,3.00,3
+641,aśana,dcs:aśana,noun,a neut,eating,3.00,3
+642,aṅga,dcs:aṅga,noun,a masc,,3.00,3
+643,bahis,dcs:bahis,particle,,outside,3.00,3
+644,bhaj,dcs:bhaj,verb,other,deal out,3.00,3
+645,bhavat,dcs:bhavat,adjective,,being,3.00,3
+646,bhoga,dcs:bhoga,noun,a masc,curve,3.00,3
+647,bhraṃś,dcs:bhraṃś,verb,thematic act,fall,3.00,3
+648,bhāvanā,dcs:bhāvanā,noun,ā fem,,3.00,3
+649,bhṛtya,dcs:bhṛtya,noun,a masc,servant,3.00,3
+650,bāhu,dcs:bāhu,noun,vowel masc,arm,3.00,3
+651,chad,dcs:chad,verb,other,,3.00,3
+652,chidra,dcs:chidra,noun,a neut,hole,3.00,3
+653,cikits,dcs:cikits,verb,thematic act,,3.00,3
+654,daṇḍa,dcs:daṇḍa,noun,a masc,,3.00,3
+655,deha,dcs:deha,noun,a masc,,3.00,3
+656,devatā,dcs:devatā,noun,ā fem,divinity,3.00,3
+657,dhara,dcs:dhara,adjective,,bearing,3.00,3
+658,dhāray,dcs:dhāray,verb,thematic act,,3.00,3
+659,divya,dcs:divya,adjective,,celestial,3.00,3
+660,durjana,dcs:durjana,noun,a masc,wicked man,3.00,3
+661,duḥsaha,dcs:duḥsaha,adjective,,,3.00,3
+662,dvāra,dcs:dvāra,noun,a neut,,3.00,3
+663,dānapāramitā,dcs:dānapāramitā,noun,ā fem,,3.00,3
+664,ekākin,dcs:ekākin,adjective,,alone,3.00,3
+665,garbha,dcs:garbha,noun,a masc,womb,3.00,3
+666,grahaṇa,dcs:grahaṇa,noun,a neut,seizing,3.00,2
+667,gras,dcs:gras,verb,other,seize with the mouth,3.00,3
+668,gā,dcs:gā,verb,other,,3.00,3
+669,hṛdaya,dcs:hṛdaya,noun,a neut,heart,3.00,3
+670,hṛṣ,dcs:hṛṣ,verb,thematic act,rejoice in the prospect of,3.00,3
+671,indriya,dcs:indriya,noun,a neut,dominion,3.00,3
+672,itastatas,dcs:itastatas,particle,,,3.00,3
+673,jval,dcs:jval,verb,other,blaze,3.00,3
+674,jña,dcs:jña,adjective,,knowing,3.00,3
+675,kalyāṇa,dcs:kalyāṇa,noun,a neut,the good,3.00,3
+676,karuṇā,dcs:karuṇā,noun,ā fem,,3.00,3
+677,kathā,dcs:kathā,noun,ā fem,conversation,3.00,3
+678,khaḍga,dcs:khaḍga,noun,a masc,sword,3.00,3
+679,kheda,dcs:kheda,noun,a masc,pressure,3.00,3
+680,koka,dcs:koka,noun,a masc,wolf,3.00,3
+681,kātara,dcs:kātara,adjective,,cowardly,3.00,3
+682,kīrtay,dcs:kīrtay,verb,other,,3.00,3
+683,kṛt,dcs:kṛt,adjective,,making,3.00,3
+684,kṣam,dcs:kṣam,verb,other,have patience,3.00,3
+685,kṣip,dcs:kṣip,verb,other,throw,3.00,3
+686,lava,dcs:lava,noun,a masc,cutting,3.00,3
+687,madhura,dcs:madhura,adjective,,sweet,3.00,3
+688,madhya,dcs:madhya,noun,a neut,middle waist,3.00,3
+689,madhyastha,dcs:madhyastha,adjective,,,3.00,3
+690,mahābhaya,dcs:mahābhaya,noun,a neut,,3.00,3
+691,manuṣya,dcs:manuṣya,noun,a masc,human being,3.00,3
+692,matsya,dcs:matsya,noun,a masc,fish,3.00,3
+693,miśra,dcs:miśra,adjective,,mixed,3.00,3
+694,mocay,dcs:mocay,verb,thematic act,,3.00,3
+695,mukhara,dcs:mukhara,adjective,,talkative,3.00,3
+696,muṣ,dcs:muṣ,verb,other,rob,3.00,3
+697,mṛd,dcs:mṛd,noun,consonant masc,squeeze,3.00,3
+698,nahi,dcs:nahi,particle,,not to be sure,3.00,3
+699,nau,dcs:nau,noun,vowel fem,ship,3.00,3
+700,nigrah,dcs:nigrah,verb,other,draw to one,3.00,3
+701,nirantara,dcs:nirantara,adjective,,having no interstice,3.00,3
+702,niraṃśa,dcs:niraṃśa,adjective,,,3.00,3
+703,nirmā,dcs:nirmā,verb,other,,3.00,2
+704,niveday,dcs:niveday,verb,other,,3.00,3
+705,niyojay,dcs:niyojay,verb,thematic act,,3.00,3
+706,niścaya,dcs:niścaya,noun,a masc,ascertainment,3.00,3
+707,niśceṣṭa,dcs:niśceṣṭa,adjective,,,3.00,3
+708,niḥśabda,dcs:niḥśabda,adjective,,,3.00,3
+709,niṣphala,dcs:niṣphala,adjective,,bearing no fruit,3.00,3
+710,nu,dcs:nu,particle,,now,3.00,3
+711,nānā,dcs:nānā,particle,,variously,3.00,3
+712,nāśa,dcs:nāśa,noun,a masc,loss,3.00,3
+713,nṛpa,dcs:nṛpa,noun,a masc,prince,3.00,3
+714,pac,dcs:pac,verb,other,cook,3.00,3
+715,padma,dcs:padma,noun,a masc,,3.00,3
+716,pakṣa,dcs:pakṣa,noun,a masc,,3.00,3
+717,pakṣin,dcs:pakṣin,noun,consonant masc,bird,3.00,3
+718,palāy,dcs:palāy,verb,thematic mid,,3.00,3
+719,paribhū,dcs:paribhū,verb,other,be around,3.00,3
+720,pañjara,dcs:pañjara,noun,a neut,cage,3.00,3
+721,paśu,dcs:paśu,noun,vowel masc,cattle,3.00,3
+722,pipāsā,dcs:pipāsā,noun,ā masc,,3.00,3
+723,prabhṛti,dcs:prabhṛti,particle,,offering,3.00,3
+724,pradeśa,dcs:pradeśa,noun,a masc,,3.00,3
+725,pradhāna,dcs:pradhāna,noun,a neut,important chief thing,3.00,3
+726,prahṛṣ,dcs:prahṛṣ,verb,other,rejoice,3.00,3
+727,prakāś,dcs:prakāś,verb,thematic mid,appear,3.00,3
+728,pramad,dcs:pramad,verb,other,,3.00,3
+729,prasad,dcs:prasad,verb,other,fall into the power of,3.00,3
+730,pratijñā,dcs:pratijñā,verb,other,,3.00,3
+731,pratyavekṣ,dcs:pratyavekṣ,verb,other,,3.00,3
+732,pratīkāra,dcs:pratīkāra,noun,a masc,reaction,3.00,3
+733,pratīṣ,dcs:pratīṣ,verb,other,,3.00,3
+734,praviś,dcs:praviś,verb,other,enter,3.00,3
+735,prayojana,dcs:prayojana,noun,a neut,,3.00,3
+736,prājña,dcs:prājña,noun,a masc,wise sensible man,3.00,3
+737,puṃs,dcs:puṃs,noun,consonant masc,,3.00,3
+738,pāna,dcs:pāna,noun,a neut,drinking,3.00,3
+739,pātra,dcs:pātra,noun,a neut,vessel,3.00,3
+740,pāṭha,dcs:pāṭha,noun,a masc,recital,3.00,3
+741,pūrvavat,dcs:pūrvavat,particle,,,3.00,3
+742,rava,dcs:rava,noun,a masc,roar,3.00,3
+743,rañj,dcs:rañj,verb,other,,3.00,3
+744,rājan,dcs:rājan,noun,consonant masc,,3.00,3
+745,rātriṃdiva,dcs:rātriṃdiva,noun,a neut,,3.00,3
+746,samasta,dcs:samasta,adjective,,united,3.00,3
+747,sambhū,dcs:sambhū,verb,other,come together,3.00,3
+748,sambodhi,dcs:sambodhi,noun,vowel masc,,3.00,3
+749,samprāp,dcs:samprāp,verb,other,,3.00,3
+750,samādhāna,dcs:samādhāna,noun,a neut,,3.00,3
+751,samāgama,dcs:samāgama,noun,a masc,,3.00,3
+752,samāsa,dcs:samāsa,noun,a masc,combination,3.00,3
+753,saras,dcs:saras,noun,consonant neut,trough,3.00,3
+754,sarvajña,dcs:sarvajña,adjective,,,3.00,3
+755,sarvathā,dcs:sarvathā,particle,,in every way respect,3.00,3
+756,sattra,dcs:sattra,noun,a neut,hospital,3.00,3
+757,satvara,dcs:satvara,adjective,,speedy,3.00,3
+758,saṃgha,dcs:saṃgha,noun,a masc,throng,3.00,2
+759,saṃkṣepa,dcs:saṃkṣepa,noun,a masc,,3.00,3
+760,saṃsṛ,dcs:saṃsṛ,verb,other,flow together with,3.00,3
+761,saṃvega,dcs:saṃvega,noun,a masc,violent excitement agitation,3.00,3
+762,saṃvāsa,dcs:saṃvāsa,noun,a masc,,3.00,3
+763,saṃvṛ,dcs:saṃvṛ,verb,other,,3.00,3
+764,setu,dcs:setu,noun,vowel masc,bond,3.00,3
+765,siṃha,dcs:siṃha,noun,a masc,lion,3.00,3
+766,sma,dcs:sma,particle,,ever,3.00,3
+767,sphuṭa,dcs:sphuṭa,adjective,,open,3.00,3
+768,sphīta,dcs:sphīta,adjective,,welfare,3.00,3
+769,sthāna,dcs:sthāna,noun,a masc,standing,3.00,3
+770,sugandhi,dcs:sugandhi,adjective,,fragrant,3.00,3
+771,svara,dcs:svara,noun,a neut,sound,3.00,3
+772,svastha,dcs:svastha,adjective,,self-abiding,3.00,3
+773,sāmarthya,dcs:sāmarthya,noun,a neut,suitableness,3.00,3
+774,tanu,dcs:tanu,noun,vowel fem,body,3.00,3
+775,tapas,dcs:tapas,noun,consonant neut,heat,3.00,3
+776,tapasvin,dcs:tapasvin,noun,consonant masc,ascetic,3.00,3
+777,toṣa,dcs:toṣa,noun,a masc,satisfaction,3.00,3
+778,tādṛśa,dcs:tādṛśa,adjective,,such,3.00,2
+779,tāyin,dcs:tāyin,noun,consonant masc,,3.00,3
+780,tṛpti,dcs:tṛpti,noun,vowel fem,satisfaction,3.00,3
+781,udadhi,dcs:udadhi,noun,vowel masc,,3.00,3
+782,udyama,dcs:udyama,noun,a masc,raising,3.00,3
+783,upakaraṇa,dcs:upakaraṇa,noun,a neut,doing a service favour,3.00,3
+784,upārjay,dcs:upārjay,verb,other,,3.00,3
+785,uras,dcs:uras,noun,consonant neut,breast,3.00,3
+786,utpatti,dcs:utpatti,noun,vowel fem,coming into being,3.00,3
+787,utpāday,dcs:utpāday,verb,other,,3.00,3
+788,utthā,dcs:utthā,verb,thematic act,,3.00,3
+789,varjay,dcs:varjay,verb,thematic act,,3.00,3
+790,vibudh,dcs:vibudh,verb,thematic mid,awake,3.00,3
+791,vihan,dcs:vihan,verb,other,break,3.00,3
+792,vijñāna,dcs:vijñāna,noun,a neut,discernment,3.00,3
+793,vikrī,dcs:vikrī,verb,other,barter sell for,3.00,3
+794,vipāka,dcs:vipāka,noun,a masc,ripening,3.00,3
+795,virudh,dcs:virudh,verb,other,,3.00,3
+796,vismaya,dcs:vismaya,noun,a masc,surprise,3.00,3
+797,viśrāma,dcs:viśrāma,noun,a masc,,3.00,3
+798,vraj,dcs:vraj,verb,other,go,3.00,3
+799,vyoman,dcs:vyoman,noun,consonant masc,heaven,3.00,3
+800,vāsin,dcs:vāsin,adjective,,clothed,3.00,3
+801,vāyu,dcs:vāyu,noun,vowel masc,wind,3.00,3
+802,vṛtti,dcs:vṛtti,noun,vowel fem,gush,3.00,3
+803,yati,dcs:yati,noun,vowel masc,disposer,3.00,3
+804,ādā,dcs:ādā,verb,other,,3.00,3
+805,āhāra,dcs:āhāra,noun,a masc,fetching,3.00,3
+806,āliṅg,dcs:āliṅg,verb,thematic mid,,3.00,3
+807,ālokay,dcs:ālokay,verb,other,,3.00,3
+808,āp,dcs:āp,verb,other,reach,3.00,3
+809,ārya,dcs:ārya,adjective,,belonging to the faithful,3.00,3
+810,ās,dcs:ās,verb,other,,3.00,3
+811,āsaṅga,dcs:āsaṅga,noun,a masc,,3.00,3
+812,āsvāda,dcs:āsvāda,noun,a masc,taste,3.00,3
+813,ātmatā,dcs:ātmatā,noun,ā fem,,3.00,3
+814,āvaha,dcs:āvaha,adjective,,bringing,3.00,3
+815,āvṛ,dcs:āvṛ,verb,other,,3.00,3
+816,īrṣyā,dcs:īrṣyā,noun,ā fem,envy,3.00,3
+817,śalya,dcs:śalya,noun,a neut,point of an arrow spear,3.00,3
+818,śama,dcs:śama,noun,a masc,tranquility calmness,3.00,3
+819,śarīra,dcs:śarīra,noun,a neut,frame,3.00,3
+820,śiśu,dcs:śiśu,noun,vowel masc,child,3.00,3
+821,śmaśāna,dcs:śmaśāna,noun,a neut,burial burning ground,3.00,3
+822,śāsana,dcs:śāsana,noun,a neut,chastisement,3.00,3
+823,preta,dcs:preta,noun,a masc,dead man,2.83,3
+824,vāsa,dcs:vāsa,noun,a masc,garment,2.83,3
+825,krama,dcs:krama,noun,a masc,step,2.64,3
+826,avaśya,dcs:avaśya,adjective,,unyielding,2.50,5
+827,avaśyam,dcs:avaśyam,particle,,,2.50,5
+828,duṣṭa,dcs:duṣṭa,noun,a masc,bad man,2.50,3
+829,has,dcs:has,verb,other,laugh,2.50,3
+830,samprajanya,dcs:samprajanya,noun,a neut,,2.50,3
+831,cetana,dcs:cetana,adjective,,manifest,2.28,3
+832,bhūta,dcs:bhūta,noun,a neut,being,2.02,3
+833,abhadraka,dcs:abhadraka,noun,a neut,,2.00,2
+834,abhibhū,dcs:abhibhū,verb,other,surpass,2.00,2
+835,abhinand,dcs:abhinand,verb,other,feel satisfaction,2.00,2
+836,abhiniviś,dcs:abhiniviś,verb,other,,2.00,2
+837,abhipūjay,dcs:abhipūjay,verb,other,,2.00,2
+838,abhīṣ,dcs:abhīṣ,verb,other,,2.00,2
+839,aceṣṭa,dcs:aceṣṭa,adjective,,motionless,2.00,2
+840,acitta,dcs:acitta,adjective,,unnoticed,2.00,2
+841,adhas,dcs:adhas,particle,,below,2.00,2
+842,adhika,dcs:adhika,adjective,,excessive,2.00,2
+843,ahetu,dcs:ahetu,noun,vowel masc,,2.00,2
+844,aho,dcs:aho,particle,,,2.00,2
+845,akasmāt,dcs:akasmāt,particle,,without cause,2.00,2
+846,akhila,dcs:akhila,adjective,,without a gap,2.00,2
+847,akliṣṭa,dcs:akliṣṭa,adjective,,not worn out,2.00,2
+848,akṛta,dcs:akṛta,noun,a fem,not done,2.00,2
+849,akṣīṇa,dcs:akṣīṇa,adjective,,not waning,2.00,2
+850,alam,dcs:alam,particle,,enough,2.00,2
+851,alaṃkāra,dcs:alaṃkāra,noun,a masc,adornment,2.00,2
+852,amama,dcs:amama,adjective,,lacking self-consciousness,2.00,2
+853,ambara,dcs:ambara,noun,a neut,garment,2.00,2
+854,amūrta,dcs:amūrta,adjective,,bodiless,2.00,2
+855,anabhīpsita,dcs:anabhīpsita,adjective,,,2.00,2
+856,anala,dcs:anala,noun,a masc,fire,2.00,2
+857,andhakāra,dcs:andhakāra,noun,a masc,dark,2.00,2
+858,aniṣyamāṇa,dcs:aniṣyamāṇa,adjective,,,2.00,2
+859,anta,dcs:anta,noun,a masc,,2.00,2
+860,antarā,dcs:antarā,particle,,amidst,2.00,2
+861,antarāla,dcs:antarāla,noun,a neut,interval,2.00,2
+862,antika,dcs:antika,noun,a neut,vicinity,2.00,2
+863,anubandha,dcs:anubandha,noun,a masc,attachment,2.00,2
+864,anubandhin,dcs:anubandhin,adjective,,,2.00,2
+865,anubhāva,dcs:anubhāva,noun,a masc,,2.00,2
+866,anusmṛti,dcs:anusmṛti,noun,vowel fem,,2.00,2
+867,anuśaṃsa,dcs:anuśaṃsa,noun,a masc,,2.00,2
+868,anveṣin,dcs:anveṣin,adjective,,seeking,2.00,2
+869,anādi,dcs:anādi,adjective,,having no beginning,2.00,2
+870,anātha,dcs:anātha,adjective,,unprotected,2.00,2
+871,anīlatva,dcs:anīlatva,noun,a neut,,2.00,2
+872,apaha,dcs:apaha,adjective,,removing,2.00,2
+873,apakṛ,dcs:apakṛ,verb,other,,2.00,2
+874,aparādha,dcs:aparādha,noun,a masc,transgression,2.00,2
+875,apekṣā,dcs:apekṣā,noun,ā neut,looking about,2.00,2
+876,apramāda,dcs:apramāda,noun,a masc,,2.00,2
+877,aprasāda,dcs:aprasāda,noun,a masc,,2.00,2
+878,arati,dcs:arati,noun,vowel fem,discomfort,2.00,2
+879,ardha,dcs:ardha,noun,a masc,,2.00,2
+880,argha,dcs:argha,noun,a masc,value,2.00,2
+881,asattva,dcs:asattva,noun,a neut,,2.00,2
+882,asipattravana,dcs:asipattravana,noun,a neut,,2.00,2
+883,asura,dcs:asura,noun,a masc,spirit,2.00,2
+884,ataeva,dcs:ataeva,particle,,,2.00,2
+885,atikrama,dcs:atikrama,noun,a masc,overstepping,2.00,2
+886,avadhyā,dcs:avadhyā,verb,other,,2.00,2
+887,avagāh,dcs:avagāh,verb,other,,2.00,2
+888,avahā,dcs:avahā,verb,other,,2.00,2
+889,avalokita,dcs:avalokita,noun,a masc,,2.00,2
+890,avasara,dcs:avasara,noun,a masc,,2.00,2
+891,avasāna,dcs:avasāna,noun,a masc,,2.00,2
+892,avayava,dcs:avayava,noun,a masc,member,2.00,2
+893,avicchinna,dcs:avicchinna,adjective,,not severed,2.00,2
+894,aviśrāmam,dcs:aviśrāmam,particle,,,2.00,2
+895,avāp,dcs:avāp,verb,other,,2.00,2
+896,ayatna,dcs:ayatna,noun,a masc,no effort,2.00,2
+897,aśakta,dcs:aśakta,adjective,,incapable of,2.00,2
+898,aśeṣa,dcs:aśeṣa,noun,a masc,no remainder,2.00,2
+899,aśāśvata,dcs:aśāśvata,adjective,,,2.00,2
+900,aṅguli,dcs:aṅguli,noun,vowel fem,finger,2.00,2
+901,aṅgāra,dcs:aṅgāra,noun,a masc,,2.00,2
+902,aṅkura,dcs:aṅkura,noun,a masc,shoot,2.00,2
+903,balin,dcs:balin,adjective,,strong,2.00,2
+904,bandha,dcs:bandha,noun,a masc,tying,2.00,2
+905,bauddha,dcs:bauddha,adjective,,kept in the mind,2.00,2
+906,bhadra,dcs:bhadra,adjective,,blessed,2.00,2
+907,bhagavant,dcs:bhagavant,noun,consonant masc,,2.00,2
+908,bhakṣaṇa,dcs:bhakṣaṇa,noun,a neut,,2.00,2
+909,bhasman,dcs:bhasman,noun,consonant neut,ashes,2.00,2
+910,bhikṣutā,dcs:bhikṣutā,noun,ā fem,,2.00,1
+911,bhojana,dcs:bhojana,noun,a neut,enjoying,2.00,2
+912,bhāvatas,dcs:bhāvatas,particle,,,2.00,2
+913,bhāṇḍa,dcs:bhāṇḍa,noun,a masc,jewel,2.00,2
+914,bhīti,dcs:bhīti,noun,vowel fem,fear,2.00,2
+915,bhṛti,dcs:bhṛti,noun,vowel fem,fetching of,2.00,2
+916,bindu,dcs:bindu,noun,vowel masc,drop,2.00,2
+917,bodha,dcs:bodha,noun,a masc,awaking,2.00,2
+918,brahman,dcs:brahman,noun,consonant masc,class who are the repository of sacred knowledge,2.00,2
+919,caitya,dcs:caitya,noun,a neut,tomb,2.00,2
+920,cal,dcs:cal,verb,other,move,2.00,2
+921,cara,dcs:cara,noun,a masc,spy,2.00,2
+922,caturdiśam,dcs:caturdiśam,particle,,,2.00,2
+923,caṇḍāla,dcs:caṇḍāla,noun,a masc,man of the lowest stratum,2.00,2
+924,ceṣṭ,dcs:ceṣṭ,verb,other,move the limbs,2.00,2
+925,chala,dcs:chala,noun,a masc,,2.00,2
+926,cikitsā,dcs:cikitsā,noun,ā masc,,2.00,2
+927,cintāmaṇi,dcs:cintāmaṇi,noun,vowel fem,,2.00,2
+928,cirāt,dcs:cirāt,particle,,,2.00,2
+929,cālay,dcs:cālay,verb,other,,2.00,2
+930,cāraka,dcs:cāraka,noun,a masc,,2.00,2
+931,cāray,dcs:cāray,verb,other,,2.00,2
+932,cārin,dcs:cārin,adjective,,movable,2.00,2
+933,cīvara,dcs:cīvara,noun,a masc,iron-file,2.00,2
+934,da,dcs:da,adjective,,giving,2.00,2
+935,dahana,dcs:dahana,noun,a masc,fire,2.00,2
+936,dakṣa,dcs:dakṣa,adjective,,able,2.00,2
+937,dam,dcs:dam,verb,other,be tame,2.00,2
+938,danta,dcs:danta,noun,a masc,,2.00,2
+939,darśin,dcs:darśin,adjective,,seeing,2.00,2
+940,daśan,dcs:daśan,adjective,,ten,2.00,2
+941,daṃśa,dcs:daṃśa,noun,a masc,bite,2.00,2
+942,dhairya,dcs:dhairya,noun,a neut,firmness,2.00,2
+943,dhana,dcs:dhana,noun,a neut,prize,2.00,2
+944,dhanya,dcs:dhanya,adjective,,wealthy,2.00,2
+945,dhvani,dcs:dhvani,noun,vowel masc,sound,2.00,2
+946,dhyā,dcs:dhyā,verb,other,,2.00,2
+947,dhātu,dcs:dhātu,noun,vowel masc,layer,2.00,2
+948,dhāv,dcs:dhāv,verb,other,,2.00,2
+949,dhī,dcs:dhī,noun,vowel masc,thought,2.00,2
+950,dhīmat,dcs:dhīmat,adjective,,intelligent,2.00,2
+951,dhīra,dcs:dhīra,adjective,,lasting,2.00,2
+952,dhūpa,dcs:dhūpa,noun,a masc,incense,2.00,2
+953,dhṛti,dcs:dhṛti,noun,vowel fem,holding fast,2.00,2
+954,divasa,dcs:divasa,noun,a neut,heaven,2.00,2
+955,durjaya,dcs:durjaya,adjective,,hard to conquer,2.00,2
+956,durmanas,dcs:durmanas,adjective,,,2.00,2
+957,duryodhana,dcs:duryodhana,noun,a masc,,2.00,2
+958,durāpa,dcs:durāpa,adjective,,,2.00,2
+959,dyuti,dcs:dyuti,noun,vowel fem,radiance,2.00,2
+960,dāha,dcs:dāha,noun,a masc,burning,2.00,2
+961,dāruṇa,dcs:dāruṇa,adjective,,hard,2.00,2
+962,dīna,dcs:dīna,adjective,,scanty,2.00,2
+963,dūta,dcs:dūta,noun,a masc,messenger,2.00,2
+964,dṛp,dcs:dṛp,verb,other,become mad,2.00,2
+965,etāvat,dcs:etāvat,adjective,,so great,2.00,2
+966,evamādi,dcs:evamādi,adjective,,,2.00,2
+967,ga,dcs:ga,adjective,,going moving in on,2.00,2
+968,gal,dcs:gal,verb,other,drip,2.00,2
+969,gantṛ,dcs:gantṛ,adjective,,one who goes,2.00,2
+970,gaveṣaka,dcs:gaveṣaka,noun,a masc,,2.00,2
+971,ghasmara,dcs:ghasmara,adjective,,voracious,2.00,2
+972,ghaṭ,dcs:ghaṭ,verb,other,be zealous active,2.00,2
+973,ghaṭa,dcs:ghaṭa,noun,a masc,jar,2.00,2
+974,grīvā,dcs:grīvā,noun,ā fem,,2.00,2
+975,guh,dcs:guh,verb,other,conceal,2.00,2
+976,guhā,dcs:guhā,noun,ā fem,hiding-place,2.00,2
+977,guṇavat,dcs:guṇavat,adjective,,,2.00,2
+978,haṃsa,dcs:haṃsa,noun,a masc,gander,2.00,2
+979,hrī,dcs:hrī,verb,other,be ashamed of,2.00,2
+980,hāni,dcs:hāni,noun,vowel fem,abandonment,2.00,2
+981,hṛ,dcs:hṛ,verb,other,,2.00,2
+982,hṛdya,dcs:hṛdya,adjective,,being in the heart,2.00,2
+983,indra,dcs:indra,noun,a masc,highest,2.00,2
+984,itvara,dcs:itvara,adjective,,going,2.00,2
+985,janana,dcs:janana,adjective,,bringing forth,2.00,2
+986,jugups,dcs:jugups,verb,thematic act,,2.00,2
+987,jīvaloka,dcs:jīvaloka,noun,a masc,world of the living,2.00,2
+988,kadala,dcs:kadala,noun,a fem,plantain tree,2.00,2
+989,kadācid,dcs:kadācid,particle,,,2.00,2
+990,kalpadruma,dcs:kalpadruma,noun,a masc,,2.00,2
+991,kaluṣa,dcs:kaluṣa,noun,a neut,dirt,2.00,2
+992,kamala,dcs:kamala,noun,a masc,,2.00,2
+993,kapāṭa,dcs:kapāṭa,noun,a neut,fold of a door,2.00,2
+994,katara,dcs:katara,pronoun,,,2.00,2
+995,keśa,dcs:keśa,noun,a masc,,2.00,2
+996,khalu,dcs:khalu,particle,,indeed,2.00,2
+997,khaṇḍay,dcs:khaṇḍay,verb,other,,2.00,2
+998,khād,dcs:khād,verb,other,chew,2.00,2
+999,kimu,dcs:kimu,particle,,,2.00,2
+1000,krudh,dcs:krudh,verb,other,be grow angry,2.00,2
+1001,krī,dcs:krī,verb,other,buy from for,2.00,2
+1002,krīḍā,dcs:krīḍā,noun,ā masc,pleasure-pond,2.00,2
+1003,kumbha,dcs:kumbha,noun,a masc,pot,2.00,2
+1004,kusuma,dcs:kusuma,noun,a neut,flower,2.00,2
+1005,kāka,dcs:kāka,noun,a masc,crow,2.00,2
+1006,kāruṇya,dcs:kāruṇya,noun,a neut,,2.00,2
+1007,kāṅkṣā,dcs:kāṅkṣā,noun,ā fem,,2.00,2
+1008,kīrti,dcs:kīrti,noun,vowel masc,survival in fame,2.00,2
+1009,kūṭa,dcs:kūṭa,noun,a masc,,2.00,2
+1010,kṛcchra,dcs:kṛcchra,noun,a neut,difficulty,2.00,2
+1011,kṛmi,dcs:kṛmi,noun,vowel masc,worm,2.00,2
+1012,kṛpālu,dcs:kṛpālu,adjective,,having pity for,2.00,2
+1013,kṛtsna,dcs:kṛtsna,adjective,,whole,2.00,2
+1014,kṛtya,dcs:kṛtya,noun,a neut,to be done,2.00,2
+1015,kṛṣ,dcs:kṛṣ,verb,other,,2.00,2
+1016,kṣmā,dcs:kṣmā,noun,ā masc,earth,2.00,2
+1017,kṣobhay,dcs:kṣobhay,verb,other,,2.00,2
+1018,kṣīra,dcs:kṣīra,noun,a masc,milk,2.00,2
+1019,lakṣaṇa,dcs:lakṣaṇa,noun,a masc,indicating,2.00,2
+1020,laṅghay,dcs:laṅghay,verb,other,,2.00,2
+1021,leśa,dcs:leśa,noun,a masc,particle,2.00,2
+1022,lokanātha,dcs:lokanātha,noun,a masc,,2.00,2
+1023,lālā,dcs:lālā,noun,ā masc,saliva,2.00,2
+1024,līlā,dcs:līlā,noun,ā fem,play,2.00,2
+1025,madhu,dcs:madhu,noun,vowel neut,nectar,2.00,2
+1026,mahājana,dcs:mahājana,noun,a masc,,2.00,2
+1027,mahāmuni,dcs:mahāmuni,noun,vowel masc,,2.00,2
+1028,mahī,dcs:mahī,noun,vowel fem,earth,2.00,2
+1029,mahīdhara,dcs:mahīdhara,noun,a masc,,2.00,2
+1030,mala,dcs:mala,noun,a neut,,2.00,2
+1031,manohara,dcs:manohara,adjective,,,2.00,2
+1032,mastaka,dcs:mastaka,noun,a masc,,2.00,2
+1033,maśaka,dcs:maśaka,noun,a masc,mosquito,2.00,2
+1034,maṇḍay,dcs:maṇḍay,verb,other,,2.00,2
+1035,mukhya,dcs:mukhya,adjective,,being in on the mouth face,2.00,2
+1036,mānuṣa,dcs:mānuṣa,noun,a masc,human being,2.00,2
+1037,māra,dcs:māra,noun,a masc,death,2.00,2
+1038,mātaṃga,dcs:mātaṃga,noun,a masc,,2.00,2
+1039,mūlya,dcs:mūlya,noun,a neut,prince,2.00,2
+1040,mūtra,dcs:mūtra,noun,a neut,urine,2.00,2
+1041,mṛga,dcs:mṛga,noun,a masc,forest wild animal,2.00,2
+1042,mṛgay,dcs:mṛgay,verb,other,,2.00,2
+1043,nagna,dcs:nagna,adjective,,naked,2.00,2
+1044,nakha,dcs:nakha,noun,a masc,,2.00,2
+1045,namasy,dcs:namasy,verb,other,,2.00,2
+1046,nidhi,dcs:nidhi,noun,vowel masc,putting down,2.00,2
+1047,nija,dcs:nija,adjective,,inborn,2.00,2
+1048,nilaya,dcs:nilaya,noun,a masc,lurking-place,2.00,2
+1049,nimajj,dcs:nimajj,verb,other,sink,2.00,2
+1050,nimitta,dcs:nimitta,noun,a neut,aim,2.00,2
+1051,niravadhi,dcs:niravadhi,adjective,,boundless,2.00,1
+1052,nirguṇa,dcs:nirguṇa,adjective,,,2.00,2
+1053,nirmala,dcs:nirmala,adjective,,,2.00,2
+1054,nirmāṇa,dcs:nirmāṇa,noun,a neut,,2.00,2
+1055,nirudh,dcs:nirudh,verb,other,,2.00,2
+1056,nirātmaka,dcs:nirātmaka,adjective,,,2.00,2
+1057,nirāśa,dcs:nirāśa,adjective,,,2.00,2
+1058,nirāśraya,dcs:nirāśraya,adjective,,,2.00,2
+1059,nivas,dcs:nivas,verb,other,,2.00,2
+1060,nāha,dcs:nāha,noun,a masc,,2.00,2
+1061,nānāvidha,dcs:nānāvidha,adjective,,,2.00,2
+1062,ojas,dcs:ojas,noun,consonant masc,strength power,2.00,1
+1063,pada,dcs:pada,noun,a neut,step,2.00,2
+1064,paramārtha,dcs:paramārtha,noun,a masc,,2.00,2
+1065,paratva,dcs:paratva,noun,a neut,remoteness,2.00,2
+1066,paravaśa,dcs:paravaśa,adjective,,,2.00,2
+1067,parigrah,dcs:parigrah,verb,other,embrace,2.00,2
+1068,parityāga,dcs:parityāga,noun,a masc,,2.00,2
+1069,parivartana,dcs:parivartana,noun,a neut,,2.00,2
+1070,parvan,dcs:parvan,noun,consonant neut,knot,2.00,1
+1071,parṣad,dcs:parṣad,noun,consonant masc,assembly,2.00,2
+1072,paścāttāpa,dcs:paścāttāpa,noun,a masc,repentance,2.00,2
+1073,paṭh,dcs:paṭh,verb,thematic act,recite aloud,2.00,2
+1074,prajan,dcs:prajan,verb,thematic mid,be born,2.00,2
+1075,prakalpay,dcs:prakalpay,verb,other,,2.00,2
+1076,prakāśa,dcs:prakāśa,noun,a masc,lustre,2.00,2
+1077,prakāśay,dcs:prakāśay,verb,other,,2.00,2
+1078,pralamba,dcs:pralamba,adjective,,,2.00,2
+1079,pramāda,dcs:pramāda,noun,a masc,,2.00,2
+1080,prapātin,dcs:prapātin,noun,consonant masc,,2.00,2
+1081,prasara,dcs:prasara,noun,a masc,,2.00,2
+1082,prasiddhi,dcs:prasiddhi,noun,vowel fem,,2.00,2
+1083,prasthāna,dcs:prasthāna,noun,a neut,,2.00,2
+1084,prasṛp,dcs:prasṛp,verb,thematic act,creep up to,2.00,2
+1085,prathama,dcs:prathama,adjective,,first,2.00,2
+1086,pratigha,dcs:pratigha,noun,a masc,hindrance,2.00,2
+1087,pratihan,dcs:pratihan,verb,other,strike against,2.00,2
+1088,pratikṛ,dcs:pratikṛ,verb,other,,2.00,2
+1089,pratyakṣa,dcs:pratyakṣa,adjective,,before the eyes,2.00,2
+1090,pratī,dcs:pratī,verb,other,,2.00,2
+1091,pravrajyā,dcs:pravrajyā,noun,ā fem,,2.00,2
+1092,praśaṃs,dcs:praśaṃs,verb,other,proclaim,2.00,2
+1093,praṇidhi,dcs:praṇidhi,noun,vowel masc,,2.00,2
+1094,praṇipat,dcs:praṇipat,verb,other,,2.00,2
+1095,prākṛtaka,dcs:prākṛtaka,adjective,,,2.00,2
+1096,purā,dcs:purā,particle,,once upon a time,2.00,2
+1097,putraka,dcs:putraka,noun,a masc,,2.00,2
+1098,puṣ,dcs:puṣ,verb,other,thrive,2.00,1
+1099,pādapa,dcs:pādapa,noun,a masc,,2.00,2
+1100,pānīya,dcs:pānīya,noun,a neut,drink,2.00,2
+1101,pāpin,dcs:pāpin,adjective,,wicked,2.00,2
+1102,pāra,dcs:pāra,noun,a neut,opposite farther bank boundary,2.00,2
+1103,pāta,dcs:pāta,noun,a masc,manner of flying,2.00,2
+1104,pāṇi,dcs:pāṇi,noun,vowel masc,hand,2.00,2
+1105,pīḍā,dcs:pīḍā,noun,ā fem,pain,2.00,2
+1106,pūray,dcs:pūray,verb,other,,2.00,2
+1107,pṛṣṭha,dcs:pṛṣṭha,noun,a neut,prominent back,2.00,2
+1108,pṛṣṭhatas,dcs:pṛṣṭhatas,particle,,on at the back,2.00,2
+1109,rajas,dcs:rajas,noun,consonant neut,sky,2.00,2
+1110,rakta,dcs:rakta,adjective,,coloured,2.00,2
+1111,rakṣaṇa,dcs:rakṣaṇa,noun,a masc,,2.00,2
+1112,rakṣitu,dcs:rakṣitu,noun,vowel masc,,2.00,2
+1113,rasa,dcs:rasa,noun,a masc,sap,2.00,2
+1114,ratnatraya,dcs:ratnatraya,noun,a neut,,2.00,2
+1115,rogin,dcs:rogin,adjective,,diseased,2.00,2
+1116,roṣa,dcs:roṣa,noun,a masc,wrath,2.00,2
+1117,ruc,dcs:ruc,verb,thematic mid,shine,2.00,2
+1118,ruci,dcs:ruci,adjective,,light,2.00,2
+1119,rākṣasa,dcs:rākṣasa,noun,a masc,nocturned demon,2.00,2
+1120,rāśi,dcs:rāśi,noun,vowel masc,heap,2.00,1
+1121,sahas,dcs:sahas,noun,consonant neut,might,2.00,2
+1122,sahasraśas,dcs:sahasraśas,particle,,,2.00,2
+1123,sahāya,dcs:sahāya,noun,a neut,assistance,2.00,2
+1124,samantabhadra,dcs:samantabhadra,noun,a masc,,2.00,2
+1125,samantataḥ,dcs:samantataḥ,particle,,,2.00,2
+1126,samantāt,dcs:samantāt,particle,,,2.00,2
+1127,samatā,dcs:samatā,noun,ā fem,equality,2.00,2
+1128,sambhāra,dcs:sambhāra,noun,a masc,,2.00,2
+1129,sambhṛ,dcs:sambhṛ,verb,other,draw together,2.00,2
+1130,sambudh,dcs:sambudh,verb,other,awake,2.00,2
+1131,samudbhū,dcs:samudbhū,verb,other,,2.00,2
+1132,samyak,dcs:samyak,particle,,in one direction,2.00,2
+1133,samācar,dcs:samācar,verb,other,,2.00,2
+1134,samādhi,dcs:samādhi,noun,vowel masc,,2.00,2
+1135,samāśri,dcs:samāśri,verb,other,,2.00,2
+1136,samūha,dcs:samūha,noun,a masc,accumulation,2.00,2
+1137,samṛdh,dcs:samṛdh,verb,thematic act,thrive,2.00,2
+1138,saphala,dcs:saphala,adjective,,bearing fruit,2.00,2
+1139,sarpa,dcs:sarpa,noun,a masc,snake,2.00,2
+1140,sarvadā,dcs:sarvadā,particle,,at all times,2.00,2
+1141,sarvasva,dcs:sarvasva,noun,a neut,,2.00,2
+1142,sarvatas,dcs:sarvatas,particle,,from all sides,2.00,2
+1143,satata,dcs:satata,adjective,,continual,2.00,2
+1144,sattvadhātu,dcs:sattvadhātu,noun,vowel masc,,2.00,2
+1145,satyatā,dcs:satyatā,noun,ā fem,,2.00,2
+1146,saumanasya,dcs:saumanasya,noun,a neut,,2.00,2
+1147,saumya,dcs:saumya,adjective,,relating,2.00,2
+1148,sausthitya,dcs:sausthitya,noun,a neut,,2.00,2
+1149,savivāda,dcs:savivāda,adjective,,,2.00,2
+1150,saṃcintay,dcs:saṃcintay,verb,other,,2.00,2
+1151,saṃgama,dcs:saṃgama,noun,a masc,,2.00,2
+1152,saṃgati,dcs:saṃgati,noun,vowel fem,meeting with,2.00,2
+1153,saṃghāta,dcs:saṃghāta,noun,a masc,,2.00,2
+1154,saṃgīti,dcs:saṃgīti,noun,vowel masc,,2.00,2
+1155,saṃjñā,dcs:saṃjñā,noun,ā fem,,2.00,2
+1156,saṃkleśa,dcs:saṃkleśa,noun,a masc,,2.00,2
+1157,saṃtap,dcs:saṃtap,verb,other,heat,2.00,2
+1158,saṃvitti,dcs:saṃvitti,noun,vowel fem,,2.00,2
+1159,saṃśaya,dcs:saṃśaya,noun,a masc,doubt,2.00,2
+1160,saṅga,dcs:saṅga,noun,a masc,,2.00,2
+1161,smara,dcs:smara,adjective,,remembering,2.00,2
+1162,snā,dcs:snā,verb,other,bathe,2.00,1
+1163,snāyu,dcs:snāyu,noun,vowel fem,tendon,2.00,2
+1164,spardhā,dcs:spardhā,noun,ā fem,rivalry,2.00,2
+1165,sphur,dcs:sphur,verb,other,spurn,2.00,2
+1166,sphāṭika,dcs:sphāṭika,noun,a masc,made of crystal,2.00,2
+1167,sraj,dcs:sraj,noun,consonant masc,twisting,2.00,2
+1168,sthāpay,dcs:sthāpay,verb,other,,2.00,2
+1169,sugandha,dcs:sugandha,adjective,,,2.00,2
+1170,sukara,dcs:sukara,noun,a neut,,2.00,2
+1171,sukumāra,dcs:sukumāra,noun,a masc,,2.00,2
+1172,sulabdha,dcs:sulabdha,adjective,,,2.00,2
+1173,sulabha,dcs:sulabha,adjective,,,2.00,2
+1174,svaccha,dcs:svaccha,adjective,,beautifully clear,2.00,2
+1175,svacchanda,dcs:svacchanda,adjective,,own free will,2.00,2
+1176,svaka,dcs:svaka,adjective,,own,2.00,2
+1177,svap,dcs:svap,verb,other,sleep,2.00,2
+1178,svatantra,dcs:svatantra,adjective,,independence,2.00,2
+1179,svādhīna,dcs:svādhīna,adjective,,dependent on oneself,2.00,2
+1180,sādara,dcs:sādara,adjective,,considerate,2.00,2
+1181,sārthavāha,dcs:sārthavāha,noun,a masc,,2.00,2
+1182,sūkṣma,dcs:sūkṣma,adjective,,minute,2.00,2
+1183,tatpara,dcs:tatpara,adjective,,,2.00,2
+1184,tri,dcs:tri,adjective,,three,2.00,2
+1185,tuṣ,dcs:tuṣ,verb,other,be calmed,2.00,2
+1186,tātparya,dcs:tātparya,noun,a masc,determination of the purport,2.00,2
+1187,tṛṇa,dcs:tṛṇa,noun,a masc,grass,2.00,2
+1188,udaka,dcs:udaka,noun,a neut,water,2.00,2
+1189,udvega,dcs:udvega,noun,a masc,tremor,2.00,2
+1190,udvij,dcs:udvij,verb,other,shudder,2.00,2
+1191,udyam,dcs:udyam,verb,other,raise,2.00,2
+1192,udyuj,dcs:udyuj,verb,other,get ready prepare,2.00,2
+1193,udāra,dcs:udāra,adjective,,rousing,2.00,2
+1194,upadā,dcs:upadā,verb,other,,2.00,2
+1195,upalambha,dcs:upalambha,noun,a masc,,2.00,2
+1196,upe,dcs:upe,verb,other,,2.00,2
+1197,upādhyāya,dcs:upādhyāya,noun,a masc,teacher,2.00,2
+1198,upāya,dcs:upāya,noun,a masc,approach,2.00,2
+1199,utkṛṣṭa,dcs:utkṛṣṭa,adjective,,superior,2.00,2
+1200,uttarottara,dcs:uttarottara,adjective,,ever increasing,2.00,2
+1201,uttha,dcs:uttha,adjective,,arising,2.00,1
+1202,vacana,dcs:vacana,noun,a neut,act of speaking,2.00,2
+1203,vaira,dcs:vaira,noun,a masc,hostile,2.00,2
+1204,vardhay,dcs:vardhay,verb,other,,2.00,2
+1205,varṇa,dcs:varṇa,noun,a masc,cover,2.00,2
+1206,varṣa,dcs:varṣa,noun,a masc,,2.00,2
+1207,veday,dcs:veday,verb,other,,2.00,2
+1208,veṣṭay,dcs:veṣṭay,verb,other,,2.00,2
+1209,vibhāga,dcs:vibhāga,noun,a masc,,2.00,2
+1210,vidhi,dcs:vidhi,noun,vowel masc,injunction,2.00,2
+1211,vidhā,dcs:vidhā,verb,other,,2.00,2
+1212,vihvala,dcs:vihvala,adjective,,exhausted,2.00,2
+1213,vihāra,dcs:vihāra,noun,a masc,,2.00,2
+1214,vijayin,dcs:vijayin,adjective,,,2.00,2
+1215,vikalpa,dcs:vikalpa,noun,a masc,alternative,2.00,2
+1216,vikṣip,dcs:vikṣip,verb,other,throw about,2.00,2
+1217,vilokay,dcs:vilokay,verb,other,,2.00,2
+1218,vimohay,dcs:vimohay,verb,other,,2.00,2
+1219,vimāna,dcs:vimāna,noun,a masc,,2.00,2
+1220,vinaś,dcs:vinaś,verb,thematic act,,2.00,2
+1221,vināśa,dcs:vināśa,noun,a masc,disappearance,2.00,2
+1222,vipakṣa,dcs:vipakṣa,noun,a masc,opponent,2.00,2
+1223,viparyaya,dcs:viparyaya,noun,a masc,transposition,2.00,2
+1224,vipatti,dcs:vipatti,noun,vowel fem,,2.00,2
+1225,vipula,dcs:vipula,adjective,,large,2.00,2
+1226,viram,dcs:viram,verb,other,stop,2.00,2
+1227,virati,dcs:virati,noun,vowel fem,,2.00,2
+1228,virodha,dcs:virodha,noun,a masc,,2.00,2
+1229,viru,dcs:viru,verb,other,,2.00,2
+1230,visaṃvāday,dcs:visaṃvāday,verb,other,,2.00,2
+1231,vitarka,dcs:vitarka,noun,a masc,,2.00,2
+1232,viś,dcs:viś,verb,other,settle on in,2.00,2
+1233,viṣad,dcs:viṣad,verb,other,,2.00,2
+1234,viṣama,dcs:viṣama,adjective,,uneven,2.00,2
+1235,viṣaya,dcs:viṣaya,noun,a masc,sphere of activity,2.00,2
+1236,vyakta,dcs:vyakta,adjective,,manifest,2.00,2
+1237,vyath,dcs:vyath,verb,other,waver,2.00,2
+1238,vyavasthā,dcs:vyavasthā,verb,other,,2.00,2
+1239,vyāghra,dcs:vyāghra,noun,a masc,tiger,2.00,2
+1240,vyākula,dcs:vyākula,adjective,,filled with,2.00,2
+1241,vyāpāra,dcs:vyāpāra,noun,a masc,,2.00,2
+1242,vāc,dcs:vāc,noun,consonant masc,language,2.00,2
+1243,vāda,dcs:vāda,noun,a masc,talk,2.00,2
+1244,vāta,dcs:vāta,noun,a masc,wind,2.00,2
+1245,yantra,dcs:yantra,noun,a neut,means of holding,2.00,2
+1246,yathāśakti,dcs:yathāśakti,particle,,,2.00,2
+1247,yogya,dcs:yogya,adjective,,adapted for draught,2.00,2
+1248,yāpana,dcs:yāpana,noun,a neut,,2.00,2
+1249,yāpay,dcs:yāpay,verb,other,,2.00,2
+1250,yāyin,dcs:yāyin,adjective,,going,2.00,2
+1251,ābhāsa,dcs:ābhāsa,noun,a neut,lustre,2.00,2
+1252,ābādh,dcs:ābādh,verb,thematic mid,harass,2.00,2
+1253,ādhāna,dcs:ādhāna,noun,a masc,laying placing on,2.00,2
+1254,ādika,dcs:ādika,adjective,,,2.00,2
+1255,āgamana,dcs:āgamana,noun,a neut,,2.00,2
+1256,āgantuka,dcs:āgantuka,noun,a masc,,2.00,2
+1257,ājñapay,dcs:ājñapay,verb,other,,2.00,2
+1258,ākula,dcs:ākula,adjective,,confused,2.00,2
+1259,ākāśagarbhi,dcs:ākāśagarbhi,noun,vowel masc,,2.00,2
+1260,ākṛ,dcs:ākṛ,verb,other,,2.00,2
+1261,ākṛṣ,dcs:ākṛṣ,verb,other,,2.00,2
+1262,ānana,dcs:ānana,noun,a masc,mouth,2.00,2
+1263,ānurūpya,dcs:ānurūpya,noun,a neut,,2.00,2
+1264,ārambha,dcs:ārambha,noun,a masc,setting about,2.00,2
+1265,āsana,dcs:āsana,noun,a neut,sitting,2.00,2
+1266,ātmabhāva,dcs:ātmabhāva,noun,a masc,,2.00,2
+1267,ātmaghāta,dcs:ātmaghāta,noun,a masc,,2.00,2
+1268,ātmaka,dcs:ātmaka,adjective,,,2.00,2
+1269,ātmīkṛ,dcs:ātmīkṛ,verb,other,,2.00,2
+1270,ātura,dcs:ātura,adjective,,diseased,2.00,2
+1271,āśaṃsana,dcs:āśaṃsana,noun,a masc,,2.00,2
+1272,āśu,dcs:āśu,adjective,,swift,2.00,2
+1273,īkṣaṇa,dcs:īkṣaṇa,noun,a masc,,2.00,2
+1274,īpsu,dcs:īpsu,adjective,,,2.00,2
+1275,śamatha,dcs:śamatha,noun,a masc,,2.00,2
+1276,śarīraka,dcs:śarīraka,noun,a masc,,2.00,2
+1277,śasya,dcs:śasya,noun,a masc,sasya,2.00,2
+1278,śauṇḍa,dcs:śauṇḍa,adjective,,addicted to liquor,2.00,2
+1279,śeṣa,dcs:śeṣa,noun,a masc,,2.00,2
+1280,śobha,dcs:śobha,adjective,,splendid,2.00,2
+1281,śraddhā,dcs:śraddhā,noun,ā fem,confidence,2.00,2
+1282,śrāvaka,dcs:śrāvaka,noun,a masc,hearer,2.00,2
+1283,śuci,dcs:śuci,adjective,,bright,2.00,2
+1284,śukra,dcs:śukra,noun,a masc,fire,2.00,2
+1285,śāka,dcs:śāka,noun,a masc,help,2.00,2
+1286,śānti,dcs:śānti,noun,vowel fem,mental tranquility,2.00,2
+1287,śī,dcs:śī,verb,other,,2.00,2
+1288,śṛgāla,dcs:śṛgāla,noun,a masc,,2.00,2
+1289,ūṣman,dcs:ūṣman,noun,consonant masc,heat,2.00,2
+1290,ḍākinī,dcs:ḍākinī,noun,vowel fem,,2.00,2
+1291,peya,dcs:peya,noun,a neut,drinking,1.75,2
+1292,sukhay,dcs:sukhay,verb,other,,1.75,3
+1293,upamā,dcs:upamā,noun,ā fem,comparison,1.60,5
+1294,mātrā,dcs:mātrā,noun,ā fem,measure,1.46,5
+1295,iṣṭa,dcs:iṣṭa,noun,a neut,wish,1.31,8
+1296,śruta,dcs:śruta,noun,a neut,what has been heard learnt,1.30,3
+1297,carita,dcs:carita,noun,a neut,going,1.21,2
+1298,vṛddha,dcs:vṛddha,noun,a masc,old man,1.21,2
+1299,nityam,dcs:nityam,particle,,,1.20,12
+1300,abhidhāv,dcs:abhidhāv,verb,other,,1.00,1
+1301,abhilaṣ,dcs:abhilaṣ,verb,other,desire,1.00,1
+1302,abhilāṣa,dcs:abhilāṣa,noun,a masc,desire,1.00,1
+1303,abhiman,dcs:abhiman,verb,other,set mind on,1.00,1
+1304,abhimohay,dcs:abhimohay,verb,other,,1.00,1
+1305,abhinna,dcs:abhinna,adjective,,not pierced,1.00,1
+1306,abhipre,dcs:abhipre,verb,other,,1.00,1
+1307,abhirati,dcs:abhirati,noun,vowel fem,delight in,1.00,1
+1308,abhivand,dcs:abhivand,verb,other,salute respectfully,1.00,1
+1309,abhivṛddhi,dcs:abhivṛddhi,noun,vowel fem,increase,1.00,1
+1310,abhyarcay,dcs:abhyarcay,verb,other,,1.00,1
+1311,abhyupe,dcs:abhyupe,verb,other,,1.00,1
+1312,abhyāgam,dcs:abhyāgam,verb,other,,1.00,1
+1313,abhyākhyā,dcs:abhyākhyā,verb,other,,1.00,1
+1314,abhāvatā,dcs:abhāvatā,noun,ā fem,,1.00,1
+1315,acaitanya,dcs:acaitanya,noun,a neut,lack of intelligence,1.00,1
+1316,acchanna,dcs:acchanna,adjective,,,1.00,1
+1317,acintayat,dcs:acintayat,adjective,,,1.00,1
+1318,acira,dcs:acira,adjective,,brief,1.00,1
+1319,acittaka,dcs:acittaka,adjective,,,1.00,1
+1320,adadat,dcs:adadat,adjective,,not giving,1.00,1
+1321,adaridra,dcs:adaridra,adjective,,,1.00,1
+1322,adbhuta,dcs:adbhuta,adjective,,wonderful,1.00,1
+1323,adhigam,dcs:adhigam,verb,other,go to,1.00,1
+1324,adhikṣepa,dcs:adhikṣepa,noun,a neut,aspersion,1.00,1
+1325,adhimuc,dcs:adhimuc,verb,other,,1.00,1
+1326,adhimukti,dcs:adhimukti,noun,vowel masc,,1.00,1
+1327,adhimuktika,dcs:adhimuktika,noun,a masc,,1.00,1
+1328,adhiṣṭhāna,dcs:adhiṣṭhāna,noun,a neut,stand-point,1.00,1
+1329,adhvaga,dcs:adhvaga,adjective,,,1.00,1
+1330,adurlabha,dcs:adurlabha,adjective,,,1.00,1
+1331,adyaprabhṛti,dcs:adyaprabhṛti,particle,,,1.00,1
+1332,agaṇita,dcs:agaṇita,adjective,,,1.00,1
+1333,agocara,dcs:agocara,adjective,,what is beyond reach,1.00,1
+1334,agopayat,dcs:agopayat,adjective,,,1.00,1
+1335,agraha,dcs:agraha,noun,a masc,no planet,1.00,1
+1336,agratas,dcs:agratas,particle,,in front,1.00,1
+1337,ahita,dcs:ahita,noun,a neut,damage,1.00,1
+1338,ajana,dcs:ajana,noun,a masc,solitary,1.00,1
+1339,ajara,dcs:ajara,adjective,,not aging,1.00,1
+1340,ajita,dcs:ajita,noun,a masc,unconquered,1.00,1
+1341,ajñāna,dcs:ajñāna,noun,a masc,ignorance,1.00,1
+1342,ajāta,dcs:ajāta,adjective,,not born,1.00,1
+1343,akhaṇḍa,dcs:akhaṇḍa,adjective,,indivisible,1.00,1
+1344,akhedita,dcs:akhedita,adjective,,,1.00,1
+1345,akriya,dcs:akriya,adjective,,,1.00,1
+1346,akāla,dcs:akāla,noun,a masc,unseasonable time,1.00,1
+1347,akāma,dcs:akāma,adjective,,not desiring,1.00,1
+1348,akāraṇa,dcs:akāraṇa,noun,a neut,lack of cause,1.00,1
+1349,akāṇḍa,dcs:akāṇḍa,adjective,,unexpected,1.00,1
+1350,akīrti,dcs:akīrti,noun,vowel fem,disgrace,1.00,1
+1351,akṣara,dcs:akṣara,noun,a neut,word,1.00,1
+1352,akṣaṇa,dcs:akṣaṇa,adjective,,,1.00,1
+1353,alabhyamāna,dcs:alabhyamāna,adjective,,,1.00,1
+1354,alasa,dcs:alasa,adjective,,dull,1.00,1
+1355,alābhin,dcs:alābhin,adjective,,,1.00,1
+1356,ambhoruha,dcs:ambhoruha,noun,a masc,,1.00,1
+1357,ambuja,dcs:ambuja,noun,a masc,,1.00,1
+1358,amedhyatva,dcs:amedhyatva,noun,a neut,,1.00,1
+1359,amita,dcs:amita,adjective,,immeasurable,1.00,1
+1360,amitra,dcs:amitra,noun,a masc,enemy,1.00,1
+1361,amiśra,dcs:amiśra,adjective,,,1.00,1
+1362,amṛta,dcs:amṛta,noun,a neut,immortality,1.00,1
+1363,anadbhuta,dcs:anadbhuta,adjective,,not wonderful,1.00,1
+1364,anadhīṣṭa,dcs:anadhīṣṭa,adjective,,,1.00,1
+1365,analpa,dcs:analpa,adjective,,not a little,1.00,1
+1366,anantara,dcs:anantara,adjective,,having no interval,1.00,1
+1367,anapagata,dcs:anapagata,adjective,,,1.00,1
+1368,anaparādha,dcs:anaparādha,adjective,,guiltless,1.00,1
+1369,anargha,dcs:anargha,adjective,,false price,1.00,1
+1370,anavadya,dcs:anavadya,adjective,,not unpraiseworthy,1.00,1
+1371,anavalokayat,dcs:anavalokayat,adjective,,not looking towards,1.00,1
+1372,anavasthā,dcs:anavasthā,noun,ā fem,endlessness,1.00,1
+1373,anirmukti,dcs:anirmukti,noun,vowel fem,,1.00,1
+1374,anirvṛta,dcs:anirvṛta,adjective,,dissatisfied,1.00,1
+1375,anivartin,dcs:anivartin,adjective,,,1.00,1
+1376,anivartya,dcs:anivartya,adjective,,,1.00,1
+1377,anna,dcs:anna,noun,a masc,food,1.00,1
+1378,annāda,dcs:annāda,adjective,,eating food,1.00,1
+1379,antarātman,dcs:antarātman,noun,consonant masc,,1.00,1
+1380,antarāya,dcs:antarāya,noun,a masc,obstacle,1.00,1
+1381,antatas,dcs:antatas,particle,,,1.00,1
+1382,antaśas,dcs:antaśas,particle,,,1.00,1
+1383,anubhava,dcs:anubhava,noun,a masc,perception,1.00,1
+1384,anubrū,dcs:anubrū,verb,other,repeat,1.00,1
+1385,anuccheda,dcs:anuccheda,noun,a masc,,1.00,1
+1386,anudaya,dcs:anudaya,noun,a masc,,1.00,1
+1387,anudvega,dcs:anudvega,noun,a masc,,1.00,1
+1388,anugrah,dcs:anugrah,verb,other,rob afterwards,1.00,1
+1389,anujñā,dcs:anujñā,verb,other,,1.00,1
+1390,anukamp,dcs:anukamp,verb,other,sympathise with,1.00,1
+1391,anulepay,dcs:anulepay,verb,other,,1.00,1
+1392,anulip,dcs:anulip,verb,thematic act,anoint besmear,1.00,1
+1393,anumoday,dcs:anumoday,verb,other,,1.00,1
+1394,anunaya,dcs:anunaya,adjective,,friendly,1.00,1
+1395,anunī,dcs:anunī,verb,other,conduct to,1.00,1
+1396,anupama,dcs:anupama,adjective,,,1.00,1
+1397,anuprayam,dcs:anuprayam,verb,other,,1.00,1
+1398,anusmṛ,dcs:anusmṛ,verb,other,remember,1.00,1
+1399,anusārin,dcs:anusārin,adjective,,,1.00,1
+1400,anuttara,dcs:anuttara,adjective,,,1.00,1
+1401,anuyā,dcs:anuyā,verb,other,go betake oneself to,1.00,1
+1402,anuśāsin,dcs:anuśāsin,adjective,,,1.00,1
+1403,anviṣ,dcs:anviṣ,verb,other,,1.00,1
+1404,anyacitta,dcs:anyacitta,adjective,,thinking of another,1.00,1
+1405,anyāya,dcs:anyāya,noun,a masc,unseemly behaviour,1.00,1
+1406,anādara,dcs:anādara,noun,a masc,disrespect,1.00,1
+1407,anādimat,dcs:anādimat,adjective,,,1.00,1
+1408,anāgata,dcs:anāgata,adjective,,not arrived,1.00,1
+1409,anārambha,dcs:anārambha,noun,a masc,,1.00,1
+1410,anīpsita,dcs:anīpsita,adjective,,unwished for,1.00,1
+1411,apahārin,dcs:apahārin,adjective,,,1.00,1
+1412,apahṛ,dcs:apahṛ,verb,other,,1.00,1
+1413,apahṛti,dcs:apahṛti,noun,vowel masc,,1.00,1
+1414,aparyanta,dcs:aparyanta,adjective,,unbounded,1.00,1
+1415,aparādhin,dcs:aparādhin,adjective,,,1.00,1
+1416,apasṛ,dcs:apasṛ,verb,other,slip down from,1.00,1
+1417,apathya,dcs:apathya,adjective,,not beneficial,1.00,1
+1418,aphala,dcs:aphala,adjective,,unfruitful,1.00,1
+1419,apoha,dcs:apoha,noun,a masc,removal,1.00,1
+1420,aprakampya,dcs:aprakampya,adjective,,,1.00,1
+1421,aprakāśa,dcs:aprakāśa,adjective,,not light,1.00,1
+1422,apramatta,dcs:apramatta,adjective,,not careless,1.00,1
+1423,aprasādaka,dcs:aprasādaka,adjective,,,1.00,1
+1424,aprasādin,dcs:aprasādin,adjective,,,1.00,1
+1425,apuṇya,dcs:apuṇya,adjective,,,1.00,1
+1426,apuṇyavat,dcs:apuṇyavat,adjective,,,1.00,1
+1427,apāvṛ,dcs:apāvṛ,verb,other,,1.00,1
+1428,apāyika,dcs:apāyika,adjective,,,1.00,1
+1429,apāśraya,dcs:apāśraya,noun,a masc,prop,1.00,1
+1430,arakṣat,dcs:arakṣat,adjective,,not protecting,1.00,1
+1431,arasika,dcs:arasika,adjective,,unaesthetic,1.00,1
+1432,arcay,dcs:arcay,verb,other,,1.00,1
+1433,arcyatama,dcs:arcyatama,adjective,,,1.00,1
+1434,arh,dcs:arh,verb,thematic act,claim,1.00,1
+1435,arjay,dcs:arjay,verb,other,,1.00,1
+1436,arka,dcs:arka,noun,a masc,ray,1.00,1
+1437,aroga,dcs:aroga,adjective,,health,1.00,1
+1438,arpaṇa,dcs:arpaṇa,noun,a masc,procuring,1.00,1
+1439,arāti,dcs:arāti,noun,vowel masc,foe,1.00,1
+1440,asaha,dcs:asaha,adjective,,unable to bear,1.00,1
+1441,asahiṣṇu,dcs:asahiṣṇu,adjective,,unable to bear,1.00,1
+1442,asatya,dcs:asatya,adjective,,untrue,1.00,1
+1443,asaṃbhoga,dcs:asaṃbhoga,noun,a masc,,1.00,1
+1444,asaṃnidhāna,dcs:asaṃnidhāna,noun,a neut,,1.00,1
+1445,asaṃstava,dcs:asaṃstava,adjective,,,1.00,1
+1446,asaṃstuta,dcs:asaṃstuta,adjective,,,1.00,1
+1447,asaṃvedya,dcs:asaṃvedya,adjective,,,1.00,1
+1448,asaṃvṛta,dcs:asaṃvṛta,adjective,,,1.00,1
+1449,asta,dcs:asta,noun,a masc,home,1.00,1
+1450,asthipañjara,dcs:asthipañjara,noun,a masc,,1.00,1
+1451,asthāna,dcs:asthāna,noun,a masc,wrong place,1.00,1
+1452,astitā,dcs:astitā,noun,ā fem,,1.00,1
+1453,asvastha,dcs:asvastha,adjective,,unwell,1.00,1
+1454,asvāmika,dcs:asvāmika,adjective,,ownerless,1.00,1
+1455,asāmarthya,dcs:asāmarthya,noun,a neut,,1.00,1
+1456,athavā,dcs:athavā,particle,,,1.00,1
+1457,atho,dcs:atho,particle,,and also,1.00,1
+1458,atidūra,dcs:atidūra,noun,a neut,great distance,1.00,1
+1459,atisneha,dcs:atisneha,noun,a masc,excessive attachment,1.00,1
+1460,atiśaya,dcs:atiśaya,noun,a neut,eminent,1.00,1
+1461,atiśobhana,dcs:atiśobhana,adjective,,,1.00,1
+1462,atulya,dcs:atulya,adjective,,,1.00,1
+1463,atī,dcs:atī,verb,other,,1.00,1
+1464,atīta,dcs:atīta,adjective,,gone by,1.00,1
+1465,atīva,dcs:atīva,particle,,excessively,1.00,1
+1466,atṛpta,dcs:atṛpta,adjective,,unsatisfied,1.00,1
+1467,auddhatya,dcs:auddhatya,noun,a masc,arrogance,1.00,1
+1468,autsukya,dcs:autsukya,noun,a neut,yearning,1.00,1
+1469,auṣadha,dcs:auṣadha,noun,a neut,herbs,1.00,1
+1470,auṣadhī,dcs:auṣadhī,noun,vowel fem,,1.00,1
+1471,avadya,dcs:avadya,adjective,,blameworthy,1.00,1
+1472,avaguṇṭhay,dcs:avaguṇṭhay,verb,other,,1.00,1
+1473,avakāśa,dcs:avakāśa,noun,a masc,space,1.00,1
+1474,avalokiteśvara,dcs:avalokiteśvara,noun,a masc,,1.00,1
+1475,avaman,dcs:avaman,verb,thematic mid,look down upon,1.00,1
+1476,avanati,dcs:avanati,noun,vowel fem,going down,1.00,1
+1477,avastu,dcs:avastu,noun,vowel masc,worth,1.00,1
+1478,avasā,dcs:avasā,verb,other,,1.00,1
+1479,avasāda,dcs:avasāda,noun,a masc,,1.00,1
+1480,avatāraṇa,dcs:avatāraṇa,noun,a masc,,1.00,1
+1481,avatṛ,dcs:avatṛ,verb,other,,1.00,1
+1482,avaśa,dcs:avaśa,adjective,,not subject to will,1.00,1
+1483,avicārita,dcs:avicārita,adjective,,,1.00,1
+1484,avidhi,dcs:avidhi,noun,vowel neut,,1.00,1
+1485,avighna,dcs:avighna,noun,a neut,lack of hindrance,1.00,1
+1486,avikṛta,dcs:avikṛta,adjective,,not changed,1.00,1
+1487,avirahita,dcs:avirahita,adjective,,,1.00,1
+1488,avirata,dcs:avirata,adjective,,,1.00,1
+1489,avirodha,dcs:avirodha,noun,a masc,,1.00,1
+1490,avivāda,dcs:avivāda,noun,a masc,,1.00,1
+1491,aviśeṣa,dcs:aviśeṣa,noun,a masc,no difference,1.00,1
+1492,aviṣāda,dcs:aviṣāda,noun,a masc,,1.00,1
+1493,avyāhata,dcs:avyāhata,adjective,,,1.00,1
+1494,avyāpāra,dcs:avyāpāra,noun,a masc,,1.00,1
+1495,avyāpārita,dcs:avyāpārita,adjective,,,1.00,1
+1496,ayas,dcs:ayas,noun,consonant masc,magnet,1.00,1
+1497,ayaśas,dcs:ayaśas,adjective,,disgrace,1.00,1
+1498,ayaśaskara,dcs:ayaśaskara,adjective,,,1.00,1
+1499,ayoga,dcs:ayoga,noun,a masc,separation,1.00,1
+1500,añjali,dcs:añjali,noun,vowel masc,the two open hands held together hollowed,1.00,1
+1501,añjana,dcs:añjana,noun,a neut,anointing,1.00,1
+1502,aś,dcs:aś,verb,other,,1.00,1
+1503,aśakya,dcs:aśakya,adjective,,,1.00,1
+1504,aśanakṛt,dcs:aśanakṛt,adjective,,,1.00,1
+1505,aśani,dcs:aśani,noun,vowel masc,lightning-flash,1.00,1
+1506,aśru,dcs:aśru,noun,vowel masc,shed tears,1.00,1
+1507,aśuddha,dcs:aśuddha,adjective,,unclean,1.00,1
+1508,aṃsa,dcs:aṃsa,noun,a masc,shoulder,1.00,1
+1509,aṃśu,dcs:aṃśu,noun,vowel masc,ray,1.00,1
+1510,aṅghri,dcs:aṅghri,noun,vowel masc,foot,1.00,1
+1511,aṅgīkṛ,dcs:aṅgīkṛ,verb,other,,1.00,1
+1512,aṭavī,dcs:aṭavī,noun,vowel masc,forest,1.00,1
+1513,badhira,dcs:badhira,adjective,,deaf,1.00,1
+1514,bahuśas,dcs:bahuśas,particle,,,1.00,1
+1515,baka,dcs:baka,noun,a masc,heron,1.00,1
+1516,balavyūha,dcs:balavyūha,noun,a masc,,1.00,1
+1517,balīyas,dcs:balīyas,adjective,,stronger,1.00,1
+1518,bata,dcs:bata,particle,,weakling,1.00,1
+1519,baḍiśa,dcs:baḍiśa,noun,a neut,,1.00,1
+1520,bhairava,dcs:bhairava,adjective,,frightful terrible,1.00,1
+1521,bhakta,dcs:bhakta,noun,a masc,worshipper,1.00,1
+1522,bhakti,dcs:bhakti,noun,vowel fem,partition,1.00,1
+1523,bhakṣa,dcs:bhakṣa,noun,a masc,partaking of nourishment,1.00,1
+1524,bhakṣya,dcs:bhakṣya,noun,a neut,,1.00,1
+1525,bhastrā,dcs:bhastrā,noun,ā fem,bag,1.00,1
+1526,bhaujya,dcs:bhaujya,noun,a neut,,1.00,1
+1527,bhayānaka,dcs:bhayānaka,noun,a masc,terrible,1.00,1
+1528,bhedana,dcs:bhedana,noun,a neut,splitting,1.00,1
+1529,bhikṣu,dcs:bhikṣu,noun,vowel masc,beggar,1.00,1
+1530,bhikṣuṇī,dcs:bhikṣuṇī,noun,vowel fem,,1.00,1
+1531,bhojay,dcs:bhojay,verb,other,,1.00,1
+1532,bhoktu,dcs:bhoktu,noun,vowel masc,,1.00,1
+1533,bhoktṛ,dcs:bhoktṛ,noun,vowel masc,,1.00,1
+1534,bhram,dcs:bhram,verb,other,wander about,1.00,1
+1535,bhramaṇa,dcs:bhramaṇa,noun,a masc,wandering about,1.00,1
+1536,bhrānti,dcs:bhrānti,noun,vowel fem,wandering about,1.00,1
+1537,bhrātṛ,dcs:bhrātṛ,noun,vowel masc,brother,1.00,1
+1538,bhrū,dcs:bhrū,noun,vowel masc,,1.00,1
+1539,bhāgaśas,dcs:bhāgaśas,particle,,in parts,1.00,1
+1540,bhāgin,dcs:bhāgin,adjective,,,1.00,1
+1541,bhāvatā,dcs:bhāvatā,noun,ā fem,,1.00,1
+1542,bhāṣ,dcs:bhāṣ,verb,other,say,1.00,1
+1543,bhīṣaṇa,dcs:bhīṣaṇa,adjective,,terrifying,1.00,1
+1544,bhūṣaṇa,dcs:bhūṣaṇa,noun,a neut,ornament,1.00,1
+1545,bhṛṅga,dcs:bhṛṅga,noun,a masc,large black bee,1.00,1
+1546,bimba,dcs:bimba,noun,a neut,disc,1.00,1
+1547,biḍāla,dcs:biḍāla,noun,a masc,cat,1.00,1
+1548,bodhay,dcs:bodhay,verb,thematic act,,1.00,1
+1549,bodhisattvatva,dcs:bodhisattvatva,noun,a masc,,1.00,1
+1550,bubhukṣ,dcs:bubhukṣ,verb,other,,1.00,1
+1551,buddhatā,dcs:buddhatā,noun,ā fem,,1.00,1
+1552,budha,dcs:budha,noun,a masc,man of sense,1.00,1
+1553,bāhulya,dcs:bāhulya,noun,a neut,abundance,1.00,1
+1554,bāhya,dcs:bāhya,adjective,,being outside,1.00,1
+1555,bāliśa,dcs:bāliśa,noun,a masc,fool,1.00,1
+1556,caitanya,dcs:caitanya,noun,a neut,consciousness,1.00,1
+1557,cakravartin,dcs:cakravartin,noun,consonant masc,,1.00,1
+1558,cala,dcs:cala,adjective,,trembling,1.00,1
+1559,calitu,dcs:calitu,noun,vowel masc,,1.00,1
+1560,candra,dcs:candra,noun,a masc,moon,1.00,1
+1561,candramas,dcs:candramas,noun,consonant masc,,1.00,1
+1562,capala,dcs:capala,adjective,,tremulous,1.00,1
+1563,caṇḍa,dcs:caṇḍa,adjective,,burning,1.00,1
+1564,ceṭa,dcs:ceṭa,noun,a masc,,1.00,1
+1565,chattra,dcs:chattra,noun,a masc,umbrella-bearer,1.00,1
+1566,chavi,dcs:chavi,noun,vowel fem,hide,1.00,1
+1567,chedana,dcs:chedana,noun,a masc,cutting,1.00,1
+1568,chāday,dcs:chāday,verb,other,,1.00,1
+1569,cikīrṣ,dcs:cikīrṣ,verb,other,,1.00,1
+1570,cikīrṣā,dcs:cikīrṣā,noun,ā fem,,1.00,1
+1571,cintita,dcs:cintita,noun,a masc,thought,1.00,1
+1572,cirāy,dcs:cirāy,verb,thematic mid,,1.00,1
+1573,codana,dcs:codana,noun,a masc,,1.00,1
+1574,coday,dcs:coday,verb,other,,1.00,1
+1575,cyuti,dcs:cyuti,noun,vowel fem,departure from,1.00,1
+1576,cyāvay,dcs:cyāvay,verb,other,,1.00,1
+1577,cīrin,dcs:cīrin,adjective,,clothed in bark rags,1.00,1
+1578,cūṣ,dcs:cūṣ,verb,other,boil,1.00,1
+1579,dainya,dcs:dainya,noun,a neut,dejection,1.00,1
+1580,daiva,dcs:daiva,noun,a masc,dharma,1.00,1
+1581,dakṣiṇa,dcs:dakṣiṇa,noun,a masc,right hand arm,1.00,1
+1582,dakṣiṇīya,dcs:dakṣiṇīya,adjective,,worthy of suitable for a sacrificial gift,1.00,1
+1583,dala,dcs:dala,noun,a masc,fragment,1.00,1
+1584,dama,dcs:dama,noun,a masc,,1.00,1
+1585,damana,dcs:damana,noun,a neut,subduing,1.00,1
+1586,dantakāṣṭha,dcs:dantakāṣṭha,noun,a neut,,1.00,1
+1587,darpa,dcs:darpa,noun,a masc,wildness,1.00,1
+1588,darśay,dcs:darśay,verb,thematic act,,1.00,1
+1589,daurgandhya,dcs:daurgandhya,noun,a neut,bad odour,1.00,1
+1590,daurlabhya,dcs:daurlabhya,noun,a neut,,1.00,1
+1591,dauḥsthitya,dcs:dauḥsthitya,noun,a neut,,1.00,1
+1592,daśā,dcs:daśā,noun,ā fem,fringe,1.00,1
+1593,daṃṣṭra,dcs:daṃṣṭra,noun,a masc,,1.00,1
+1594,daṇḍayātrā,dcs:daṇḍayātrā,noun,ā fem,military expedition,1.00,1
+1595,devakula,dcs:devakula,noun,a neut,temple,1.00,1
+1596,deśa,dcs:deśa,noun,a masc,point,1.00,1
+1597,deśāntara,dcs:deśāntara,noun,a neut,,1.00,1
+1598,dharaṇī,dcs:dharaṇī,noun,vowel fem,earth,1.00,1
+1599,dharmacintā,dcs:dharmacintā,noun,ā masc,,1.00,1
+1600,dharmakāya,dcs:dharmakāya,noun,a masc,,1.00,1
+1601,dharmin,dcs:dharmin,adjective,,observing the law,1.00,1
+1602,dhik,dcs:dhik,particle,,reproach,1.00,1
+1603,dhruva,dcs:dhruva,adjective,,firm,1.00,1
+1604,dhruvam,dcs:dhruvam,particle,,,1.00,1
+1605,dhur,dcs:dhur,noun,consonant fem,yoke,1.00,2
+1606,dhura,dcs:dhura,noun,a neut,burden,1.00,2
+1607,dhvaja,dcs:dhvaja,noun,a masc,banner,1.00,1
+1608,dhvaṃs,dcs:dhvaṃs,verb,other,fall,1.00,1
+1609,dhvānta,dcs:dhvānta,noun,a neut,darkness,1.00,1
+1610,dhyāna,dcs:dhyāna,noun,a masc,deep meditation,1.00,1
+1611,dhārmika,dcs:dhārmika,adjective,,righteous,1.00,1
+1612,dhūma,dcs:dhūma,noun,a masc,smoke,1.00,1
+1613,dhūpay,dcs:dhūpay,verb,other,,1.00,1
+1614,dhṛtimat,dcs:dhṛtimat,adjective,,steadfast,1.00,1
+1615,dina,dcs:dina,noun,a masc,sun,1.00,1
+1616,dolāy,dcs:dolāy,verb,other,,1.00,1
+1617,draviṇa,dcs:draviṇa,noun,a neut,movable goods,1.00,1
+1618,dravya,dcs:dravya,noun,a masc,arboreal,1.00,1
+1619,draṣṭu,dcs:draṣṭu,noun,vowel masc,,1.00,1
+1620,druma,dcs:druma,noun,a masc,tree,1.00,1
+1621,druta,dcs:druta,adjective,,run away,1.00,1
+1622,durbhaga,dcs:durbhaga,adjective,,,1.00,1
+1623,durbhikṣa,dcs:durbhikṣa,noun,a masc,,1.00,1
+1624,durdarśana,dcs:durdarśana,adjective,,,1.00,1
+1625,durgandha,dcs:durgandha,noun,a masc,bad smell,1.00,1
+1626,durgā,dcs:durgā,noun,ā masc,,1.00,1
+1627,durita,dcs:durita,noun,a masc,faring ill,1.00,1
+1628,durnivāra,dcs:durnivāra,adjective,,,1.00,1
+1629,durārādha,dcs:durārādha,adjective,,,1.00,1
+1630,duḥstha,dcs:duḥstha,adjective,,faring ill,1.00,1
+1631,duḥśīla,dcs:duḥśīla,adjective,,,1.00,1
+1632,duṇḍubha,dcs:duṇḍubha,noun,a masc,,1.00,1
+1633,dvidhā,dcs:dvidhā,particle,,twofold,1.00,1
+1634,dvipa,dcs:dvipa,noun,a masc,elephant,1.00,1
+1635,dvitīya,dcs:dvitīya,adjective,,second,1.00,1
+1636,dvividha,dcs:dvividha,adjective,,,1.00,1
+1637,dviṣ,dcs:dviṣ,verb,other,dislike,1.00,1
+1638,dyūta,dcs:dyūta,noun,a masc,gambler,1.00,1
+1639,dāhay,dcs:dāhay,verb,other,,1.00,1
+1640,dānapati,dcs:dānapati,noun,vowel masc,,1.00,1
+1641,dāra,dcs:dāra,noun,a masc,,1.00,1
+1642,dāridrya,dcs:dāridrya,noun,a masc,poverty,1.00,1
+1643,dāsya,dcs:dāsya,noun,a neut,bondage,1.00,1
+1644,dāsīkṛ,dcs:dāsīkṛ,verb,other,,1.00,1
+1645,dīrghadarśin,dcs:dīrghadarśin,noun,consonant masc,,1.00,1
+1646,dīrghakālika,dcs:dīrghakālika,adjective,,,1.00,1
+1647,dūra,dcs:dūra,adjective,,distant,1.00,1
+1648,dūtī,dcs:dūtī,noun,vowel fem,female messenger,1.00,1
+1649,dūṣaṇa,dcs:dūṣaṇa,noun,a neut,destroying,1.00,1
+1650,dṛḍhībhū,dcs:dṛḍhībhū,verb,other,,1.00,1
+1651,dṛṣṭipāta,dcs:dṛṣṭipāta,noun,a masc,,1.00,1
+1652,dṛṣṭānta,dcs:dṛṣṭānta,noun,a masc,,1.00,1
+1653,ekarāśi,dcs:ekarāśi,noun,vowel fem,,1.00,1
+1654,ekatva,dcs:ekatva,noun,a neut,,1.00,1
+1655,ekatā,dcs:ekatā,noun,ā fem,,1.00,1
+1656,ekāgra,dcs:ekāgra,adjective,,,1.00,1
+1657,ekākitā,dcs:ekākitā,noun,ā fem,,1.00,1
+1658,ekānta,dcs:ekānta,noun,a masc,solitary place,1.00,1
+1659,gaja,dcs:gaja,noun,a masc,elephant,1.00,1
+1660,gama,dcs:gama,noun,a masc,departure,1.00,1
+1661,gamana,dcs:gamana,noun,a masc,gait,1.00,1
+1662,gambhīra,dcs:gambhīra,adjective,,ruling in the depths,1.00,1
+1663,gantu,dcs:gantu,noun,vowel masc,,1.00,1
+1664,garbhiṇī,dcs:garbhiṇī,noun,vowel fem,,1.00,1
+1665,garh,dcs:garh,verb,other,complain of to,1.00,1
+1666,garuḍāy,dcs:garuḍāy,verb,thematic mid,,1.00,1
+1667,garīyas,dcs:garīyas,adjective,,,1.00,1
+1668,gaveṣaṇīya,dcs:gaveṣaṇīya,adjective,,,1.00,1
+1669,gaṇay,dcs:gaṇay,verb,other,,1.00,1
+1670,gaṇḍa,dcs:gaṇḍa,noun,a masc,,1.00,1
+1671,ghana,dcs:ghana,adjective,,striking,1.00,1
+1672,ghaṭṭana,dcs:ghaṭṭana,noun,a masc,stroke,1.00,1
+1673,ghāsa,dcs:ghāsa,noun,a masc,food,1.00,1
+1674,ghātana,dcs:ghātana,noun,a neut,,1.00,1
+1675,ghātin,dcs:ghātin,adjective,,killing,1.00,1
+1676,ghṛṇā,dcs:ghṛṇā,noun,ā fem,,1.00,1
+1677,glā,dcs:glā,verb,other,,1.00,1
+1678,gocara,dcs:gocara,noun,a masc,sphere of action,1.00,1
+1679,gopay,dcs:gopay,verb,other,,1.00,1
+1680,graha,dcs:graha,noun,a masc,seizer,1.00,1
+1681,grāma,dcs:grāma,noun,a masc,inhabited place,1.00,1
+1682,gup,dcs:gup,verb,other,,1.00,1
+1683,gurulāghava,dcs:gurulāghava,noun,a masc,,1.00,1
+1684,guṇay,dcs:guṇay,verb,other,,1.00,1
+1685,guṇin,dcs:guṇin,adjective,,,1.00,1
+1686,gāruḍika,dcs:gāruḍika,noun,a masc,,1.00,1
+1687,gātra,dcs:gātra,noun,a neut,,1.00,1
+1688,gīta,dcs:gīta,noun,a masc,song,1.00,1
+1689,ha,dcs:ha,particle,,to be sure,1.00,1
+1690,hara,dcs:hara,adjective,,bearing,1.00,1
+1691,harmya,dcs:harmya,noun,a masc,stronghold,1.00,1
+1692,hartu,dcs:hartu,noun,vowel masc,,1.00,1
+1693,he,dcs:he,particle,,,1.00,1
+1694,heman,dcs:heman,noun,consonant masc,impulse,1.00,1
+1695,hetumat,dcs:hetumat,adjective,,,1.00,1
+1696,hitāśaṃsā,dcs:hitāśaṃsā,noun,ā fem,,1.00,1
+1697,hrasva,dcs:hrasva,adjective,,short,1.00,1
+1698,hutavaha,dcs:hutavaha,noun,a masc,,1.00,1
+1699,hānikṛt,dcs:hānikṛt,adjective,,,1.00,1
+1700,hāra,dcs:hāra,noun,a masc,string necklace of pearls,1.00,1
+1701,hāray,dcs:hāray,verb,other,,1.00,1
+1702,hāsa,dcs:hāsa,noun,a masc,laughing,1.00,1
+1703,hṛd,dcs:hṛd,noun,consonant neut,heart,1.00,1
+1704,hṛṣṭi,dcs:hṛṣṭi,noun,vowel masc,joy,1.00,1
+1705,icchu,dcs:icchu,adjective,,wishing,1.00,1
+1706,iddha,dcs:iddha,noun,a neut,,1.00,1
+1707,idānīm,dcs:idānīm,particle,,,1.00,1
+1708,indhana,dcs:indhana,noun,a masc,kindling,1.00,1
+1709,indīvara,dcs:indīvara,noun,a masc,,1.00,1
+1710,ittham,dcs:ittham,particle,,so,1.00,1
+1711,ja,dcs:ja,adjective,,born begotten by,1.00,1
+1712,jagadguru,dcs:jagadguru,noun,vowel masc,father of the world,1.00,1
+1713,jagannātha,dcs:jagannātha,noun,a masc,protector of the world,1.00,1
+1714,jambudvīpa,dcs:jambudvīpa,noun,a masc,,1.00,1
+1715,janaka,dcs:janaka,adjective,,begetting,1.00,1
+1716,janas,dcs:janas,noun,consonant neut,race,1.00,1
+1717,janmāntara,dcs:janmāntara,noun,a neut,another birth,1.00,1
+1718,jantu,dcs:jantu,noun,vowel masc,offspring,1.00,1
+1719,japa,dcs:japa,noun,a masc,muttering,1.00,1
+1720,jaya,dcs:jaya,noun,a masc,victory,1.00,1
+1721,jaṅghā,dcs:jaṅghā,noun,ā fem,leg,1.00,1
+1722,jihīrṣ,dcs:jihīrṣ,verb,other,,1.00,1
+1723,jijñās,dcs:jijñās,verb,other,,1.00,1
+1724,jinaputra,dcs:jinaputra,noun,a masc,,1.00,1
+1725,jvara,dcs:jvara,noun,a masc,fever,1.00,1
+1726,jyāni,dcs:jyāni,noun,vowel fem,oppression,1.00,1
+1727,jñānatā,dcs:jñānatā,noun,ā fem,,1.00,1
+1728,jālikā,dcs:jālikā,noun,ā fem,net,1.00,1
+1729,jāpin,dcs:jāpin,adjective,,,1.00,1
+1730,jīva,dcs:jīva,adjective,,living,1.00,1
+1731,jīvikā,dcs:jīvikā,noun,ā masc,life,1.00,1
+1732,kadalī,dcs:kadalī,noun,vowel masc,,1.00,1
+1733,kaivarta,dcs:kaivarta,noun,a masc,fisherman,1.00,1
+1734,kakṣa,dcs:kakṣa,noun,a masc,hiding-place,1.00,1
+1735,kalakala,dcs:kalakala,noun,a masc,,1.00,1
+1736,kalaṅka,dcs:kalaṅka,noun,a masc,spot,1.00,1
+1737,kalila,dcs:kalila,adjective,,filled with,1.00,1
+1738,kalpataru,dcs:kalpataru,noun,vowel masc,,1.00,1
+1739,kalpavṛkṣa,dcs:kalpavṛkṣa,noun,a masc,,1.00,1
+1740,kalyāṇamitra,dcs:kalyāṇamitra,noun,a neut,,1.00,1
+1741,kalāpa,dcs:kalāpa,noun,a masc,band,1.00,1
+1742,kamanīya,dcs:kamanīya,adjective,,,1.00,1
+1743,karaṇa,dcs:karaṇa,noun,a neut,making,1.00,1
+1744,kardama,dcs:kardama,noun,a masc,mud,1.00,1
+1745,karin,dcs:karin,noun,consonant masc,elephant,1.00,1
+1746,karpāsa,dcs:karpāsa,noun,a masc,,1.00,1
+1747,karpūra,dcs:karpūra,noun,a masc,,1.00,1
+1748,karṇāṭa,dcs:karṇāṭa,noun,a masc,,1.00,1
+1749,katarat,dcs:katarat,particle,,,1.00,1
+1750,katicid,dcs:katicid,particle,,,1.00,1
+1751,katipaya,dcs:katipaya,adjective,,some,1.00,1
+1752,kautūhala,dcs:kautūhala,noun,a neut,curiosity,1.00,1
+1753,kauśala,dcs:kauśala,noun,a neut,welfare,1.00,1
+1754,kaśmala,dcs:kaśmala,adjective,,dirty,1.00,1
+1755,kaṇḍū,dcs:kaṇḍū,noun,vowel masc,,1.00,1
+1756,kaṇṭaka,dcs:kaṇṭaka,noun,a masc,thorn,1.00,1
+1757,kaṭi,dcs:kaṭi,noun,vowel fem,hip,1.00,1
+1758,kaṭu,dcs:kaṭu,adjective,,sharp,1.00,1
+1759,kha,dcs:kha,noun,a masc,cavity,1.00,1
+1760,khala,dcs:khala,noun,a masc,threshing-floor,1.00,1
+1761,khalīkāra,dcs:khalīkāra,noun,a masc,ill-treatment,1.00,1
+1762,khalīkṛ,dcs:khalīkṛ,verb,other,,1.00,1
+1763,khaṇḍaka,dcs:khaṇḍaka,noun,a masc,,1.00,1
+1764,kheday,dcs:kheday,verb,other,,1.00,1
+1765,kheṭa,dcs:kheṭa,noun,a masc,,1.00,1
+1766,khid,dcs:khid,verb,other,press,1.00,1
+1767,khyā,dcs:khyā,verb,other,be mentioned,1.00,1
+1768,kiyat,dcs:kiyat,adjective,,uselessly,1.00,1
+1769,klama,dcs:klama,noun,a masc,fatigue,1.00,1
+1770,kopay,dcs:kopay,verb,other,,1.00,1
+1771,kovida,dcs:kovida,adjective,,knowing,1.00,1
+1772,kośa,dcs:kośa,noun,a masc,butt,1.00,1
+1773,kriyāvat,dcs:kriyāvat,adjective,,,1.00,1
+1774,krodhana,dcs:krodhana,adjective,,passionate,1.00,1
+1775,krīḍ,dcs:krīḍ,verb,other,play,1.00,1
+1776,kuha,dcs:kuha,particle,,wherever,1.00,1
+1777,kukāmin,dcs:kukāmin,adjective,,,1.00,1
+1778,kumbhin,dcs:kumbhin,noun,consonant masc,,1.00,1
+1779,kumāra,dcs:kumāra,noun,a masc,child,1.00,1
+1780,kunda,dcs:kunda,noun,a masc,jasmine,1.00,1
+1781,kutracid,dcs:kutracid,particle,,,1.00,1
+1782,kutsay,dcs:kutsay,verb,other,,1.00,1
+1783,kuṭi,dcs:kuṭi,noun,vowel masc,bend,1.00,1
+1784,kuṭumba,dcs:kuṭumba,noun,a masc,household,1.00,1
+1785,kvāpi,dcs:kvāpi,particle,,,1.00,1
+1786,kāmadhenu,dcs:kāmadhenu,noun,vowel fem,,1.00,1
+1787,kāntāra,dcs:kāntāra,noun,a masc,,1.00,1
+1788,kāruṇika,dcs:kāruṇika,adjective,,compassionate,1.00,1
+1789,kāryatas,dcs:kāryatas,particle,,as a matter of fact,1.00,1
+1790,kārā,dcs:kārā,noun,ā fem,prison,1.00,1
+1791,kīdṛśa,dcs:kīdṛśa,adjective,,,1.00,1
+1792,kūla,dcs:kūla,noun,a neut,slope,1.00,1
+1793,kūrma,dcs:kūrma,noun,a masc,tortoise,1.00,1
+1794,kūṭāgāra,dcs:kūṭāgāra,noun,a masc,,1.00,1
+1795,kṛpāvat,dcs:kṛpāvat,adjective,,,1.00,1
+1796,kṛti,dcs:kṛti,noun,vowel fem,making,1.00,1
+1797,kṛtrima,dcs:kṛtrima,adjective,,artificial,1.00,1
+1798,kṛśa,dcs:kṛśa,adjective,,thin,1.00,1
+1799,kṛṣīvala,dcs:kṛṣīvala,noun,a masc,husbandman,1.00,1
+1800,kṣamin,dcs:kṣamin,adjective,,towards,1.00,1
+1801,kṣapay,dcs:kṣapay,verb,thematic act,,1.00,1
+1802,kṣata,dcs:kṣata,noun,a neut,hurt,1.00,1
+1803,kṣaṇika,dcs:kṣaṇika,adjective,,momentary,1.00,1
+1804,kṣema,dcs:kṣema,noun,a neut,comfortable,1.00,1
+1805,kṣepa,dcs:kṣepa,noun,a masc,throwing,1.00,1
+1806,kṣi,dcs:kṣi,verb,other,,1.00,1
+1807,kṣitigarbha,dcs:kṣitigarbha,noun,a masc,,1.00,1
+1808,kṣobha,dcs:kṣobha,noun,a masc,swaying,1.00,1
+1809,kṣura,dcs:kṣura,noun,a masc,sharp knife,1.00,1
+1810,kﾱp,dcs:kﾱp,verb,other,,1.00,1
+1811,laghu,dcs:laghu,adjective,,swift,1.00,1
+1812,laghūtthāna,dcs:laghūtthāna,adjective,,,1.00,1
+1813,lajjā,dcs:lajjā,noun,ā neut,shame,1.00,1
+1814,lasikā,dcs:lasikā,noun,ā fem,saliva,1.00,1
+1815,latā,dcs:latā,noun,ā fem,creeping plant,1.00,1
+1816,laṅgh,dcs:laṅgh,verb,other,go across,1.00,1
+1817,lip,dcs:lip,verb,other,anoint,1.00,1
+1818,lipsā,dcs:lipsā,noun,ā fem,wish to obtain,1.00,1
+1819,lobha,dcs:lobha,noun,a masc,desire of,1.00,1
+1820,loha,dcs:loha,noun,a masc,,1.00,1
+1821,lokadhātu,dcs:lokadhātu,noun,vowel masc,,1.00,1
+1822,lokeśvara,dcs:lokeśvara,noun,a masc,,1.00,1
+1823,madhyama,dcs:madhyama,adjective,,middlemost,1.00,1
+1824,madhyāhna,dcs:madhyāhna,noun,a masc,,1.00,1
+1825,madvidha,dcs:madvidha,adjective,,like me,1.00,1
+1826,madya,dcs:madya,noun,a masc,brandy-jar,1.00,1
+1827,mahauṣadhī,dcs:mahauṣadhī,noun,vowel fem,,1.00,1
+1828,mahiṣa,dcs:mahiṣa,noun,a masc,buffalo,1.00,1
+1829,mahotsava,dcs:mahotsava,noun,a masc,,1.00,1
+1830,mahābala,dcs:mahābala,noun,a masc,,1.00,1
+1831,mahākāśyapa,dcs:mahākāśyapa,noun,a masc,,1.00,1
+1832,mahāratna,dcs:mahāratna,noun,a masc,,1.00,1
+1833,mahārha,dcs:mahārha,adjective,,,1.00,1
+1834,mahārtha,dcs:mahārtha,adjective,,,1.00,1
+1835,mahārṇava,dcs:mahārṇava,noun,a masc,,1.00,1
+1836,mahātman,dcs:mahātman,noun,consonant masc,,1.00,1
+1837,maitra,dcs:maitra,adjective,,belonging to given by a friend,1.00,1
+1838,maitreya,dcs:maitreya,noun,a masc,,1.00,1
+1839,maitrī,dcs:maitrī,noun,vowel masc,partiality for friendship,1.00,1
+1840,maitrīmaya,dcs:maitrīmaya,adjective,,,1.00,1
+1841,majjan,dcs:majjan,noun,consonant masc,marrow,1.00,1
+1842,makṣika,dcs:makṣika,noun,a masc,,1.00,1
+1843,malinīkṛ,dcs:malinīkṛ,verb,other,,1.00,1
+1844,mallikā,dcs:mallikā,noun,ā masc,jasmine,1.00,1
+1845,mandākinī,dcs:mandākinī,noun,vowel masc,,1.00,1
+1846,mandārava,dcs:mandārava,noun,a masc,,1.00,1
+1847,manyu,dcs:manyu,noun,vowel masc,mood,1.00,1
+1848,mardana,dcs:mardana,noun,a masc,,1.00,1
+1849,marday,dcs:marday,verb,other,,1.00,1
+1850,marman,dcs:marman,noun,consonant masc,joint,1.00,1
+1851,martya,dcs:martya,noun,a masc,mortal,1.00,1
+1852,mataṃgaja,dcs:mataṃgaja,noun,a masc,,1.00,1
+1853,math,dcs:math,verb,other,whirl round,1.00,1
+1854,mathana,dcs:mathana,noun,a neut,friction,1.00,1
+1855,matimat,dcs:matimat,adjective,,intelligent,1.00,1
+1856,maurkhya,dcs:maurkhya,noun,a neut,stupidity,1.00,1
+1857,mañju,dcs:mañju,noun,vowel masc,lovely,1.00,1
+1858,mañjuśrī,dcs:mañjuśrī,noun,vowel fem,,1.00,1
+1859,maṇi,dcs:maṇi,noun,vowel masc,pearl,1.00,1
+1860,maṇḍala,dcs:maṇḍala,noun,a neut,,1.00,1
+1861,medas,dcs:medas,noun,consonant neut,fat,1.00,1
+1862,medinī,dcs:medinī,noun,vowel fem,earth,1.00,1
+1863,meru,dcs:meru,noun,vowel masc,central bead of a rosary,1.00,1
+1864,mithas,dcs:mithas,particle,,together,1.00,1
+1865,mokṣa,dcs:mokṣa,noun,a masc,realise,1.00,1
+1866,moṣa,dcs:moṣa,noun,a masc,thief,1.00,1
+1867,muhūrta,dcs:muhūrta,noun,a neut,moment,1.00,1
+1868,muktā,dcs:muktā,noun,ā masc,,1.00,1
+1869,muktāmaṇi,dcs:muktāmaṇi,noun,vowel masc,pearl,1.00,1
+1870,mukuṭa,dcs:mukuṭa,noun,a masc,,1.00,1
+1871,mādṛśa,dcs:mādṛśa,adjective,,,1.00,1
+1872,mānitā,dcs:mānitā,noun,ā fem,imaginary possession of,1.00,1
+1873,māraka,dcs:māraka,noun,a masc,,1.00,1
+1874,māruta,dcs:māruta,noun,a masc,wind,1.00,1
+1875,mātsarya,dcs:mātsarya,noun,a neut,,1.00,1
+1876,māyādevī,dcs:māyādevī,noun,vowel fem,,1.00,1
+1877,mūrchā,dcs:mūrchā,noun,ā fem,congealment,1.00,1
+1878,mūrdhan,dcs:mūrdhan,noun,consonant masc,forehead,1.00,1
+1879,mūrkha,dcs:mūrkha,adjective,,dull,1.00,1
+1880,mūḍhatva,dcs:mūḍhatva,noun,a neut,,1.00,1
+1881,mṛś,dcs:mṛś,verb,other,touch,1.00,1
+1882,nabhas,dcs:nabhas,noun,consonant masc,,1.00,1
+1883,nadī,dcs:nadī,noun,vowel fem,river,1.00,1
+1884,nairātmya,dcs:nairātmya,noun,a masc,,1.00,1
+1885,namas,dcs:namas,noun,consonant neut,bowing,1.00,1
+1886,namaskṛ,dcs:namaskṛ,verb,other,,1.00,1
+1887,namra,dcs:namra,adjective,,bent,1.00,1
+1888,nandana,dcs:nandana,noun,a masc,son,1.00,1
+1889,nauyāna,dcs:nauyāna,noun,a masc,passenger,1.00,1
+1890,nava,dcs:nava,adjective,,new,1.00,1
+1891,navanīta,dcs:navanīta,noun,a neut,fresh butter,1.00,1
+1892,naya,dcs:naya,noun,a masc,lead,1.00,1
+1893,naṭa,dcs:naṭa,noun,a masc,dancer,1.00,1
+1894,netra,dcs:netra,noun,a masc,apple of the eye,1.00,1
+1895,nibandh,dcs:nibandh,verb,other,tie up,1.00,1
+1896,nibhṛta,dcs:nibhṛta,adjective,,,1.00,1
+1897,nidarśay,dcs:nidarśay,verb,other,,1.00,1
+1898,nidhyā,dcs:nidhyā,verb,other,,1.00,1
+1899,nidhāna,dcs:nidhāna,noun,a neut,,1.00,1
+1900,nikṛṣṭa,dcs:nikṛṣṭa,adjective,,,1.00,1
+1901,nimantray,dcs:nimantray,verb,other,,1.00,1
+1902,nipat,dcs:nipat,verb,other,,1.00,1
+1903,nipāta,dcs:nipāta,noun,a masc,,1.00,1
+1904,nirapekṣa,dcs:nirapekṣa,adjective,,,1.00,1
+1905,nirapekṣā,dcs:nirapekṣā,noun,ā fem,,1.00,1
+1906,niras,dcs:niras,verb,other,,1.00,1
+1907,niravadya,dcs:niravadya,adjective,,blameless,1.00,1
+1908,nirbandha,dcs:nirbandha,noun,a masc,objection,1.00,1
+1909,nirbhī,dcs:nirbhī,adjective,,,1.00,1
+1910,nirdah,dcs:nirdah,verb,thematic act,burn up,1.00,1
+1911,nirdaya,dcs:nirdaya,adjective,,,1.00,1
+1912,nirdhāray,dcs:nirdhāray,verb,other,,1.00,1
+1913,nirdoṣa,dcs:nirdoṣa,adjective,,,1.00,1
+1914,nirdvaṃdva,dcs:nirdvaṃdva,adjective,,,1.00,1
+1915,nirgam,dcs:nirgam,verb,other,go out,1.00,1
+1916,nirgaurava,dcs:nirgaurava,adjective,,,1.00,1
+1917,nirguṇḍī,dcs:nirguṇḍī,noun,vowel fem,,1.00,1
+1918,nirindriya,dcs:nirindriya,adjective,,impotent,1.00,1
+1919,nirmokṣa,dcs:nirmokṣa,noun,a masc,,1.00,1
+1920,nirmuc,dcs:nirmuc,verb,other,liberate,1.00,1
+1921,nirmāna,dcs:nirmāna,adjective,,,1.00,1
+1922,nirudvega,dcs:nirudvega,adjective,,,1.00,1
+1923,nirudyama,dcs:nirudyama,adjective,,,1.00,1
+1924,nirupadrava,dcs:nirupadrava,adjective,,,1.00,1
+1925,nirupāya,dcs:nirupāya,adjective,,,1.00,1
+1926,nirvac,dcs:nirvac,verb,other,state expressly,1.00,1
+1927,nirvicikitsa,dcs:nirvicikitsa,adjective,,,1.00,1
+1928,nirvikalpya,dcs:nirvikalpya,adjective,,,1.00,1
+1929,nirvikāra,dcs:nirvikāra,adjective,,,1.00,1
+1930,nirvyapekṣa,dcs:nirvyapekṣa,adjective,,,1.00,1
+1931,nirvyatha,dcs:nirvyatha,adjective,,,1.00,1
+1932,nirvyāpāra,dcs:nirvyāpāra,adjective,,,1.00,1
+1933,nirvāsay,dcs:nirvāsay,verb,other,,1.00,1
+1934,nirvātu,dcs:nirvātu,noun,vowel masc,,1.00,1
+1935,nirvṛti,dcs:nirvṛti,noun,vowel fem,inward tranquility,1.00,1
+1936,niryātay,dcs:niryātay,verb,other,,1.00,1
+1937,nirākāśa,dcs:nirākāśa,adjective,,,1.00,1
+1938,nirālamba,dcs:nirālamba,adjective,,,1.00,1
+1939,nirāmaya,dcs:nirāmaya,adjective,,,1.00,1
+1940,nirāyāsa,dcs:nirāyāsa,adjective,,,1.00,1
+1941,nirūpaṇa,dcs:nirūpaṇa,noun,a neut,,1.00,1
+1942,nivartana,dcs:nivartana,noun,a neut,,1.00,1
+1943,nivāraṇa,dcs:nivāraṇa,adjective,,,1.00,1
+1944,nivṛtti,dcs:nivṛtti,noun,vowel masc,,1.00,1
+1945,niyama,dcs:niyama,noun,a masc,restraint,1.00,1
+1946,niyoga,dcs:niyoga,noun,a masc,fastening,1.00,1
+1947,niyuj,dcs:niyuj,verb,other,tie up,1.00,1
+1948,niścala,dcs:niścala,adjective,,immovable,1.00,1
+1949,niśchadma,dcs:niśchadma,adjective,,,1.00,1
+1950,niści,dcs:niści,verb,other,,1.00,2
+1951,niścitam,dcs:niścitam,particle,,,1.00,2
+1952,niśri,dcs:niśri,verb,other,,1.00,1
+1953,niḥkleśa,dcs:niḥkleśa,adjective,,,1.00,1
+1954,niḥsaraṇa,dcs:niḥsaraṇa,noun,a masc,,1.00,1
+1955,niḥsāra,dcs:niḥsāra,adjective,,,1.00,1
+1956,niḥśeṣa,dcs:niḥśeṣa,adjective,,lacking a remainder,1.00,1
+1957,niṣad,dcs:niṣad,verb,other,,1.00,1
+1958,niṣedha,dcs:niṣedha,noun,a masc,,1.00,1
+1959,niṣic,dcs:niṣic,verb,other,,1.00,1
+1960,niṣidh,dcs:niṣidh,verb,other,,1.00,1
+1961,niṣkarman,dcs:niṣkarman,adjective,,,1.00,1
+1962,niṣkriya,dcs:niṣkriya,adjective,,inactive,1.00,1
+1963,niṣkṛti,dcs:niṣkṛti,noun,vowel fem,,1.00,1
+1964,niṣpāday,dcs:niṣpāday,verb,other,,1.00,1
+1965,niṣṭha,dcs:niṣṭha,adjective,,being situated on,1.00,1
+1966,niṣṭhā,dcs:niṣṭhā,noun,ā masc,,1.00,1
+1967,nyakkāra,dcs:nyakkāra,noun,a masc,humiliation,1.00,1
+1968,nyas,dcs:nyas,verb,other,,1.00,1
+1969,nāda,dcs:nāda,noun,a masc,din,1.00,1
+1970,nāgārjuna,dcs:nāgārjuna,noun,a masc,,1.00,1
+1971,nāla,dcs:nāla,noun,a masc,consisting of reeds,1.00,1
+1972,nāmay,dcs:nāmay,verb,other,,1.00,1
+1973,nāśaka,dcs:nāśaka,adjective,,,1.00,1
+1974,nāśana,dcs:nāśana,adjective,,,1.00,1
+1975,nīcatā,dcs:nīcatā,noun,ā fem,,1.00,1
+1976,nīlatva,dcs:nīlatva,noun,a neut,,1.00,1
+1977,nṛpati,dcs:nṛpati,noun,vowel masc,prince,1.00,1
+1978,paiṇḍapātika,dcs:paiṇḍapātika,adjective,,living on alms,1.00,1
+1979,pakṣapāta,dcs:pakṣapāta,noun,a masc,,1.00,1
+1980,parakīya,dcs:parakīya,adjective,,belonging to another others,1.00,1
+1981,parama,dcs:parama,adjective,,farthest,1.00,1
+1982,paramparā,dcs:paramparā,noun,ā fem,,1.00,1
+1983,paras,dcs:paras,particle,,further,1.00,1
+1984,paribhava,dcs:paribhava,noun,a masc,,1.00,1
+1985,paribhuj,dcs:paribhuj,verb,other,,1.00,1
+1986,parici,dcs:parici,verb,other,,1.00,1
+1987,paridah,dcs:paridah,verb,other,burn up,1.00,1
+1988,parihā,dcs:parihā,verb,other,,1.00,1
+1989,parihāra,dcs:parihāra,noun,a masc,,1.00,1
+1990,parikara,dcs:parikara,noun,a masc,,1.00,1
+1991,parikṣaya,dcs:parikṣaya,noun,a fem,,1.00,1
+1992,parilamb,dcs:parilamb,verb,other,remain in,1.00,1
+1993,parimā,dcs:parimā,verb,other,,1.00,1
+1994,parinirvṛ,dcs:parinirvṛ,verb,other,,1.00,1
+1995,paripantham,dcs:paripantham,particle,,,1.00,1
+1996,paripālana,dcs:paripālana,noun,a neut,,1.00,1
+1997,paripālay,dcs:paripālay,verb,other,,1.00,1
+1998,paripūraṇa,dcs:paripūraṇa,noun,a masc,,1.00,1
+1999,parirakṣ,dcs:parirakṣ,verb,other,guard,1.00,1
+2000,paritap,dcs:paritap,verb,other,suffer pain,1.00,1

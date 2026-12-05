@@ -40,4 +40,4 @@ A review takes effect when it is inserted: triggers (`apply_item_review`, `apply
 
 ## Archived courses
 
-`languages.archived` and `texts.archived` (migration 0006) hide a language or text from learners without deleting it; editors and admins still see it. Latin, Greek, the Bhagavad Gītā and the Yoga Sūtras are archived (see [docs/archive.md](../docs/archive.md)), and so is the Sanskrit language row until a Buddhist Sanskrit course is seeded.
+`languages.archived` and `texts.archived` (migration 0006) hide a language or text from learners without deleting it; editors and admins still see it. Latin, Greek, the Bhagavad Gītā and the Yoga Sūtras are archived (see [docs/archive.md](../docs/archive.md)), and so is the Sanskrit language row until a Buddhist Sanskrit course is seeded. After loading `seed/san-bodhicaryavatara.sql`, un-hide Sanskrit with `update public.languages set archived = false where id = 'san';`.

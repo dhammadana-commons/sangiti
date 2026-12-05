@@ -1,0 +1,1724 @@
+[
+  {
+    "explain": "Most Sanskrit verbs build their present tense on a **stem ending in -a**: from the root {bhū} \"be, become\" comes the stem {bhava-}. Endings for person and number go on the stem:\n\n- {-āmi} \"I\", {-asi} \"you (one person)\", {-ati} \"he, she, it\";\n- {-āmaḥ} \"we\", {-atha} \"you (several)\", {-anti} \"they\".\n\nSo {bhavati} \"he is, it becomes\", {bhavanti} \"they become\". The ending already says who acts, so Sanskrit normally leaves out \"I\", \"you\" and \"they\". (A *dual*, for exactly two, exists too; it is rare in this text and comes later.)\n\nŚāntideva speaks in the first person a great deal (\"I shall…\", \"I see…\"), so the {-āmi} forms will soon be familiar.\n\nWords are shown before *sandhi*, the sound changes made where words meet in a verse; reading passages show the same separated forms.\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhavāmi",
+            "bhavāmaḥ"
+          ],
+          [
+            "bhavasi",
+            "bhavatha"
+          ],
+          [
+            "bhavati",
+            "bhavanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "become",
+        "headword": "bhū",
+        "lemma": "dcs:bhū",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense, active"
+      }
+    ],
+    "topic": "present tense of a-class verbs, active: three persons, singular and plural; the pronoun is left out",
+    "words": [
+      {
+        "count": 138.0,
+        "gloss": "become",
+        "headword": "bhū",
+        "lemma": "dcs:bhū",
+        "pos": "verb"
+      },
+      {
+        "count": 55.0,
+        "gloss": "see",
+        "headword": "dṛś",
+        "lemma": "dcs:dṛś",
+        "pos": "verb"
+      },
+      {
+        "count": 51.0,
+        "gloss": "stand",
+        "headword": "sthā",
+        "lemma": "dcs:sthā",
+        "pos": "verb"
+      },
+      {
+        "count": 39.0,
+        "gloss": "wish",
+        "headword": "iṣ",
+        "lemma": "dcs:iṣ",
+        "pos": "verb"
+      },
+      {
+        "count": 37.0,
+        "gloss": "go",
+        "headword": "gam",
+        "lemma": "dcs:gam",
+        "pos": "verb"
+      },
+      {
+        "count": 20.0,
+        "gloss": "protect",
+        "headword": "rakṣ",
+        "lemma": "dcs:rakṣ",
+        "pos": "verb"
+      },
+      {
+        "count": 18.0,
+        "gloss": "cultivate",
+        "headword": "bhāvay",
+        "lemma": "dcs:bhāvay",
+        "pos": "verb"
+      },
+      {
+        "count": 15.0,
+        "gloss": "perish",
+        "headword": "naś",
+        "lemma": "dcs:naś",
+        "pos": "verb"
+      },
+      {
+        "count": 525.0,
+        "gloss": "not",
+        "headword": "na",
+        "lemma": "dcs:na",
+        "pos": "particle"
+      },
+      {
+        "count": 421.0,
+        "gloss": "and",
+        "headword": "ca",
+        "lemma": "dcs:ca",
+        "pos": "particle"
+      },
+      {
+        "count": 480.0,
+        "gloss": "that",
+        "headword": "tad",
+        "lemma": "dcs:tad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 295.0,
+        "gloss": "also",
+        "headword": "api",
+        "lemma": "dcs:api",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 152.0,
+        "gloss": "all",
+        "headword": "sarva",
+        "lemma": "dcs:sarva",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Nouns ending in **-a** are masculine ({loka} \"world\") or neuter ({citta} \"mind\").\n\n- The **subject** is in the *nominative*: masculine {-aḥ} / {-āḥ} ({lokaḥ}, {lokāḥ}), neuter {-am} / {-āni} ({cittam}, {cittāni}).\n- The **object** is in the *accusative*: masculine {-am} / {-ān}, neuter the same as its nominative.\n\nEndings, not word order, say who does what; the usual order is subject, object, verb. Sanskrit has no word for \"the\" or \"a\".\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "arthaḥ",
+            ""
+          ],
+          [
+            "artham",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "purpose",
+        "headword": "artha",
+        "lemma": "dcs:artha",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "a-stem masculine"
+      },
+      {
+        "cells": [
+          [
+            "duḥkham",
+            "duḥkhāni"
+          ],
+          [
+            "duḥkham",
+            "duḥkhāni"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "suffering",
+        "headword": "duḥkha",
+        "lemma": "dcs:duḥkha",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "a-stem neuter"
+      }
+    ],
+    "topic": "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object)",
+    "words": [
+      {
+        "count": 117.0,
+        "gloss": "suffering",
+        "headword": "duḥkha",
+        "lemma": "dcs:duḥkha",
+        "pos": "noun"
+      },
+      {
+        "count": 106.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dcs:citta",
+        "pos": "noun"
+      },
+      {
+        "count": 85.0,
+        "gloss": "purpose",
+        "headword": "artha",
+        "lemma": "dcs:artha",
+        "pos": "noun"
+      },
+      {
+        "count": 83.0,
+        "gloss": "being",
+        "headword": "sattva",
+        "lemma": "dcs:sattva",
+        "pos": "noun"
+      },
+      {
+        "count": 83.0,
+        "gloss": "happiness",
+        "headword": "sukha",
+        "lemma": "dcs:sukha",
+        "pos": "noun"
+      },
+      {
+        "count": 72.0,
+        "gloss": "body",
+        "headword": "kāya",
+        "lemma": "dcs:kāya",
+        "pos": "noun"
+      },
+      {
+        "count": 44.0,
+        "gloss": "wrongdoing",
+        "headword": "pāpa",
+        "lemma": "dcs:pāpa",
+        "pos": "noun"
+      },
+      {
+        "count": 15.0,
+        "gloss": "worship",
+        "headword": "pūjay",
+        "lemma": "dcs:pūjay",
+        "pos": "verb"
+      },
+      {
+        "count": 13.0,
+        "gloss": "succeed",
+        "headword": "sidh",
+        "lemma": "dcs:sidh",
+        "pos": "verb"
+      },
+      {
+        "count": 12.0,
+        "gloss": "experience",
+        "headword": "anubhū",
+        "lemma": "dcs:anubhū",
+        "pos": "verb"
+      },
+      {
+        "count": 295.0,
+        "gloss": "also",
+        "headword": "api",
+        "lemma": "dcs:api",
+        "pos": "particle"
+      },
+      {
+        "count": 205.0,
+        "gloss": "just",
+        "headword": "eva",
+        "lemma": "dcs:eva",
+        "pos": "particle"
+      },
+      {
+        "count": 290.0,
+        "gloss": "I",
+        "headword": "mad",
+        "lemma": "dcs:mad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 163.0,
+        "gloss": "this",
+        "headword": "idam",
+        "lemma": "dcs:idam",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 190.0,
+        "gloss": "which",
+        "headword": "yad",
+        "lemma": "dcs:yad",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Five more cases complete the a-stem noun. Each answers a question:\n\n- *instrumental* \"with, by means of\": {-ena} / {-aiḥ} ({duḥkhena} \"through suffering\");\n- *dative* \"for, to\": {-āya} / {-ebhyaḥ}; rare in this text, which prefers the genitive;\n- *ablative* \"from, because of\": {-āt} / {-ebhyaḥ} ({pāpāt} \"from evil\");\n- *genitive* \"of\": {-asya} / {-ānām} ({lokasya} \"of the world\");\n- *locative* \"in, on, among\": {-e} / {-eṣu} ({loke} \"in the world\").\n\nThe vocative, for calling someone, is the bare stem in the singular ({nātha} \"O protector!\").\n\nWatch the *n* of {-ānām}: after *r*, *ṛ* or *ṣ* earlier in the word it becomes *ṇ*, so {narakāṇām} \"of the hells\".\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "lokaḥ",
+            ""
+          ],
+          [
+            "lokam",
+            ""
+          ],
+          [
+            "lokena",
+            ""
+          ],
+          [
+            "lokāya",
+            ""
+          ],
+          [
+            "lokāt",
+            ""
+          ],
+          [
+            "lokasya",
+            ""
+          ],
+          [
+            "loke",
+            ""
+          ],
+          [
+            "loka",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "world",
+        "headword": "loka",
+        "lemma": "dcs:loka",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "dat",
+          "abl",
+          "gen",
+          "loc",
+          "voc"
+        ],
+        "title": "a-stem masculine, all cases"
+      }
+    ],
+    "topic": "a-stem nouns: instrumental, dative, ablative, genitive and locative",
+    "words": [
+      {
+        "count": 36.0,
+        "gloss": "world",
+        "headword": "loka",
+        "lemma": "dcs:loka",
+        "pos": "noun"
+      },
+      {
+        "count": 35.0,
+        "gloss": "affliction",
+        "headword": "kleśa",
+        "lemma": "dcs:kleśa",
+        "pos": "noun"
+      },
+      {
+        "count": 34.0,
+        "gloss": "good quality",
+        "headword": "guṇa",
+        "lemma": "dcs:guṇa",
+        "pos": "noun"
+      },
+      {
+        "count": 33.0,
+        "gloss": "fear",
+        "headword": "bhaya",
+        "lemma": "dcs:bhaya",
+        "pos": "noun"
+      },
+      {
+        "count": 32.0,
+        "gloss": "merit",
+        "headword": "puṇya",
+        "lemma": "dcs:puṇya",
+        "pos": "noun"
+      },
+      {
+        "count": 31.0,
+        "gloss": "Buddha",
+        "headword": "buddha",
+        "lemma": "dcs:buddha",
+        "pos": "noun"
+      },
+      {
+        "count": 10.0,
+        "gloss": "prevent",
+        "headword": "vāray",
+        "lemma": "dcs:vāray",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "fall",
+        "headword": "pat",
+        "lemma": "dcs:pat",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "practise",
+        "headword": "ācar",
+        "lemma": "dcs:ācar",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "become angry",
+        "headword": "prakup",
+        "lemma": "dcs:prakup",
+        "pos": "verb"
+      },
+      {
+        "count": 96.0,
+        "gloss": "thus",
+        "headword": "iti",
+        "lemma": "dcs:iti",
+        "pos": "particle"
+      },
+      {
+        "count": 92.0,
+        "gloss": "thus",
+        "headword": "evam",
+        "lemma": "dcs:evam",
+        "pos": "particle"
+      },
+      {
+        "count": 234.0,
+        "gloss": "who",
+        "headword": "ka",
+        "lemma": "dcs:ka",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 161.0,
+        "gloss": "do",
+        "headword": "kṛ",
+        "lemma": "dcs:kṛ",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 160.0,
+        "gloss": "be",
+        "headword": "as",
+        "lemma": "dcs:as",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Masculine nouns ending in **-i** and **-u** share one pattern; the vowel strengthens in some cases:\n\n- nominative {-iḥ} / {-uḥ}, plural {-ayaḥ} / {-avaḥ}: {hetuḥ} \"the cause\", {hetavaḥ} \"the causes\";\n- accusative {-im} / {-um}, plural {-īn} / {-ūn};\n- genitive and ablative singular {-eḥ} / {-oḥ}: {hetoḥ} \"of, from the cause\";\n- locative singular {-au}: {hetau} \"in the cause\".\n\nSome verbs form their present stem with **-ya**: {jan} \"be born\" gives {jāyate}, and others like it in the active. They take the same endings as {bhavati}.\n\nOnly forms that occur in the Bodhicaryāvatāra are drilled; the table shows the ones it has.\n",
+    "number": 4,
+    "tables": [
+      {
+        "cells": [
+          [
+            "hetuḥ",
+            ""
+          ],
+          [
+            "hetum",
+            "hetūn"
+          ],
+          [
+            "hetunā",
+            "hetubhiḥ"
+          ],
+          [
+            "hetoḥ",
+            ""
+          ],
+          [
+            "hetoḥ",
+            ""
+          ],
+          [
+            "hetau",
+            "hetuṣu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "cause",
+        "headword": "hetu",
+        "lemma": "dcs:hetu",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "i- and u-stem masculine"
+      }
+    ],
+    "topic": "masculine i- and u-stems; the ya-class presents",
+    "words": [
+      {
+        "count": 33.0,
+        "gloss": "cause",
+        "headword": "hetu",
+        "lemma": "dcs:hetu",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "enemy",
+        "headword": "śatru",
+        "lemma": "dcs:śatru",
+        "pos": "noun"
+      },
+      {
+        "count": 11.0,
+        "gloss": "sage",
+        "headword": "muni",
+        "lemma": "dcs:muni",
+        "pos": "noun"
+      },
+      {
+        "count": 11.0,
+        "gloss": "death",
+        "headword": "mṛtyu",
+        "lemma": "dcs:mṛtyu",
+        "pos": "noun"
+      },
+      {
+        "count": 9.0,
+        "gloss": "view",
+        "headword": "dṛṣṭi",
+        "lemma": "dcs:dṛṣṭi",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "atom",
+        "headword": "aṇu",
+        "lemma": "dcs:aṇu",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "wander",
+        "headword": "car",
+        "lemma": "dcs:car",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "attend on",
+        "headword": "upasthā",
+        "lemma": "dcs:upasthā",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "carry",
+        "headword": "vah",
+        "lemma": "dcs:vah",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "grieve",
+        "headword": "śuc",
+        "lemma": "dcs:śuc",
+        "pos": "verb"
+      },
+      {
+        "count": 86.0,
+        "gloss": "but",
+        "headword": "tu",
+        "lemma": "dcs:tu",
+        "pos": "particle"
+      },
+      {
+        "count": 64.0,
+        "gloss": "if",
+        "headword": "ced",
+        "lemma": "dcs:ced",
+        "pos": "particle"
+      },
+      {
+        "count": 102.0,
+        "gloss": "self",
+        "headword": "ātman",
+        "lemma": "dcs:ātman",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 83.0,
+        "gloss": "other",
+        "headword": "anya",
+        "lemma": "dcs:anya",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 64.0,
+        "gloss": "this",
+        "headword": "etad",
+        "lemma": "dcs:etad",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The three commonest verbs in the Bodhicaryāvatāra are {as} \"be\", {kṛ} \"do, make\" and {bhū} \"become\". {bhū} you know. The other two do not use an -a stem, so learn their present forms as words:\n\n- {asti} \"is\", {santi} \"are\", {asmi} \"I am\";\n- {karoti} \"does, makes\", {kurvanti} \"they do\", {karomi} \"I do\".\n\n**Causatives** add **-aya-** to the root: {bhāvayati} \"cultivates\" (literally \"makes become\"), {pūjayati} \"honours\". After the -aya- the endings are those of {bhavati}.\n\nNeuter nouns ending in a consonant, like {karman} \"action\" and {manas} \"mind\", are learnt here form by form, as the text uses them.\n",
+    "number": 5,
+    "tables": [
+      {
+        "cells": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "do",
+        "headword": "kṛ",
+        "lemma": "dcs:kṛ",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense of the verbs in this lesson"
+      }
+    ],
+    "topic": "irregular presents ({asti}, {karoti}) and causatives in -aya-; neuter nouns of other stems",
+    "words": [
+      {
+        "count": 161.0,
+        "gloss": "do",
+        "headword": "kṛ",
+        "lemma": "dcs:kṛ",
+        "pos": "verb"
+      },
+      {
+        "count": 35.0,
+        "gloss": "go",
+        "headword": "yā",
+        "lemma": "dcs:yā",
+        "pos": "verb"
+      },
+      {
+        "count": 32.0,
+        "gloss": "know",
+        "headword": "jñā",
+        "lemma": "dcs:jñā",
+        "pos": "verb"
+      },
+      {
+        "count": 28.0,
+        "gloss": "kill",
+        "headword": "han",
+        "lemma": "dcs:han",
+        "pos": "verb"
+      },
+      {
+        "count": 27.0,
+        "gloss": "obtain",
+        "headword": "prāp",
+        "lemma": "dcs:prāp",
+        "pos": "verb"
+      },
+      {
+        "count": 36.0,
+        "gloss": "world",
+        "headword": "jagant",
+        "lemma": "dcs:jagant",
+        "pos": "noun"
+      },
+      {
+        "count": 36.0,
+        "gloss": "action",
+        "headword": "karman",
+        "lemma": "dcs:karman",
+        "pos": "noun"
+      },
+      {
+        "count": 26.0,
+        "gloss": "existence",
+        "headword": "bhāva",
+        "lemma": "dcs:bhāva",
+        "pos": "noun"
+      },
+      {
+        "count": 26.0,
+        "gloss": "mind",
+        "headword": "manas",
+        "lemma": "dcs:manas",
+        "pos": "noun"
+      },
+      {
+        "count": 26.0,
+        "gloss": "desire",
+        "headword": "kāma",
+        "lemma": "dcs:kāma",
+        "pos": "noun"
+      },
+      {
+        "count": 63.0,
+        "gloss": "as",
+        "headword": "yathā",
+        "lemma": "dcs:yathā",
+        "pos": "particle"
+      },
+      {
+        "count": 60.0,
+        "gloss": "if",
+        "headword": "yadi",
+        "lemma": "dcs:yadi",
+        "pos": "particle"
+      },
+      {
+        "count": 47.0,
+        "gloss": "someone",
+        "headword": "kaścit",
+        "lemma": "dcs:kaścit",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 46.0,
+        "gloss": "other",
+        "headword": "para",
+        "lemma": "dcs:para",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 59.0,
+        "gloss": "own",
+        "headword": "sva",
+        "lemma": "dcs:sva",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Many verbs take a second set of endings, the **middle** (*ātmanepada*, \"word for oneself\"). Some verbs are only middle; for them it simply means \"acts\", with no special sense:\n\n- {-e} \"I\", {-ase} \"you\", {-ate} \"he, she, it\";\n- {-āmahe} \"we\", {-adhve} \"you (several)\", {-ante} \"they\".\n\n{jāyate} \"is born\", {vartate} \"turns, exists\", {manyate} \"thinks\" are middle verbs of this kind.\n",
+    "number": 6,
+    "tables": [
+      {
+        "cells": [
+          [
+            "utpadye",
+            "utpadyāmahe"
+          ],
+          [
+            "utpadyase",
+            "utpadyadhve"
+          ],
+          [
+            "utpadyate",
+            "utpadyante"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "arise",
+        "headword": "utpad",
+        "lemma": "dcs:utpad",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense, middle"
+      }
+    ],
+    "topic": "present tense, middle voice",
+    "words": [
+      {
+        "count": 15.0,
+        "gloss": "arise",
+        "headword": "utpad",
+        "lemma": "dcs:utpad",
+        "pos": "verb"
+      },
+      {
+        "count": 13.0,
+        "gloss": "look",
+        "headword": "īkṣ",
+        "lemma": "dcs:īkṣ",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "harm",
+        "headword": "bādh",
+        "lemma": "dcs:bādh",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "burn",
+        "headword": "dah",
+        "lemma": "dcs:dah",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "exist",
+        "headword": "vṛt",
+        "lemma": "dcs:vṛt",
+        "pos": "verb"
+      },
+      {
+        "count": 24.0,
+        "gloss": "hell",
+        "headword": "naraka",
+        "lemma": "dcs:naraka",
+        "pos": "noun"
+      },
+      {
+        "count": 24.0,
+        "gloss": "fruit",
+        "headword": "phala",
+        "lemma": "dcs:phala",
+        "pos": "noun"
+      },
+      {
+        "count": 22.0,
+        "gloss": "pride",
+        "headword": "māna",
+        "lemma": "dcs:māna",
+        "pos": "noun"
+      },
+      {
+        "count": 21.0,
+        "gloss": "teaching",
+        "headword": "dharma",
+        "lemma": "dcs:dharma",
+        "pos": "noun"
+      },
+      {
+        "count": 21.0,
+        "gloss": "benefit",
+        "headword": "hita",
+        "lemma": "dcs:hita",
+        "pos": "noun"
+      },
+      {
+        "count": 59.0,
+        "gloss": "so",
+        "headword": "tathā",
+        "lemma": "dcs:tathā",
+        "pos": "particle"
+      },
+      {
+        "count": 57.0,
+        "gloss": "or",
+        "headword": "vā",
+        "lemma": "dcs:vā",
+        "pos": "particle"
+      },
+      {
+        "count": 38.0,
+        "gloss": "awakening",
+        "headword": "bodhi",
+        "lemma": "dcs:bodhi",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 56.0,
+        "gloss": "how",
+        "headword": "katham",
+        "lemma": "dcs:katham",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 55.0,
+        "gloss": "for",
+        "headword": "hi",
+        "lemma": "dcs:hi",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Most feminine nouns end in **-ā**. Their endings differ from the masculine:\n\n- nominative {-ā} / {-āḥ}, accusative {-ām} / {-āḥ};\n- instrumental {-ayā} / {-ābhiḥ};\n- genitive {-āyāḥ} / {-ānām}, locative {-āyām} / {-āsu}.\n\n{vyathā} \"pain\", {māyā} \"illusion\" and {kṣamā} \"patience\" are ā-stems of this text.\n",
+    "number": 7,
+    "tables": [
+      {
+        "cells": [
+          [
+            "vyathā",
+            ""
+          ],
+          [
+            "vyathām",
+            ""
+          ],
+          [
+            "vyathayā",
+            ""
+          ],
+          [
+            "vyathāyāḥ",
+            ""
+          ],
+          [
+            "vyathāyām",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "pain",
+        "headword": "vyathā",
+        "lemma": "dcs:vyathā",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "gen",
+          "loc"
+        ],
+        "title": "ā-stem feminine"
+      }
+    ],
+    "topic": "feminine ā-stems",
+    "words": [
+      {
+        "count": 29.0,
+        "gloss": "pain",
+        "headword": "vyathā",
+        "lemma": "dcs:vyathā",
+        "pos": "noun"
+      },
+      {
+        "count": 20.0,
+        "gloss": "illusion",
+        "headword": "māyā",
+        "lemma": "dcs:māyā",
+        "pos": "noun"
+      },
+      {
+        "count": 15.0,
+        "gloss": "wish",
+        "headword": "icchā",
+        "lemma": "dcs:icchā",
+        "pos": "noun"
+      },
+      {
+        "count": 13.0,
+        "gloss": "worship",
+        "headword": "pūjā",
+        "lemma": "dcs:pūjā",
+        "pos": "noun"
+      },
+      {
+        "count": 13.0,
+        "gloss": "feeling",
+        "headword": "vedanā",
+        "lemma": "dcs:vedanā",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "state",
+        "headword": "avasthā",
+        "lemma": "dcs:avasthā",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "craving",
+        "headword": "tṛṣṇā",
+        "lemma": "dcs:tṛṣṇā",
+        "pos": "noun"
+      },
+      {
+        "count": 27.0,
+        "gloss": "say",
+        "headword": "vac",
+        "lemma": "dcs:vac",
+        "pos": "verb"
+      },
+      {
+        "count": 25.0,
+        "gloss": "give",
+        "headword": "dā",
+        "lemma": "dcs:dā",
+        "pos": "verb"
+      },
+      {
+        "count": 25.0,
+        "gloss": "take",
+        "headword": "grah",
+        "lemma": "dcs:grah",
+        "pos": "verb"
+      },
+      {
+        "count": 56.0,
+        "gloss": "how",
+        "headword": "katham",
+        "lemma": "dcs:katham",
+        "pos": "particle"
+      },
+      {
+        "count": 55.0,
+        "gloss": "for",
+        "headword": "hi",
+        "lemma": "dcs:hi",
+        "pos": "particle"
+      },
+      {
+        "count": 35.0,
+        "gloss": "be born",
+        "headword": "jan",
+        "lemma": "dcs:jan",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "deed",
+        "headword": "kṛta",
+        "lemma": "dcs:kṛta",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 33.0,
+        "gloss": "one",
+        "headword": "eka",
+        "lemma": "dcs:eka",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Feminine nouns in **-i**, **-ī** and **-u** complete the vowel stems. The Bodhicaryāvatāra's central word is one of them: {bodhi} \"awakening\".\n\n- i-stems: {bodhiḥ}, accusative {bodhim}, genitive {bodheḥ} or {bodhyāḥ}, locative {bodhau} or {bodhyām};\n- ī-stems such as {nadī} \"river\": {nadī}, {nadīm}, {nadyāḥ}, {nadyām}.\n\nThe two endings in the genitive and locative are both correct; the table shows what the text uses.\n",
+    "number": 8,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bodhi / bodhiḥ",
+            ""
+          ],
+          [
+            "bodhim",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "bodhau",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "awakening",
+        "headword": "bodhi",
+        "lemma": "dcs:bodhi",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "feminine i-, ī- and u-stems"
+      }
+    ],
+    "topic": "feminine i-, ī- and u-stems",
+    "words": [
+      {
+        "count": 38.0,
+        "gloss": "awakening",
+        "headword": "bodhi",
+        "lemma": "dcs:bodhi",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "joy",
+        "headword": "prīti",
+        "lemma": "dcs:prīti",
+        "pos": "noun"
+      },
+      {
+        "count": 14.0,
+        "gloss": "delight",
+        "headword": "rati",
+        "lemma": "dcs:rati",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "destiny",
+        "headword": "gati",
+        "lemma": "dcs:gati",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "mindfulness",
+        "headword": "smṛti",
+        "lemma": "dcs:smṛti",
+        "pos": "noun"
+      },
+      {
+        "count": 11.0,
+        "gloss": "understanding",
+        "headword": "buddhi",
+        "lemma": "dcs:buddhi",
+        "pos": "noun"
+      },
+      {
+        "count": 20.0,
+        "gloss": "give up",
+        "headword": "tyaj",
+        "lemma": "dcs:tyaj",
+        "pos": "verb"
+      },
+      {
+        "count": 19.0,
+        "gloss": "obtain",
+        "headword": "labh",
+        "lemma": "dcs:labh",
+        "pos": "verb"
+      },
+      {
+        "count": 17.0,
+        "gloss": "see",
+        "headword": "paś",
+        "lemma": "dcs:paś",
+        "pos": "verb"
+      },
+      {
+        "count": 16.0,
+        "gloss": "measure",
+        "headword": "pramā",
+        "lemma": "dcs:pramā",
+        "pos": "verb"
+      },
+      {
+        "count": 40.0,
+        "gloss": "there",
+        "headword": "tatra",
+        "lemma": "dcs:tatra",
+        "pos": "particle"
+      },
+      {
+        "count": 39.0,
+        "gloss": "again",
+        "headword": "punar",
+        "lemma": "dcs:punar",
+        "pos": "particle"
+      },
+      {
+        "count": 34.0,
+        "gloss": "great",
+        "headword": "mahat",
+        "lemma": "dcs:mahat",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 40.0,
+        "gloss": "you",
+        "headword": "tvad",
+        "lemma": "dcs:tvad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "victor",
+        "headword": "jina",
+        "lemma": "dcs:jina",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *imperative* asks or commands. The forms you meet most in the Bodhicaryāvatāra:\n\n- 2nd person singular: the bare stem, {bhava} \"be!\", {gaccha} \"go!\";\n- 3rd person: {-atu} / {-antu} \"let him, may they\": {bhavantu} \"may they be\";\n- 1st person: {-āni} \"let me\".\n\nThe 3rd person is the language of Śāntideva's dedication of merit in chapter 10: \"may all beings be…\".\n",
+    "number": 9,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhavatu",
+            "bhavantu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "become",
+        "headword": "bhū",
+        "lemma": "dcs:bhū",
+        "row_feature": "person",
+        "rows": [
+          "3rd"
+        ],
+        "title": "imperative of bhū (forms the text uses)"
+      }
+    ],
+    "topic": "imperative: commands, requests and wishes",
+    "words": [
+      {
+        "count": 10.0,
+        "gloss": "speak",
+        "headword": "vad",
+        "lemma": "dcs:vad",
+        "pos": "verb"
+      },
+      {
+        "count": 10.0,
+        "gloss": "hear",
+        "headword": "śru",
+        "lemma": "dcs:śru",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "come",
+        "headword": "āyā",
+        "lemma": "dcs:āyā",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "take away",
+        "headword": "apanī",
+        "lemma": "dcs:apanī",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "blame",
+        "headword": "nind",
+        "lemma": "dcs:nind",
+        "pos": "verb"
+      },
+      {
+        "count": 21.0,
+        "gloss": "victor",
+        "headword": "jina",
+        "lemma": "dcs:jina",
+        "pos": "noun"
+      },
+      {
+        "count": 19.0,
+        "gloss": "strength",
+        "headword": "bala",
+        "lemma": "dcs:bala",
+        "pos": "noun"
+      },
+      {
+        "count": 19.0,
+        "gloss": "knowledge",
+        "headword": "jñāna",
+        "lemma": "dcs:jñāna",
+        "pos": "noun"
+      },
+      {
+        "count": 19.0,
+        "gloss": "moment",
+        "headword": "kṣaṇa",
+        "lemma": "dcs:kṣaṇa",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "filth",
+        "headword": "amedhya",
+        "lemma": "dcs:amedhya",
+        "pos": "noun"
+      },
+      {
+        "count": 30.0,
+        "gloss": "here",
+        "headword": "atra",
+        "lemma": "dcs:atra",
+        "pos": "particle"
+      },
+      {
+        "count": 28.0,
+        "gloss": "from where",
+        "headword": "kutas",
+        "lemma": "dcs:kutas",
+        "pos": "particle"
+      },
+      {
+        "count": 17.0,
+        "gloss": "condition",
+        "headword": "pratyaya",
+        "lemma": "dcs:pratyaya",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 20.0,
+        "gloss": "dear",
+        "headword": "priya",
+        "lemma": "dcs:priya",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 27.0,
+        "gloss": "when",
+        "headword": "yadā",
+        "lemma": "dcs:yadā",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *optative* says what **should** or **may** happen. It is the voice of advice, and the Bodhicaryāvatāra is a book of advice: after the plain present it is the text's commonest verb form.\n\nOn an a-stem it is marked by **-e-**: {bhavet} \"may be, would be\", {bhaveyuḥ} \"they would be\", {bhaveyam} \"may I be\". In the middle: {-eta}, {-eran}.\n\nŚāntideva's rules for practice are mostly in the 3rd person singular: \"one should…\".\n",
+    "number": 10,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhaveyam",
+            ""
+          ],
+          [
+            "bhavet",
+            "bhaveyuḥ"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "become",
+        "headword": "bhū",
+        "lemma": "dcs:bhū",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "3rd"
+        ],
+        "title": "optative of bhū (forms the text uses)"
+      }
+    ],
+    "topic": "optative: what one should do",
+    "words": [
+      {
+        "count": 13.0,
+        "gloss": "release",
+        "headword": "muc",
+        "lemma": "dcs:muc",
+        "pos": "verb"
+      },
+      {
+        "count": 10.0,
+        "gloss": "enjoy",
+        "headword": "bhuj",
+        "lemma": "dcs:bhuj",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "abandon",
+        "headword": "parityaj",
+        "lemma": "dcs:parityaj",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "give up",
+        "headword": "utsṛj",
+        "lemma": "dcs:utsṛj",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "begin",
+        "headword": "ārabh",
+        "lemma": "dcs:ārabh",
+        "pos": "verb"
+      },
+      {
+        "count": 102.0,
+        "gloss": "self",
+        "headword": "ātman",
+        "lemma": "dcs:ātman",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "non-existence",
+        "headword": "abhāva",
+        "lemma": "dcs:abhāva",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "fault",
+        "headword": "doṣa",
+        "lemma": "dcs:doṣa",
+        "pos": "noun"
+      },
+      {
+        "count": 17.0,
+        "gloss": "bodhisattva",
+        "headword": "bodhisattva",
+        "lemma": "dcs:bodhisattva",
+        "pos": "noun"
+      },
+      {
+        "count": 17.0,
+        "gloss": "protector",
+        "headword": "nātha",
+        "lemma": "dcs:nātha",
+        "pos": "noun"
+      },
+      {
+        "count": 28.0,
+        "gloss": "then",
+        "headword": "tadā",
+        "lemma": "dcs:tadā",
+        "pos": "particle"
+      },
+      {
+        "count": 27.0,
+        "gloss": "when",
+        "headword": "yadā",
+        "lemma": "dcs:yadā",
+        "pos": "particle"
+      },
+      {
+        "count": 21.0,
+        "gloss": "be fit",
+        "headword": "yuj",
+        "lemma": "dcs:yuj",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 24.0,
+        "gloss": "so long",
+        "headword": "tāvat",
+        "lemma": "dcs:tāvat",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 23.0,
+        "gloss": "abundant",
+        "headword": "bahu",
+        "lemma": "dcs:bahu",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Pronouns are the commonest words in the Bodhicaryāvatāra, because Śāntideva reasons with himself: \"I\", \"you\", \"this\", \"that\".\n\n- {aham} \"I\", {mām} \"me\", {mayā} \"by me\", {mama} or {me} \"my\"; plural {vayam} \"we\".\n- {tvam} \"you\", {tvām}, {tvayā}, {tava} or {te} \"your\".\n- {saḥ} \"he, that (man)\", {sā} \"she\", {tat} \"it, that\"; plural {te} \"they\". The same word is \"that\" before a noun: {saḥ lokaḥ} \"that world\".\n- {ayam} \"this (man)\", {idam} \"this (thing)\".\n\nThe short forms {me} and {te} never begin a sentence. A verb with a pronoun subject still carries the person in its ending, so {aham} is added only for emphasis: {aham karomi} \"*I* do it\".\n\nThis lesson goes beyond Perry's lessons I–XIV: the pronouns come here because the text cannot be read without them.\n",
+    "number": 11,
+    "tables": [
+      {
+        "cells": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "I",
+        "headword": "mad",
+        "lemma": "dcs:mad",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "gen"
+        ],
+        "title": "pronoun of the first person"
+      },
+      {
+        "cells": [
+          [
+            "saḥ / sa",
+            "te"
+          ],
+          [
+            "tam",
+            "tān"
+          ],
+          [
+            "tena",
+            "taiḥ"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "tasya",
+            "teṣām"
+          ],
+          [
+            "tasmin",
+            "teṣu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "that",
+        "headword": "tad",
+        "lemma": "dcs:tad",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "ins",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "tad (he, she, it, that), masculine"
+      }
+    ],
+    "topic": "personal and demonstrative pronouns",
+    "words": [
+      {
+        "count": 480.0,
+        "gloss": "that",
+        "headword": "tad",
+        "lemma": "dcs:tad",
+        "pos": "pronoun"
+      },
+      {
+        "count": 290.0,
+        "gloss": "I",
+        "headword": "mad",
+        "lemma": "dcs:mad",
+        "pos": "pronoun"
+      },
+      {
+        "count": 163.0,
+        "gloss": "this",
+        "headword": "idam",
+        "lemma": "dcs:idam",
+        "pos": "pronoun"
+      },
+      {
+        "count": 64.0,
+        "gloss": "this",
+        "headword": "etad",
+        "lemma": "dcs:etad",
+        "pos": "pronoun"
+      },
+      {
+        "count": 17.0,
+        "gloss": "condition",
+        "headword": "pratyaya",
+        "lemma": "dcs:pratyaya",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "hatred",
+        "headword": "dveṣa",
+        "lemma": "dcs:dveṣa",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "person",
+        "headword": "jana",
+        "lemma": "dcs:jana",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "wholesome act",
+        "headword": "kuśala",
+        "lemma": "dcs:kuśala",
+        "pos": "noun"
+      },
+      {
+        "count": 24.0,
+        "gloss": "like",
+        "headword": "iva",
+        "lemma": "dcs:iva",
+        "pos": "particle"
+      },
+      {
+        "count": 24.0,
+        "gloss": "so long",
+        "headword": "tāvat",
+        "lemma": "dcs:tāvat",
+        "pos": "particle"
+      },
+      {
+        "count": 22.0,
+        "gloss": "always",
+        "headword": "sadā",
+        "lemma": "dcs:sadā",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "today",
+        "headword": "adya",
+        "lemma": "dcs:adya",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 14.0,
+        "gloss": "die",
+        "headword": "mṛ",
+        "lemma": "dcs:mṛ",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  }
+]

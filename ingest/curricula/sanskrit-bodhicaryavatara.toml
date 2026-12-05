@@ -1,0 +1,1105 @@
+# Sanskrit course for reading Śāntideva's Bodhicaryāvatāra ("Entering the Way of the
+# Bodhisattva"), 10 chapters, about 900 verses. A demo course: eleven lessons and a short
+# reading phase.
+#
+# Lesson ORDER follows E. D. Perry, "A Sanskrit Primer" (Ginn, 1885; public domain),
+# lessons I–XIV. Only the sequence of grammar topics is used, restated in our own words;
+# vocabulary comes from lemma frequency in the Bodhicaryāvatāra and sentences from the
+# templates below. Perry topics the text barely uses (the imperfect: 3 tokens in the whole
+# text; the passive, which DCS does not tag) are left out. The optative (lesson 10) comes
+# after Perry's imperative because it is the text's second commonest finite verb form, and
+# the pronouns (lesson 11) because they are its commonest words.
+# Forms are pada (pre-sandhi) forms, as beginners learn them.
+
+id = "san-bodhicaryavatara"
+language = "san"
+title = "Sanskrit for the Bodhicaryāvatāra"
+sequence_credit = "grammar sequence after E. D. Perry, A Sanskrit Primer (1885, public domain), lessons I–XIV; order only, restated."
+target_text = "dcs:boca"
+items_per_direction = 30
+
+[order_source]
+title = "A Sanskrit Primer, based on Bühler's Leitfaden"
+author = "Edward Delavan Perry"
+edition = "Ginn and Company, Boston, 1885"
+licence = "public domain"
+note = "Order of grammar topics of lessons I–XIV only, restated in our own words; topics the Bodhicaryāvatāra hardly uses are skipped, the optative is added after the imperative and the pronouns after that. No text, vocabulary or exercises copied."
+
+# ------------------------------------------------------------------ lesson 1 (Perry I)
+[[lesson]]
+number = 1
+topic = "present tense of a-class verbs, active: three persons, singular and plural; the pronoun is left out"
+explain = """
+Most Sanskrit verbs build their present tense on a **stem ending in -a**: from the root {bhū} "be, become" comes the stem {bhava-}. Endings for person and number go on the stem:
+
+- {-āmi} "I", {-asi} "you (one person)", {-ati} "he, she, it";
+- {-āmaḥ} "we", {-atha} "you (several)", {-anti} "they".
+
+So {bhavati} "he is, it becomes", {bhavanti} "they become". The ending already says who acts, so Sanskrit normally leaves out "I", "you" and "they". (A *dual*, for exactly two, exists too; it is rare in this text and comes later.)
+
+Śāntideva speaks in the first person a great deal ("I shall…", "I see…"), so the {-āmi} forms will soon be familiar.
+
+Words are shown before *sandhi*, the sound changes made where words meet in a verse; reading passages show the same separated forms.
+"""
+
+[[lesson.table]]
+title = "present tense, active"
+pos = "verb"
+class = "thematic act"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+filter = { tense = "pres", mood = "ind", voice = "act" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 8
+classes = ["thematic act"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "V"
+target_order = ["V"]
+english = "{subj:V} {V}."
+slots = [
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "$p", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 2 (Perry II)
+[[lesson]]
+number = 2
+topic = "a-stem nouns, masculine and neuter: nominative (subject) and accusative (object)"
+explain = """
+Nouns ending in **-a** are masculine ({loka} "world") or neuter ({citta} "mind").
+
+- The **subject** is in the *nominative*: masculine {-aḥ} / {-āḥ} ({lokaḥ}, {lokāḥ}), neuter {-am} / {-āni} ({cittam}, {cittāni}).
+- The **object** is in the *accusative*: masculine {-am} / {-ān}, neuter the same as its nominative.
+
+Endings, not word order, say who does what; the usual order is subject, object, verb. Sanskrit has no word for "the" or "a".
+"""
+
+[[lesson.table]]
+title = "a-stem masculine"
+pos = "noun"
+class = "a masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
+col_values = ["sg", "pl"]
+
+[[lesson.table]]
+title = "a-stem neuter"
+pos = "noun"
+class = "a neut"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 7
+classes = ["a masc", "a neut"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+classes = ["thematic act"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "pers-O-V"
+target_order = ["O", "V"]
+english = "{subj:V} {V} {O}."
+slots = [
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ lesson 3 (Perry III)
+[[lesson]]
+number = 3
+topic = "a-stem nouns: instrumental, dative, ablative, genitive and locative"
+explain = """
+Five more cases complete the a-stem noun. Each answers a question:
+
+- *instrumental* "with, by means of": {-ena} / {-aiḥ} ({duḥkhena} "through suffering");
+- *dative* "for, to": {-āya} / {-ebhyaḥ}; rare in this text, which prefers the genitive;
+- *ablative* "from, because of": {-āt} / {-ebhyaḥ} ({pāpāt} "from evil");
+- *genitive* "of": {-asya} / {-ānām} ({lokasya} "of the world");
+- *locative* "in, on, among": {-e} / {-eṣu} ({loke} "in the world").
+
+The vocative, for calling someone, is the bare stem in the singular ({nātha} "O protector!").
+
+Watch the *n* of {-ānām}: after *r*, *ṛ* or *ṣ* earlier in the word it becomes *ṇ*, so {narakāṇām} "of the hells".
+"""
+
+[[lesson.table]]
+title = "a-stem masculine, all cases"
+pos = "noun"
+class = "a masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "dat", "abl", "gen", "loc", "voc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+classes = ["a masc", "a neut"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+classes = ["thematic act"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "S-I-V"
+target_order = ["S", "I", "V"]
+english = "{S} {V} through {I}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "I", pos = "noun", features = { case = "ins", number = "$i" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-G-O-V"
+target_order = ["S", "G", "O", "V"]
+english = "{S} {V} {O} of {G}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "G", pos = "noun", features = { case = "gen", number = "$g" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "S-L-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} in {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "L", pos = "noun", features = { case = "loc", number = "$l" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "S-Abl-V"
+target_order = ["S", "A", "V"]
+english = "{S} {V} from {A}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "A", pos = "noun", features = { case = "abl", number = "$a" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "pers-L-O-V"
+target_order = ["L", "O", "V"]
+english = "{subj:V} {V} {O} in {L}."
+slots = [
+  { name = "L", pos = "noun", features = { case = "loc", number = "$l" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ lesson 4 (Perry IV–V)
+[[lesson]]
+number = 4
+topic = "masculine i- and u-stems; the ya-class presents"
+explain = """
+Masculine nouns ending in **-i** and **-u** share one pattern; the vowel strengthens in some cases:
+
+- nominative {-iḥ} / {-uḥ}, plural {-ayaḥ} / {-avaḥ}: {hetuḥ} "the cause", {hetavaḥ} "the causes";
+- accusative {-im} / {-um}, plural {-īn} / {-ūn};
+- genitive and ablative singular {-eḥ} / {-oḥ}: {hetoḥ} "of, from the cause";
+- locative singular {-au}: {hetau} "in the cause".
+
+Some verbs form their present stem with **-ya**: {jan} "be born" gives {jāyate}, and others like it in the active. They take the same endings as {bhavati}.
+
+Only forms that occur in the Bodhicaryāvatāra are drilled; the table shows the ones it has.
+"""
+
+[[lesson.table]]
+title = "i- and u-stem masculine"
+pos = "noun"
+class = "vowel masc"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "abl", "gen", "loc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+classes = ["vowel masc"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+classes = ["thematic act"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "S-O-V-i"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "S-G-V-i"
+target_order = ["G", "S", "V"]
+english = "{S} of {G} {V}."
+slots = [
+  { name = "G", pos = "noun", features = { case = "gen", number = "$g" } },
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "act", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 5 (Perry VI–VII)
+[[lesson]]
+number = 5
+topic = "irregular presents ({asti}, {karoti}) and causatives in -aya-; neuter nouns of other stems"
+explain = """
+The three commonest verbs in the Bodhicaryāvatāra are {as} "be", {kṛ} "do, make" and {bhū} "become". {bhū} you know. The other two do not use an -a stem, so learn their present forms as words:
+
+- {asti} "is", {santi} "are", {asmi} "I am";
+- {karoti} "does, makes", {kurvanti} "they do", {karomi} "I do".
+
+**Causatives** add **-aya-** to the root: {bhāvayati} "cultivates" (literally "makes become"), {pūjayati} "honours". After the -aya- the endings are those of {bhavati}.
+
+Neuter nouns ending in a consonant, like {karman} "action" and {manas} "mind", are learnt here form by form, as the text uses them.
+"""
+
+[[lesson.table]]
+title = "present tense of the verbs in this lesson"
+pos = "verb"
+class = "other"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+filter = { tense = "pres", mood = "ind" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["other", "thematic act"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["consonant neut", "a masc", "a neut"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "S-O-V-irr"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "pers-O-V-irr"
+target_order = ["O", "V"]
+english = "{subj:V} {V} {O}."
+slots = [
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "S-L-V-irr"
+target_order = ["S", "L", "V"]
+english = "{S} {V} in {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "L", pos = "noun", features = { case = "loc", number = "$l" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 6 (Perry VIII)
+[[lesson]]
+number = 6
+topic = "present tense, middle voice"
+explain = """
+Many verbs take a second set of endings, the **middle** (*ātmanepada*, "word for oneself"). Some verbs are only middle; for them it simply means "acts", with no special sense:
+
+- {-e} "I", {-ase} "you", {-ate} "he, she, it";
+- {-āmahe} "we", {-adhve} "you (several)", {-ante} "they".
+
+{jāyate} "is born", {vartate} "turns, exists", {manyate} "thinks" are middle verbs of this kind.
+"""
+
+[[lesson.table]]
+title = "present tense, middle"
+pos = "verb"
+class = "thematic mid"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+filter = { tense = "pres", mood = "ind", voice = "mid" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["thematic mid"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc", "a neut", "vowel masc", "consonant neut"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "mid-S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "mid", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "mid-S-L-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} in {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "L", pos = "noun", features = { case = "loc", number = "$l" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "mid", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "mid-S-Abl-V"
+target_order = ["S", "A", "V"]
+english = "{S} {V} from {A}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "A", pos = "noun", features = { case = "abl", number = "$a" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", voice = "mid", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 7 (Perry IX)
+[[lesson]]
+number = 7
+topic = "feminine ā-stems"
+explain = """
+Most feminine nouns end in **-ā**. Their endings differ from the masculine:
+
+- nominative {-ā} / {-āḥ}, accusative {-ām} / {-āḥ};
+- instrumental {-ayā} / {-ābhiḥ};
+- genitive {-āyāḥ} / {-ānām}, locative {-āyām} / {-āsu}.
+
+{vyathā} "pain", {māyā} "illusion" and {kṣamā} "patience" are ā-stems of this text.
+"""
+
+[[lesson.table]]
+title = "ā-stem feminine"
+pos = "noun"
+class = "ā fem"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "gen", "loc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 7
+classes = ["ā fem"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+classes = ["thematic act", "thematic mid", "other"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "fem-S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "fem-S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "fem-S-I-V"
+target_order = ["S", "I", "V"]
+english = "{S} {V} through {I}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "I", pos = "noun", features = { case = "ins", number = "$i" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 8 (Perry XI–XII)
+[[lesson]]
+number = 8
+topic = "feminine i-, ī- and u-stems"
+explain = """
+Feminine nouns in **-i**, **-ī** and **-u** complete the vowel stems. The Bodhicaryāvatāra's central word is one of them: {bodhi} "awakening".
+
+- i-stems: {bodhiḥ}, accusative {bodhim}, genitive {bodheḥ} or {bodhyāḥ}, locative {bodhau} or {bodhyām};
+- ī-stems such as {nadī} "river": {nadī}, {nadīm}, {nadyāḥ}, {nadyām}.
+
+The two endings in the genitive and locative are both correct; the table shows what the text uses.
+"""
+
+[[lesson.table]]
+title = "feminine i-, ī- and u-stems"
+pos = "noun"
+class = "vowel fem"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "abl", "gen", "loc"]
+col_values = ["sg", "pl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+classes = ["vowel fem"]
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+classes = ["thematic act", "thematic mid", "other"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "ifem-S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "ifem-pers-O-V"
+target_order = ["O", "V"]
+english = "{subj:V} {V} {O}."
+slots = [
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "ifem-S-G-V"
+target_order = ["G", "S", "V"]
+english = "{S} of {G} {V}."
+slots = [
+  { name = "G", pos = "noun", features = { case = "gen", number = "$g" } },
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" } },
+]
+
+# ------------------------------------------------------------------ lesson 9 (Perry XIV)
+[[lesson]]
+number = 9
+topic = "imperative: commands, requests and wishes"
+explain = """
+The *imperative* asks or commands. The forms you meet most in the Bodhicaryāvatāra:
+
+- 2nd person singular: the bare stem, {bhava} "be!", {gaccha} "go!";
+- 3rd person: {-atu} / {-antu} "let him, may they": {bhavantu} "may they be";
+- 1st person: {-āni} "let me".
+
+The 3rd person is the language of Śāntideva's dedication of merit in chapter 10: "may all beings be…".
+"""
+
+[[lesson.table]]
+title = "imperative of bhū (forms the text uses)"
+pos = "verb"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+example = "bhū"
+filter = { tense = "pres", mood = "imp" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["thematic act", "thematic mid", "other"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc", "a neut", "ā fem", "vowel masc", "vowel fem", "consonant neut"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "imp-V"
+target_order = ["V"]
+english = "{V}."
+slots = [
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "imp", person = "$p", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "imp-O-V"
+target_order = ["O", "V"]
+english = "{V} {O}!"
+slots = [
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "imp", person = "2nd", number = "sg" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ lesson 10 (optative)
+[[lesson]]
+number = 10
+topic = "optative: what one should do"
+explain = """
+The *optative* says what **should** or **may** happen. It is the voice of advice, and the Bodhicaryāvatāra is a book of advice: after the plain present it is the text's commonest verb form.
+
+On an a-stem it is marked by **-e-**: {bhavet} "may be, would be", {bhaveyuḥ} "they would be", {bhaveyam} "may I be". In the middle: {-eta}, {-eran}.
+
+Śāntideva's rules for practice are mostly in the 3rd person singular: "one should…".
+"""
+
+[[lesson.table]]
+title = "optative of bhū (forms the text uses)"
+pos = "verb"
+rows = "person"
+cols = "number"
+col_values = ["sg", "pl"]
+example = "bhū"
+filter = { tense = "pres", mood = "opt" }
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+classes = ["thematic act", "thematic mid", "other"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+classes = ["a masc", "a neut", "ā fem", "vowel masc", "vowel fem", "consonant neut", "consonant masc"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "opt-S-O-V"
+target_order = ["S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "opt", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "opt-S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "opt", person = "3rd", number = "$n" } },
+]
+
+[[lesson.template]]
+id = "opt-pers-O-V"
+target_order = ["O", "V"]
+english = "{subj:V} {V} {O}."
+slots = [
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "opt", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ lesson 11 (pronouns)
+[[lesson]]
+number = 11
+topic = "personal and demonstrative pronouns"
+explain = """
+Pronouns are the commonest words in the Bodhicaryāvatāra, because Śāntideva reasons with himself: "I", "you", "this", "that".
+
+- {aham} "I", {mām} "me", {mayā} "by me", {mama} or {me} "my"; plural {vayam} "we".
+- {tvam} "you", {tvām}, {tvayā}, {tava} or {te} "your".
+- {saḥ} "he, that (man)", {sā} "she", {tat} "it, that"; plural {te} "they". The same word is "that" before a noun: {saḥ lokaḥ} "that world".
+- {ayam} "this (man)", {idam} "this (thing)".
+
+The short forms {me} and {te} never begin a sentence. A verb with a pronoun subject still carries the person in its ending, so {aham} is added only for emphasis: {aham karomi} "*I* do it".
+
+This lesson goes beyond Perry's lessons I–XIV: the pronouns come here because the text cannot be read without them.
+"""
+
+[[lesson.table]]
+title = "pronoun of the first person"
+pos = "pronoun"
+example = "mad"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "gen"]
+col_values = ["sg", "pl"]
+
+[[lesson.table]]
+title = "tad (he, she, it, that), masculine"
+pos = "pronoun"
+example = "tad"
+rows = "case"
+cols = "number"
+row_values = ["nom", "acc", "ins", "abl", "gen", "loc"]
+col_values = ["sg", "pl"]
+filter = { gender = "masc" }
+
+[[lesson.vocab]]
+pos = "pronoun"
+count = 4
+classes = ["personal pron", "demonstrative pron"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 4
+classes = ["a masc", "a neut", "ā fem", "vowel masc", "vowel fem", "consonant neut", "consonant masc"]
+
+[[lesson.vocab]]
+pos = "particle"
+count = 2
+classes = [""]
+
+[[lesson.template]]
+id = "Pron-O-V"
+target_order = ["P", "O", "V"]
+english = "{P} {V} {O}."
+slots = [
+  { name = "P", pos = "pronoun", features = { case = "nom", person = "$p", number = "$n" } },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "$p", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "S-Pron-V"
+target_order = ["S", "P", "V"]
+english = "{S} {V} {P}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "P", pos = "pronoun", features = { case = "acc", person = "$q", number = "$m" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+[[lesson.template]]
+id = "S-D-O-V"
+target_order = ["D", "S", "O", "V"]
+english = "{S} {V} {O}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "nom", number = "$n" } },
+  { name = "D", pos = "pronoun", features = {}, agree = "S" },
+  { name = "O", pos = "noun", features = { case = "acc", number = "$o" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind", person = "3rd", number = "$n" }, require_meta = { trans = "trans" } },
+]
+
+# ------------------------------------------------------------------ reading
+# Phase one: after each lesson, Bodhicaryāvatāra half-verses the learner can already read.
+# Phase two: three short stages that add reading vocabulary and the participles,
+# absolutives and pronoun forms the text leans on. No graded reader exists for this text,
+# so the stages are ours (no order source).
+[reading]
+known_share = 0.9
+max_glossed = 2
+min_tokens = 3
+max_tokens = 20
+per_lesson = 6
+lesson_words = 3
+url = ""
+
+[[reading.stage]]
+number = 1
+title = "Participles and absolutives"
+new_words = 30
+unlock = ["form=pp", "form=abs", "form=prp"]
+segments = 1
+max_glossed = 2
+known_share = 0.9
+passages = 6
+explain = """
+Half of the Bodhicaryāvatāra's verbs are not finite verbs at all but **participles** and **absolutives**.
+
+- The past participle in {-ta} / {-na} works like an adjective, "done, gone": {kṛta} "done", {gata} "gone". With a noun in the instrumental it means "done by": {mayā kṛtam} "done by me".
+- The absolutive in {-tvā} or {-ya} means "having done": {praṇipatya} "having bowed".
+- The present participle in {-at} / {-māna} means "while doing".
+
+From here, passages may contain these forms. Tap a word to see its grammar.
+"""
+
+[[reading.stage]]
+number = 2
+title = "Relative clauses and gerundives"
+new_words = 40
+unlock = ["form=ptp"]
+segments = 1
+max_glossed = 3
+known_share = 0.88
+passages = 6
+explain = """
+The relative pronoun {yad} "who, which" opens a clause that a form of {tad} answers: {yaḥ… saḥ…} "whoever…, he…". Śāntideva argues this way constantly: "what harms me, that I avoid".
+
+The *gerundive* in {-ya}, {-tavya} or {-anīya} means "to be done, should be done": {vandya} "to be honoured".
+"""
+
+[[reading.stage]]
+number = 3
+title = "Whole verses"
+new_words = 50
+unlock = []
+segments = 2
+max_glossed = 3
+known_share = 0.87
+passages = 6
+explain = """
+A verse (*śloka*) is two half-verses of sixteen syllables each. Passages now span both halves. Read the first half, find its verb or participle, and expect the second half to complete the thought.
+"""
+
+# Glosses in the sense the Bodhicaryāvatāra uses, where Macdonell's first sense differs
+# or is missing. Proposals by the course builder, for scholar review in Saṅgīti.
+[glosses]
+# particles and pronouns
+"na" = "not"
+"tad" = "that"
+"ca" = "and"
+"api" = "also"
+"mad" = "I"
+"tvad" = "you"
+"ka" = "who"
+"eva" = "just"
+"yad" = "which"
+"idam" = "this"
+"etad" = "this"
+"adas" = "that"
+"enad" = "him"
+"sarva" = "all"
+"anya" = "other"
+"para" = "other"
+"apara" = "another"
+"pūrva" = "earlier"
+"sama" = "equal"
+"kaścit" = "someone"
+"iti" = "thus"
+"evam" = "thus"
+"tu" = "but"
+"ced" = "if"
+"yathā" = "as"
+"yadi" = "if"
+"tathā" = "so"
+"vā" = "or"
+"katham" = "how"
+"hi" = "for"
+"tatra" = "there"
+"punar" = "again"
+"atra" = "here"
+"kutas" = "from where"
+"tadā" = "then"
+"yadā" = "when"
+"iva" = "like"
+"tāvat" = "so long"
+"atas" = "hence"
+"atha" = "now"
+"sadā" = "always"
+"adya" = "today"
+"nanu" = "surely"
+"yatas" = "since"
+"tatas" = "then"
+"yatra" = "where"
+"iha" = "here"
+"saha" = "with"
+"vinā" = "without"
+"kadā" = "when"
+"muhur" = "repeatedly"
+"mā" = "do not"
+"kila" = "indeed"
+"anyathā" = "otherwise"
+"svayam" = "oneself"
+"paścāt" = "afterwards"
+"pṛthak" = "separately"
+"adhunā" = "now"
+"mṛṣā" = "falsely"
+"yāvat" = "as long as"
+# nouns
+"citta" = "mind"
+"sattva" = "being"
+"duḥkha" = "suffering"
+"sukha" = "happiness"
+"ātman" = "self"
+"artha" = "purpose"
+"kāya" = "body"
+"loka" = "world"
+"bodhi" = "awakening"
+"kleśa" = "affliction"
+"pāpa" = "wrongdoing"
+"puṇya" = "merit"
+"guṇa" = "good quality"
+"bhaya" = "fear"
+"hetu" = "cause"
+"buddha" = "Buddha"
+"vyathā" = "pain"
+"bhāva" = "existence"
+"manas" = "mind"
+"kāma" = "desire"
+"naraka" = "hell"
+"phala" = "fruit"
+"māna" = "pride"
+"dharma" = "teaching"
+"hita" = "benefit"
+"jina" = "victor"
+"māyā" = "illusion"
+"bala" = "strength"
+"jñāna" = "knowledge"
+"kṣaṇa" = "moment"
+"abhāva" = "non-existence"
+"amedhya" = "filth"
+"doṣa" = "fault"
+"śatru" = "enemy"
+"bodhisattva" = "bodhisattva"
+"nātha" = "protector"
+"pratyaya" = "condition"
+"dveṣa" = "hatred"
+"jana" = "person"
+"kuśala" = "wholesome act"
+"karman" = "action"
+"jagant" = "world"
+"prīti" = "joy"
+"icchā" = "wish"
+"kāla" = "time"
+"rūpa" = "form"
+"mātra" = "measure"
+"bāla" = "fool"
+"lābha" = "gain"
+"parārtha" = "others' welfare"
+"rati" = "delight"
+"ratna" = "jewel"
+"saṃsāra" = "cycle of rebirth"
+"gandha" = "fragrance"
+"kara" = "hand"
+"pūjā" = "worship"
+"sambhava" = "origin"
+"tattva" = "reality"
+"vedanā" = "feeling"
+"abhyāsa" = "practice"
+"avasthā" = "state"
+"gati" = "destiny"
+"kalpa" = "aeon"
+"sampad" = "perfection"
+"satya" = "truth"
+"smṛti" = "mindfulness"
+"tṛṣṇā" = "craving"
+"vastu" = "thing"
+"vaśa" = "control"
+"vicāra" = "investigation"
+"bhava" = "existence"
+"buddhi" = "understanding"
+"durgati" = "bad rebirth"
+"jīvita" = "life"
+"moha" = "delusion"
+"muni" = "sage"
+"māṃsa" = "flesh"
+"mṛtyu" = "death"
+"yatna" = "effort"
+"āgama" = "scripture"
+"śabda" = "sound"
+"śikṣā" = "training"
+"śūnyatā" = "emptiness"
+"sugata" = "Sugata (a buddha)"
+"caryā" = "conduct"
+"kopa" = "anger"
+"kṛpā" = "compassion"
+"nāraka" = "hell-being"
+"parigraha" = "possession"
+"saukhya" = "well-being"
+"saṃvṛti" = "conventional truth"
+"svabhāva" = "intrinsic nature"
+"tathāgata" = "Tathāgata"
+"ākāśa" = "space"
+"āpad" = "misfortune"
+"āśaya" = "intention"
+"śastra" = "weapon"
+"dehin" = "embodied being"
+"dṛṣṭi" = "view"
+"mati" = "thought"
+"stuti" = "praise"
+"trāsa" = "terror"
+"āyus" = "lifespan"
+"śrama" = "toil"
+"kṣamā" = "patience"
+"dāsa" = "servant"
+"kṣaya" = "destruction"
+"prajñā" = "wisdom"
+"prasāda" = "serene faith"
+"cetanā" = "intention"
+"cetas" = "mind"
+"śaraṇa" = "refuge"
+"vrata" = "vow"
+"vyasana" = "calamity"
+"sneha" = "attachment"
+"chanda" = "will"
+"svapna" = "dream"
+"suta" = "son"
+"śoka" = "grief"
+"ādara" = "respect"
+"ākāra" = "aspect"
+"siddhi" = "accomplishment"
+"sāmagrī" = "assemblage of causes"
+"utpāda" = "arising"
+"yaśas" = "fame"
+"nāman" = "name"
+"kārya" = "task"
+"bandhu" = "relative"
+"rakṣā" = "protection"
+"viveka" = "solitude"
+"vyādhi" = "illness"
+"prakṛti" = "nature"
+"sūtra" = "sūtra"
+"vaidya" = "physician"
+"vana" = "forest"
+"guru" = "teacher"
+"deva" = "god"
+"kṣetra" = "field"
+"agra" = "tip"
+# verbs
+"bhāvay" = "cultivate"
+"bhū" = "become"
+"as" = "be"
+"kṛ" = "do"
+"dṛś" = "see"
+"sthā" = "stand"
+"gam" = "go"
+"iṣ" = "wish"
+"jan" = "be born"
+"yā" = "go"
+"jñā" = "know"
+"han" = "kill"
+"prāp" = "obtain"
+"vac" = "say"
+"dā" = "give"
+"grah" = "take"
+"yuj" = "be fit"
+"tyaj" = "give up"
+"rakṣ" = "protect"
+"paś" = "see"
+"labh" = "obtain"
+"pramā" = "measure"
+"vid" = "know"
+"naś" = "perish"
+"pūjay" = "worship"
+"utpad" = "arise"
+"kup" = "be angry"
+"prakup" = "become angry"
+"āgam" = "come"
+"mṛ" = "die"
+"muc" = "release"
+"sidh" = "succeed"
+"īkṣ" = "look"
+"anubhū" = "experience"
+"bhī" = "fear"
+"hā" = "abandon"
+"bhuj" = "enjoy"
+"nihan" = "kill"
+"vad" = "speak"
+"vāray" = "prevent"
+"pat" = "fall"
+"man" = "think"
+"śru" = "hear"
+"bādh" = "harm"
+"bandh" = "bind"
+"sah" = "endure"
+"āyā" = "come"
+"apanī" = "take away"
+"nind" = "blame"
+"jīv" = "live"
+"ram" = "delight"
+"ācar" = "practise"
+"car" = "wander"
+"upasthā" = "attend on"
+"vah" = "carry"
+"śuc" = "grieve"
+"aparādh" = "offend"
+"bhraṃś" = "fall"
+"dah" = "burn"
+"smṛ" = "remember"
+"parityaj" = "abandon"
+"utsṛj" = "give up"
+"ārabh" = "begin"
+"nivṛt" = "turn back"
+"brū" = "say"
+"sev" = "serve"
+"vṛt" = "exist"
+"muh" = "be deluded"
+"spṛś" = "touch"
+"nī" = "lead"
+"i" = "go"
+"śak" = "be able"
+"ji" = "conquer"

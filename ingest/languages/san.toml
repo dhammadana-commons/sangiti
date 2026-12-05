@@ -7,6 +7,15 @@ native_name = "संस्कृतम्"
 icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1em" height="1em" fill="currentColor"><path d="M32 8c-5 6-7.5 12.5-7.5 19S27 39.5 32 45c5-5.5 7.5-11.5 7.5-18S37 14 32 8z"/><path d="M13 20c-.6 7.5 1 14 5 19s9.6 7.6 13 8c-1.6-4.6-4.2-10-8-14.6-3.2-3.9-6.6-7.4-10-12.4z"/><path d="M51 20c.6 7.5-1 14-5 19s-9.6 7.6-13 8c1.6-4.6 4.2-10 8-14.6 3.2-3.9 6.6-7.4 10-12.4z"/><path d="M3 32c2.8 6 7 10.2 12.5 12.6 5.4 2.4 11 2.8 16.5 2.4-4.5-3.4-9.6-6.8-15-9.4C12.6 35.6 8 34 3 32z"/><path d="M61 32c-2.8 6-7 10.2-12.5 12.6-5.4 2.4-11 2.8-16.5 2.4 4.5-3.4 9.6-6.8 15-9.4C51.4 35.6 56 34 61 32z"/><rect x="10" y="50" width="44" height="3.2" rx="1.6"/><rect x="17" y="55.5" width="30" height="3" rx="1.5"/></svg>'
 sort = 4
 
+[[text]]
+id = "dcs:boca"
+title = "Bodhicaryāvatāra"
+subtitle = "Śāntideva's Entering the Way of the Bodhisattva: 10 chapters"
+# Wheel of the Dharma, as for the Pāli texts.
+icon = "☸"
+source = "Digital Corpus of Sanskrit (Oliver Hellwig), CC BY 4.0"
+url = "https://github.com/OliverHellwig/sanskrit"
+
 [input]
 default_mode = "tiles"
 # Teach in Devanāgarī: the app shows target text in the script (from script_keyboard.to_roman)
@@ -204,19 +213,19 @@ before_lesson = 1
 explain = """
 Put the letters, vowel signs and clusters together and you can read Sanskrit words. Read each one syllable by syllable: a consonant (or cluster) with its vowel, the built-in a when there is no sign.
 
-These are words you will meet in the texts. Read the Devanāgarī first, then check yourself against the IAST.
+These are words you will meet in the Bodhicaryāvatāra, among its commonest. Read the Devanāgarī first, then check yourself against the IAST.
 """
 letters = [
-  { glyph = "योग", roman = "yoga", sound = "yo-ga" },
-  { glyph = "कर्म", roman = "karma", sound = "kar-ma" },
-  { glyph = "धर्म", roman = "dharma", sound = "dhar-ma" },
-  { glyph = "ज्ञान", roman = "jñāna", sound = "jñā-na" },
+  { glyph = "बोधि", roman = "bodhi", sound = "bo-dhi" },
   { glyph = "चित्त", roman = "citta", sound = "cit-ta" },
-  { glyph = "पुरुष", roman = "puruṣa", sound = "pu-ru-ṣa" },
-  { glyph = "प्रकृति", roman = "prakṛti", sound = "pra-kṛ-ti" },
-  { glyph = "समाधि", roman = "samādhi", sound = "sa-mā-dhi" },
-  { glyph = "आत्मन्", roman = "ātman", sound = "āt-man: the virāma ends the word in n" },
-  { glyph = "ईश्वर", roman = "īśvara", sound = "īś-va-ra" },
-  { glyph = "दुःख", roman = "duḥkha", sound = "duḥ-kha" },
   { glyph = "सत्त्व", roman = "sattva", sound = "sat-tva" },
+  { glyph = "दुःख", roman = "duḥkha", sound = "duḥ-kha" },
+  { glyph = "सुख", roman = "sukha", sound = "su-kha" },
+  { glyph = "धर्म", roman = "dharma", sound = "dhar-ma" },
+  { glyph = "बुद्ध", roman = "buddha", sound = "bud-dha" },
+  { glyph = "क्लेश", roman = "kleśa", sound = "kle-śa" },
+  { glyph = "पुण्य", roman = "puṇya", sound = "puṇ-ya" },
+  { glyph = "कर्मन्", roman = "karman", sound = "kar-man: the virāma ends the word in n" },
+  { glyph = "आत्मन्", roman = "ātman", sound = "āt-man" },
+  { glyph = "प्रज्ञा", roman = "prajñā", sound = "pra-jñā" },
 ]

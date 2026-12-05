@@ -390,7 +390,7 @@ impl<'a> Generator<'a> {
                 _ => vec![gloss.clone()],
             };
             let rendered = renderings[0].clone();
-            let finite_present = pos == Pos::Verb && want.contains_key("person") && !matches!(want.get("tense").map(String::as_str), Some("imp"));
+            let finite_present = pos == Pos::Verb && want.contains_key("person") && !matches!(want.get("tense").map(String::as_str), Some("imp")) && !matches!(want.get("mood").map(String::as_str), Some("imp"));
             if finite_present {
                 subjects.insert(slot.name.clone(), subject_pronouns(person, plural));
             }
@@ -891,6 +891,7 @@ pub fn describe(f: &Features, inherent: &Features) -> String {
             ("form", "prp") => "present participle".into(),
             ("form", "pp") => "past participle".into(),
             ("form", "ptp") => "future passive participle".into(),
+            ("form", "fpp") => "future participle".into(),
             (_, other) => other.to_string(),
         }
     };

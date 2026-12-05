@@ -1,0 +1,4835 @@
+{
+  "lesson_words": {
+    "1": [
+      {
+        "count": 480.0,
+        "gloss": "that",
+        "headword": "tad",
+        "lemma": "dcs:tad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 295.0,
+        "gloss": "also",
+        "headword": "api",
+        "lemma": "dcs:api",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 152.0,
+        "gloss": "all",
+        "headword": "sarva",
+        "lemma": "dcs:sarva",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "2": [
+      {
+        "count": 290.0,
+        "gloss": "I",
+        "headword": "mad",
+        "lemma": "dcs:mad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 163.0,
+        "gloss": "this",
+        "headword": "idam",
+        "lemma": "dcs:idam",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 190.0,
+        "gloss": "which",
+        "headword": "yad",
+        "lemma": "dcs:yad",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "3": [
+      {
+        "count": 234.0,
+        "gloss": "who",
+        "headword": "ka",
+        "lemma": "dcs:ka",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 161.0,
+        "gloss": "do",
+        "headword": "kṛ",
+        "lemma": "dcs:kṛ",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 160.0,
+        "gloss": "be",
+        "headword": "as",
+        "lemma": "dcs:as",
+        "pos": "verb",
+        "reading": true
+      }
+    ],
+    "4": [
+      {
+        "count": 102.0,
+        "gloss": "self",
+        "headword": "ātman",
+        "lemma": "dcs:ātman",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 83.0,
+        "gloss": "other",
+        "headword": "anya",
+        "lemma": "dcs:anya",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 64.0,
+        "gloss": "this",
+        "headword": "etad",
+        "lemma": "dcs:etad",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "5": [
+      {
+        "count": 47.0,
+        "gloss": "someone",
+        "headword": "kaścit",
+        "lemma": "dcs:kaścit",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 46.0,
+        "gloss": "other",
+        "headword": "para",
+        "lemma": "dcs:para",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 59.0,
+        "gloss": "own",
+        "headword": "sva",
+        "lemma": "dcs:sva",
+        "pos": "adjective",
+        "reading": true
+      }
+    ],
+    "6": [
+      {
+        "count": 38.0,
+        "gloss": "awakening",
+        "headword": "bodhi",
+        "lemma": "dcs:bodhi",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 56.0,
+        "gloss": "how",
+        "headword": "katham",
+        "lemma": "dcs:katham",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 55.0,
+        "gloss": "for",
+        "headword": "hi",
+        "lemma": "dcs:hi",
+        "pos": "particle",
+        "reading": true
+      }
+    ],
+    "7": [
+      {
+        "count": 35.0,
+        "gloss": "be born",
+        "headword": "jan",
+        "lemma": "dcs:jan",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "deed",
+        "headword": "kṛta",
+        "lemma": "dcs:kṛta",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 33.0,
+        "gloss": "one",
+        "headword": "eka",
+        "lemma": "dcs:eka",
+        "pos": "adjective",
+        "reading": true
+      }
+    ],
+    "8": [
+      {
+        "count": 34.0,
+        "gloss": "great",
+        "headword": "mahat",
+        "lemma": "dcs:mahat",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 40.0,
+        "gloss": "you",
+        "headword": "tvad",
+        "lemma": "dcs:tvad",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "victor",
+        "headword": "jina",
+        "lemma": "dcs:jina",
+        "pos": "noun",
+        "reading": true
+      }
+    ],
+    "9": [
+      {
+        "count": 17.0,
+        "gloss": "condition",
+        "headword": "pratyaya",
+        "lemma": "dcs:pratyaya",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 20.0,
+        "gloss": "dear",
+        "headword": "priya",
+        "lemma": "dcs:priya",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 27.0,
+        "gloss": "when",
+        "headword": "yadā",
+        "lemma": "dcs:yadā",
+        "pos": "particle",
+        "reading": true
+      }
+    ],
+    "10": [
+      {
+        "count": 21.0,
+        "gloss": "be fit",
+        "headword": "yuj",
+        "lemma": "dcs:yuj",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 24.0,
+        "gloss": "so long",
+        "headword": "tāvat",
+        "lemma": "dcs:tāvat",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 23.0,
+        "gloss": "abundant",
+        "headword": "bahu",
+        "lemma": "dcs:bahu",
+        "pos": "adjective",
+        "reading": true
+      }
+    ],
+    "11": [
+      {
+        "count": 22.0,
+        "gloss": "always",
+        "headword": "sadā",
+        "lemma": "dcs:sadā",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "today",
+        "headword": "adya",
+        "lemma": "dcs:adya",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 14.0,
+        "gloss": "die",
+        "headword": "mṛ",
+        "lemma": "dcs:mṛ",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  "extracts": [
+    {
+      "id": "san-bodhicaryavatara-r1-l5-boca:6.78",
+      "phase": 1,
+      "unit": 5,
+      "position": 1,
+      "segments": [
+        "boca:6.78"
+      ],
+      "citation": "boca:6.78",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Tasya",
+          "form": "tasya",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "sukham",
+          "form": "sukham",
+          "status": "known",
+          "lemma": "dcs:sukha",
+          "headword": "sukha",
+          "gloss": "happiness",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        },
+        {
+          "text": "evam",
+          "form": "evam",
+          "status": "known",
+          "lemma": "dcs:evam",
+          "headword": "evam",
+          "gloss": "thus"
+        },
+        {
+          "text": "te",
+          "form": "te",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "idam",
+          "form": "idam",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "yadi",
+          "form": "yadi",
+          "status": "known",
+          "lemma": "dcs:yadi",
+          "headword": "yadi",
+          "gloss": "if",
+          "new": true
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "priyam",
+          "form": "priyam",
+          "status": "gloss",
+          "lemma": "dcs:priya",
+          "headword": "priya",
+          "gloss": "dear",
+          "grammar": "nominative singular neuter"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l5-boca:8.101.2",
+      "phase": 1,
+      "unit": 5,
+      "position": 2,
+      "segments": [
+        "boca:8.101.2"
+      ],
+      "citation": "boca:8.101.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Yasya",
+          "form": "yasya",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "saḥ",
+          "form": "saḥ",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "asti",
+          "form": "asti",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "asmāt",
+          "form": "asmāt",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "ablative singular masculine"
+        },
+        {
+          "text": "kasya",
+          "form": "kasya",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "tat",
+          "form": "tat",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "svam",
+          "form": "svam",
+          "status": "known",
+          "lemma": "dcs:sva",
+          "headword": "sva",
+          "gloss": "own",
+          "grammar": "nominative singular neuter",
+          "new": true
+        },
+        {
+          "text": "bhaviṣyati",
+          "form": "bhaviṣyati",
+          "status": "gloss",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular future indicative"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l5-boca:8.183.2",
+      "phase": 1,
+      "unit": 5,
+      "position": 3,
+      "segments": [
+        "boca:8.183.2"
+      ],
+      "citation": "boca:8.183.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Sarve",
+          "form": "sarve",
+          "status": "known",
+          "lemma": "dcs:sarva",
+          "headword": "sarva",
+          "gloss": "all",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "sva",
+          "form": "sva",
+          "status": "known",
+          "lemma": "dcs:sva",
+          "headword": "sva",
+          "gloss": "own",
+          "new": true
+        },
+        {
+          "text": "kāyam",
+          "form": "kāyam",
+          "status": "known",
+          "lemma": "dcs:kāya",
+          "headword": "kāya",
+          "gloss": "body",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "icchanti",
+          "form": "icchanti",
+          "status": "known",
+          "lemma": "dcs:iṣ",
+          "headword": "iṣ",
+          "gloss": "wish",
+          "grammar": "3rd person plural present indicative active"
+        },
+        {
+          "text": "te",
+          "form": "te",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "kasmāt",
+          "form": "kasmāt",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "ablative singular neuter"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "me",
+          "form": "me",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "priyāḥ",
+          "form": "priyāḥ",
+          "status": "gloss",
+          "lemma": "dcs:priya",
+          "headword": "priya",
+          "gloss": "dear",
+          "grammar": "nominative plural masculine"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l6-boca:6.83",
+      "phase": 1,
+      "unit": 6,
+      "position": 1,
+      "segments": [
+        "boca:6.83"
+      ],
+      "citation": "boca:6.83",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Saḥ",
+          "form": "saḥ",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "kim",
+          "form": "kim",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "icchati",
+          "form": "icchati",
+          "status": "known",
+          "lemma": "dcs:iṣ",
+          "headword": "iṣ",
+          "gloss": "wish",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "sattvānām",
+          "form": "sattvānām",
+          "status": "known",
+          "lemma": "dcs:sattva",
+          "headword": "sattva",
+          "gloss": "being",
+          "grammar": "genitive plural"
+        },
+        {
+          "text": "yaḥ",
+          "form": "yaḥ",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "teṣām",
+          "form": "teṣām",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "genitive plural masculine"
+        },
+        {
+          "text": "bodhim",
+          "form": "bodhim",
+          "status": "known",
+          "lemma": "dcs:bodhi",
+          "headword": "bodhi",
+          "gloss": "awakening",
+          "grammar": "accusative singular",
+          "new": true
+        },
+        {
+          "text": "icchati",
+          "form": "icchati",
+          "status": "known",
+          "lemma": "dcs:iṣ",
+          "headword": "iṣ",
+          "gloss": "wish",
+          "grammar": "3rd person singular present indicative active"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l8-boca:2.8",
+      "phase": 1,
+      "unit": 8,
+      "position": 1,
+      "segments": [
+        "boca:2.8"
+      ],
+      "citation": "boca:2.8",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Dadāmi",
+          "form": "dadāmi",
+          "status": "known",
+          "lemma": "dcs:dā",
+          "headword": "dā",
+          "gloss": "give",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "ātmānam",
+          "form": "ātmānam",
+          "status": "known",
+          "lemma": "dcs:ātman",
+          "headword": "ātman",
+          "gloss": "self",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "jinebhyaḥ",
+          "form": "jinebhyaḥ",
+          "status": "known",
+          "lemma": "dcs:jina",
+          "headword": "jina",
+          "gloss": "victor",
+          "grammar": "ablative plural",
+          "new": true
+        },
+        {
+          "text": "sarveṇa",
+          "form": "sarveṇa",
+          "status": "known",
+          "lemma": "dcs:sarva",
+          "headword": "sarva",
+          "gloss": "all",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "sarvam",
+          "form": "sarvam",
+          "status": "known",
+          "lemma": "dcs:sarva",
+          "headword": "sarva",
+          "gloss": "all",
+          "grammar": "accusative singular masculine"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "tad",
+          "form": "tad",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that"
+        },
+        {
+          "text": "ātmajebhyaḥ",
+          "form": "ātmajebhyaḥ",
+          "status": "gloss",
+          "lemma": "dcs:ātmaja",
+          "headword": "ātmaja",
+          "grammar": "ablative plural"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l9-boca:9.153",
+      "phase": 1,
+      "unit": 9,
+      "position": 1,
+      "segments": [
+        "boca:9.153"
+      ],
+      "citation": "boca:9.153",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Kutas",
+          "form": "kutas",
+          "status": "known",
+          "lemma": "dcs:kutas",
+          "headword": "kutas",
+          "gloss": "from where",
+          "new": true
+        },
+        {
+          "text": "sukham",
+          "form": "sukham",
+          "status": "known",
+          "lemma": "dcs:sukha",
+          "headword": "sukha",
+          "gloss": "happiness",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dcs:vā",
+          "headword": "vā",
+          "gloss": "or"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dcs:vā",
+          "headword": "vā",
+          "gloss": "or"
+        },
+        {
+          "text": "kim",
+          "form": "kim",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "priyam",
+          "form": "priyam",
+          "status": "known",
+          "lemma": "dcs:priya",
+          "headword": "priya",
+          "gloss": "dear",
+          "grammar": "nominative singular neuter",
+          "new": true
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dcs:vā",
+          "headword": "vā",
+          "gloss": "or"
+        },
+        {
+          "text": "kim",
+          "form": "kim",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "apriyam",
+          "form": "apriyam",
+          "status": "gloss",
+          "lemma": "dcs:apriya",
+          "headword": "apriya",
+          "gloss": "displeasing",
+          "grammar": "nominative singular neuter"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l9-boca:8.96",
+      "phase": 1,
+      "unit": 9,
+      "position": 2,
+      "segments": [
+        "boca:8.96"
+      ],
+      "citation": "boca:8.96",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Yadā",
+          "form": "yadā",
+          "status": "known",
+          "lemma": "dcs:yadā",
+          "headword": "yadā",
+          "gloss": "when",
+          "new": true
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "pareṣām",
+          "form": "pareṣām",
+          "status": "known",
+          "lemma": "dcs:para",
+          "headword": "para",
+          "gloss": "other",
+          "grammar": "genitive plural masculine"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "bhayam",
+          "form": "bhayam",
+          "status": "known",
+          "lemma": "dcs:bhaya",
+          "headword": "bhaya",
+          "gloss": "fear",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "priyam",
+          "form": "priyam",
+          "status": "known",
+          "lemma": "dcs:priya",
+          "headword": "priya",
+          "gloss": "dear",
+          "grammar": "nominative singular neuter",
+          "new": true
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l9-boca:9.138",
+      "phase": 1,
+      "unit": 9,
+      "position": 3,
+      "segments": [
+        "boca:9.138"
+      ],
+      "citation": "boca:9.138",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Lokasya",
+          "form": "lokasya",
+          "status": "known",
+          "lemma": "dcs:loka",
+          "headword": "loka",
+          "gloss": "world",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "tad",
+          "form": "tad",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that"
+        },
+        {
+          "text": "jñānam",
+          "form": "jñānam",
+          "status": "known",
+          "lemma": "dcs:jñāna",
+          "headword": "jñāna",
+          "gloss": "knowledge",
+          "grammar": "accusative singular",
+          "new": true
+        },
+        {
+          "text": "asti",
+          "form": "asti",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "kasmāt",
+          "form": "kasmāt",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "ablative singular neuter"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "paśyati",
+          "form": "paśyati",
+          "status": "known",
+          "lemma": "dcs:dṛś",
+          "headword": "dṛś",
+          "gloss": "see",
+          "grammar": "3rd person singular present indicative active"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l10-boca:8.149",
+      "phase": 1,
+      "unit": 10,
+      "position": 1,
+      "segments": [
+        "boca:8.149"
+      ],
+      "citation": "boca:8.149",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "doṣāḥ",
+          "form": "doṣāḥ",
+          "status": "known",
+          "lemma": "dcs:doṣa",
+          "headword": "doṣa",
+          "gloss": "fault",
+          "grammar": "nominative plural",
+          "new": true
+        },
+        {
+          "text": "syāt",
+          "form": "syāt",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "pūjā",
+          "form": "pūjā",
+          "status": "known",
+          "lemma": "dcs:pūjā",
+          "headword": "pūjā",
+          "gloss": "worship",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "asya",
+          "form": "asya",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "naḥ",
+          "form": "naḥ",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive plural"
+        },
+        {
+          "text": "bhavet",
+          "form": "bhavet",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present optative"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l10-boca:4.14",
+      "phase": 1,
+      "unit": 10,
+      "position": 2,
+      "segments": [
+        "boca:4.14"
+      ],
+      "citation": "boca:4.14",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Adya",
+          "form": "adya",
+          "status": "gloss",
+          "lemma": "dcs:adya",
+          "headword": "adya",
+          "gloss": "today"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "ced",
+          "form": "ced",
+          "status": "known",
+          "lemma": "dcs:ced",
+          "headword": "ced",
+          "gloss": "if"
+        },
+        {
+          "text": "tathā",
+          "form": "tathā",
+          "status": "known",
+          "lemma": "dcs:tathā",
+          "headword": "tathā",
+          "gloss": "so"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "syām",
+          "form": "syām",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "1st person singular present optative"
+        },
+        {
+          "text": "yathā",
+          "form": "yathā",
+          "status": "known",
+          "lemma": "dcs:yathā",
+          "headword": "yathā",
+          "gloss": "as"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "punar",
+          "form": "punar",
+          "status": "known",
+          "lemma": "dcs:punar",
+          "headword": "punar",
+          "gloss": "again"
+        },
+        {
+          "text": "punar",
+          "form": "punar",
+          "status": "known",
+          "lemma": "dcs:punar",
+          "headword": "punar",
+          "gloss": "again"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l10-boca:7.72.2",
+      "phase": 1,
+      "unit": 10,
+      "position": 3,
+      "segments": [
+        "boca:7.72.2"
+      ],
+      "citation": "boca:7.72.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Katham",
+          "form": "katham",
+          "status": "known",
+          "lemma": "dcs:katham",
+          "headword": "katham",
+          "gloss": "how"
+        },
+        {
+          "text": "karomi",
+          "form": "karomi",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "yena",
+          "form": "yena",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "instrumental singular neuter"
+        },
+        {
+          "text": "idam",
+          "form": "idam",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "punar",
+          "form": "punar",
+          "status": "known",
+          "lemma": "dcs:punar",
+          "headword": "punar",
+          "gloss": "again"
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "bhavet",
+          "form": "bhavet",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l10-boca:6.34.2",
+      "phase": 1,
+      "unit": 10,
+      "position": 4,
+      "segments": [
+        "boca:6.34.2"
+      ],
+      "citation": "boca:6.34.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "bhavet",
+          "form": "bhavet",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "kasyacid",
+          "form": "kasyacid",
+          "status": "known",
+          "lemma": "dcs:kaścit",
+          "headword": "kaścit",
+          "gloss": "someone",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "kaścid",
+          "form": "kaścid",
+          "status": "known",
+          "lemma": "dcs:kaścit",
+          "headword": "kaścit",
+          "gloss": "someone",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "icchati",
+          "form": "icchati",
+          "status": "known",
+          "lemma": "dcs:iṣ",
+          "headword": "iṣ",
+          "gloss": "wish",
+          "grammar": "3rd person singular present indicative active"
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r1-l10-boca:8.164.2",
+      "phase": 1,
+      "unit": 10,
+      "position": 5,
+      "segments": [
+        "boca:8.164.2"
+      ],
+      "citation": "boca:8.164.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Yathā",
+          "form": "yathā",
+          "status": "known",
+          "lemma": "dcs:yathā",
+          "headword": "yathā",
+          "gloss": "as"
+        },
+        {
+          "text": "kaścid",
+          "form": "kaścid",
+          "status": "known",
+          "lemma": "dcs:kaścit",
+          "headword": "kaścit",
+          "gloss": "someone",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "jānīyāt",
+          "form": "jānīyāt",
+          "status": "known",
+          "lemma": "dcs:jñā",
+          "headword": "jñā",
+          "gloss": "know",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "guṇam",
+          "form": "guṇam",
+          "status": "known",
+          "lemma": "dcs:guṇa",
+          "headword": "guṇa",
+          "gloss": "good quality",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "asya",
+          "form": "asya",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "tathā",
+          "form": "tathā",
+          "status": "known",
+          "lemma": "dcs:tathā",
+          "headword": "tathā",
+          "gloss": "so"
+        },
+        {
+          "text": "kuru",
+          "form": "kuru",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "2nd person singular present imperative"
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:6.83.2",
+      "phase": 2,
+      "unit": 1,
+      "position": 1,
+      "segments": [
+        "boca:6.83.2"
+      ],
+      "citation": "boca:6.83.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Bodhi",
+          "form": "bodhi",
+          "status": "known",
+          "lemma": "dcs:bodhi",
+          "headword": "bodhi",
+          "gloss": "awakening",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "cittam",
+          "form": "cittam",
+          "status": "known",
+          "lemma": "dcs:citta",
+          "headword": "citta",
+          "gloss": "mind",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "kutas",
+          "form": "kutas",
+          "status": "known",
+          "lemma": "dcs:kutas",
+          "headword": "kutas",
+          "gloss": "from where"
+        },
+        {
+          "text": "tasya",
+          "form": "tasya",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "yaḥ",
+          "form": "yaḥ",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "anya",
+          "form": "anya",
+          "status": "known",
+          "lemma": "dcs:anya",
+          "headword": "anya",
+          "gloss": "other"
+        },
+        {
+          "text": "sampadi",
+          "form": "sampadi",
+          "status": "known",
+          "lemma": "dcs:sampad",
+          "headword": "sampad",
+          "gloss": "perfection",
+          "grammar": "locative singular",
+          "new": true
+        },
+        {
+          "text": "kupyati",
+          "form": "kupyati",
+          "status": "known",
+          "lemma": "dcs:kup",
+          "headword": "kup",
+          "gloss": "be angry",
+          "grammar": "3rd person singular present indicative active",
+          "new": true
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:7.73.2",
+      "phase": 2,
+      "unit": 1,
+      "position": 2,
+      "segments": [
+        "boca:7.73.2"
+      ],
+      "citation": "boca:7.73.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Katham",
+          "form": "katham",
+          "status": "known",
+          "lemma": "dcs:katham",
+          "headword": "katham",
+          "gloss": "how"
+        },
+        {
+          "text": "nāma",
+          "form": "nāma",
+          "status": "known",
+          "lemma": "dcs:nāman",
+          "headword": "nāman",
+          "gloss": "name",
+          "new": true
+        },
+        {
+          "text": "āsu",
+          "form": "āsu",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "locative plural feminine"
+        },
+        {
+          "text": "avasthāsu",
+          "form": "avasthāsu",
+          "status": "known",
+          "lemma": "dcs:avasthā",
+          "headword": "avasthā",
+          "gloss": "state",
+          "grammar": "locative plural"
+        },
+        {
+          "text": "smṛti",
+          "form": "smṛti",
+          "status": "known",
+          "lemma": "dcs:smṛti",
+          "headword": "smṛti",
+          "gloss": "mindfulness"
+        },
+        {
+          "text": "abhyāsaḥ",
+          "form": "abhyāsaḥ",
+          "status": "known",
+          "lemma": "dcs:abhyāsa",
+          "headword": "abhyāsa",
+          "gloss": "practice",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "bhavet",
+          "form": "bhavet",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:9.102",
+      "phase": 2,
+      "unit": 1,
+      "position": 3,
+      "segments": [
+        "boca:9.102"
+      ],
+      "citation": "boca:9.102",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "asti",
+          "form": "asti",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "_",
+          "status": "none"
+        },
+        {
+          "text": "kaścid",
+          "form": "kaścid",
+          "status": "known",
+          "lemma": "dcs:kaścit",
+          "headword": "kaścit",
+          "gloss": "someone",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "vedanā",
+          "form": "vedanā",
+          "status": "known",
+          "lemma": "dcs:vedanā",
+          "headword": "vedanā",
+          "gloss": "feeling",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "atas",
+          "form": "atas",
+          "status": "known",
+          "lemma": "dcs:atas",
+          "headword": "atas",
+          "gloss": "hence",
+          "new": true
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "tattvāt",
+          "form": "tattvāt",
+          "status": "known",
+          "lemma": "dcs:tattva",
+          "headword": "tattva",
+          "gloss": "reality",
+          "grammar": "ablative singular",
+          "new": true
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:6.74.2",
+      "phase": 2,
+      "unit": 1,
+      "position": 4,
+      "segments": [
+        "boca:6.74.2"
+      ],
+      "citation": "boca:6.74.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Kāritaḥ",
+          "form": "kāritaḥ",
+          "status": "gloss",
+          "lemma": "dcs:kāray",
+          "headword": "kāray",
+          "grammar": "nominative singular masculine past participle"
+        },
+        {
+          "text": "asmi",
+          "form": "asmi",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "ātmā",
+          "form": "ātmā",
+          "status": "known",
+          "lemma": "dcs:ātman",
+          "headword": "ātman",
+          "gloss": "self",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "arthaḥ",
+          "form": "arthaḥ",
+          "status": "known",
+          "lemma": "dcs:artha",
+          "headword": "artha",
+          "gloss": "purpose",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "parārthaḥ",
+          "form": "parārthaḥ",
+          "status": "known",
+          "lemma": "dcs:parārtha",
+          "headword": "parārtha",
+          "gloss": "others' welfare",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "vā",
+          "form": "vā",
+          "status": "known",
+          "lemma": "dcs:vā",
+          "headword": "vā",
+          "gloss": "or"
+        },
+        {
+          "text": "kṛtaḥ",
+          "form": "kṛtaḥ",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "nominative singular masculine past participle"
+        },
+        {
+          "text": "mayā",
+          "form": "mayā",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person instrumental singular"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:8.99",
+      "phase": 2,
+      "unit": 1,
+      "position": 5,
+      "segments": [
+        "boca:8.99"
+      ],
+      "citation": "boca:8.99",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Yadi",
+          "form": "yadi",
+          "status": "known",
+          "lemma": "dcs:yadi",
+          "headword": "yadi",
+          "gloss": "if"
+        },
+        {
+          "text": "yasya",
+          "form": "yasya",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "yad",
+          "form": "yad",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "rakṣyam",
+          "form": "rakṣyam",
+          "status": "gloss",
+          "lemma": "dcs:rakṣay",
+          "headword": "rakṣay",
+          "grammar": "nominative singular neuter future passive participle"
+        },
+        {
+          "text": "tasya",
+          "form": "tasya",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "tat",
+          "form": "tat",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "matam",
+          "form": "matam",
+          "status": "known",
+          "lemma": "dcs:man",
+          "headword": "man",
+          "gloss": "think",
+          "grammar": "nominative singular neuter past participle",
+          "new": true
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s1-boca:8.143.2",
+      "phase": 2,
+      "unit": 1,
+      "position": 6,
+      "segments": [
+        "boca:8.143.2"
+      ],
+      "citation": "boca:8.143.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Santi",
+          "form": "santi",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person plural present indicative active"
+        },
+        {
+          "text": "te",
+          "form": "te",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "yeṣu",
+          "form": "yeṣu",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "locative plural neuter"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "nīcaḥ",
+          "form": "nīcaḥ",
+          "status": "gloss",
+          "lemma": "dcs:nīca",
+          "headword": "nīca",
+          "gloss": "low",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "santi",
+          "form": "santi",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person plural present indicative active"
+        },
+        {
+          "text": "te",
+          "form": "te",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "yeṣu",
+          "form": "yeṣu",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "locative plural neuter"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "varaḥ",
+          "form": "varaḥ",
+          "status": "known",
+          "lemma": "dcs:vara",
+          "headword": "vara",
+          "gloss": "best",
+          "grammar": "nominative singular masculine",
+          "new": true
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:8.181.2",
+      "phase": 2,
+      "unit": 2,
+      "position": 1,
+      "segments": [
+        "boca:8.181.2"
+      ],
+      "citation": "boca:8.181.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "snehaḥ",
+          "form": "snehaḥ",
+          "status": "known",
+          "lemma": "dcs:sneha",
+          "headword": "sneha",
+          "gloss": "attachment",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "dveṣaḥ",
+          "form": "dveṣaḥ",
+          "status": "known",
+          "lemma": "dcs:dveṣa",
+          "headword": "dveṣa",
+          "gloss": "hatred",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "tasmāt",
+          "form": "tasmāt",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "ablative singular neuter"
+        },
+        {
+          "text": "sneham",
+          "form": "sneham",
+          "status": "known",
+          "lemma": "dcs:sneha",
+          "headword": "sneha",
+          "gloss": "attachment",
+          "grammar": "accusative singular",
+          "new": true
+        },
+        {
+          "text": "karomi",
+          "form": "karomi",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "kim",
+          "form": "kim",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "accusative singular neuter"
+        }
+      ],
+      "tokens": 10,
+      "known": 10,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:2.38",
+      "phase": 2,
+      "unit": 2,
+      "position": 2,
+      "segments": [
+        "boca:2.38"
+      ],
+      "citation": "boca:2.38",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Iha",
+          "form": "iha",
+          "status": "known",
+          "lemma": "dcs:iha",
+          "headword": "iha",
+          "gloss": "here",
+          "new": true
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "tiṣṭhataḥ",
+          "form": "tiṣṭhataḥ",
+          "status": "known",
+          "lemma": "dcs:sthā",
+          "headword": "sthā",
+          "gloss": "stand",
+          "grammar": "3rd person dual present indicative active"
+        },
+        {
+          "text": "tāvat",
+          "form": "tāvat",
+          "status": "known",
+          "lemma": "dcs:tāvat",
+          "headword": "tāvat",
+          "gloss": "so long"
+        },
+        {
+          "text": "gatāḥ",
+          "form": "gatāḥ",
+          "status": "known",
+          "lemma": "dcs:gam",
+          "headword": "gam",
+          "gloss": "go",
+          "grammar": "nominative plural masculine past participle"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "eke",
+          "form": "eke",
+          "status": "known",
+          "lemma": "dcs:eka",
+          "headword": "eka",
+          "gloss": "one",
+          "grammar": "nominative plural masculine"
+        },
+        {
+          "text": "priya",
+          "form": "priya",
+          "status": "known",
+          "lemma": "dcs:priya",
+          "headword": "priya",
+          "gloss": "dear"
+        },
+        {
+          "text": "apriyāḥ",
+          "form": "apriyāḥ",
+          "status": "known",
+          "lemma": "dcs:apriya",
+          "headword": "apriya",
+          "gloss": "displeasing",
+          "grammar": "nominative plural masculine",
+          "new": true
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:8.153",
+      "phase": 2,
+      "unit": 2,
+      "position": 3,
+      "segments": [
+        "boca:8.153"
+      ],
+      "citation": "boca:8.153",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Yadi",
+          "form": "yadi",
+          "status": "known",
+          "lemma": "dcs:yadi",
+          "headword": "yadi",
+          "gloss": "if"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "asya",
+          "form": "asya",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "bhavet",
+          "form": "bhavet",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "lābhaḥ",
+          "form": "lābhaḥ",
+          "status": "known",
+          "lemma": "dcs:lābha",
+          "headword": "lābha",
+          "gloss": "gain",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "grāhyaḥ",
+          "form": "grāhyaḥ",
+          "status": "known",
+          "lemma": "dcs:grah",
+          "headword": "grah",
+          "gloss": "take",
+          "grammar": "nominative singular masculine future passive participle"
+        },
+        {
+          "text": "asmābhiḥ",
+          "form": "asmābhiḥ",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person instrumental plural"
+        },
+        {
+          "text": "asau",
+          "form": "asau",
+          "status": "known",
+          "lemma": "dcs:adas",
+          "headword": "adas",
+          "gloss": "that",
+          "grammar": "nominative singular masculine",
+          "new": true
+        },
+        {
+          "text": "balāt",
+          "form": "balāt",
+          "status": "known",
+          "lemma": "dcs:bala",
+          "headword": "bala",
+          "gloss": "strength",
+          "grammar": "ablative singular"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:6.103",
+      "phase": 2,
+      "unit": 2,
+      "position": 4,
+      "segments": [
+        "boca:6.103"
+      ],
+      "citation": "boca:6.103",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Atha",
+          "form": "atha",
+          "status": "known",
+          "lemma": "dcs:atha",
+          "headword": "atha",
+          "gloss": "now"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "ātma",
+          "form": "ātma",
+          "status": "known",
+          "lemma": "dcs:ātman",
+          "headword": "ātman",
+          "gloss": "self"
+        },
+        {
+          "text": "doṣeṇa",
+          "form": "doṣeṇa",
+          "status": "known",
+          "lemma": "dcs:doṣa",
+          "headword": "doṣa",
+          "gloss": "fault",
+          "grammar": "instrumental singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "karomi",
+          "form": "karomi",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "kṣamām",
+          "form": "kṣamām",
+          "status": "known",
+          "lemma": "dcs:kṣamā",
+          "headword": "kṣamā",
+          "gloss": "patience",
+          "grammar": "accusative singular",
+          "new": true
+        },
+        {
+          "text": "iha",
+          "form": "iha",
+          "status": "known",
+          "lemma": "dcs:iha",
+          "headword": "iha",
+          "gloss": "here",
+          "new": true
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:2.22.2",
+      "phase": 2,
+      "unit": 2,
+      "position": 5,
+      "segments": [
+        "boca:2.22.2"
+      ],
+      "citation": "boca:2.22.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Tathā",
+          "form": "tathā",
+          "status": "known",
+          "lemma": "dcs:tathā",
+          "headword": "tathā",
+          "gloss": "so"
+        },
+        {
+          "text": "tathāgatān",
+          "form": "tathāgatān",
+          "status": "known",
+          "lemma": "dcs:tathāgata",
+          "headword": "tathāgata",
+          "gloss": "Tathāgata",
+          "grammar": "accusative plural",
+          "new": true
+        },
+        {
+          "text": "nāthān",
+          "form": "nāthān",
+          "status": "known",
+          "lemma": "dcs:nātha",
+          "headword": "nātha",
+          "gloss": "protector",
+          "grammar": "accusative plural"
+        },
+        {
+          "text": "sa",
+          "form": "sa",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "putrān",
+          "form": "putrān",
+          "status": "known",
+          "lemma": "dcs:putra",
+          "headword": "putra",
+          "gloss": "son",
+          "grammar": "accusative plural",
+          "new": true
+        },
+        {
+          "text": "pūjayāmi",
+          "form": "pūjayāmi",
+          "status": "known",
+          "lemma": "dcs:pūjay",
+          "headword": "pūjay",
+          "gloss": "worship",
+          "grammar": "1st person singular present indicative active"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s2-boca:4.23",
+      "phase": 2,
+      "unit": 2,
+      "position": 6,
+      "segments": [
+        "boca:4.23"
+      ],
+      "citation": "boca:4.23",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "atas",
+          "form": "atas",
+          "status": "known",
+          "lemma": "dcs:atas",
+          "headword": "atas",
+          "gloss": "hence"
+        },
+        {
+          "text": "parā",
+          "form": "parā",
+          "status": "known",
+          "lemma": "dcs:para",
+          "headword": "para",
+          "gloss": "other",
+          "grammar": "nominative singular feminine"
+        },
+        {
+          "text": "vañcanā",
+          "form": "vañcanā",
+          "status": "gloss",
+          "lemma": "dcs:vañcana",
+          "headword": "vañcana",
+          "gloss": "cheating",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "asti",
+          "form": "asti",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "mohaḥ",
+          "form": "mohaḥ",
+          "status": "known",
+          "lemma": "dcs:moha",
+          "headword": "moha",
+          "gloss": "delusion",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "asti",
+          "form": "asti",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "atas",
+          "form": "atas",
+          "status": "known",
+          "lemma": "dcs:atas",
+          "headword": "atas",
+          "gloss": "hence"
+        },
+        {
+          "text": "paraḥ",
+          "form": "paraḥ",
+          "status": "known",
+          "lemma": "dcs:para",
+          "headword": "para",
+          "gloss": "other",
+          "grammar": "nominative singular masculine"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:6.56",
+      "phase": 2,
+      "unit": 3,
+      "position": 1,
+      "segments": [
+        "boca:6.56",
+        "boca:6.56.2"
+      ],
+      "citation": "boca:6.56–6.56.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Varam",
+          "form": "varam",
+          "status": "known",
+          "lemma": "dcs:vara",
+          "headword": "vara",
+          "gloss": "best",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "adya",
+          "form": "adya",
+          "status": "known",
+          "lemma": "dcs:adya",
+          "headword": "adya",
+          "gloss": "today"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        },
+        {
+          "text": "mṛtyuḥ",
+          "form": "mṛtyuḥ",
+          "status": "known",
+          "lemma": "dcs:mṛtyu",
+          "headword": "mṛtyu",
+          "gloss": "death",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "mithyā",
+          "form": "mithyā",
+          "status": "known",
+          "lemma": "dcs:mithyā",
+          "headword": "mithyā",
+          "gloss": "wrongly",
+          "new": true
+        },
+        {
+          "text": "jīvitam",
+          "form": "jīvitam",
+          "status": "known",
+          "lemma": "dcs:jīvita",
+          "headword": "jīvita",
+          "gloss": "life",
+          "grammar": "accusative singular",
+          "new": true
+        },
+        {
+          "text": "ciram",
+          "form": "ciram",
+          "status": "known",
+          "lemma": "dcs:cira",
+          "headword": "cira",
+          "gloss": "long",
+          "grammar": "nominative singular neuter",
+          "new": true
+        },
+        {
+          "text": "yasmāt",
+          "form": "yasmāt",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "ablative singular masculine"
+        },
+        {
+          "text": "ciram",
+          "form": "ciram",
+          "status": "known",
+          "lemma": "dcs:cira",
+          "headword": "cira",
+          "gloss": "long",
+          "grammar": "nominative singular neuter",
+          "new": true
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "sthitvā",
+          "form": "sthitvā",
+          "status": "known",
+          "lemma": "dcs:sthā",
+          "headword": "sthā",
+          "gloss": "stand",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "mṛtyu",
+          "form": "mṛtyu",
+          "status": "known",
+          "lemma": "dcs:mṛtyu",
+          "headword": "mṛtyu",
+          "gloss": "death"
+        },
+        {
+          "text": "duḥkham",
+          "form": "duḥkham",
+          "status": "known",
+          "lemma": "dcs:duḥkha",
+          "headword": "duḥkha",
+          "gloss": "suffering",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "tadā",
+          "form": "tadā",
+          "status": "known",
+          "lemma": "dcs:tadā",
+          "headword": "tadā",
+          "gloss": "then"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "mama",
+          "form": "mama",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person genitive singular"
+        }
+      ],
+      "tokens": 18,
+      "known": 18,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:9.113.2",
+      "phase": 2,
+      "unit": 3,
+      "position": 2,
+      "segments": [
+        "boca:9.113.2",
+        "boca:9.114"
+      ],
+      "citation": "boca:9.113.2–9.114",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Atha",
+          "form": "atha",
+          "status": "known",
+          "lemma": "dcs:atha",
+          "headword": "atha",
+          "gloss": "now"
+        },
+        {
+          "text": "anyonya",
+          "form": "anyonya",
+          "status": "known",
+          "lemma": "dcs:anyonya",
+          "headword": "anyonya",
+          "gloss": "one another",
+          "new": true
+        },
+        {
+          "text": "vaśāt",
+          "form": "vaśāt",
+          "status": "known",
+          "lemma": "dcs:vaśa",
+          "headword": "vaśa",
+          "gloss": "control",
+          "grammar": "ablative singular"
+        },
+        {
+          "text": "sattvam",
+          "form": "sattvam",
+          "status": "known",
+          "lemma": "dcs:sattva",
+          "headword": "sattva",
+          "gloss": "being",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "abhāvaḥ",
+          "form": "abhāvaḥ",
+          "status": "known",
+          "lemma": "dcs:abhāva",
+          "headword": "abhāva",
+          "gloss": "non-existence",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "syāt",
+          "form": "syāt",
+          "status": "known",
+          "lemma": "dcs:as",
+          "headword": "as",
+          "gloss": "be",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "dvayoḥ",
+          "form": "dvayoḥ",
+          "status": "gloss",
+          "lemma": "dcs:dvi",
+          "headword": "dvi",
+          "gloss": "two",
+          "grammar": "genitive dual masculine"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "pitā",
+          "form": "pitā",
+          "status": "known",
+          "lemma": "dcs:pitṛ",
+          "headword": "pitṛ",
+          "gloss": "father",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "ced",
+          "form": "ced",
+          "status": "known",
+          "lemma": "dcs:ced",
+          "headword": "ced",
+          "gloss": "if"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "vinā",
+          "form": "vinā",
+          "status": "known",
+          "lemma": "dcs:vinā",
+          "headword": "vinā",
+          "gloss": "without"
+        },
+        {
+          "text": "putrāt",
+          "form": "putrāt",
+          "status": "known",
+          "lemma": "dcs:putra",
+          "headword": "putra",
+          "gloss": "son",
+          "grammar": "ablative singular"
+        },
+        {
+          "text": "kutas",
+          "form": "kutas",
+          "status": "known",
+          "lemma": "dcs:kutas",
+          "headword": "kutas",
+          "gloss": "from where"
+        },
+        {
+          "text": "putrasya",
+          "form": "putrasya",
+          "status": "known",
+          "lemma": "dcs:putra",
+          "headword": "putra",
+          "gloss": "son",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "sambhavaḥ",
+          "form": "sambhavaḥ",
+          "status": "known",
+          "lemma": "dcs:sambhava",
+          "headword": "sambhava",
+          "gloss": "origin",
+          "grammar": "nominative singular",
+          "new": true
+        }
+      ],
+      "tokens": 16,
+      "known": 15,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:1.24",
+      "phase": 2,
+      "unit": 3,
+      "position": 3,
+      "segments": [
+        "boca:1.24",
+        "boca:1.24.2"
+      ],
+      "citation": "boca:1.24–1.24.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Teṣām",
+          "form": "teṣām",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "genitive plural masculine"
+        },
+        {
+          "text": "eva",
+          "form": "eva",
+          "status": "known",
+          "lemma": "dcs:eva",
+          "headword": "eva",
+          "gloss": "just"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "sattvānām",
+          "form": "sattvānām",
+          "status": "known",
+          "lemma": "dcs:sattva",
+          "headword": "sattva",
+          "gloss": "being",
+          "grammar": "genitive plural"
+        },
+        {
+          "text": "sva",
+          "form": "sva",
+          "status": "known",
+          "lemma": "dcs:sva",
+          "headword": "sva",
+          "gloss": "own"
+        },
+        {
+          "text": "arthe",
+          "form": "arthe",
+          "status": "known",
+          "lemma": "dcs:artha",
+          "headword": "artha",
+          "gloss": "purpose",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "eṣa",
+          "form": "eṣa",
+          "status": "known",
+          "lemma": "dcs:etad",
+          "headword": "etad",
+          "gloss": "this",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "manorathaḥ",
+          "form": "manorathaḥ",
+          "status": "gloss",
+          "lemma": "dcs:manoratha",
+          "headword": "manoratha",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "utpanna",
+          "form": "utpanna",
+          "status": "known",
+          "lemma": "dcs:utpad",
+          "headword": "utpad",
+          "gloss": "arise",
+          "grammar": "past participle"
+        },
+        {
+          "text": "pūrvaḥ",
+          "form": "pūrvaḥ",
+          "status": "known",
+          "lemma": "dcs:pūrva",
+          "headword": "pūrva",
+          "gloss": "earlier",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "svapne",
+          "form": "svapne",
+          "status": "known",
+          "lemma": "dcs:svapna",
+          "headword": "svapna",
+          "gloss": "dream",
+          "grammar": "locative singular",
+          "new": true
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "parārthe",
+          "form": "parārthe",
+          "status": "known",
+          "lemma": "dcs:parārtha",
+          "headword": "parārtha",
+          "gloss": "others' welfare",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "sambhavaḥ",
+          "form": "sambhavaḥ",
+          "status": "known",
+          "lemma": "dcs:sambhava",
+          "headword": "sambhava",
+          "gloss": "origin",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "kutas",
+          "form": "kutas",
+          "status": "known",
+          "lemma": "dcs:kutas",
+          "headword": "kutas",
+          "gloss": "from where"
+        }
+      ],
+      "tokens": 17,
+      "known": 16,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:4.5",
+      "phase": 2,
+      "unit": 3,
+      "position": 4,
+      "segments": [
+        "boca:4.5",
+        "boca:4.5.2"
+      ],
+      "citation": "boca:4.5–4.5.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Manasā",
+          "form": "manasā",
+          "status": "known",
+          "lemma": "dcs:manas",
+          "headword": "manas",
+          "gloss": "mind",
+          "grammar": "instrumental singular"
+        },
+        {
+          "text": "cintayitvā",
+          "form": "cintayitvā",
+          "status": "gloss",
+          "lemma": "dcs:cintay",
+          "headword": "cintay",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "yaḥ",
+          "form": "yaḥ",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "dadyāt",
+          "form": "dadyāt",
+          "status": "known",
+          "lemma": "dcs:dā",
+          "headword": "dā",
+          "gloss": "give",
+          "grammar": "3rd person singular present optative"
+        },
+        {
+          "text": "punar",
+          "form": "punar",
+          "status": "known",
+          "lemma": "dcs:punar",
+          "headword": "punar",
+          "gloss": "again"
+        },
+        {
+          "text": "naraḥ",
+          "form": "naraḥ",
+          "status": "known",
+          "lemma": "dcs:nara",
+          "headword": "nara",
+          "gloss": "man",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "saḥ",
+          "form": "saḥ",
+          "status": "known",
+          "lemma": "dcs:tad",
+          "headword": "tad",
+          "gloss": "that",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "pretaḥ",
+          "form": "pretaḥ",
+          "status": "gloss",
+          "lemma": "dcs:preta",
+          "headword": "preta",
+          "gloss": "dead man",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "bhavati",
+          "form": "bhavati",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        },
+        {
+          "text": "uktam",
+          "form": "uktam",
+          "status": "known",
+          "lemma": "dcs:vac",
+          "headword": "vac",
+          "gloss": "say",
+          "grammar": "nominative singular neuter past participle"
+        },
+        {
+          "text": "alpa",
+          "form": "alpa",
+          "status": "known",
+          "lemma": "dcs:alpa",
+          "headword": "alpa",
+          "gloss": "small"
+        },
+        {
+          "text": "mātre",
+          "form": "mātre",
+          "status": "known",
+          "lemma": "dcs:mātra",
+          "headword": "mātra",
+          "gloss": "measure",
+          "grammar": "locative singular"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "vastuni",
+          "form": "vastuni",
+          "status": "known",
+          "lemma": "dcs:vastu",
+          "headword": "vastu",
+          "gloss": "thing",
+          "grammar": "locative singular",
+          "new": true
+        }
+      ],
+      "tokens": 17,
+      "known": 15,
+      "glossed": 2,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:8.111.2",
+      "phase": 2,
+      "unit": 3,
+      "position": 5,
+      "segments": [
+        "boca:8.111.2",
+        "boca:8.112"
+      ],
+      "citation": "boca:8.111.2–8.112",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Bhavati",
+          "form": "bhavati",
+          "status": "known",
+          "lemma": "dcs:bhū",
+          "headword": "bhū",
+          "gloss": "become",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "aham",
+          "form": "aham",
+          "status": "known",
+          "lemma": "dcs:mad",
+          "headword": "mad",
+          "gloss": "I",
+          "grammar": "1st person nominative singular"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        },
+        {
+          "text": "jñānam",
+          "form": "jñānam",
+          "status": "known",
+          "lemma": "dcs:jñāna",
+          "headword": "jñāna",
+          "gloss": "knowledge",
+          "grammar": "accusative singular"
+        },
+        {
+          "text": "asati",
+          "form": "asati",
+          "status": "known",
+          "lemma": "dcs:asat",
+          "headword": "asat",
+          "gloss": "non-existent",
+          "grammar": "locative singular neuter"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "hi",
+          "form": "hi",
+          "status": "known",
+          "lemma": "dcs:hi",
+          "headword": "hi",
+          "gloss": "for"
+        },
+        {
+          "text": "vastuni",
+          "form": "vastuni",
+          "status": "known",
+          "lemma": "dcs:vastu",
+          "headword": "vastu",
+          "gloss": "thing",
+          "grammar": "locative singular",
+          "new": true
+        },
+        {
+          "text": "tathā",
+          "form": "tathā",
+          "status": "known",
+          "lemma": "dcs:tathā",
+          "headword": "tathā",
+          "gloss": "so"
+        },
+        {
+          "text": "kāyaḥ",
+          "form": "kāyaḥ",
+          "status": "known",
+          "lemma": "dcs:kāya",
+          "headword": "kāya",
+          "gloss": "body",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "anyadīyaḥ",
+          "form": "anyadīyaḥ",
+          "status": "known",
+          "lemma": "dcs:anyadīya",
+          "headword": "anyadīya",
+          "gloss": "belonging to another",
+          "grammar": "nominative singular masculine",
+          "new": true
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "kim",
+          "form": "kim",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "ātmā",
+          "form": "ātmā",
+          "status": "known",
+          "lemma": "dcs:ātman",
+          "headword": "ātman",
+          "gloss": "self",
+          "grammar": "nominative singular"
+        },
+        {
+          "text": "iti",
+          "form": "iti",
+          "status": "known",
+          "lemma": "dcs:iti",
+          "headword": "iti",
+          "gloss": "thus"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "gṛhyate",
+          "form": "gṛhyate",
+          "status": "gloss",
+          "lemma": "dcs:grah",
+          "headword": "grah",
+          "gloss": "take",
+          "grammar": "3rd person singular present indicative passive"
+        }
+      ],
+      "tokens": 17,
+      "known": 16,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "san-bodhicaryavatara-r2-s3-boca:9.143",
+      "phase": 2,
+      "unit": 3,
+      "position": 6,
+      "segments": [
+        "boca:9.143",
+        "boca:9.143.2"
+      ],
+      "citation": "boca:9.143–9.143.2",
+      "url": "",
+      "pieces": [
+        {
+          "text": "Anyatas",
+          "form": "anyatas",
+          "status": "gloss",
+          "lemma": "dcs:anyatas",
+          "headword": "anyatas",
+          "gloss": "anya"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "api",
+          "form": "api",
+          "status": "known",
+          "lemma": "dcs:api",
+          "headword": "api",
+          "gloss": "also"
+        },
+        {
+          "text": "ca",
+          "form": "ca",
+          "status": "known",
+          "lemma": "dcs:ca",
+          "headword": "ca",
+          "gloss": "and"
+        },
+        {
+          "text": "āyātam",
+          "form": "āyātam",
+          "status": "known",
+          "lemma": "dcs:āyā",
+          "headword": "āyā",
+          "gloss": "come",
+          "grammar": "nominative singular neuter past participle"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "tiṣṭhati",
+          "form": "tiṣṭhati",
+          "status": "known",
+          "lemma": "dcs:sthā",
+          "headword": "sthā",
+          "gloss": "stand",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "na",
+          "form": "na",
+          "status": "known",
+          "lemma": "dcs:na",
+          "headword": "na",
+          "gloss": "not"
+        },
+        {
+          "text": "gacchati",
+          "form": "gacchati",
+          "status": "known",
+          "lemma": "dcs:gam",
+          "headword": "gam",
+          "gloss": "go",
+          "grammar": "3rd person singular present indicative active"
+        },
+        {
+          "text": "māyāyāḥ",
+          "form": "māyāyāḥ",
+          "status": "known",
+          "lemma": "dcs:māyā",
+          "headword": "māyā",
+          "gloss": "illusion",
+          "grammar": "genitive singular"
+        },
+        {
+          "text": "kaḥ",
+          "form": "kaḥ",
+          "status": "known",
+          "lemma": "dcs:ka",
+          "headword": "ka",
+          "gloss": "who",
+          "grammar": "nominative singular masculine"
+        },
+        {
+          "text": "viśeṣaḥ",
+          "form": "viśeṣaḥ",
+          "status": "known",
+          "lemma": "dcs:viśeṣa",
+          "headword": "viśeṣa",
+          "gloss": "difference",
+          "grammar": "nominative singular",
+          "new": true
+        },
+        {
+          "text": "asya",
+          "form": "asya",
+          "status": "known",
+          "lemma": "dcs:idam",
+          "headword": "idam",
+          "gloss": "this",
+          "grammar": "genitive singular masculine"
+        },
+        {
+          "text": "yat",
+          "form": "yat",
+          "status": "known",
+          "lemma": "dcs:yad",
+          "headword": "yad",
+          "gloss": "which",
+          "grammar": "accusative singular neuter"
+        },
+        {
+          "text": "mūḍhaiḥ",
+          "form": "mūḍhaiḥ",
+          "status": "known",
+          "lemma": "dcs:muh",
+          "headword": "muh",
+          "gloss": "be deluded",
+          "grammar": "instrumental plural masculine past participle",
+          "new": true
+        },
+        {
+          "text": "satyāt",
+          "form": "satyāt",
+          "status": "known",
+          "lemma": "dcs:satya",
+          "headword": "satya",
+          "gloss": "truth",
+          "grammar": "ablative singular"
+        },
+        {
+          "text": "kṛtam",
+          "form": "kṛtam",
+          "status": "known",
+          "lemma": "dcs:kṛ",
+          "headword": "kṛ",
+          "gloss": "do",
+          "grammar": "accusative singular masculine past participle"
+        }
+      ],
+      "tokens": 17,
+      "known": 16,
+      "glossed": 1,
+      "occurrences": 1
+    }
+  ],
+  "coverage": [
+    {
+      "phase": 1,
+      "unit": 1,
+      "lemmas_known": 13,
+      "token_share": 0.10492256235003272,
+      "readable_segments": 0,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 2,
+      "lemmas_known": 27,
+      "token_share": 0.1903584672435105,
+      "readable_segments": 0,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 3,
+      "lemmas_known": 42,
+      "token_share": 0.28233839889478657,
+      "readable_segments": 0,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 4,
+      "lemmas_known": 57,
+      "token_share": 0.31818512324583725,
+      "readable_segments": 0,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 5,
+      "lemmas_known": 71,
+      "token_share": 0.35134152548534864,
+      "readable_segments": 3,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 6,
+      "lemmas_known": 86,
+      "token_share": 0.37715407547444196,
+      "readable_segments": 4,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 7,
+      "lemmas_known": 99,
+      "token_share": 0.3917690685668581,
+      "readable_segments": 4,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 8,
+      "lemmas_known": 113,
+      "token_share": 0.40943794081291357,
+      "readable_segments": 5,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 9,
+      "lemmas_known": 127,
+      "token_share": 0.43023340362102813,
+      "readable_segments": 8,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 10,
+      "lemmas_known": 140,
+      "token_share": 0.4509561550207227,
+      "readable_segments": 13,
+      "segments": 1822
+    },
+    {
+      "phase": 1,
+      "unit": 11,
+      "lemmas_known": 147,
+      "token_share": 0.4581545844543009,
+      "readable_segments": 13,
+      "segments": 1822
+    },
+    {
+      "phase": 2,
+      "unit": 1,
+      "lemmas_known": 177,
+      "token_share": 0.5105795099251073,
+      "readable_segments": 32,
+      "segments": 1822
+    },
+    {
+      "phase": 2,
+      "unit": 2,
+      "lemmas_known": 217,
+      "token_share": 0.5448265832909184,
+      "readable_segments": 55,
+      "segments": 1822
+    },
+    {
+      "phase": 2,
+      "unit": 3,
+      "lemmas_known": 267,
+      "token_share": 0.5680215225768923,
+      "readable_segments": 73,
+      "segments": 1822
+    }
+  ],
+  "stages": [
+    {
+      "number": 1,
+      "title": "Participles and absolutives",
+      "explain": "Half of the Bodhicaryāvatāra's verbs are not finite verbs at all but **participles** and **absolutives**.\n\n- The past participle in {-ta} / {-na} works like an adjective, \"done, gone\": {kṛta} \"done\", {gata} \"gone\". With a noun in the instrumental it means \"done by\": {mayā kṛtam} \"done by me\".\n- The absolutive in {-tvā} or {-ya} means \"having done\": {praṇipatya} \"having bowed\".\n- The present participle in {-at} / {-māna} means \"while doing\".\n\nFrom here, passages may contain these forms. Tap a word to see its grammar.\n",
+      "follows": null,
+      "words": [
+        {
+          "count": 20.0,
+          "gloss": "earlier",
+          "headword": "pūrva",
+          "lemma": "dcs:pūrva",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "be angry",
+          "headword": "kup",
+          "lemma": "dcs:kup",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 16.0,
+          "gloss": "know",
+          "headword": "vid",
+          "lemma": "dcs:vid",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 22.0,
+          "gloss": "now",
+          "headword": "atha",
+          "lemma": "dcs:atha",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 23.0,
+          "gloss": "equal",
+          "headword": "sama",
+          "lemma": "dcs:sama",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "everywhere",
+          "headword": "sarvatra",
+          "lemma": "dcs:sarvatra",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "training",
+          "headword": "śikṣā",
+          "lemma": "dcs:śikṣā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "effort",
+          "headword": "yatna",
+          "lemma": "dcs:yatna",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 20.0,
+          "gloss": "as long as",
+          "headword": "yāvat",
+          "lemma": "dcs:yāvat",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 22.0,
+          "gloss": "hence",
+          "headword": "atas",
+          "lemma": "dcs:atas",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "reality",
+          "headword": "tattva",
+          "lemma": "dcs:tattva",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "others' welfare",
+          "headword": "parārtha",
+          "lemma": "dcs:parārtha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "perfection",
+          "headword": "sampad",
+          "lemma": "dcs:sampad",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "cycle of rebirth",
+          "headword": "saṃsāra",
+          "lemma": "dcs:saṃsāra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "name",
+          "headword": "nāman",
+          "lemma": "dcs:nāman",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "practice",
+          "headword": "abhyāsa",
+          "lemma": "dcs:abhyāsa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "best",
+          "headword": "vara",
+          "lemma": "dcs:vara",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "compassion",
+          "headword": "kṛpā",
+          "lemma": "dcs:kṛpā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 16.0,
+          "gloss": "direction",
+          "headword": "diś",
+          "lemma": "dcs:diś",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "think",
+          "headword": "man",
+          "lemma": "dcs:man",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "obtaining",
+          "headword": "lābhin",
+          "lemma": "dcs:lābhin",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "form",
+          "headword": "rūpa",
+          "lemma": "dcs:rūpa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 16.0,
+          "gloss": "since",
+          "headword": "yatas",
+          "lemma": "dcs:yatas",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "then",
+          "headword": "tatas",
+          "lemma": "dcs:tatas",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "splendid",
+          "headword": "śubha",
+          "lemma": "dcs:śubha",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "conduct",
+          "headword": "caryā",
+          "lemma": "dcs:caryā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "conventional truth",
+          "headword": "saṃvṛti",
+          "lemma": "dcs:saṃvṛti",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "truth",
+          "headword": "satya",
+          "lemma": "dcs:satya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "task",
+          "headword": "kārya",
+          "lemma": "dcs:kārya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "mind",
+          "headword": "cetas",
+          "lemma": "dcs:cetas",
+          "pos": "noun",
+          "reading": true
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Relative clauses and gerundives",
+      "explain": "The relative pronoun {yad} \"who, which\" opens a clause that a form of {tad} answers: {yaḥ… saḥ…} \"whoever…, he…\". Śāntideva argues this way constantly: \"what harms me, that I avoid\".\n\nThe *gerundive* in {-ya}, {-tavya} or {-anīya} means \"to be done, should be done\": {vandya} \"to be honoured\".\n",
+      "follows": null,
+      "words": [
+        {
+          "count": 11.0,
+          "gloss": "feeling pleasure",
+          "headword": "sukhin",
+          "lemma": "dcs:sukhin",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 16.0,
+          "gloss": "surely",
+          "headword": "nanu",
+          "lemma": "dcs:nanu",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "non-existent",
+          "headword": "asat",
+          "lemma": "dcs:asat",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "investigation",
+          "headword": "vicāra",
+          "lemma": "dcs:vicāra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "uppermost",
+          "headword": "upama",
+          "lemma": "dcs:upama",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "well-being",
+          "headword": "saukhya",
+          "lemma": "dcs:saukhya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "small",
+          "headword": "alpa",
+          "lemma": "dcs:alpa",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "Tathāgata",
+          "headword": "tathāgata",
+          "lemma": "dcs:tathāgata",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 5.0,
+          "gloss": "low",
+          "headword": "nīca",
+          "lemma": "dcs:nīca",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "indeed",
+          "headword": "kila",
+          "lemma": "dcs:kila",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "gain",
+          "headword": "lābha",
+          "lemma": "dcs:lābha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 18.0,
+          "gloss": "that",
+          "headword": "adas",
+          "lemma": "dcs:adas",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "here",
+          "headword": "iha",
+          "lemma": "dcs:iha",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "come",
+          "headword": "āgam",
+          "lemma": "dcs:āgam",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "measure",
+          "headword": "mātra",
+          "lemma": "dcs:mātra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "fool",
+          "headword": "bāla",
+          "lemma": "dcs:bāla",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "intention",
+          "headword": "cetanā",
+          "lemma": "dcs:cetanā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "anger",
+          "headword": "kopa",
+          "lemma": "dcs:kopa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "inward",
+          "headword": "nitya",
+          "lemma": "dcs:nitya",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "scripture",
+          "headword": "āgama",
+          "lemma": "dcs:āgama",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "embodied being",
+          "headword": "dehin",
+          "lemma": "dcs:dehin",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "otherwise",
+          "headword": "anyathā",
+          "lemma": "dcs:anyathā",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "displeasing",
+          "headword": "apriya",
+          "lemma": "dcs:apriya",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "oneself",
+          "headword": "svayam",
+          "lemma": "dcs:svayam",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 15.0,
+          "gloss": "time",
+          "headword": "kāla",
+          "lemma": "dcs:kāla",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 14.0,
+          "gloss": "where",
+          "headword": "yatra",
+          "lemma": "dcs:yatra",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "making",
+          "headword": "kriyā",
+          "lemma": "dcs:kriyā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "dejection",
+          "headword": "daurmanasya",
+          "lemma": "dcs:daurmanasya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "misfortune",
+          "headword": "āpad",
+          "lemma": "dcs:āpad",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "control",
+          "headword": "vaśa",
+          "lemma": "dcs:vaśa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "patience",
+          "headword": "kṣamā",
+          "lemma": "dcs:kṣamā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "afterwards",
+          "headword": "paścāt",
+          "lemma": "dcs:paścāt",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "emptiness",
+          "headword": "śūnyatā",
+          "lemma": "dcs:śūnyatā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "without",
+          "headword": "vinā",
+          "lemma": "dcs:vinā",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "son",
+          "headword": "putra",
+          "lemma": "dcs:putra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "delusion",
+          "headword": "moha",
+          "lemma": "dcs:moha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "intention",
+          "headword": "āśaya",
+          "lemma": "dcs:āśaya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "ka",
+          "headword": "kutra",
+          "lemma": "dcs:kutra",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "intrinsic nature",
+          "headword": "svabhāva",
+          "lemma": "dcs:svabhāva",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "attachment",
+          "headword": "sneha",
+          "lemma": "dcs:sneha",
+          "pos": "noun",
+          "reading": true
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Whole verses",
+      "explain": "A verse (*śloka*) is two half-verses of sixteen syllables each. Passages now span both halves. Read the first half, find its verb or participle, and expect the second half to complete the thought.\n",
+      "follows": null,
+      "words": [
+        {
+          "count": 5.0,
+          "gloss": "swarthy",
+          "headword": "nīla",
+          "lemma": "dcs:nīla",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 4.0,
+          "gloss": "awake",
+          "headword": "budh",
+          "lemma": "dcs:budh",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 4.0,
+          "gloss": "driving away",
+          "headword": "sāra",
+          "lemma": "dcs:sāra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "toil",
+          "headword": "śrama",
+          "lemma": "dcs:śrama",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "physician",
+          "headword": "vaidya",
+          "lemma": "dcs:vaidya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "weapon",
+          "headword": "śastra",
+          "lemma": "dcs:śastra",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "awful",
+          "headword": "ghora",
+          "lemma": "dcs:ghora",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 12.0,
+          "gloss": "thing",
+          "headword": "vastu",
+          "lemma": "dcs:vastu",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 4.0,
+          "gloss": "one another",
+          "headword": "anyonya",
+          "lemma": "dcs:anyonya",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "dream",
+          "headword": "svapna",
+          "lemma": "dcs:svapna",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "origin",
+          "headword": "sambhava",
+          "lemma": "dcs:sambhava",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "father",
+          "headword": "pitṛ",
+          "lemma": "dcs:pitṛ",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "possession",
+          "headword": "parigraha",
+          "lemma": "dcs:parigraha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "flesh",
+          "headword": "māṃsa",
+          "lemma": "dcs:māṃsa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "exclusively proper to",
+          "headword": "kevala",
+          "lemma": "dcs:kevala",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "anger",
+          "headword": "krodha",
+          "lemma": "dcs:krodha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "life",
+          "headword": "jīvita",
+          "lemma": "dcs:jīvita",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "long",
+          "headword": "cira",
+          "lemma": "dcs:cira",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 4.0,
+          "gloss": "wrongly",
+          "headword": "mithyā",
+          "lemma": "dcs:mithyā",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "assemblage of causes",
+          "headword": "sāmagrī",
+          "lemma": "dcs:sāmagrī",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "leaning on",
+          "headword": "āśraya",
+          "lemma": "dcs:āśraya",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "difference",
+          "headword": "viśeṣa",
+          "lemma": "dcs:viśeṣa",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "be deluded",
+          "headword": "muh",
+          "lemma": "dcs:muh",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "birth",
+          "headword": "janman",
+          "lemma": "dcs:janman",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "lead",
+          "headword": "nī",
+          "lemma": "dcs:nī",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 5.0,
+          "gloss": "weak",
+          "headword": "durbala",
+          "lemma": "dcs:durbala",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "empty",
+          "headword": "śūnya",
+          "lemma": "dcs:śūnya",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "man",
+          "headword": "nara",
+          "lemma": "dcs:nara",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "when",
+          "headword": "kadā",
+          "lemma": "dcs:kadā",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "serene faith",
+          "headword": "prasāda",
+          "lemma": "dcs:prasāda",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 9.0,
+          "gloss": "thought",
+          "headword": "mati",
+          "lemma": "dcs:mati",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 10.0,
+          "gloss": "anya",
+          "headword": "anyatra",
+          "lemma": "dcs:anyatra",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 13.0,
+          "gloss": "fragrance",
+          "headword": "gandha",
+          "lemma": "dcs:gandha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "belonging to another",
+          "headword": "anyadīya",
+          "lemma": "dcs:anyadīya",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "over",
+          "headword": "ati",
+          "lemma": "dcs:ati",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "head",
+          "headword": "śiras",
+          "lemma": "dcs:śiras",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 5.0,
+          "gloss": "cut",
+          "headword": "chid",
+          "lemma": "dcs:chid",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 11.0,
+          "gloss": "Sugata (a buddha)",
+          "headword": "sugata",
+          "lemma": "dcs:sugata",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "balancing",
+          "headword": "tulya",
+          "lemma": "dcs:tulya",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "power",
+          "headword": "utsāha",
+          "lemma": "dcs:utsāha",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 4.0,
+          "gloss": "strolling",
+          "headword": "daridra",
+          "lemma": "dcs:daridra",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 5.0,
+          "gloss": "conquer",
+          "headword": "ji",
+          "lemma": "dcs:ji",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "earth",
+          "headword": "bhūmi",
+          "lemma": "dcs:bhūmi",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 8.0,
+          "gloss": "wisdom",
+          "headword": "prajñā",
+          "lemma": "dcs:prajñā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "bone",
+          "headword": "asthi",
+          "lemma": "dcs:asthi",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "blood",
+          "headword": "śoṇita",
+          "lemma": "dcs:śoṇita",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "will",
+          "headword": "chanda",
+          "lemma": "dcs:chanda",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 7.0,
+          "gloss": "protection",
+          "headword": "rakṣā",
+          "lemma": "dcs:rakṣā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 6.0,
+          "gloss": "sympathy",
+          "headword": "dayā",
+          "lemma": "dcs:dayā",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 5.0,
+          "gloss": "lamp",
+          "headword": "dīpa",
+          "lemma": "dcs:dīpa",
+          "pos": "noun",
+          "reading": true
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,10 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::Path;
 use unicode_normalization::UnicodeNormalization;
 
+/// DCS lemmas that are affixes or bound prefixes, not words a learner is taught; ādi is
+/// almost always compound-final "and so on", with mixed genders.
+const AFFIXES: &[&str] = &["ādi", "a", "an", "tva", "tā", "vat", "maya", "su", "dus", "sa", "ku", "tas", "tra"];
+
 pub struct SanskritOrthography;
 
 impl Orthography for SanskritOrthography {
@@ -183,7 +187,8 @@ fn thematic_stem(form: &str, f: &Features) -> Option<(String, &'static str)> {
     if f.get("tense").map(String::as_str) != Some("pres") || f.get("mood").map(String::as_str) != Some("ind") || f.get("number").map(String::as_str) != Some("sg") || f.contains_key("voice") && f["voice"] == "pass" {
         return None;
     }
-    let endings: [(&str, &str); 5] = [("āmi", "act"), ("asi", "act"), ("ati", "act"), ("ate", "mid"), ("ase", "mid")];
+    // Not -āmi: athematic stems in -ā give the same 1st singular (gṛhṇāmi, yāmi).
+    let endings: [(&str, &str); 4] = [("asi", "act"), ("ati", "act"), ("ate", "mid"), ("ase", "mid")];
     for (e, v) in endings {
         if let Some(s) = form.strip_suffix(e) {
             if s.chars().count() >= 2 {
@@ -408,7 +413,21 @@ impl SanskritLexicon {
                     if with_acc >= 2 && with_acc * 10 >= finite.len() * 3 {
                         meta.insert("trans".into(), "trans".into());
                     }
-                    let stem = fs.iter().find_map(|(f, feat)| thematic_stem(f, feat));
+                    // A stem counts only if its generated present explains at least two
+                    // thirds of the attested present indicatives in that voice, so one
+                    // annotation slip (kirāmi under kṛ) can't make karoti "thematic".
+                    let pres_ind = |voice: &str| -> Vec<&String> {
+                        fs.iter()
+                            .filter(|(_, f)| f.get("tense").map(String::as_str) == Some("pres") && f.get("mood").map(String::as_str) == Some("ind") && f.get("voice").map(String::as_str) == Some(voice))
+                            .map(|(x, _)| x)
+                            .collect()
+                    };
+                    let stem = fs.iter().filter_map(|(f, feat)| thematic_stem(f, feat)).find(|(stem, voice)| {
+                        let gen: HashSet<String> = thematic_present(stem, voice).into_iter().map(|(f, _)| f).collect();
+                        let att = pres_ind(voice);
+                        let hit = att.iter().filter(|f| gen.contains(f.as_str())).count();
+                        hit * 3 >= att.len() * 2
+                    });
                     match stem {
                         Some((stem, voice)) => {
                             meta.insert("present_stem".into(), stem.clone());
@@ -424,7 +443,30 @@ impl SanskritLexicon {
                         None => "other".into(),
                     }
                 }
-                Pos::Adjective | Pos::Pronoun => {
+                Pos::Pronoun => {
+                    gloss = md.get(*lemma).and_then(|es| es.iter().find_map(|e| first_sense(e.split_once(',').map(|x| x.1).unwrap_or(e))));
+                    // DCS tags personal pronouns with case and number only; the person is
+                    // the lemma's, and templates agree it with the verb.
+                    let person = match *lemma {
+                        "mad" => Some("1st"),
+                        "tvad" => Some("2nd"),
+                        _ => None,
+                    };
+                    if let Some(p) = person {
+                        for (_, f) in fs.iter_mut() {
+                            f.insert("person".into(), p.into());
+                        }
+                    }
+                    match *lemma {
+                        "mad" | "tvad" => "personal pron",
+                        "tad" | "etad" | "idam" | "adas" | "enad" => "demonstrative pron",
+                        "yad" => "relative pron",
+                        "ka" => "interrogative pron",
+                        _ => "",
+                    }
+                    .to_string()
+                }
+                Pos::Adjective => {
                     gloss = md.get(*lemma).and_then(|es| es.iter().find_map(|e| first_sense(e.split_once(',').map(|x| x.1).unwrap_or(e))));
                     String::new()
                 }
@@ -433,6 +475,11 @@ impl SanskritLexicon {
                     String::new()
                 }
             };
+            // DCS splits derivational affixes and prefixes off as lemmas of their own
+            // (-tva, -tā "-ness", a- "un-", -vat "-like"); they are never taught as words.
+            if AFFIXES.contains(lemma) {
+                meta.insert("not_a_word".into(), "affix".into());
+            }
             lemmas.push(Lemma {
                 id: format!("dcs:{lemma}"),
                 headword: lemma.to_string(),

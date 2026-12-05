@@ -150,10 +150,26 @@ pub fn ud_features(feats: &BTreeMap<String, String>) -> Features {
             ("Tense", t) => ("tense", match t { "Pres" => "pres", "Past" => "perf", "Impf" => "impf", "Aor" => "aor", "Fut" => "fut", o => o }),
             ("Mood", m) => ("mood", match m { "Ind" => "ind", "Opt" => "opt", "Imp" => "imp", "Cond" => "cond", "Jus" => "inj", o => o }),
             ("Voice", vo) => ("voice", match vo { "Act" => "act", "Mid" => "mid", "Pass" => "pass", o => o }),
-            ("VerbForm", vf) => ("verbform", match vf { "Part" => "part", "Inf" => "inf", "Conv" => "gerund", "Gdv" => "gerundive", o => o }),
+            // Same codes as the Pāli pack, so English rendering, descriptions and the
+            // reading phase's grammar keys work unchanged: Conv is the absolutive.
+            ("VerbForm", vf) => ("form", match vf {
+                "Part" => match feats.get("Tense").map(String::as_str) {
+                    Some("Pres") => "prp",
+                    Some("Fut") => "fpp",
+                    _ => "pp",
+                },
+                "Inf" => "inf",
+                "Conv" => "abs",
+                "Gdv" => "ptp",
+                o => o,
+            }),
             _ => continue,
         };
         f.insert(key.into(), val.to_lowercase());
+    }
+    // A participle's tense is part of its form (prp, pp); keep tense for finite verbs only.
+    if f.contains_key("form") {
+        f.remove("tense");
     }
     f
 }

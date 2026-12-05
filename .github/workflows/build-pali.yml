@@ -1,0 +1,82 @@
+name: Build Pāli canon courses
+
+# Long course builds (20–60 min each) run here, one course per job, and the outputs
+# (items/pali/<course>, db/seed/pli-<course>.sql) are committed back to the branch.
+# Start it by pushing a change to this file on a claude/* branch, or run it by hand.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/build-pali.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pali-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        course:
+          - desilva-dn:dn
+          - desilva-sn:sn
+          - desilva-an:an
+          - desilva-ud:ud
+          - desilva-iti:iti
+          - desilva-vinaya:vinaya
+          - bridge-mn-dn:dn
+          - bridge-mn-sn:sn
+          - bridge-mn-an:an
+          - bridge-mn-ud:ud
+          - bridge-mn-iti:iti
+          - bridge-mn-vinaya:vinaya
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Fetch sources (pinned)
+        run: ingest/scripts/fetch-pali.sh
+      - name: Build, check and seed
+        working-directory: ingest
+        run: |
+          n="${{ matrix.course }}"; c="${n#*:}"; n="${n%%:*}"
+          cargo build --release -p sangiti-ingest
+          B=../target/release/sangiti-ingest
+          $B pali --curriculum curricula/pali-$n.toml --suttacentral data/bilara-data \
+            --collection "$c" --dpd data/dpd-db --out items/pali/$n
+          $B check --language languages/pli.toml --curriculum curricula/pali-$n.toml --items items/pali/$n
+          $B seed-sql --language languages/pli.toml --curriculum curricula/pali-$n.toml \
+            --items items/pali/$n --out ../db/seed/pli-$n.sql
+          echo "NAME=$n" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NAME }}
+          path: |
+            ingest/items/pali/${{ env.NAME }}
+            db/seed/pli-${{ env.NAME }}.sql
+
+  commit:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: built
+      - name: Commit the outputs
+        run: |
+          shopt -s nullglob
+          for d in built/*/; do cp -r "$d"/. . ; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add ingest/items/pali db/seed
+          git diff --cached --quiet && { echo "nothing built"; exit 0; }
+          git commit -m "Rebuild Pāli canon courses (build-pali workflow, run ${{ github.run_id }})"
+          git push origin HEAD:${{ github.ref_name }}

@@ -43,6 +43,14 @@ jobs:
             exit 0
           fi
           sudo apt-get install -y -qq postgresql-client >/dev/null
+          # Check the connection first and say what is wrong (host, port and user only; never
+          # the password) as an annotation, which shows without signing in to read logs.
+          where=$(python3 -c 'import os,urllib.parse as u;p=u.urlparse(os.environ["SUPABASE_DB_URL"]);print(f"{p.scheme}://{p.username}@{p.hostname}:{p.port}{p.path}")' 2>/dev/null || echo "an unparseable URL")
+          if ! err=$(psql "$SUPABASE_DB_URL" -X -q -c 'select 1' 2>&1 >/dev/null); then
+            err=$(echo "$err" | tr '\n' ' ' | sed 's/password=[^ ]*/password=***/g')
+            echo "::error::Cannot connect to $where: $err"
+            exit 2
+          fi
           changed=$(git diff --name-only HEAD^ HEAD -- db/seed || true)
           # A change to the list or to this workflow reloads every listed seed (safe: seeds
           # are idempotent), so a seed listed before the secret existed still gets loaded.
@@ -55,7 +63,10 @@ jobs:
             path="db/seed/$f"
             if [ "$ALL" = "true" ] || echo "$changed" | grep -qx "$path" || echo "$newly" | grep -qx "$path"; then
               echo "::group::$f"
-              psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f "$path"
+              if ! psql "$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -q -f "$path" 2> err.txt; then
+                echo "::error::$f failed: $(tail -c 600 err.txt | tr '\n' ' ')"
+                exit 3
+              fi
               echo "::endgroup::"
               loaded=$((loaded + 1))
             fi

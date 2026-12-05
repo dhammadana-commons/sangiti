@@ -4,6 +4,8 @@
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
+> **About AI.** The code in this repository was written largely with an AI coding assistant (Claude), directed and reviewed by a human maintainer. Some course text (lesson explanations, sentence templates, some glosses) was drafted with it too, and stays a proposal until a scholar reviews it. The exercises themselves are computed by deterministic rules from dictionaries (for Pāli, the Digital Pāḷi Dictionary) and the texts, SuttaCentral's texts are never sent to a language model, and no AI runs in the apps. Full details, and how to raise a concern: [AI-USE.md](AI-USE.md).
+
 *Saṅgīti* (Pāli: "reciting together") is the name of the councils where the Buddha's disciples recited the teaching together and checked it, so that it was handed down intact. This repo does the same job for courses: it holds the course database, runs the ingestion engine that builds candidate lessons from the Buddhist texts, and gives scholars a small web UI to review, correct and extend them. Every change is made by a signed-in reviewer and attributed to them.
 
 It is part of **Dhammadāna**, the gift of the Dhamma: all content is free. Pāli comes first (the Majjhima Nikāya, then the other Nikāyas one by one). The engine stays multilingual so Buddhist texts in Sanskrit, Classical Chinese and Tibetan can follow. Non-Buddhist courses built earlier are archived: [docs/archive.md](docs/archive.md).
@@ -24,7 +26,7 @@ Publishing approved items as versioned lesson packs for Bahussuta comes after th
 
 - **Database, not Git.** Reads are open for approved items; writes only from credentialed reviewers, enforced by the database.
 - **Every write is attributed and versioned.** Items keep stable IDs; corrections create new versions.
-- **AI proposes, the verifier checks, scholars decide.** AI runs in the ingestion engine at build time only.
+- **Rules generate, the verifier checks, scholars decide.** The ingestion engine and the apps never call an AI model. Text drafted with an AI coding assistant is a proposal until a scholar approves it ([AI-USE.md](AI-USE.md)).
 - **Open record.** Reviews are exported regularly to a public Git repo and published as versioned Zenodo snapshots with DOIs, the citable record.
 - Collect the minimum personal data (UK GDPR).
 

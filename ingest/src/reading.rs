@@ -415,6 +415,16 @@ pub fn build(
     };
     // Pick the best of the newly readable: most words from this unit, longer, more
     // often repeated in the text; at most two per work, so passages come from across it.
+    // A single-work text (one Sanskrit poem) counts its chapters as works instead.
+    let single_work = segs.iter().map(|s| &segs_src[s.idx].text_id).collect::<HashSet<_>>().len() == 1;
+    let work_of = |m: usize| -> String {
+        let s = &segs_src[segs[m].idx];
+        if single_work {
+            s.segment_id.split('.').next().unwrap_or(&s.segment_id).to_string()
+        } else {
+            s.text_id.clone()
+        }
+    };
     let choose = |cands: Vec<Vec<usize>>, n: usize, fresh: &HashSet<usize>, st: &State, prefer: &[String]| -> Vec<Vec<usize>> {
         let mut scored: Vec<(f64, Vec<usize>)> = cands
             .into_iter()
@@ -431,7 +441,7 @@ pub fn build(
         let mut per_work: HashMap<String, usize> = HashMap::new();
         let mut out = Vec::new();
         for (_, m) in scored {
-            let work = segs_src[segs[m[0]].idx].text_id.clone();
+            let work = work_of(m[0]);
             let w = per_work.entry(work).or_default();
             if *w >= 2 {
                 continue;

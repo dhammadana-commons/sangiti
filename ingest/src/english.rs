@@ -303,7 +303,12 @@ pub fn render_verb(base: &str, f: &crate::model::Features) -> Vec<String> {
         (_, true) | ("2nd", _) => plural_present(base),
         _ => third_singular(base),
     };
-    match f.get("tense").map(String::as_str) {
+    // Mood wins over tense where a language tags both (Sanskrit: tense=pres, mood=opt).
+    let modal = match f.get("mood").map(String::as_str) {
+        Some(m @ ("opt" | "imp")) => Some(m),
+        _ => f.get("tense").map(String::as_str),
+    };
+    match modal {
         Some("fut") => vec![format!("will {base}"), format!("shall {base}")],
         Some("opt") => vec![format!("should {base}"), format!("would {base}"), format!("may {base}"), format!("might {base}")],
         Some("imp") => match (person, plural) {

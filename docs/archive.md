@@ -17,8 +17,8 @@ Restore any of them with `git checkout 8bbe7e2 -- <paths>`.
 Kept on purpose, because Buddhist texts in other languages will reuse them:
 
 - The Sanskrit language pack (`ingest/languages/san.toml`), Devanāgarī script lessons and
-  keyboard, and the DCS CoNLL-U pipeline. Next Sanskrit text: Śāntideva's
-  *Bodhicaryāvatāra* (DCS has all 10 chapters, lemmatised and tagged, CC BY 4.0).
+  keyboard, and the DCS CoNLL-U pipeline. They now serve Śāntideva's
+  *Bodhicaryāvatāra* (`ingest/curricula/sanskrit-bodhicaryavatara.toml`).
 - The generic TEI (`ingest/src/tei.rs`) and treebank (`ingest/src/treebank.rs`) readers.
   CBETA's Classical Chinese canon is TEI P5, so the TEI reader is a likely starting point
   for Chinese; Tibetan is planned too.

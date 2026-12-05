@@ -1,0 +1,129 @@
+﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
+1,verb,bhū,dcs:bhū,thematic act,become,138.0,131
+1,verb,dṛś,dcs:dṛś,thematic act,see,55.4,57
+1,verb,sthā,dcs:sthā,thematic act,stand,51.0,50
+1,verb,iṣ,dcs:iṣ,thematic act,wish,38.7,37
+1,verb,gam,dcs:gam,thematic act,go,37.0,37
+1,verb,rakṣ,dcs:rakṣ,thematic act,protect,20.0,20
+1,verb,bhāvay,dcs:bhāvay,thematic act,cultivate,18.0,18
+1,verb,naś,dcs:naś,thematic act,perish,15.0,15
+1,particle,na,dcs:na,,not,525.0,435
+1,particle,ca,dcs:ca,,and,421.0,358
+2,noun,duḥkha,dcs:duḥkha,a neut,suffering,117.0,107
+2,noun,citta,dcs:citta,a neut,mind,106.0,103
+2,noun,artha,dcs:artha,a masc,purpose,85.0,83
+2,noun,sattva,dcs:sattva,a masc,being,83.0,82
+2,noun,sukha,dcs:sukha,a neut,happiness,83.0,75
+2,noun,kāya,dcs:kāya,a masc,body,72.0,68
+2,noun,pāpa,dcs:pāpa,a neut,wrongdoing,44.0,43
+2,verb,pūjay,dcs:pūjay,thematic act,worship,15.0,15
+2,verb,sidh,dcs:sidh,thematic act,succeed,13.0,11
+2,verb,anubhū,dcs:anubhū,thematic act,experience,12.0,11
+2,particle,api,dcs:api,,also,295.0,282
+2,particle,eva,dcs:eva,,just,205.0,195
+3,noun,loka,dcs:loka,a masc,world,36.0,35
+3,noun,kleśa,dcs:kleśa,a masc,affliction,35.0,33
+3,noun,guṇa,dcs:guṇa,a masc,good quality,34.0,33
+3,noun,bhaya,dcs:bhaya,a neut,fear,33.0,32
+3,noun,puṇya,dcs:puṇya,a neut,merit,32.0,32
+3,noun,buddha,dcs:buddha,a masc,Buddha,31.0,27
+3,verb,vāray,dcs:vāray,thematic act,prevent,10.0,10
+3,verb,pat,dcs:pat,thematic act,fall,9.0,9
+3,verb,ācar,dcs:ācar,thematic act,practise,8.0,8
+3,verb,prakup,dcs:prakup,thematic act,become angry,6.0,6
+3,particle,iti,dcs:iti,,thus,96.0,96
+3,particle,evam,dcs:evam,,thus,92.0,90
+4,noun,hetu,dcs:hetu,vowel masc,cause,33.0,31
+4,noun,śatru,dcs:śatru,vowel masc,enemy,18.0,17
+4,noun,muni,dcs:muni,vowel masc,sage,11.0,11
+4,noun,mṛtyu,dcs:mṛtyu,vowel masc,death,11.0,11
+4,noun,dṛṣṭi,dcs:dṛṣṭi,vowel masc,view,9.0,9
+4,noun,aṇu,dcs:aṇu,vowel masc,atom,8.0,6
+4,verb,car,dcs:car,thematic act,wander,5.8,6
+4,verb,upasthā,dcs:upasthā,thematic act,attend on,5.0,5
+4,verb,vah,dcs:vah,thematic act,carry,4.0,4
+4,verb,śuc,dcs:śuc,thematic act,grieve,4.0,4
+4,particle,tu,dcs:tu,,but,86.0,86
+4,particle,ced,dcs:ced,,if,64.0,62
+5,verb,kṛ,dcs:kṛ,other,do,161.0,157
+5,verb,yā,dcs:yā,other,go,35.0,35
+5,verb,jñā,dcs:jñā,other,know,32.0,30
+5,verb,han,dcs:han,other,kill,28.0,25
+5,verb,prāp,dcs:prāp,other,obtain,27.0,27
+5,noun,jagant,dcs:jagant,consonant neut,world,36.0,35
+5,noun,karman,dcs:karman,consonant neut,action,36.0,34
+5,noun,bhāva,dcs:bhāva,a masc,existence,26.0,24
+5,noun,manas,dcs:manas,consonant neut,mind,26.0,26
+5,noun,kāma,dcs:kāma,a masc,desire,25.9,23
+5,particle,yathā,dcs:yathā,,as,63.0,61
+5,particle,yadi,dcs:yadi,,if,60.0,60
+6,verb,utpad,dcs:utpad,thematic mid,arise,15.0,14
+6,verb,īkṣ,dcs:īkṣ,thematic mid,look,13.0,13
+6,verb,bādh,dcs:bādh,thematic mid,harm,9.0,9
+6,verb,dah,dcs:dah,thematic mid,burn,6.0,6
+6,verb,vṛt,dcs:vṛt,thematic mid,exist,6.0,6
+6,noun,naraka,dcs:naraka,a masc,hell,24.0,24
+6,noun,phala,dcs:phala,a neut,fruit,24.0,24
+6,noun,māna,dcs:māna,a masc,pride,22.0,20
+6,noun,dharma,dcs:dharma,a masc,teaching,21.0,20
+6,noun,hita,dcs:hita,a neut,benefit,21.0,20
+6,particle,tathā,dcs:tathā,,so,59.0,57
+6,particle,vā,dcs:vā,,or,57.0,50
+7,noun,vyathā,dcs:vyathā,ā fem,pain,29.0,27
+7,noun,māyā,dcs:māyā,ā fem,illusion,20.0,20
+7,noun,icchā,dcs:icchā,ā fem,wish,15.0,15
+7,noun,pūjā,dcs:pūjā,ā fem,worship,13.0,13
+7,noun,vedanā,dcs:vedanā,ā fem,feeling,13.0,12
+7,noun,avasthā,dcs:avasthā,ā fem,state,12.0,12
+7,noun,tṛṣṇā,dcs:tṛṣṇā,ā fem,craving,12.0,11
+7,verb,vac,dcs:vac,other,say,27.0,27
+7,verb,dā,dcs:dā,other,give,25.0,24
+7,verb,grah,dcs:grah,other,take,25.0,25
+7,particle,katham,dcs:katham,,how,56.0,54
+7,particle,hi,dcs:hi,,for,55.0,55
+8,noun,bodhi,dcs:bodhi,vowel fem,awakening,38.0,36
+8,noun,prīti,dcs:prīti,vowel fem,joy,16.0,14
+8,noun,rati,dcs:rati,vowel fem,delight,14.0,13
+8,noun,gati,dcs:gati,vowel fem,destiny,12.0,12
+8,noun,smṛti,dcs:smṛti,vowel fem,mindfulness,12.0,12
+8,noun,buddhi,dcs:buddhi,vowel fem,understanding,11.0,10
+8,verb,tyaj,dcs:tyaj,other,give up,20.0,20
+8,verb,labh,dcs:labh,other,obtain,19.0,19
+8,verb,paś,dcs:paś,thematic act,see,16.6,22
+8,verb,pramā,dcs:pramā,other,measure,16.0,16
+8,particle,tatra,dcs:tatra,,there,40.0,37
+8,particle,punar,dcs:punar,,again,39.0,36
+9,verb,vad,dcs:vad,other,speak,9.7,11
+9,verb,śru,dcs:śru,other,hear,9.7,10
+9,verb,āyā,dcs:āyā,other,come,9.0,8
+9,verb,apanī,dcs:apanī,other,take away,5.0,5
+9,verb,nind,dcs:nind,other,blame,5.0,5
+9,noun,jina,dcs:jina,a masc,victor,21.0,21
+9,noun,bala,dcs:bala,a neut,strength,19.0,17
+9,noun,jñāna,dcs:jñāna,a neut,knowledge,19.0,17
+9,noun,kṣaṇa,dcs:kṣaṇa,a masc,moment,19.0,18
+9,noun,amedhya,dcs:amedhya,a neut,filth,18.0,17
+9,particle,atra,dcs:atra,,here,30.0,29
+9,particle,kutas,dcs:kutas,,from where,28.0,26
+10,verb,muc,dcs:muc,thematic act,release,13.0,13
+10,verb,bhuj,dcs:bhuj,other,enjoy,10.0,10
+10,verb,parityaj,dcs:parityaj,other,abandon,6.0,6
+10,verb,utsṛj,dcs:utsṛj,other,give up,6.0,6
+10,verb,ārabh,dcs:ārabh,other,begin,6.0,5
+10,noun,ātman,dcs:ātman,consonant masc,self,102.0,95
+10,noun,abhāva,dcs:abhāva,a masc,non-existence,18.0,18
+10,noun,doṣa,dcs:doṣa,a masc,fault,18.0,18
+10,noun,bodhisattva,dcs:bodhisattva,a masc,bodhisattva,17.0,17
+10,noun,nātha,dcs:nātha,a masc,protector,17.0,16
+10,particle,tadā,dcs:tadā,,then,28.0,28
+10,particle,yadā,dcs:yadā,,when,27.0,27
+11,pronoun,tad,dcs:tad,demonstrative pron,that,479.8,418
+11,pronoun,mad,dcs:mad,personal pron,I,290.0,265
+11,pronoun,idam,dcs:idam,demonstrative pron,this,163.0,154
+11,pronoun,etad,dcs:etad,demonstrative pron,this,64.0,61
+11,noun,pratyaya,dcs:pratyaya,a masc,condition,17.0,17
+11,noun,dveṣa,dcs:dveṣa,a masc,hatred,16.0,14
+11,noun,jana,dcs:jana,a masc,person,16.0,15
+11,noun,kuśala,dcs:kuśala,a neut,wholesome act,16.0,15
+11,particle,iva,dcs:iva,,like,24.0,24
+11,particle,tāvat,dcs:tāvat,,so long,24.0,23

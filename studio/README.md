@@ -22,7 +22,7 @@ trunk build --release --public-url ./   # static site in dist/
 
 ## Sign-in setup (once, in the Supabase dashboard)
 
-1. **Authentication › URL Configuration**: add the studio's address (for example `https://stylus-commons.github.io/studio/`) to *Redirect URLs*, and `http://127.0.0.1:8080/` for local work.
+1. **Authentication › URL Configuration**: add the studio's address (for example `https://dhammadana-commons.github.io/sangiti-studio/`) to *Redirect URLs*, and `http://127.0.0.1:8080/` for local work.
 2. **GitHub / Google**: Authentication › Sign In / Providers, enable the provider and paste the client id and secret from a GitHub OAuth app or Google OAuth client. Their callback URL is the one Supabase shows on that page.
 3. **ORCID**:
    - At <https://orcid.org/developer-tools>, register a public API client. Its redirect URI is the callback URL Supabase shows in the next step.

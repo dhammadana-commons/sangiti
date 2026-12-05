@@ -10,7 +10,7 @@ cargo run --release -p sangiti-ingest -- pali \
   --out items/pali/desilva-mn
 ```
 
-Sanskrit (Buddhist texts; next is the Bodhicaryāvatāra, not built yet; see `scripts/fetch-sanskrit.sh`):
+Sanskrit (Buddhist texts; the Bodhicaryāvatāra demo course, 11 lessons and 3 reading stages; sources from `scripts/fetch-sanskrit.sh`):
 
 ```
 D=data/sanskrit/dcs/dcs/data/conllu/files

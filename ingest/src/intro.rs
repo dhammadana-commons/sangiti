@@ -5,6 +5,7 @@
 use crate::curriculum::{Curriculum, TableSpec};
 use crate::freq::CorpusStats;
 use crate::morph::Morphology;
+use crate::text::{Corpus, Orthography};
 use crate::vocab::LessonVocab;
 use serde_json::{json, Value};
 
@@ -98,19 +99,86 @@ pub fn table(spec: &TableSpec, morph: &dyn Morphology, stats: &CorpusStats, new:
     }))
 }
 
+/// A usage table: the commonest phrases of the target text around the example word,
+/// rows = word-by-word English, one column of target text. For languages with no
+/// paradigms to show (Chinese, Tibetan), it teaches a construction from attested phrases.
+pub fn usage_table(spec: &TableSpec, corpus: &dyn Corpus, orth: &dyn Orthography, morph: &dyn Morphology, stats: &CorpusStats, new: &[usize]) -> Option<Value> {
+    let i = example(spec, morph, stats, new)?;
+    let l = morph.lemmas();
+    let (after, before, limit) = (spec.after.unwrap_or(1), spec.before.unwrap_or(0), spec.limit.unwrap_or(8));
+    let gloss = |w: &str| -> String {
+        let a = morph.analyse(w);
+        a.first().and_then(|a| l[a.lemma].glosses.first()).map(|g| g.split([';', ',']).next().unwrap_or(g).trim().to_string()).unwrap_or_else(|| "?".into())
+    };
+    let mut phrases: Vec<(Vec<String>, u32, usize)> = Vec::new();
+    for seg in corpus.segments() {
+        let toks = orth.tokenise(&seg.text);
+        for (k, t) in toks.iter().enumerate() {
+            if !morph.analyse(t).iter().any(|a| a.lemma == i) || k < before || k + after >= toks.len() {
+                continue;
+            }
+            let p: Vec<String> = toks[k - before..=k + after].to_vec();
+            // Every word of the phrase must be analysable, so the gloss is complete.
+            if p.iter().any(|w| morph.analyse(w).is_empty()) {
+                continue;
+            }
+            match phrases.iter_mut().find(|x| x.0 == p) {
+                Some(x) => x.1 += 1,
+                None => {
+                    let n = phrases.len();
+                    phrases.push((p, 1, n));
+                }
+            }
+        }
+    }
+    phrases.sort_by(|a, b| b.1.cmp(&a.1).then(a.2.cmp(&b.2)));
+    phrases.truncate(limit);
+    if phrases.is_empty() {
+        return None;
+    }
+    let rows: Vec<String> = phrases.iter().map(|(p, _, _)| p.iter().map(|w| gloss(w)).collect::<Vec<_>>().join(" + ")).collect();
+    let cells: Vec<Vec<String>> = phrases.iter().map(|(p, _, _)| vec![orth.join_words(p)]).collect();
+    Some(json!({
+        "kind": "usage",
+        "title": spec.title,
+        "lemma": l[i].id,
+        "headword": l[i].citation,
+        "gloss": l[i].glosses.first(),
+        "row_feature": "gloss",
+        "col_feature": "-",
+        "rows": rows,
+        "cols": [""],
+        "cells": cells,
+    }))
+}
+
 /// Every lesson's teaching section.
-pub fn lesson_intros(c: &Curriculum, morph: &dyn Morphology, stats: &CorpusStats, vocab: &[LessonVocab]) -> Value {
+pub fn lesson_intros(c: &Curriculum, corpus: &dyn Corpus, orth: &dyn Orthography, morph: &dyn Morphology, stats: &CorpusStats, vocab: &[LessonVocab]) -> Value {
     let l = morph.lemmas();
     let lessons: Vec<Value> = c
         .lesson
         .iter()
         .zip(vocab)
         .map(|(lesson, v)| {
-            let tables: Vec<Value> = lesson.table.iter().filter_map(|t| table(t, morph, stats, &v.new)).collect();
+            let tables: Vec<Value> = lesson
+                .table
+                .iter()
+                .filter_map(|t| match t.kind.as_deref() {
+                    Some("usage") => usage_table(t, corpus, orth, morph, stats, &v.new),
+                    _ => table(t, morph, stats, &v.new),
+                })
+                .collect();
             let words: Vec<Value> = v
                 .new
                 .iter()
-                .map(|&i| json!({ "lemma": l[i].id, "headword": l[i].citation, "pos": format!("{:?}", l[i].pos).to_lowercase(), "gloss": l[i].glosses.first(), "count": stats.lemma_count[i].round() }))
+                .map(|&i| {
+                    let mut w = json!({ "lemma": l[i].id, "headword": l[i].citation, "pos": format!("{:?}", l[i].pos).to_lowercase(), "gloss": l[i].glosses.first(), "count": stats.lemma_count[i].round() });
+                    // A reading aid for scripts that don't spell their sounds (pinyin for Chinese).
+                    if let Some(r) = l[i].meta.get("reading") {
+                        w["reading"] = json!(r);
+                    }
+                    w
+                })
                 .collect();
             json!({
                 "number": lesson.number,

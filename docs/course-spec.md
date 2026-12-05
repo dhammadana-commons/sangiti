@@ -108,6 +108,31 @@ up in the curriculum's `[reading]` table (`ingest/src/reading.rs`, rationale in
       prompts in the native script, with romanisation beneath as a help only. All script
       lessons, including clusters and whole-word reading, come before lesson 1.
 
+## 5a. Languages without inflection (Chinese, Tibetan)
+
+The engine was built for inflected languages. These generic extension points cover
+languages whose words don't change form; use them rather than per-language code:
+
+- [ ] **Word spacing**: the orthography's `sentence()` / `join_words()` write generated
+      sentences and phrases without spaces where the script has none. Tiles are always the
+      sentence's slot forms, never the sentence split on spaces.
+- [ ] **Function words taught with their construction**: a `[[lesson.vocab]]` rule with
+      `words = ["無", "不"]` teaches those named words in that lesson (most frequent first),
+      so a negative is learnt in the negation lesson, not wherever its frequency puts it.
+      Content words still follow frequency. `classes` may be left out (any class).
+- [ ] **Constructions as literals**: a template `literal` may be a word of any part of
+      speech (無 "there is no", 是 "this"), not only a particle.
+- [ ] **English without articles**: `bare = true` on a noun slot renders it without "the"
+      ("there is no form").
+- [ ] **Usage tables instead of paradigms**: `[[lesson.table]]` with `kind = "usage"` and
+      `example = "<word>"` shows the text's commonest phrases containing the word, each
+      with a word-by-word gloss (`after`, `before`, `limit` set the window and length).
+      This meets the "at least one table" rule.
+- [ ] **Pure grammar drills** are skipped automatically when words have no features;
+      **distractor tiles** fall back to other taught words of the same part of speech.
+- [ ] **Pairing checks** count noun and verb in the same segment when nouns have no case.
+- [ ] **Reading aid**: a lemma's `meta.reading` (pinyin, Wylie) is shown with new words.
+
 ## 6. Checks and review
 
 - [ ] **Deterministic verification**: every generated form must re-analyse to the

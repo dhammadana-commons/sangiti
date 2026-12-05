@@ -197,7 +197,11 @@ pub fn check_course(lang: &LanguageFile, c: &Curriculum, items_dir: &Path) -> (V
             if !v["template"].as_str().unwrap_or("").starts_with("grammar:") {
                 let slots = v["slots"].as_array().cloned().unwrap_or_default();
                 // Literals and articles are fixed words, not vocabulary.
-                let word = |s: &Value| !(s["fixed"].as_bool().unwrap_or(false) || s["features"].as_object().map(|f| f.is_empty()).unwrap_or(true));
+                // Items without a `fixed` flag predate it: there, empty features marked a fixed word.
+                let word = |s: &Value| match s["fixed"].as_bool() {
+                    Some(fixed) => !fixed,
+                    None => !s["features"].as_object().map(|f| f.is_empty()).unwrap_or(true),
+                };
                 let has_new = slots.iter().any(|s| word(s) && s["new_in_lesson"].as_bool().unwrap_or(false));
                 let has_old = slots.iter().any(|s| word(s) && !s["new_in_lesson"].as_bool().unwrap_or(false));
                 let e = mixing.entry(v["lesson"].as_u64().unwrap_or(0)).or_default();

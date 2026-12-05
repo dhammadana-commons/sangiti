@@ -19,4 +19,14 @@ pub trait Orthography {
     /// Candidate underlying forms for a token the lexicon doesn't know, e.g. undoing
     /// quotation sandhi. Tried in order; the first that the lexicon knows wins.
     fn unsandhi(&self, token: &str) -> Vec<String>;
+    /// A generated sentence from its words in order, as learners see it. Default: words
+    /// joined by spaces, capitalised, with a full stop. Scripts written without spaces
+    /// between words (Chinese, Tibetan) override this.
+    fn sentence(&self, words: &[String]) -> String {
+        format!("{}.", crate::english::capitalise(&self.join_words(words)))
+    }
+    /// Words written as a phrase (no capital or punctuation). Default: joined by spaces.
+    fn join_words(&self, words: &[String]) -> String {
+        words.join(" ")
+    }
 }

@@ -259,6 +259,7 @@ fn build(
         sources: sources.iter().map(|s| format!("{}@{}", s.id, &s.version[..s.version.len().min(12)])).collect(),
         licence: licence.into(),
         target_lang: c.language.clone(),
+        orth,
         ending_cache: Default::default(),
         review: Default::default(),
         form_cache: Default::default(),
@@ -278,7 +279,7 @@ fn build(
     output::write_items(out, &all)?;
     output::write_vocab(out, &vocab, morph, &stats)?;
     let readings = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab);
-    let mut intros = sangiti_ingest::intro::lesson_intros(c, morph, &stats, &vocab);
+    let mut intros = sangiti_ingest::intro::lesson_intros(c, corpus, orth, morph, &stats, &vocab);
     if let (Some(r), Some(list)) = (&readings, intros.as_array_mut()) {
         // Reading words join the lesson's new words (flashcards and matching), marked as
         // for reading so the app and reviewers can tell them from drilled vocabulary.

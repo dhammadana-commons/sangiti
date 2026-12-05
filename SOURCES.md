@@ -34,8 +34,8 @@ Every text is read from SuttaCentral's Mahāsaṅgīti edition (`root/pli/ms`, s
 | Aṅguttara Nikāya | `an` | 292,322 | 99.3% | 791 | Course built, plus bridge from MN |
 | Khuddakapāṭha | `kn/kp` | 1,117 | 95.7% | 33 | Ready; verse, uses the verse reader |
 | Sutta Nipāta | `kn/snp` | 19,947 | 96.6% | 565 | Ready; verse, uses the verse reader |
-| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Ready to build |
-| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Ready to build |
+| Udāna | `kn/ud` | 19,472 | 99.1% | 105 | Course built, plus bridge from MN |
+| Itivuttaka | `kn/iti` | 11,287 | 98.7% | 119 | Course built, plus bridge from MN |
 | Theragāthā | `kn/thag` | 15,508 | 97.0% | 390 | Ready; verse, uses the verse reader |
 | Therīgāthā | `kn/thig` | 6,098 | 96.1% | 209 | Ready; verse, uses the verse reader |
 | Vimānavatthu | `kn/vv` | 12,363 | 87.3% | 924 | Gap: verse; unknown forms not yet inspected (likely sandhi and compounds) |
@@ -74,6 +74,8 @@ used, restated in our own words. See [docs/course-spec.md](docs/course-spec.md).
 | `pli-desilva-dn` | Same sequence as `pli-desilva-mn` (inherited with `extends`) | All rights reserved: order only |
 | `pli-bridge-mn-dn` | No lessons: a bridge for graduates of `pli-desilva-mn` | n/a |
 | `pli-desilva-sn`, `pli-desilva-an` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-desilva-ud`, `pli-desilva-iti` | Same sequence as `pli-desilva-mn` | All rights reserved: order only |
+| `pli-bridge-mn-ud`, `pli-bridge-mn-iti` | No lessons: bridges for graduates of `pli-desilva-mn` | n/a |
 | `pli-bridge-mn-sn`, `pli-bridge-mn-an` | No lessons: bridges for graduates of `pli-desilva-mn` | n/a |
 | `lzh-kieschnick-heart` | John Kieschnick, *A Primer in Chinese Buddhist Writings*, vol. 1 (Stanford, 2019 PDF) | Free PDF, no licence stated: order only. Lesson 8 (者) swapped for 即是/亦, which the Heart Sūtra uses |
 | `xct-mdzangs-blun` | H. A. Jäschke, *Tibetan Grammar* (2nd ed., Trübner, 1883; [Project Gutenberg #69207](https://www.gutenberg.org/ebooks/69207)): phonology, article, substantive and cases, verb. The finished verb is brought forward to lesson 1 so every lesson has sentences | Public domain: order only |

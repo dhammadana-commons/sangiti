@@ -1,0 +1,11 @@
+# Pāli course for reading the Udāna.
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Udāna's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-desilva-ud"
+title = "Pāli for the Udāna"
+target_text = "suttacentral:ud"
+text_name = "the Udāna"

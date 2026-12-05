@@ -1,0 +1,11 @@
+# Pāli course for reading the Itivuttaka.
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Itivuttaka's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-desilva-iti"
+title = "Pāli for the Itivuttaka"
+target_text = "suttacentral:iti"
+text_name = "the Itivuttaka"

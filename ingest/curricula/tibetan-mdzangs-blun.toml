@@ -1,0 +1,870 @@
+# Classical Tibetan course for reading the Sutra of the Wise and the Foolish
+# (མཛངས་བླུན་ཞེས་བྱ་བའི་མདོ, mdzangs blun), a canonical collection of Jātaka-style stories
+# (Derge Kangyur, mdo sde, vol. 74) long used as a first reader of Classical Tibetan: plain
+# narrative, regular grammar and the same verbs again and again.
+#
+# Lesson topics follow H. A. Jäschke, "Tibetan Grammar" (2nd ed., 1883; public domain,
+# Project Gutenberg #69207): phonology, then the "article" syllables, the substantive and
+# its case particles, then the verb. Order only, restated in our own words. Jäschke treats
+# the verb after the nouns; exercises need a verb from the start, so lesson 1 introduces
+# the finished statement (verb + -o) and lessons 7–8 return to the verb stems properly.
+#
+# Words are taught in Tibetan script (Uchen) with Wylie beneath as an optional aid.
+# A "form" here is a word together with the particle that marks its role (རྒྱལ་པོས "the
+# king (as agent)"), as lang/tibetan.rs explains.
+
+id = "xct-mdzangs-blun"
+language = "xct"
+title = "Classical Tibetan for the Sutra of the Wise and the Foolish"
+sequence_credit = "grammar sequence after H. A. Jäschke, Tibetan Grammar (2nd ed. 1883, public domain); order only, restated."
+target_text = "ctc:mdzangs_blun"
+items_per_direction = 30
+
+[order_source]
+title = "Tibetan Grammar"
+author = "Heinrich August Jäschke"
+edition = "2nd edition, Trübner, London, 1883 (Project Gutenberg #69207)"
+licence = "public domain"
+note = "Topic order only (phonology; article; substantive and cases; verb), restated in our own words. The finite verb is brought forward to lesson 1 so every lesson has sentences. No text, vocabulary or exercises copied."
+url = "https://www.gutenberg.org/ebooks/69207"
+
+# ---------------------------------------------------------------- lesson 1
+[[lesson]]
+number = 1
+topic = "nouns and their 'article' syllables; the bare noun as subject; the finished statement"
+explain = """
+Many Tibetan nouns end in a little syllable, {པ} {པོ} {བ} {བོ} (or {མ} {མོ} for women): {རྒྱལ་པོ} *rgyal po* "king" is "rule" + {པོ}; {བུ་མོ} *bu mo* "daughter" is "child" + {མོ}. Older grammars called these syllables the *article*. They are part of the word: learn {རྒྱལ་པོ} as one word.
+
+Tibetan has no "the" or "a", and nouns don't change for one or many. A noun with nothing after it is the **absolutive**, the plain form. The one who goes, comes or dies stands in this form.
+
+The verb comes **last**. A sentence that is finished ends in the **statement particle** -o, which repeats the verb's last letter: {ཐོས} *thos* + {སོ} = {ཐོས་སོ} "heard"; {བྱུང} + {ངོ} = {བྱུང་ངོ}; after a vowel it is {འོ}: {འགྲོའོ}. The shad {།} closes the sentence.
+
+In this lesson every verb is in its **past** form: "the king went".
+"""
+
+[[lesson.table]]
+title = "a verb's statement forms"
+pos = "verb"
+example = "འགྲོ"
+rows = "tense"
+cols = "-"
+filter = { mood = "ind" }
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+require_meta = { being = "yes" }
+
+[[lesson.vocab]]
+pos = "noun"
+count = 1
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+require_meta = { valency = "intrans" }
+
+[[lesson.template]]
+id = "S-V"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { valency = "intrans" } },
+]
+
+# ---------------------------------------------------------------- lesson 2
+[[lesson]]
+number = 2
+topic = "the genitive particle: 'of'"
+explain = """
+Tibetan marks a noun's role with a **particle** after it, never before it. The **genitive** ("of", "'s") is the first. Its spelling depends on the last letter of the word before:
+
+- after {ག} or {ང}: {གི} — {ལུག་གི} "of the sheep";
+- after {ད} {བ} {ས}: {ཀྱི} — {ཆོས་ཀྱི} "of the Dharma";
+- after {ན} {མ} {ར} {ལ}: {གྱི} — {ཡུལ་གྱི} "of the land";
+- after a vowel: {འི}, written **onto** the last syllable — {རྒྱལ་པོའི} "of the king".
+
+The genitive comes **before** the noun it describes: {རྒྱལ་པོའི་བུ} "the king's son, the son of the king".
+"""
+
+[[lesson.table]]
+title = "after a vowel"
+pos = "noun"
+class = "vowel"
+example = "རྒྱལ་པོ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen"]
+
+[[lesson.table]]
+title = "after ག or ང"
+pos = "noun"
+class = "g ng"
+example = "དགེ་སློང"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen"]
+
+[[lesson.table]]
+title = "after ད བ ས"
+pos = "noun"
+class = "d b s"
+example = "ཆོས"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen"]
+
+[[lesson.table]]
+title = "after ན མ ར ལ"
+pos = "noun"
+class = "n m r l"
+example = "ཡུལ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+require_meta = { valency = "intrans" }
+
+[[lesson.template]]
+id = "G-S-V"
+target_order = ["G", "S", "V"]
+english = "{S} of {G} {V}."
+slots = [
+  { name = "G", pos = "noun", features = { case = "gen" }, require_meta = { being = "yes" } },
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { valency = "intrans" } },
+]
+
+# ---------------------------------------------------------------- lesson 3
+[[lesson]]
+number = 3
+topic = "the agentive particle: who does it"
+explain = """
+With a verb that does something **to** something (see, hear, give, kill), the doer takes the **agentive** particle and the thing done to stays plain (absolutive). The agentive is the genitive with an added -s:
+
+- after {ག} or {ང}: {གིས};
+- after {ད} {བ} {ས}: {ཀྱིས};
+- after {ན} {མ} {ར} {ལ}: {གྱིས};
+- after a vowel: {ས}, written onto the syllable — {རྒྱལ་པོས} "the king (did it)".
+
+Order: doer, thing, verb. {རྒྱལ་པོས་ཆོས་ཐོས་སོ} "The king heard the Dharma." The verbs that go, come and die (lesson 1) never take an agentive.
+"""
+
+[[lesson.table]]
+title = "after a vowel"
+pos = "noun"
+class = "vowel"
+example = "རྒྱལ་པོ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen", "agn"]
+
+[[lesson.table]]
+title = "after ན མ ར ལ"
+pos = "noun"
+class = "n m r l"
+example = "ཡུལ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "gen", "agn"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+require_meta = { valency = "trans" }
+
+[[lesson.template]]
+id = "A-O-V-thing"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { thing = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_thing = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-O-V-being"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_being = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-O-V-speech"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { speech = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_speech = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 4
+[[lesson]]
+number = 4
+topic = "the particle ལ: to, for, at"
+explain = """
+{ལ} *la* never changes its spelling. It marks where something goes or is given, the person spoken to, and where something is: "to", "for", "at". {རྒྱལ་པོ་ལ} "to the king".
+
+It sits with its noun before the verb, usually after the doer and the thing: {བྲམ་ཟེས་རྒྱལ་པོ་ལ་ནོར་བུ་ཕུལ་ལོ} "The brahmin offered the king a gem."
+"""
+
+[[lesson.table]]
+title = "the la-case"
+pos = "noun"
+example = "རྒྱལ་པོ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "all"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+require_meta = { valency = "trans" }
+
+[[lesson.template]]
+id = "A-L-O-V-thing"
+target_order = ["A", "L", "O", "V"]
+english = "{A} {V} {O} to {L}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "all" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { thing = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_thing = "yes", to_being = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-L-O-V-speech"
+target_order = ["A", "L", "O", "V"]
+english = "{A} {V} {O} to {L}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "all" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { speech = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_speech = "yes", to_being = "yes" } },
+]
+
+[[lesson.template]]
+id = "S-L-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} to {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "all" }, require_meta = { place = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { motion = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 5
+[[lesson]]
+number = 5
+topic = "the locative ན and the terminative: in, into"
+explain = """
+{ན} *na* "in, at" marks where something is or happens: {ཕོ་བྲང་ན} "in the palace". Like {ལ}, it never changes.
+
+The **terminative** marks where something ends up: "into, onto, as". Its spelling follows the word before:
+
+- after {ས}: {སུ}; after {ག} {བ}: {ཏུ};
+- after {ང} {ད} {ན} {མ} {ར} {ལ}: {དུ} (old texts also write {ཏུ} after {ན} {ར} {ལ});
+- after a vowel: {ར} written onto the syllable, or {རུ}.
+
+So {ཡུལ་དུ} "into the land", {ཁྱིམ་དུ} "home, into the house", {རྒྱ་མཚོར} "into the ocean".
+"""
+
+[[lesson.table]]
+title = "after a vowel"
+pos = "noun"
+class = "vowel"
+example = "རྒྱལ་པོ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "loc", "ter"]
+
+[[lesson.table]]
+title = "after ད བ ས"
+pos = "noun"
+class = "d b s"
+example = "ཆོས"
+rows = "case"
+cols = "-"
+row_values = ["abs", "loc", "ter"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+require_meta = { valency = "intrans" }
+
+[[lesson.template]]
+id = "S-Loc-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} in {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "loc" }, require_meta = { place = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { static = "yes" } },
+]
+
+[[lesson.template]]
+id = "S-Ter-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} into {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "ter" }, require_meta = { place = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { motion = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 6
+[[lesson]]
+number = 6
+topic = "ནས and ལས: from"
+explain = """
+Two particles mean "from", and neither changes its spelling. {ནས} *nas* is "from (a place), out of": {ཁྱིམ་ནས} "from the house". {ལས} *las* is "from" too, and is also used for comparing ("more than") and for what something is made of. In these stories {ནས} is the commoner "from" a place.
+"""
+
+[[lesson.table]]
+title = "from"
+pos = "noun"
+example = "ཁྱིམ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "ela", "abl"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+require_meta = { valency = "intrans" }
+
+[[lesson.template]]
+id = "S-From-V"
+target_order = ["S", "L", "V"]
+english = "{S} {V} from {L}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "ela" }, require_meta = { place = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { motion = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-From-O-V"
+target_order = ["A", "L", "O", "V"]
+english = "{A} {V} {O} from {L}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "L", pos = "noun", features = { case = "ela" }, require_meta = { place = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { thing = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { obj_thing = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 7
+[[lesson]]
+number = 7
+topic = "the verb's stems: present and future"
+explain = """
+A Tibetan verb has up to four **stems**: present, past, future and imperative. They differ by a prefix letter, a final -s, or the vowel: {སྟོན} "teaches", {བསྟན} "taught", {བསྟན} "will teach", {སྟོན} "teach!". Many verbs use one spelling for several stems, and some (like {ཐོས} "hear") have only one.
+
+The stem alone tells the time: there is no ending for person or number. With the statement particle, the present stem means "does" or "is doing": {རྒྱལ་པོས་ཆོས་ཉན་ཏོ} "The king listens to the Dharma." Learn each verb's stems as you meet them; the table shows the ones the text uses.
+"""
+
+[[lesson.table]]
+title = "the stems alone"
+pos = "verb"
+example = "སྟོན"
+rows = "tense"
+cols = "-"
+
+[[lesson.table]]
+title = "stems of a verb (statement forms)"
+pos = "verb"
+example = "སྟོན"
+rows = "tense"
+cols = "-"
+filter = { mood = "ind" }
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+
+[[lesson.vocab]]
+pos = "verb"
+count = 5
+
+[[lesson.template]]
+id = "S-Vpres"
+target_order = ["S", "V"]
+english = "{S} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind" }, require_meta = { valency = "intrans" } },
+]
+
+[[lesson.template]]
+id = "A-O-Vpres-thing"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { thing = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind" }, require_meta = { obj_thing = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-O-Vpres-being"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind" }, require_meta = { obj_being = "yes" } },
+]
+
+[[lesson.template]]
+id = "A-O-Vpres-speech"
+target_order = ["A", "O", "V"]
+english = "{A} {V} {O}."
+slots = [
+  { name = "A", pos = "noun", features = { case = "agn" }, require_meta = { being = "yes" } },
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { speech = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "pres", mood = "ind" }, require_meta = { obj_speech = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 8
+[[lesson]]
+number = 8
+topic = "commands: the imperative stem and ཅིག"
+explain = """
+The **imperative** stem often has the vowel -o ({ལྟོས} "look!") and is followed by the particle *cig* "do it!", spelt by the letter before:
+
+- after {ག} {ད} {བ}: {ཅིག};
+- after {ས}: {ཤིག} — {ཉོན་ཅིག}, {ལྟོས་ཤིག};
+- otherwise: {ཞིག}.
+
+The person told is not named: {ནོར་བུ་བྱིན་ཅིག} "Give the gem!"
+"""
+
+[[lesson.table]]
+title = "the four stems"
+pos = "verb"
+example = "ཉན"
+rows = "tense"
+cols = "-"
+
+[[lesson.table]]
+title = "the command"
+pos = "verb"
+example = "ཉན"
+rows = "tense"
+cols = "-"
+filter = { mood = "imp" }
+
+[[lesson.vocab]]
+pos = "noun"
+count = 5
+
+[[lesson.vocab]]
+pos = "verb"
+count = 4
+
+[[lesson.template]]
+id = "Vimp"
+target_order = ["V"]
+english = "{V}!"
+slots = [
+  { name = "V", pos = "verb", features = { tense = "imp", mood = "imp" }, require_meta = { valency = "intrans" } },
+]
+
+[[lesson.template]]
+id = "O-Vimp"
+target_order = ["O", "V"]
+english = "{V} {O}!"
+slots = [
+  { name = "O", pos = "noun", features = { case = "abs" }, require_meta = { thing = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "imp", mood = "imp" }, require_meta = { obj_thing = "yes" } },
+]
+
+[[lesson.template]]
+id = "L-Vimp"
+target_order = ["L", "V"]
+english = "{V} to {L}!"
+slots = [
+  { name = "L", pos = "noun", features = { case = "all" }, require_meta = { place = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "imp", mood = "imp" }, require_meta = { motion = "yes" } },
+]
+
+# ---------------------------------------------------------------- lesson 9
+[[lesson]]
+number = 9
+topic = "དང: and, with"
+explain = """
+{དང} *dang* joins two nouns: "A and B". It follows the first noun: {རྒྱལ་པོ་དང་བཙུན་མོ} "the king and the queen". With a verb of meeting or fighting it means "with". Like {ལ} and {ན} it never changes.
+"""
+
+[[lesson.table]]
+title = "with dang"
+pos = "noun"
+example = "རྒྱལ་པོ"
+rows = "case"
+cols = "-"
+row_values = ["abs", "com"]
+
+[[lesson.vocab]]
+pos = "noun"
+count = 6
+
+[[lesson.vocab]]
+pos = "verb"
+count = 3
+
+[[lesson.template]]
+id = "S-and-T-V"
+target_order = ["S", "T", "V"]
+english = "{S} and {T} {V}."
+slots = [
+  { name = "S", pos = "noun", features = { case = "com" }, require_meta = { being = "yes" } },
+  { name = "T", pos = "noun", features = { case = "abs" }, require_meta = { being = "yes" } },
+  { name = "V", pos = "verb", features = { tense = "past", mood = "ind" }, require_meta = { valency = "intrans" } },
+]
+
+# Reading the text itself: after each lesson, the story sentences that have become readable
+# (at most 2 words glossed, 90% known); then stages of reading vocabulary.
+[reading]
+known_share = 0.9
+max_glossed = 2
+min_tokens = 3
+max_tokens = 16
+per_lesson = 6
+lesson_words = 3
+url = ""
+
+[[reading.stage]]
+number = 1
+title = "Linking clauses"
+new_words = 30
+unlock = []
+segments = 1
+max_glossed = 2
+known_share = 0.9
+passages = 6
+explain = """
+Stories string clauses together with linking particles instead of finishing each sentence: {ཏེ} (also {སྟེ}, {དེ}) "and then", {ནས} "having done, then", {ཅིང} (also {ཞིང}, {ཤིང}) "and, while". The verb before them is not finished with {-ོ}; read on to the next clause. {ཞེས} closes a quotation: "…," he said.
+"""
+
+[[reading.stage]]
+number = 2
+title = "Longer passages"
+new_words = 40
+unlock = []
+segments = 2
+max_glossed = 3
+known_share = 0.88
+passages = 6
+explain = """
+Passages now join two units of the text. Find each clause's verb first (it stands last in its clause), then its doer (with the agentive) and the rest.
+"""
+
+# Later lessons, after Jäschke's order (not built yet in this demo).
+[[outline]]
+number = 10
+topic = "adjectives after the noun; plural རྣམས་ and དག"
+
+[[outline]]
+number = 11
+topic = "numerals"
+
+[[outline]]
+number = 12
+topic = "pronouns and demonstratives (འདི་, དེ་)"
+
+[[outline]]
+number = 13
+topic = "verbal nouns in -པ་/-བ་ with case particles"
+
+[[outline]]
+number = 14
+topic = "linking clauses: ཏེ་, ནས་, ཅིང་; negation with མི་ and མ་; quotation with ཞེས་"
+
+# Reviewed word facts the templates filter on (proposals until a scholar approves them):
+# being = a person or animal; thing = a concrete object one can give or take; place;
+# speech = something said or taught. Verbs: motion / static (intransitive kinds),
+# obj_<kind> = the kind of object it takes, to_being = takes a recipient with ལ.
+[meta]
+# Frequent verbs glossed for reading only: no drill template fits them.
+"སྨྲ་" = { valency = "other" }
+"གསོལ་" = { valency = "other" }
+"བྱེད་" = { valency = "other" }
+"འགྱུར་" = { valency = "other" }
+"སྐྱེ་" = { valency = "other" }
+"སྙམ་" = { valency = "other" }
+"འདྲི" = { valency = "intrans", static = "yes" }
+"མི" = { being = "yes" }
+"རྒྱལ་པོ" = { being = "yes" }
+"བཅོམ་ལྡན་འདས" = { being = "yes" }
+"བུ" = { being = "yes" }
+"སངས་རྒྱས" = { being = "yes" }
+"དགེ་སློང" = { being = "yes" }
+"ལྷ" = { being = "yes" }
+"བུ་མོ" = { being = "yes" }
+"འཁོར" = { being = "yes" }
+"བྲམ་ཟེ" = { being = "yes" }
+"རྒྱལ་བུ" = { being = "yes" }
+"ཆུང་མ" = { being = "yes" }
+"ཁྱིམ་བདག" = { being = "yes" }
+"བློན་པོ" = { being = "yes" }
+"ཁྱེའུ" = { being = "yes" }
+"སེམས་ཅན" = { being = "yes" }
+"དགེ་འདུན" = { being = "yes" }
+"བཙུན་མོ" = { being = "yes" }
+"ཀླུ" = { being = "yes" }
+"བྱང་ཆུབ་སེམས་དཔའ" = { being = "yes" }
+"དྲང་སྲོང" = { being = "yes" }
+"གླང་པོ་ཆེ" = { being = "yes" }
+"སྦྲུལ" = { being = "yes" }
+"དགྲ་བཅོམ་པ" = { being = "yes" }
+"ཚོང་པ" = { being = "yes" }
+"སློབ་དཔོན" = { being = "yes" }
+"བུད་མེད" = { being = "yes" }
+"རིན་པོ་ཆེ" = { thing = "yes" }
+"གསེར" = { thing = "yes" }
+"ཆུ" = { thing = "yes" }
+"འབྲས་བུ" = { thing = "yes", food = "yes" }
+"ནོར་བུ" = { thing = "yes" }
+"གོས" = { thing = "yes" }
+"ཤ" = { thing = "yes", food = "yes" }
+"ཁ་ཟས" = { thing = "yes", food = "yes" }
+"ལོངས་སྤྱོད" = { thing = "yes" }
+"ཡུལ" = { place = "yes" }
+"གནས" = { place = "yes" }
+"རྒྱ་མཚོ" = { place = "yes" }
+"ཁྱིམ" = { place = "yes" }
+"འཇིག་རྟེན" = { place = "yes" }
+"ཕོ་བྲང" = { place = "yes" }
+"གླིང" = { place = "yes" }
+"ཚལ" = { place = "yes" }
+"རི" = { place = "yes" }
+"གྲོང་ཁྱེར" = { place = "yes" }
+"ལམ" = { place = "yes" }
+"ཆོས" = { speech = "yes" }
+"བཀའ" = { speech = "yes" }
+"གཏམ" = { speech = "yes" }
+"ལན" = { speech = "yes" }
+"མཚན" = { speech = "yes" }
+"འགྲོ" = { valency = "intrans", motion = "yes" }
+"འོང" = { valency = "intrans", motion = "yes" }
+"གཤེགས" = { valency = "intrans", motion = "yes" }
+"འཇུག" = { valency = "intrans", motion = "yes" }
+"འདུག" = { valency = "intrans", static = "yes" }
+"བཞུགས" = { valency = "intrans", static = "yes" }
+"འཆི" = { valency = "intrans", static = "yes" }
+"ངུ" = { valency = "intrans", static = "yes" }
+"དགའ" = { valency = "intrans", static = "yes" }
+"སེམས" = { valency = "intrans", static = "yes" }
+"འབྱུང" = { valency = "intrans", static = "yes" }
+"འདའ" = { valency = "intrans", static = "yes" }
+"ཐོས" = { valency = "trans", obj_speech = "yes" }
+"སྟོན" = { valency = "trans", obj_speech = "yes", to_being = "yes" }
+"ཉན" = { valency = "trans", obj_speech = "yes" }
+"མཐོང" = { valency = "trans", obj_thing = "yes", obj_being = "yes" }
+"གསོད" = { valency = "trans", obj_being = "yes" }
+"སྲུང" = { valency = "trans", obj_being = "yes", obj_thing = "yes" }
+"མཆོད" = { valency = "trans", obj_being = "yes" }
+"འདྲེན" = { valency = "trans", obj_being = "yes" }
+"འབོད" = { valency = "trans", obj_being = "yes" }
+"སྦྱིན" = { valency = "trans", obj_thing = "yes", to_being = "yes" }
+"འབུལ" = { valency = "trans", obj_thing = "yes", to_being = "yes" }
+"སྩོལ" = { valency = "trans", obj_thing = "yes", to_being = "yes" }
+"སློང" = { valency = "trans", obj_thing = "yes" }
+"ལེན" = { valency = "trans", obj_thing = "yes" }
+"འཛིན" = { valency = "trans", obj_thing = "yes" }
+"རྙེད" = { valency = "trans", obj_thing = "yes" }
+"འཐོབ" = { valency = "trans", obj_thing = "yes" }
+"འཁྱེར" = { valency = "trans", obj_thing = "yes" }
+"གཅོད" = { valency = "trans", obj_thing = "yes" }
+"ཟ" = { valency = "trans", obj_food = "yes" }
+"ཤེས" = { valency = "trans", obj_speech = "yes" }
+
+# Reviewed glosses (proposals until a scholar approves them), by citation form. Only these
+# words can be taught: a word with no gloss is never chosen. Verbs are English base forms.
+[glosses]
+# nouns
+"མི" = "man"
+"རྒྱལ་པོ" = "king"
+"བཅོམ་ལྡན་འདས" = "Blessed One"
+"བུ" = "son"
+"དུས" = "time"
+"ཆོས" = "Dharma"
+"བཀའ" = "command"
+"རིན་པོ་ཆེ" = "jewel"
+"སངས་རྒྱས" = "buddha"
+"དགེ་སློང" = "monk"
+"ལུས" = "body"
+"ལྷ" = "god"
+"བུ་མོ" = "daughter"
+"འཁོར" = "retinue"
+"བྲམ་ཟེ" = "brahmin"
+"རྒྱལ་བུ" = "prince"
+"ཡིད" = "mind"
+"ཆུང་མ" = "wife"
+"ཁྱིམ་བདག" = "householder"
+"བློན་པོ" = "minister"
+"རིགས" = "family"
+"ཡུལ" = "land"
+"ཁྱེའུ" = "boy"
+"གནས" = "place"
+"རྒྱ་མཚོ" = "ocean"
+"སེམས་ཅན" = "living being"
+"ཁྱིམ" = "house"
+"གསེར" = "gold"
+"ཁ" = "mouth"
+"བསོད་ནམས" = "merit"
+"ཆུ" = "water"
+"དགེ་འདུན" = "Sangha"
+"མིག" = "eye"
+"འབྲས་བུ" = "fruit"
+"བཙུན་མོ" = "queen"
+"འཇིག་རྟེན" = "world"
+"ཕོ་བྲང" = "palace"
+"ནོར་བུ" = "gem"
+"སྲོག" = "life"
+"གླིང" = "continent"
+"ཚལ" = "grove"
+"ཚུལ་ཁྲིམས" = "moral discipline"
+"དོན" = "purpose"
+"གོས" = "garment"
+"ཀླུ" = "naga"
+"ཤ" = "meat"
+"བྱང་ཆུབ་སེམས་དཔའ" = "bodhisattva"
+"མཚན" = "name"
+"སྡུག་བསྔལ" = "suffering"
+"ཡོན་ཏན" = "virtue"
+"དྲང་སྲོང" = "sage"
+"གླང་པོ་ཆེ" = "elephant"
+"ཁ་ཟས" = "food"
+"མགོ" = "head"
+"སྦྲུལ" = "snake"
+"དགྲ་བཅོམ་པ" = "arhat"
+"སྨོན་ལམ" = "aspiration"
+"གཏམ" = "story"
+"གྲོང་ཁྱེར" = "city"
+"རི" = "mountain"
+"ཚོང་པ" = "merchant"
+"ནམ་མཁའ" = "sky"
+"ཟླ་བ" = "moon"
+"ལམ" = "road"
+"ལན" = "answer"
+"སློབ་དཔོན" = "teacher"
+"བུད་མེད" = "woman"
+"ལོངས་སྤྱོད" = "wealth"
+"ཐུགས" = "heart"
+# Function words and frequent verbs, by headword (homographs differ only there). They gloss
+# words in reading passages; most are taught in later lessons (see the outline).
+"ཏེ་√cv" = "and (then)"
+"དེ་√d" = "that"
+"འང་√cl" = "also, even"
+"ཅེས་√cl" = "thus (quoting)"
+"འདི་√d" = "this"
+"དུ་√cv" = "so as to"
+"ནི་√cl" = "as for"
+"ཅིང་√cv" = "and, while"
+"ཅིག་√d" = "a, one"
+"དག་√d" = "(plural)"
+"ཅི་√p" = "what"
+"ཁྱོད་√p" = "you"
+"ན་√cv" = "if, when"
+"ནས་√cv" = "having, then"
+"ཐམས་ཅད་√d" = "all"
+"རྣམས་√d" = "(plural)"
+"འམ་√cv" = "or"
+"ང་√p" = "I"
+"བདག་√p" = "I"
+"ཀུན་√d" = "all"
+"མི་√neg" = "not"
+"མ་√neg" = "not"
+"གང་√p" = "which"
+"ཙམ་√d" = "only"
+"གཞན་√d" = "other"
+"བདག་ཅག་√p" = "we"
+"གྱིས་√cv" = "(agentive: by)"
+"གྱི་√cv" = "(genitive: of)"
+"འོ་√cv" = "(statement ending)"
+"ཅིག་√cv" = "(command)"
+"གཅིག" = "one"
+"ཆེན་པོ" = "great"
+"མང་པོ" = "many"
+"གཉིས" = "two"
+"སྨྲ་" = "say"
+"གསོལ་" = "request"
+"བྱེད་" = "do"
+"འགྱུར་" = "become"
+"ཡིན་" = "is"
+"ཡོད་" = "exist"
+"མེད་√1" = "not exist"
+"སྐྱེ་" = "be born"
+"སྙམ་" = "think (that)"
+"ཚེ་" = "time, when"
+"སྐད་" = "speech"
+"ནང་" = "inside"
+"བཞིན་" = "like"
+"ཕྱི་" = "after"
+# verbs (base form)
+"འགྲོ" = "go"
+"སེམས" = "think"
+"འབྱུང" = "arise"
+"སྟོན" = "teach"
+"དགའ" = "rejoice"
+"སྦྱིན" = "give"
+"སྲུང" = "guard"
+"འོང" = "come"
+"ཐོས" = "hear"
+"སྩོལ" = "bestow"
+"མཐོང" = "see"
+"གཤེགས" = "proceed"
+"འདུག" = "stay"
+"འདའ" = "pass away"
+"འདྲི" = "ask"
+"གསོད" = "kill"
+"འབུལ" = "offer"
+"ཟ" = "eat"
+"གཅོད" = "cut"
+"ལེན" = "take"
+"འཐོབ" = "obtain"
+"ཤེས" = "know"
+"བཞུགས" = "dwell"
+"ཉན" = "listen"
+"འཇུག" = "enter"
+"མཆོད" = "worship"
+"འདྲེན" = "lead"
+"འཛིན" = "hold"
+"རྙེད" = "find"
+"སློང" = "beg for"
+"འཁྱེར" = "carry"
+"འབོད" = "call"
+"ངུ" = "weep"
+"འཆི" = "die"
+"བསྒྲུབ" = "accomplish"

@@ -138,6 +138,19 @@ languages whose words don't change form; use them rather than per-language code:
       vocabularies produce nonsense such as "the ear is precisely the path".
 - [ ] **English verb form**: `english_form = "base"` or `"ing"` on a verb slot when the
       template supplies the auxiliary ("does not {V}").
+- [ ] **Particles as forms (Tibetan)**: where a language marks roles with particles that
+      change spelling after the word they follow, the adapter folds word + particle into
+      one form with a `case` (or `mood`) feature, and generates the spellings by rule
+      (`lang/tibetan.rs`: noun + case particle, verb + statement ending -o, verb + ཅིག).
+      Report how many corpus spellings the rules predict (Tibetan: 98.8%).
+- [ ] **Reviewed word facts**: a curriculum's `[meta]` table (citation form or headword →
+      `{ key = "value" }`) adds facts no source gives, such as `being = "yes"` or a verb's
+      `obj_thing = "yes"`, for `require_meta` in slots and vocabulary rules. `[glosses]` and
+      `[meta]` keys may be a headword (`"མི་√neg"`) to tell homographs apart.
+- [ ] **Native-script items**: `[input] native_items = true` when items are stored in the
+      script (Tibetan, Chinese) rather than romanised. The aid comes from
+      `[input.romanise]` (longest match; keys may be several characters), which `seed-sql`
+      merges with a generated `romanise.json` from the course's build when there is one.
 - [ ] **Named function words are reserved**: a word listed in any lesson's `words` is never
       picked earlier by frequency.
 - [ ] **Signs that carry meaning**: script letters may have a `meaning`, drilled with

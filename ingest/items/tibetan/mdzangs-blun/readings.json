@@ -1,0 +1,6462 @@
+{
+  "lesson_words": {
+    "1": [
+      {
+        "count": 3475.0,
+        "gloss": "and (then)",
+        "headword": "ཏེ",
+        "lemma": "ctc:ཏེ་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1123.0,
+        "gloss": "having, then",
+        "headword": "ནས",
+        "lemma": "ctc:ནས་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 2525.0,
+        "gloss": "that",
+        "headword": "དེ",
+        "lemma": "ctc:དེ་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "2": [
+      {
+        "count": 1763.0,
+        "gloss": "also, even",
+        "headword": "འང",
+        "lemma": "ctc:འང་√cl",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1309.0,
+        "gloss": "so as to",
+        "headword": "དུ",
+        "lemma": "ctc:དུ་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1739.0,
+        "gloss": "thus (quoting)",
+        "headword": "ཅེས",
+        "lemma": "ctc:ཅེས་√cl",
+        "pos": "verb",
+        "reading": true
+      }
+    ],
+    "3": [
+      {
+        "count": 1240.0,
+        "gloss": "do",
+        "headword": "བྱེད",
+        "lemma": "ctc:བྱེད་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 963.0,
+        "gloss": "and, while",
+        "headword": "ཅིང",
+        "lemma": "ctc:ཅིང་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1027.0,
+        "gloss": "say",
+        "headword": "སྨྲ",
+        "lemma": "ctc:སྨྲ་",
+        "pos": "verb",
+        "reading": true
+      }
+    ],
+    "4": [
+      {
+        "count": 1320.0,
+        "gloss": "this",
+        "headword": "འདི",
+        "lemma": "ctc:འདི་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 1067.0,
+        "gloss": "as for",
+        "headword": "ནི",
+        "lemma": "ctc:ནི་√cl",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 911.0,
+        "gloss": "become",
+        "headword": "འགྱུར",
+        "lemma": "ctc:འགྱུར་",
+        "pos": "verb",
+        "reading": true
+      }
+    ],
+    "5": [
+      {
+        "count": 8.0,
+        "gloss": "not",
+        "headword": "མི",
+        "lemma": "ctc:མི་√neg",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 518.0,
+        "gloss": "if, when",
+        "headword": "ན",
+        "lemma": "ctc:ན་√cv",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 14.0,
+        "gloss": "not",
+        "headword": "མ",
+        "lemma": "ctc:མ་√neg",
+        "pos": "particle",
+        "reading": true
+      }
+    ],
+    "6": [
+      {
+        "count": 468.0,
+        "gloss": "request",
+        "headword": "གསོལ",
+        "lemma": "ctc:གསོལ་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 627.0,
+        "gloss": "I",
+        "headword": "བདག",
+        "lemma": "ctc:བདག་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 539.0,
+        "gloss": "(plural)",
+        "headword": "དག",
+        "lemma": "ctc:དག་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "7": [
+      {
+        "count": 535.0,
+        "gloss": "what",
+        "headword": "ཅི",
+        "lemma": "ctc:ཅི་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 532.0,
+        "gloss": "you",
+        "headword": "ཁྱོད",
+        "lemma": "ctc:ཁྱོད་√p",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 670.0,
+        "gloss": "a, one",
+        "headword": "ཅིག",
+        "lemma": "ctc:ཅིག་√d",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ],
+    "8": [
+      {
+        "count": 344.0,
+        "gloss": "be born",
+        "headword": "སྐྱེ",
+        "lemma": "ctc:སྐྱེ་",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 379.0,
+        "gloss": "all",
+        "headword": "ཐམས་ཅད",
+        "lemma": "ctc:ཐམས་ཅད་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 351.0,
+        "gloss": "great",
+        "headword": "ཆེན་པོ",
+        "lemma": "ctc:ཆེན་པོ་",
+        "pos": "adjective",
+        "reading": true
+      }
+    ],
+    "9": [
+      {
+        "count": 343.0,
+        "gloss": "(plural)",
+        "headword": "རྣམས",
+        "lemma": "ctc:རྣམས་√d",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 366.0,
+        "gloss": "one",
+        "headword": "གཅིག",
+        "lemma": "ctc:གཅིག་",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 295.0,
+        "gloss": "I",
+        "headword": "ང",
+        "lemma": "ctc:ང་√p",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  "extracts": [
+    {
+      "id": "xct-mdzangs-blun-r1-l2-mdzangs_blun:240a:T95837",
+      "phase": 1,
+      "unit": 2,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:240a:T95837"
+      ],
+      "citation": "mdzangs_blun:240a:T95837",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "བསམས",
+          "form": "བསམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "past"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l2-mdzangs_blun:187b:T50282",
+      "phase": 1,
+      "unit": 2,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:187b:T50282"
+      ],
+      "citation": "mdzangs_blun:187b:T50282",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཅོམ་ལྡན་འདས",
+          "form": "བཅོམ་ལྡན་འདས",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མཉན་ཡོད་ན",
+          "form": "མཉན་ཡོད་ན",
+          "status": "name",
+          "lemma": "ctc:མཉན་ཡོད་",
+          "headword": "མཉན་ཡོད",
+          "grammar": "locative"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l2-mdzangs_blun:198b:T59764",
+      "phase": 1,
+      "unit": 2,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:198b:T59764"
+      ],
+      "citation": "mdzangs_blun:198b:T59764",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མ་སྐྱེས་དགྲ་དང",
+          "form": "མ་སྐྱེས་དགྲ་དང",
+          "status": "name",
+          "lemma": "ctc:མ་སྐྱེས་དགྲ་",
+          "headword": "མ་སྐྱེས་དགྲ",
+          "grammar": "comitative"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:170b:T35466",
+      "phase": 1,
+      "unit": 3,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:170b:T35466"
+      ],
+      "citation": "mdzangs_blun:170b:T35466",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "form": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "agentive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ",
+          "form": "སྩལ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 5
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:195b:T57288",
+      "phase": 1,
+      "unit": 3,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:195b:T57288"
+      ],
+      "citation": "mdzangs_blun:195b:T57288",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "form": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "agentive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ",
+          "form": "སྩལ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:195a:T56950",
+      "phase": 1,
+      "unit": 3,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:195a:T56950"
+      ],
+      "citation": "mdzangs_blun:195a:T56950",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས",
+          "form": "སྨྲས",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 5
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:162a:T28345",
+      "phase": 1,
+      "unit": 3,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:162a:T28345"
+      ],
+      "citation": "mdzangs_blun:162a:T28345",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "form": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "agentive"
+        },
+        {
+          "text": "ཆོས",
+          "form": "ཆོས",
+          "status": "known",
+          "lemma": "ctc:ཆོས་",
+          "headword": "ཆོས",
+          "gloss": "Dharma",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བསྟན",
+          "form": "བསྟན",
+          "status": "known",
+          "lemma": "ctc:སྟོན་",
+          "headword": "སྟོན",
+          "gloss": "teach",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 2
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:194b:T56440",
+      "phase": 1,
+      "unit": 3,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:194b:T56440"
+      ],
+      "citation": "mdzangs_blun:194b:T56440",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ",
+          "form": "སྩལ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 2
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l3-mdzangs_blun:192b:T54436",
+      "phase": 1,
+      "unit": 3,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:192b:T54436"
+      ],
+      "citation": "mdzangs_blun:192b:T54436",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ་ཏོ",
+          "form": "སྩལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 3,
+      "known": 3,
+      "glossed": 0,
+      "occurrences": 3
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:190a:T52284",
+      "phase": 1,
+      "unit": 4,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:190a:T52284"
+      ],
+      "citation": "mdzangs_blun:190a:T52284",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཁྱིམ་བདག་གི",
+          "form": "ཁྱིམ་བདག་གི",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "ཆུང་མས",
+          "form": "ཆུང་མས",
+          "status": "known",
+          "lemma": "ctc:ཆུང་མ་",
+          "headword": "ཆུང་མ",
+          "gloss": "wife",
+          "grammar": "agentive",
+          "new": true
+        },
+        {
+          "text": "ཁྱིམ་བདག་ལ",
+          "form": "ཁྱིམ་བདག་ལ",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "la-case",
+          "new": true
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:135b:T5493",
+      "phase": 1,
+      "unit": 4,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:135b:T5493"
+      ],
+      "citation": "mdzangs_blun:135b:T5493",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བྲམ་ཟེ",
+          "form": "བྲམ་ཟེ",
+          "status": "known",
+          "lemma": "ctc:བྲམ་ཟེ་",
+          "headword": "བྲམ་ཟེ",
+          "gloss": "brahmin",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཞིག",
+          "form": "ཞིག",
+          "status": "known",
+          "lemma": "ctc:ཅིང་√cv",
+          "headword": "ཅིང",
+          "gloss": "and, while"
+        },
+        {
+          "text": "དེར",
+          "form": "དེར",
+          "status": "gloss",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "terminative"
+        },
+        {
+          "text": "འོངས",
+          "form": "འོངས",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "དེ་ལ",
+          "form": "དེ་ལ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:276a:T126696",
+      "phase": 1,
+      "unit": 4,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:276a:T126696"
+      ],
+      "citation": "mdzangs_blun:276a:T126696",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དགེ་སློང",
+          "form": "དགེ་སློང",
+          "status": "known",
+          "lemma": "ctc:དགེ་སློང་",
+          "headword": "དགེ་སློང",
+          "gloss": "monk",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "ཐོས",
+          "form": "ཐོས",
+          "status": "known",
+          "lemma": "ctc:ཐོས་",
+          "headword": "ཐོས",
+          "gloss": "hear",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "དེ་ལ",
+          "form": "དེ་ལ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:131a:T1562",
+      "phase": 1,
+      "unit": 4,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:131a:T1562"
+      ],
+      "citation": "mdzangs_blun:131a:T1562",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བྲམ་ཟེ",
+          "form": "བྲམ་ཟེ",
+          "status": "known",
+          "lemma": "ctc:བྲམ་ཟེ་",
+          "headword": "བྲམ་ཟེ",
+          "gloss": "brahmin",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "རྒྱལ་པོ་ལ",
+          "form": "རྒྱལ་པོ་ལ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 2
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:247a:T102045",
+      "phase": 1,
+      "unit": 4,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:247a:T102045"
+      ],
+      "citation": "mdzangs_blun:247a:T102045",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "form": "བཅོམ་ལྡན་འདས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "agentive"
+        },
+        {
+          "text": "རྒྱལ་བུ",
+          "form": "རྒྱལ་བུ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་བུ་",
+          "headword": "རྒྱལ་བུ",
+          "gloss": "prince",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "རྒྱལ་བྱེད་ལ",
+          "form": "རྒྱལ་བྱེད་ལ",
+          "status": "name",
+          "lemma": "ctc:རྒྱལ་བྱེད་",
+          "headword": "རྒྱལ་བྱེད",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ་ཏོ",
+          "form": "སྩལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l4-mdzangs_blun:244a:T99334",
+      "phase": 1,
+      "unit": 4,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:244a:T99334"
+      ],
+      "citation": "mdzangs_blun:244a:T99334",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཆུང་མ་ལ",
+          "form": "ཆུང་མ་ལ",
+          "status": "known",
+          "lemma": "ctc:ཆུང་མ་",
+          "headword": "ཆུང་མ",
+          "gloss": "wife",
+          "grammar": "la-case",
+          "new": true
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 2
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:151b:T19522",
+      "phase": 1,
+      "unit": 5,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:151b:T19522"
+      ],
+      "citation": "mdzangs_blun:151b:T19522",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "དུས་ན",
+          "form": "དུས་ན",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "locative"
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not",
+          "new": true
+        },
+        {
+          "text": "དབུལ་པོ",
+          "form": "དབུལ་པོ",
+          "status": "gloss",
+          "lemma": "ctc:དབུལ་པོ་",
+          "headword": "དབུལ་པོ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "དགེ་སློང",
+          "form": "དགེ་སློང",
+          "status": "known",
+          "lemma": "ctc:དགེ་སློང་",
+          "headword": "དགེ་སློང",
+          "gloss": "monk",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གསེར་དབྱིག",
+          "form": "གསེར་དབྱིག",
+          "status": "name",
+          "lemma": "ctc:གསེར་དབྱིག་",
+          "headword": "གསེར་དབྱིག",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 12,
+      "known": 11,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:189b:T52199",
+      "phase": 1,
+      "unit": 5,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:189b:T52199"
+      ],
+      "citation": "mdzangs_blun:189b:T52199",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "རིགས་པ",
+          "form": "རིགས་པ",
+          "status": "known",
+          "lemma": "ctc:རིགས་",
+          "headword": "རིགས",
+          "gloss": "family",
+          "new": true
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not",
+          "new": true
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:277a:T127632",
+      "phase": 1,
+      "unit": 5,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:277a:T127632"
+      ],
+      "citation": "mdzangs_blun:277a:T127632",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "དྲིས",
+          "form": "དྲིས",
+          "status": "known",
+          "lemma": "ctc:འདྲི་",
+          "headword": "འདྲི",
+          "gloss": "ask",
+          "grammar": "past"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when",
+          "new": true
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not",
+          "new": true
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:270b:T121921",
+      "phase": 1,
+      "unit": 5,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:270b:T121921"
+      ],
+      "citation": "mdzangs_blun:270b:T121921",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡུལ",
+          "form": "ཡུལ",
+          "status": "known",
+          "lemma": "ctc:ཡུལ་",
+          "headword": "ཡུལ",
+          "gloss": "land",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "དེ་ན",
+          "form": "དེ་ན",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "locative"
+        },
+        {
+          "text": "བྲམ་ཟེ",
+          "form": "བྲམ་ཟེ",
+          "status": "known",
+          "lemma": "ctc:བྲམ་ཟེ་",
+          "headword": "བྲམ་ཟེ",
+          "gloss": "brahmin",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཕྱིན་ཏེ་ལོ་ཤུ་ཤ",
+          "form": "ཕྱིན་ཏེ་ལོ་ཤུ་ཤ",
+          "status": "name",
+          "lemma": "ctc:ཕྱིན་ཏེ་ལོ་ཤུ་ཤ་",
+          "headword": "ཕྱིན་ཏེ་ལོ་ཤུ་ཤ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "བྱ་བ",
+          "form": "བྱ་བ",
+          "status": "gloss",
+          "lemma": "ctc:བྱེད་",
+          "headword": "བྱེད",
+          "gloss": "do",
+          "grammar": "future verbal noun"
+        },
+        {
+          "text": "ཞིག",
+          "form": "ཞིག",
+          "status": "known",
+          "lemma": "ctc:ཅིང་√cv",
+          "headword": "ཅིང",
+          "gloss": "and, while"
+        },
+        {
+          "text": "ཡོད",
+          "form": "ཡོད",
+          "status": "known",
+          "lemma": "ctc:ཡོད་",
+          "headword": "ཡོད",
+          "gloss": "exist",
+          "new": true
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:197a:T58350",
+      "phase": 1,
+      "unit": 5,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:197a:T58350"
+      ],
+      "citation": "mdzangs_blun:197a:T58350",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཀུན་དགའ་བོ",
+          "form": "ཀུན་དགའ་བོ",
+          "status": "name",
+          "lemma": "ctc:ཀུན་དགའ་བོ་",
+          "headword": "ཀུན་དགའ་བོ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "དུས་ན",
+          "form": "དུས་ན",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "locative"
+        },
+        {
+          "text": "ཁྱིམ་བདག",
+          "form": "ཁྱིམ་བདག",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "དགེ་སློང",
+          "form": "དགེ་སློང",
+          "status": "known",
+          "lemma": "ctc:དགེ་སློང་",
+          "headword": "དགེ་སློང",
+          "gloss": "monk",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རིགས་གཉིས་པ",
+          "form": "རིགས་གཉིས་པ",
+          "status": "name",
+          "lemma": "ctc:རིགས་གཉིས་པ་",
+          "headword": "རིགས་གཉིས་པ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 11,
+      "known": 11,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l5-mdzangs_blun:277a:T127820",
+      "phase": 1,
+      "unit": 5,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:277a:T127820"
+      ],
+      "citation": "mdzangs_blun:277a:T127820",
+      "url": "",
+      "pieces": [
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡང",
+          "form": "ཡང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not",
+          "new": true
+        },
+        {
+          "text": "ཡིན་ནོ",
+          "form": "ཡིན་ནོ",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "grammar": "indicative",
+          "new": true
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:160a:T26767",
+      "phase": 1,
+      "unit": 6,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:160a:T26767"
+      ],
+      "citation": "mdzangs_blun:160a:T26767",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན་དུ",
+          "form": "བཞིན་དུ",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "terminative"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ་ལ",
+          "form": "དེ་ལ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "la-case"
+        },
+        {
+          "text": "གསོལ",
+          "form": "གསོལ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན",
+          "form": "བཞིན",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གསོལ་པ་དང",
+          "form": "གསོལ་པ་དང",
+          "status": "gloss",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "comitative present verbal noun",
+          "new": true
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:237b:T93575",
+      "phase": 1,
+      "unit": 6,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:237b:T93575"
+      ],
+      "citation": "mdzangs_blun:237b:T93575",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དགེ་སློང",
+          "form": "དགེ་སློང",
+          "status": "known",
+          "lemma": "ctc:དགེ་སློང་",
+          "headword": "དགེ་སློང",
+          "gloss": "monk",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དག",
+          "form": "དག",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཐེ་ཙོམ་དུ",
+          "form": "ཐེ་ཙོམ་དུ",
+          "status": "gloss",
+          "lemma": "ctc:ཐེ་ཙོམ་",
+          "headword": "ཐེ་ཙོམ",
+          "grammar": "terminative"
+        },
+        {
+          "text": "གྱུར",
+          "form": "གྱུར",
+          "status": "known",
+          "lemma": "ctc:འགྱུར་",
+          "headword": "འགྱུར",
+          "gloss": "become",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "ཀུན་དགའ་བོས",
+          "form": "ཀུན་དགའ་བོས",
+          "status": "name",
+          "lemma": "ctc:ཀུན་དགའ་བོ་",
+          "headword": "ཀུན་དགའ་བོ",
+          "grammar": "agentive"
+        },
+        {
+          "text": "བཅོམ་ལྡན་འདས་ལ",
+          "form": "བཅོམ་ལྡན་འདས་ལ",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "གསོལ་ཏོ",
+          "form": "གསོལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:179a:T43178",
+      "phase": 1,
+      "unit": 6,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:179a:T43178"
+      ],
+      "citation": "mdzangs_blun:179a:T43178",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ལྷའི",
+          "form": "ལྷའི",
+          "status": "known",
+          "lemma": "ctc:ལྷ་",
+          "headword": "ལྷ",
+          "gloss": "god",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ་མོ",
+          "form": "བུ་མོ",
+          "status": "known",
+          "lemma": "ctc:བུ་མོ་",
+          "headword": "བུ་མོ",
+          "gloss": "daughter",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དག",
+          "form": "དག",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "མཐོང",
+          "form": "མཐོང",
+          "status": "known",
+          "lemma": "ctc:མཐོང་",
+          "headword": "མཐོང",
+          "gloss": "see",
+          "grammar": "past"
+        },
+        {
+          "text": "ཞིང",
+          "form": "ཞིང",
+          "status": "known",
+          "lemma": "ctc:ཅིང་√cv",
+          "headword": "ཅིང",
+          "gloss": "and, while"
+        },
+        {
+          "text": "ལྷའི",
+          "form": "ལྷའི",
+          "status": "known",
+          "lemma": "ctc:ལྷ་",
+          "headword": "ལྷ",
+          "gloss": "god",
+          "grammar": "genitive"
+        },
+        {
+          "text": "རོལ་མོ",
+          "form": "རོལ་མོ",
+          "status": "gloss",
+          "lemma": "ctc:རོལ་མོ་",
+          "headword": "རོལ་མོ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དག",
+          "form": "དག",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཐོས",
+          "form": "ཐོས",
+          "status": "known",
+          "lemma": "ctc:ཐོས་",
+          "headword": "ཐོས",
+          "gloss": "hear"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:221a:T79439",
+      "phase": 1,
+      "unit": 6,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:221a:T79439"
+      ],
+      "citation": "mdzangs_blun:221a:T79439",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ་ནས",
+          "form": "དེ་ནས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "elative"
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "གསེར",
+          "form": "གསེར",
+          "status": "known",
+          "lemma": "ctc:གསེར་",
+          "headword": "གསེར",
+          "gloss": "gold",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཁུར",
+          "form": "ཁུར",
+          "status": "gloss",
+          "lemma": "ctc:ཁུར་",
+          "headword": "ཁུར",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        },
+        {
+          "text": "དགེ་འདུན་གྱི",
+          "form": "དགེ་འདུན་གྱི",
+          "status": "known",
+          "lemma": "ctc:དགེ་འདུན་",
+          "headword": "དགེ་འདུན",
+          "gloss": "Sangha",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "ནང་དུ",
+          "form": "ནང་དུ",
+          "status": "known",
+          "lemma": "ctc:ནང་",
+          "headword": "ནང",
+          "gloss": "inside",
+          "grammar": "terminative"
+        },
+        {
+          "text": "སོང",
+          "form": "སོང",
+          "status": "known",
+          "lemma": "ctc:འགྲོ་",
+          "headword": "འགྲོ",
+          "gloss": "go",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:145b:T14413",
+      "phase": 1,
+      "unit": 6,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:145b:T14413"
+      ],
+      "citation": "mdzangs_blun:145b:T14413",
+      "url": "",
+      "pieces": [
+        {
+          "text": "རྣམ་ཐོས་ཀྱི",
+          "form": "རྣམ་ཐོས་ཀྱི",
+          "status": "name",
+          "lemma": "ctc:རྣམ་ཐོས་",
+          "headword": "རྣམ་ཐོས",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ",
+          "form": "བུ",
+          "status": "known",
+          "lemma": "ctc:བུ་",
+          "headword": "བུ",
+          "gloss": "son",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བརྒྱ་བྱིན",
+          "form": "བརྒྱ་བྱིན",
+          "status": "name",
+          "lemma": "ctc:བརྒྱ་བྱིན་",
+          "headword": "བརྒྱ་བྱིན",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གང་ན་བ",
+          "form": "གང་ན་བ",
+          "status": "gloss",
+          "lemma": "ctc:གང་ན་བ་",
+          "headword": "གང་ན་བ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "སོང",
+          "form": "སོང",
+          "status": "known",
+          "lemma": "ctc:འགྲོ་",
+          "headword": "འགྲོ",
+          "gloss": "go",
+          "grammar": "past"
+        },
+        {
+          "text": "སྟེ",
+          "form": "སྟེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "གསོལ་ཏོ",
+          "form": "གསོལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l6-mdzangs_blun:280b:T130431",
+      "phase": 1,
+      "unit": 6,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:280b:T130431"
+      ],
+      "citation": "mdzangs_blun:280b:T130431",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དགེ་སློང",
+          "form": "དགེ་སློང",
+          "status": "known",
+          "lemma": "ctc:དགེ་སློང་",
+          "headword": "དགེ་སློང",
+          "gloss": "monk",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དག་གིས",
+          "form": "དག་གིས",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "agentive",
+          "new": true
+        },
+        {
+          "text": "བཅོམ་ལྡན་འདས་ལ",
+          "form": "བཅོམ་ལྡན་འདས་ལ",
+          "status": "known",
+          "lemma": "ctc:བཅོམ་ལྡན་འདས་",
+          "headword": "བཅོམ་ལྡན་འདས",
+          "gloss": "Blessed One",
+          "grammar": "la-case"
+        },
+        {
+          "text": "གསོལ",
+          "form": "གསོལ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:202a:T62766",
+      "phase": 1,
+      "unit": 7,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:202a:T62766"
+      ],
+      "citation": "mdzangs_blun:202a:T62766",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ་ནས",
+          "form": "དེ་ནས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "elative"
+        },
+        {
+          "text": "བྲམ་ཟེ",
+          "form": "བྲམ་ཟེ",
+          "status": "known",
+          "lemma": "ctc:བྲམ་ཟེ་",
+          "headword": "བྲམ་ཟེ",
+          "gloss": "brahmin",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རྒྱལ་པོའི",
+          "form": "རྒྱལ་པོའི",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཕོ་བྲང་དུ",
+          "form": "ཕོ་བྲང་དུ",
+          "status": "known",
+          "lemma": "ctc:ཕོ་བྲང་",
+          "headword": "ཕོ་བྲང",
+          "gloss": "palace",
+          "grammar": "terminative",
+          "new": true
+        },
+        {
+          "text": "འོངས",
+          "form": "འོངས",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "past"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོར",
+          "form": "ཆེན་པོར",
+          "status": "gloss",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "terminative"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 13,
+      "known": 12,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:134a:T4382",
+      "phase": 1,
+      "unit": 7,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:134a:T4382"
+      ],
+      "citation": "mdzangs_blun:134a:T4382",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཅི",
+          "form": "ཅི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "ནུས",
+          "form": "ནུས",
+          "status": "gloss",
+          "lemma": "ctc:ནུས་",
+          "headword": "ནུས",
+          "grammar": "present"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "ཆོས",
+          "form": "ཆོས",
+          "status": "known",
+          "lemma": "ctc:ཆོས་",
+          "headword": "ཆོས",
+          "gloss": "Dharma",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཀྱང",
+          "form": "ཀྱང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "བསྟན་ཏོ",
+          "form": "བསྟན་ཏོ",
+          "status": "known",
+          "lemma": "ctc:སྟོན་",
+          "headword": "སྟོན",
+          "gloss": "teach",
+          "grammar": "past indicative"
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:146b:T15245",
+      "phase": 1,
+      "unit": 7,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:146b:T15245"
+      ],
+      "citation": "mdzangs_blun:146b:T15245",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཅི",
+          "form": "ཅི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཞིག",
+          "form": "ཞིག",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 4,
+      "known": 4,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:168b:T33750",
+      "phase": 1,
+      "unit": 7,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:168b:T33750"
+      ],
+      "citation": "mdzangs_blun:168b:T33750",
+      "url": "",
+      "pieces": [
+        {
+          "text": "རིན་པོ་ཆེ་འི",
+          "form": "རིན་པོ་ཆེ་འི",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel"
+        },
+        {
+          "text": "ནོར་བུ",
+          "form": "ནོར་བུ",
+          "status": "gloss",
+          "lemma": "ctc:ནོར་བུ་",
+          "headword": "ནོར་བུ",
+          "gloss": "gem",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅིག",
+          "form": "ཅིག",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཀྱང",
+          "form": "ཀྱང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "བྱིན",
+          "form": "བྱིན",
+          "status": "known",
+          "lemma": "ctc:སྦྱིན་",
+          "headword": "སྦྱིན",
+          "gloss": "give",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative",
+          "new": true
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:175a:T39488",
+      "phase": 1,
+      "unit": 7,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:175a:T39488"
+      ],
+      "citation": "mdzangs_blun:175a:T39488",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཁྱིམ་བདག",
+          "form": "ཁྱིམ་བདག",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དཔལ་སྐྱེས་ལ",
+          "form": "དཔལ་སྐྱེས་ལ",
+          "status": "name",
+          "lemma": "ctc:དཔལ་སྐྱེས་",
+          "headword": "དཔལ་སྐྱེས",
+          "grammar": "la-case"
+        },
+        {
+          "text": "ཁྱོད",
+          "form": "ཁྱོད",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཅིའི",
+          "form": "ཅིའི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "ཕྱིར",
+          "form": "ཕྱིར",
+          "status": "known",
+          "lemma": "ctc:ཕྱི་",
+          "headword": "ཕྱི",
+          "gloss": "after",
+          "grammar": "terminative"
+        },
+        {
+          "text": "ངུ",
+          "form": "ངུ",
+          "status": "known",
+          "lemma": "ctc:ངུ་",
+          "headword": "ངུ",
+          "gloss": "weep",
+          "grammar": "present"
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "བཀའ",
+          "form": "བཀའ",
+          "status": "known",
+          "lemma": "ctc:བཀའ་",
+          "headword": "བཀའ",
+          "gloss": "command",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྩལ་ཏོ",
+          "form": "སྩལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:སྩོལ་",
+          "headword": "སྩོལ",
+          "gloss": "bestow",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 8,
+      "known": 8,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l7-mdzangs_blun:196a:T57869",
+      "phase": 1,
+      "unit": 7,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:196a:T57869"
+      ],
+      "citation": "mdzangs_blun:196a:T57869",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཁྱོད་ཀྱི",
+          "form": "ཁྱོད་ཀྱི",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "བུ",
+          "form": "བུ",
+          "status": "known",
+          "lemma": "ctc:བུ་",
+          "headword": "བུ",
+          "gloss": "son",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not"
+        },
+        {
+          "text": "ཡིན་ནོ",
+          "form": "ཡིན་ནོ",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "grammar": "indicative"
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)",
+          "new": true
+        },
+        {
+          "text": "སྨྲས",
+          "form": "སྨྲས",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:137a:T6787",
+      "phase": 1,
+      "unit": 8,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:137a:T6787"
+      ],
+      "citation": "mdzangs_blun:137a:T6787",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དོན",
+          "form": "དོན",
+          "status": "known",
+          "lemma": "ctc:དོན་",
+          "headword": "དོན",
+          "gloss": "purpose",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "མེད་དོ",
+          "form": "མེད་དོ",
+          "status": "gloss",
+          "lemma": "ctc:མེད་√1",
+          "headword": "མེད",
+          "gloss": "not exist",
+          "grammar": "indicative"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "བསམས",
+          "form": "བསམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "ཡང",
+          "form": "ཡང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "སེམས་སོ",
+          "form": "སེམས་སོ",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "present indicative"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:140b:T9820",
+      "phase": 1,
+      "unit": 8,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:140b:T9820"
+      ],
+      "citation": "mdzangs_blun:140b:T9820",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "དུས་ན",
+          "form": "དུས་ན",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "locative"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཤིང་རྟ",
+          "form": "ཤིང་རྟ",
+          "status": "gloss",
+          "lemma": "ctc:ཤིང་རྟ་",
+          "headword": "ཤིང་རྟ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོ",
+          "form": "ཆེན་པོ",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སུ",
+          "form": "སུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "སེམས",
+          "form": "སེམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "present"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when"
+        }
+      ],
+      "tokens": 13,
+      "known": 12,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:231b:T88528",
+      "phase": 1,
+      "unit": 8,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:231b:T88528"
+      ],
+      "citation": "mdzangs_blun:231b:T88528",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ནོར་བུ",
+          "form": "ནོར་བུ",
+          "status": "known",
+          "lemma": "ctc:ནོར་བུ་",
+          "headword": "ནོར་བུ",
+          "gloss": "gem",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིད",
+          "form": "ཡིད",
+          "status": "known",
+          "lemma": "ctc:ཡིད་",
+          "headword": "ཡིད",
+          "gloss": "mind",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན་གྱི",
+          "form": "བཞིན་གྱི",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ནོར་བུ",
+          "form": "ནོར་བུ",
+          "status": "known",
+          "lemma": "ctc:ནོར་བུ་",
+          "headword": "ནོར་བུ",
+          "gloss": "gem",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "རིན་པོ་ཆེ",
+          "form": "རིན་པོ་ཆེ",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "ཡང",
+          "form": "ཡང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "དག",
+          "form": "དག",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when"
+        }
+      ],
+      "tokens": 10,
+      "known": 10,
+      "glossed": 0,
+      "occurrences": 2
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:140a:T9371",
+      "phase": 1,
+      "unit": 8,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:140a:T9371"
+      ],
+      "citation": "mdzangs_blun:140a:T9371",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅིའི",
+          "form": "ཅིའི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཕྱིར",
+          "form": "ཕྱིར",
+          "status": "known",
+          "lemma": "ctc:ཕྱི་",
+          "headword": "ཕྱི",
+          "gloss": "after",
+          "grammar": "terminative"
+        },
+        {
+          "text": "བདག",
+          "form": "བདག",
+          "status": "known",
+          "lemma": "ctc:བདག་√p",
+          "headword": "བདག",
+          "gloss": "I",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅི",
+          "form": "ཅི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྤྱད་པས",
+          "form": "སྤྱད་པས",
+          "status": "gloss",
+          "lemma": "ctc:སྤྱོད་",
+          "headword": "སྤྱོད",
+          "grammar": "agentive past verbal noun"
+        },
+        {
+          "text": "འདིར",
+          "form": "འདིར",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "terminative"
+        },
+        {
+          "text": "སྐྱེས",
+          "form": "སྐྱེས",
+          "status": "known",
+          "lemma": "ctc:སྐྱེ་",
+          "headword": "སྐྱེ",
+          "gloss": "be born",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "བསམས",
+          "form": "བསམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "past"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:229b:T86820",
+      "phase": 1,
+      "unit": 8,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:229b:T86820"
+      ],
+      "citation": "mdzangs_blun:229b:T86820",
+      "url": "",
+      "pieces": [
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོ",
+          "form": "ཆེན་པོ",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཁྱོད་ལ",
+          "form": "ཁྱོད་ལ",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "la-case"
+        },
+        {
+          "text": "ཡིད",
+          "form": "ཡིད",
+          "status": "known",
+          "lemma": "ctc:ཡིད་",
+          "headword": "ཡིད",
+          "gloss": "mind",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན་གྱི",
+          "form": "བཞིན་གྱི",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ནོར་བུ",
+          "form": "ནོར་བུ",
+          "status": "known",
+          "lemma": "ctc:ནོར་བུ་",
+          "headword": "ནོར་བུ",
+          "gloss": "gem",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "རིན་པོ་ཆེ",
+          "form": "རིན་པོ་ཆེ",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སློང",
+          "form": "སློང",
+          "status": "gloss",
+          "lemma": "ctc:སློང་",
+          "headword": "སློང",
+          "gloss": "beg for",
+          "grammar": "imperative"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "འོངས་སོ",
+          "form": "འོངས་སོ",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l8-mdzangs_blun:227b:T85231",
+      "phase": 1,
+      "unit": 8,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:227b:T85231"
+      ],
+      "citation": "mdzangs_blun:227b:T85231",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བདག",
+          "form": "བདག",
+          "status": "known",
+          "lemma": "ctc:བདག་√p",
+          "headword": "བདག",
+          "gloss": "I",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "རྒྱ་མཚོ",
+          "form": "རྒྱ་མཚོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱ་མཚོ་",
+          "headword": "རྒྱ་མཚོ",
+          "gloss": "ocean",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོར",
+          "form": "ཆེན་པོར",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "terminative",
+          "new": true
+        },
+        {
+          "text": "རིན་པོ་ཆེ",
+          "form": "རིན་པོ་ཆེ",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ལེན",
+          "form": "ལེན",
+          "status": "known",
+          "lemma": "ctc:ལེན་",
+          "headword": "ལེན",
+          "gloss": "take",
+          "grammar": "present",
+          "new": true
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "འགྲོ",
+          "form": "འགྲོ",
+          "status": "known",
+          "lemma": "ctc:འགྲོ་",
+          "headword": "འགྲོ",
+          "gloss": "go",
+          "grammar": "present"
+        },
+        {
+          "text": "སྟེ",
+          "form": "སྟེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 9,
+      "known": 9,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:181a:T44585",
+      "phase": 1,
+      "unit": 9,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:181a:T44585"
+      ],
+      "citation": "mdzangs_blun:181a:T44585",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཚོང་པ",
+          "form": "ཚོང་པ",
+          "status": "gloss",
+          "lemma": "ctc:ཚོང་པ་",
+          "headword": "ཚོང་པ",
+          "gloss": "merchant",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རྣམས",
+          "form": "རྣམས",
+          "status": "known",
+          "lemma": "ctc:རྣམས་√d",
+          "headword": "རྣམས",
+          "gloss": "(plural)",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོ",
+          "form": "ཆེན་པོ",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཕྱུང",
+          "form": "ཕྱུང",
+          "status": "known",
+          "lemma": "ctc:འབྱུང་",
+          "headword": "འབྱུང",
+          "gloss": "arise",
+          "grammar": "past"
+        },
+        {
+          "text": "སྟེ",
+          "form": "སྟེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        },
+        {
+          "text": "དུས་ནས",
+          "form": "དུས་ནས",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "elative"
+        },
+        {
+          "text": "གཅིག་ལ",
+          "form": "གཅིག་ལ",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "la-case",
+          "new": true
+        },
+        {
+          "text": "གཅིག",
+          "form": "གཅིག",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 13,
+      "known": 12,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:257a:T110733",
+      "phase": 1,
+      "unit": 9,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:257a:T110733"
+      ],
+      "citation": "mdzangs_blun:257a:T110733",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཀླུ",
+          "form": "ཀླུ",
+          "status": "known",
+          "lemma": "ctc:ཀླུ་",
+          "headword": "ཀླུ",
+          "gloss": "naga",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "རྣམས་ཀྱིས",
+          "form": "རྣམས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:རྣམས་√d",
+          "headword": "རྣམས",
+          "gloss": "(plural)",
+          "grammar": "agentive",
+          "new": true
+        },
+        {
+          "text": "ཀྱང",
+          "form": "ཀྱང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "གསོལ་ཏོ",
+          "form": "གསོལ་ཏོ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "present indicative"
+        }
+      ],
+      "tokens": 7,
+      "known": 7,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:159b:T26085",
+      "phase": 1,
+      "unit": 9,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:159b:T26085"
+      ],
+      "citation": "mdzangs_blun:159b:T26085",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ་ནས",
+          "form": "དེ་ནས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "elative"
+        },
+        {
+          "text": "ལིཙྪ་བཱི",
+          "form": "ལིཙྪ་བཱི",
+          "status": "name",
+          "lemma": "ctc:ལིཙྪ་བཱི་",
+          "headword": "ལིཙྪ་བཱི",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རྣམས",
+          "form": "རྣམས",
+          "status": "known",
+          "lemma": "ctc:རྣམས་√d",
+          "headword": "རྣམས",
+          "gloss": "(plural)",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཡུལ",
+          "form": "ཡུལ",
+          "status": "known",
+          "lemma": "ctc:ཡུལ་",
+          "headword": "ཡུལ",
+          "gloss": "land",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "རྣམས་དང",
+          "form": "རྣམས་དང",
+          "status": "known",
+          "lemma": "ctc:རྣམས་√d",
+          "headword": "རྣམས",
+          "gloss": "(plural)",
+          "grammar": "comitative",
+          "new": true
+        }
+      ],
+      "tokens": 5,
+      "known": 5,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:229a:T86622",
+      "phase": 1,
+      "unit": 9,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:229a:T86622"
+      ],
+      "citation": "mdzangs_blun:229a:T86622",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཀླུའི",
+          "form": "ཀླུའི",
+          "status": "known",
+          "lemma": "ctc:ཀླུ་",
+          "headword": "ཀླུ",
+          "gloss": "naga",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "བྱང་ཆུབ་སེམས་དཔའ",
+          "form": "བྱང་ཆུབ་སེམས་དཔའ",
+          "status": "known",
+          "lemma": "ctc:བྱང་ཆུབ་སེམས་དཔའ་",
+          "headword": "བྱང་ཆུབ་སེམས་དཔའ",
+          "gloss": "bodhisattva",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "མཐོང",
+          "form": "མཐོང",
+          "status": "known",
+          "lemma": "ctc:མཐོང་",
+          "headword": "མཐོང",
+          "gloss": "see",
+          "grammar": "present"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:230a:T87460",
+      "phase": 1,
+      "unit": 9,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:230a:T87460"
+      ],
+      "citation": "mdzangs_blun:230a:T87460",
+      "url": "",
+      "pieces": [
+        {
+          "text": "བདག",
+          "form": "བདག",
+          "status": "known",
+          "lemma": "ctc:བདག་√p",
+          "headword": "བདག",
+          "gloss": "I",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "ཀླུའི",
+          "form": "ཀླུའི",
+          "status": "known",
+          "lemma": "ctc:ཀླུ་",
+          "headword": "ཀླུ",
+          "gloss": "naga",
+          "grammar": "genitive",
+          "new": true
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཁྱོད་ལ",
+          "form": "ཁྱོད་ལ",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "la-case"
+        },
+        {
+          "text": "ཡིད",
+          "form": "ཡིད",
+          "status": "known",
+          "lemma": "ctc:ཡིད་",
+          "headword": "ཡིད",
+          "gloss": "mind",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན་གྱི",
+          "form": "བཞིན་གྱི",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ནོར་བུ",
+          "form": "ནོར་བུ",
+          "status": "known",
+          "lemma": "ctc:ནོར་བུ་",
+          "headword": "ནོར་བུ",
+          "gloss": "gem",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "རིན་པོ་ཆེ",
+          "form": "རིན་པོ་ཆེ",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སློང",
+          "form": "སློང",
+          "status": "gloss",
+          "lemma": "ctc:སློང་",
+          "headword": "སློང",
+          "gloss": "beg for",
+          "grammar": "imperative"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "འོངས་སོ",
+          "form": "འོངས་སོ",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 12,
+      "known": 11,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r1-l9-mdzangs_blun:232b:T89382",
+      "phase": 1,
+      "unit": 9,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:232b:T89382"
+      ],
+      "citation": "mdzangs_blun:232b:T89382",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དག",
+          "form": "དག",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཅིག་ལ",
+          "form": "གཅིག་ལ",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "la-case",
+          "new": true
+        },
+        {
+          "text": "གཅིག",
+          "form": "གཅིག",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "དགའ",
+          "form": "དགའ",
+          "status": "known",
+          "lemma": "ctc:དགའ་",
+          "headword": "དགའ",
+          "gloss": "rejoice",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 6,
+      "known": 6,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:237b:T93811",
+      "phase": 2,
+      "unit": 1,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:237b:T93811"
+      ],
+      "citation": "mdzangs_blun:237b:T93811",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དྲང་སྲོང",
+          "form": "དྲང་སྲོང",
+          "status": "known",
+          "lemma": "ctc:དྲང་སྲོང་",
+          "headword": "དྲང་སྲོང",
+          "gloss": "sage",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "གཉིས",
+          "form": "གཉིས",
+          "status": "known",
+          "lemma": "ctc:གཉིས་",
+          "headword": "གཉིས",
+          "gloss": "two",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཤིག",
+          "form": "ཤིག",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡོད",
+          "form": "ཡོད",
+          "status": "known",
+          "lemma": "ctc:ཡོད་",
+          "headword": "ཡོད",
+          "gloss": "exist"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཅིག་གི",
+          "form": "གཅིག་གི",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ལུས",
+          "form": "ལུས",
+          "status": "known",
+          "lemma": "ctc:ལུས་",
+          "headword": "ལུས",
+          "gloss": "body",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གསེར་གྱི",
+          "form": "གསེར་གྱི",
+          "status": "known",
+          "lemma": "ctc:གསེར་",
+          "headword": "གསེར",
+          "gloss": "gold",
+          "grammar": "genitive"
+        },
+        {
+          "text": "མདོག་ཏུ",
+          "form": "མདོག་ཏུ",
+          "status": "gloss",
+          "lemma": "ctc:མདོག་",
+          "headword": "མདོག",
+          "grammar": "terminative"
+        },
+        {
+          "text": "འདུག",
+          "form": "འདུག",
+          "status": "known",
+          "lemma": "ctc:འདུག་",
+          "headword": "འདུག",
+          "gloss": "stay",
+          "grammar": "imperative"
+        },
+        {
+          "text": "གི",
+          "form": "གི",
+          "status": "known",
+          "lemma": "ctc:གྱི་√cv",
+          "headword": "གྱི",
+          "gloss": "(genitive: of)",
+          "new": true
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:153b:T21077",
+      "phase": 2,
+      "unit": 1,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:153b:T21077"
+      ],
+      "citation": "mdzangs_blun:153b:T21077",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གྲོང་ཁྱེར་ན",
+          "form": "གྲོང་ཁྱེར་ན",
+          "status": "known",
+          "lemma": "ctc:གྲོང་ཁྱེར་",
+          "headword": "གྲོང་ཁྱེར",
+          "gloss": "city",
+          "grammar": "locative",
+          "new": true
+        },
+        {
+          "text": "གནས་པའི",
+          "form": "གནས་པའི",
+          "status": "known",
+          "lemma": "ctc:གནས་",
+          "headword": "གནས",
+          "gloss": "place"
+        },
+        {
+          "text": "ཁྱིམ་བདག",
+          "form": "ཁྱིམ་བདག",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མང་པོས",
+          "form": "མང་པོས",
+          "status": "known",
+          "lemma": "ctc:མང་པོ་",
+          "headword": "མང་པོ",
+          "gloss": "many",
+          "grammar": "agentive",
+          "new": true
+        },
+        {
+          "text": "དགེ་འདུན",
+          "form": "དགེ་འདུན",
+          "status": "known",
+          "lemma": "ctc:དགེ་འདུན་",
+          "headword": "དགེ་འདུན",
+          "gloss": "Sangha",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྤྱན",
+          "form": "སྤྱན",
+          "status": "gloss",
+          "lemma": "ctc:སྤྱན་",
+          "headword": "སྤྱན",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དྲངས",
+          "form": "དྲངས",
+          "status": "known",
+          "lemma": "ctc:འདྲེན་",
+          "headword": "འདྲེན",
+          "gloss": "lead",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:156a:T23359",
+      "phase": 2,
+      "unit": 1,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:156a:T23359"
+      ],
+      "citation": "mdzangs_blun:156a:T23359",
+      "url": "",
+      "pieces": [
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བདག་ཅག་ལ",
+          "form": "བདག་ཅག་ལ",
+          "status": "known",
+          "lemma": "ctc:བདག་ཅག་√p",
+          "headword": "བདག་ཅག",
+          "gloss": "we",
+          "grammar": "la-case",
+          "new": true
+        },
+        {
+          "text": "ཡང",
+          "form": "ཡང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "ཐུགས",
+          "form": "ཐུགས",
+          "status": "known",
+          "lemma": "ctc:ཐུགས་",
+          "headword": "ཐུགས",
+          "gloss": "heart",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "བརྩེ",
+          "form": "བརྩེ",
+          "status": "gloss",
+          "lemma": "ctc:བརྩེ་√1",
+          "headword": "བརྩེ",
+          "grammar": "present"
+        },
+        {
+          "text": "འམ",
+          "form": "འམ",
+          "status": "known",
+          "lemma": "ctc:འམ་√cv",
+          "headword": "འམ",
+          "gloss": "or",
+          "new": true
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "གསོལ",
+          "form": "གསོལ",
+          "status": "known",
+          "lemma": "ctc:གསོལ་",
+          "headword": "གསོལ",
+          "gloss": "request",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 10,
+      "known": 9,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:269b:T121371",
+      "phase": 2,
+      "unit": 1,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:269b:T121371"
+      ],
+      "citation": "mdzangs_blun:269b:T121371",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དུས",
+          "form": "དུས",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཞན",
+          "form": "གཞན",
+          "status": "known",
+          "lemma": "ctc:གཞན་√d",
+          "headword": "གཞན",
+          "gloss": "other",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཞིག་ན",
+          "form": "ཞིག་ན",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "locative"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཞན",
+          "form": "གཞན",
+          "status": "known",
+          "lemma": "ctc:གཞན་√d",
+          "headword": "གཞན",
+          "gloss": "other",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཞིག་གི",
+          "form": "ཞིག་གི",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཡུལ་ན",
+          "form": "ཡུལ་ན",
+          "status": "known",
+          "lemma": "ctc:ཡུལ་",
+          "headword": "ཡུལ",
+          "gloss": "land",
+          "grammar": "locative"
+        },
+        {
+          "text": "རོལ་མོ",
+          "form": "རོལ་མོ",
+          "status": "gloss",
+          "lemma": "ctc:རོལ་མོ་",
+          "headword": "རོལ་མོ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བྱེད་དོ",
+          "form": "བྱེད་དོ",
+          "status": "known",
+          "lemma": "ctc:བྱེད་",
+          "headword": "བྱེད",
+          "gloss": "do",
+          "grammar": "present indicative"
+        },
+        {
+          "text": "ཞེས",
+          "form": "ཞེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "ཐོས",
+          "form": "ཐོས",
+          "status": "known",
+          "lemma": "ctc:ཐོས་",
+          "headword": "ཐོས",
+          "gloss": "hear"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        }
+      ],
+      "tokens": 12,
+      "known": 11,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:231a:T87950",
+      "phase": 2,
+      "unit": 1,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:231a:T87950"
+      ],
+      "citation": "mdzangs_blun:231a:T87950",
+      "url": "",
+      "pieces": [
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སུ",
+          "form": "སུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "གང་ནས",
+          "form": "གང་ནས",
+          "status": "known",
+          "lemma": "ctc:གང་√p",
+          "headword": "གང",
+          "gloss": "which",
+          "grammar": "elative",
+          "new": true
+        },
+        {
+          "text": "འོངས",
+          "form": "འོངས",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "past"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "ངོ་མཚར་དུ",
+          "form": "ངོ་མཚར་དུ",
+          "status": "gloss",
+          "lemma": "ctc:ངོ་མཚར་",
+          "headword": "ངོ་མཚར",
+          "grammar": "terminative"
+        },
+        {
+          "text": "བཟུང",
+          "form": "བཟུང",
+          "status": "known",
+          "lemma": "ctc:འཛིན་",
+          "headword": "འཛིན",
+          "gloss": "hold",
+          "grammar": "past",
+          "new": true
+        },
+        {
+          "text": "སྟེ",
+          "form": "སྟེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s1-mdzangs_blun:276a:T126902",
+      "phase": 2,
+      "unit": 1,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:276a:T126902"
+      ],
+      "citation": "mdzangs_blun:276a:T126902",
+      "url": "",
+      "pieces": [
+        {
+          "text": "འཁོར",
+          "form": "འཁོར",
+          "status": "known",
+          "lemma": "ctc:འཁོར་",
+          "headword": "འཁོར",
+          "gloss": "retinue",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མང་པོ",
+          "form": "མང་པོ",
+          "status": "known",
+          "lemma": "ctc:མང་པོ་",
+          "headword": "མང་པོ",
+          "gloss": "many",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "སངས་རྒྱས་ཀྱིས",
+          "form": "སངས་རྒྱས་ཀྱིས",
+          "status": "known",
+          "lemma": "ctc:སངས་རྒྱས་",
+          "headword": "སངས་རྒྱས",
+          "gloss": "buddha",
+          "grammar": "agentive"
+        },
+        {
+          "text": "གསུངས་པ",
+          "form": "གསུངས་པ",
+          "status": "gloss",
+          "lemma": "ctc:གསུང་√1",
+          "headword": "གསུང",
+          "grammar": "past verbal noun"
+        },
+        {
+          "text": "ཐོས",
+          "form": "ཐོས",
+          "status": "known",
+          "lemma": "ctc:ཐོས་",
+          "headword": "ཐོས",
+          "gloss": "hear"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "ཀུན་གྱིས",
+          "form": "ཀུན་གྱིས",
+          "status": "known",
+          "lemma": "ctc:ཀུན་√d",
+          "headword": "ཀུན",
+          "gloss": "all",
+          "grammar": "agentive",
+          "new": true
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        }
+      ],
+      "tokens": 11,
+      "known": 10,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:196a:T57741",
+      "phase": 2,
+      "unit": 2,
+      "position": 1,
+      "segments": [
+        "mdzangs_blun:196a:T57741",
+        "mdzangs_blun:196a:T57765"
+      ],
+      "citation": "mdzangs_blun:196a:T57741–196a",
+      "url": "",
+      "pieces": [
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཐད་དུ",
+          "form": "ཐད་དུ",
+          "status": "gloss",
+          "lemma": "ctc:ཐད་",
+          "headword": "ཐད",
+          "grammar": "terminative"
+        },
+        {
+          "text": "སོང",
+          "form": "སོང",
+          "status": "known",
+          "lemma": "ctc:འགྲོ་",
+          "headword": "འགྲོ",
+          "gloss": "go",
+          "grammar": "imperative"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "ངའི",
+          "form": "ངའི",
+          "status": "known",
+          "lemma": "ctc:ང་√p",
+          "headword": "ང",
+          "gloss": "I",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ",
+          "form": "བུ",
+          "status": "known",
+          "lemma": "ctc:བུ་",
+          "headword": "བུ",
+          "gloss": "son",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "གྱིས",
+          "form": "གྱིས",
+          "status": "known",
+          "lemma": "ctc:གྱིས་√cv",
+          "headword": "གྱིས",
+          "gloss": "(agentive: by)"
+        },
+        {
+          "text": "ཕྱིར",
+          "form": "ཕྱིར",
+          "status": "known",
+          "lemma": "ctc:ཕྱི་",
+          "headword": "ཕྱི",
+          "gloss": "after",
+          "grammar": "terminative"
+        },
+        {
+          "text": "བྱིན་ཅིག",
+          "form": "བྱིན་ཅིག",
+          "status": "known",
+          "lemma": "ctc:སྦྱིན་",
+          "headword": "སྦྱིན",
+          "gloss": "give",
+          "grammar": "imperative imperative"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        },
+        {
+          "text": "དེས",
+          "form": "དེས",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "agentive"
+        },
+        {
+          "text": "སྨྲས་པ",
+          "form": "སྨྲས་པ",
+          "status": "gloss",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past verbal noun"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "ཁྱོད་ཀྱི",
+          "form": "ཁྱོད་ཀྱི",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ",
+          "form": "བུ",
+          "status": "known",
+          "lemma": "ctc:བུ་",
+          "headword": "བུ",
+          "gloss": "son",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 23,
+      "known": 21,
+      "glossed": 2,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:137a:T6775",
+      "phase": 2,
+      "unit": 2,
+      "position": 2,
+      "segments": [
+        "mdzangs_blun:137a:T6775",
+        "mdzangs_blun:137a:T6787"
+      ],
+      "citation": "mdzangs_blun:137a:T6775–137a",
+      "url": "",
+      "pieces": [
+        {
+          "text": "གཅིག",
+          "form": "གཅིག",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བསད",
+          "form": "བསད",
+          "status": "known",
+          "lemma": "ctc:གསོད་",
+          "headword": "གསོད",
+          "gloss": "kill",
+          "grammar": "past"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཅིག",
+          "form": "གཅིག",
+          "status": "known",
+          "lemma": "ctc:གཅིག་",
+          "headword": "གཅིག",
+          "gloss": "one",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གསོ་བར",
+          "form": "གསོ་བར",
+          "status": "gloss",
+          "lemma": "ctc:གསོ་√1",
+          "headword": "གསོ",
+          "grammar": "terminative present verbal noun"
+        },
+        {
+          "text": "རིགས་པ",
+          "form": "རིགས་པ",
+          "status": "known",
+          "lemma": "ctc:རིགས་",
+          "headword": "རིགས",
+          "gloss": "family"
+        },
+        {
+          "text": "མ",
+          "form": "མ",
+          "status": "known",
+          "lemma": "ctc:མ་√neg",
+          "headword": "མ",
+          "gloss": "not"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "ཏེ",
+          "form": "ཏེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        },
+        {
+          "text": "དོན",
+          "form": "དོན",
+          "status": "known",
+          "lemma": "ctc:དོན་",
+          "headword": "དོན",
+          "gloss": "purpose",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "མེད་དོ",
+          "form": "མེད་དོ",
+          "status": "gloss",
+          "lemma": "ctc:མེད་√1",
+          "headword": "མེད",
+          "gloss": "not exist",
+          "grammar": "indicative"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "བསམས",
+          "form": "བསམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "past"
+        },
+        {
+          "text": "ནས",
+          "form": "ནས",
+          "status": "known",
+          "lemma": "ctc:ནས་√cv",
+          "headword": "ནས",
+          "gloss": "having, then"
+        },
+        {
+          "text": "ཡང",
+          "form": "ཡང",
+          "status": "known",
+          "lemma": "ctc:འང་√cl",
+          "headword": "འང",
+          "gloss": "also, even"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "སེམས་སོ",
+          "form": "སེམས་སོ",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "present indicative"
+        }
+      ],
+      "tokens": 20,
+      "known": 18,
+      "glossed": 2,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:140b:T9810",
+      "phase": 2,
+      "unit": 2,
+      "position": 3,
+      "segments": [
+        "mdzangs_blun:140b:T9810",
+        "mdzangs_blun:140b:T9820"
+      ],
+      "citation": "mdzangs_blun:140b:T9810–140b",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཁྱོད་ཀྱི",
+          "form": "ཁྱོད་ཀྱི",
+          "status": "known",
+          "lemma": "ctc:ཁྱོད་√p",
+          "headword": "ཁྱོད",
+          "gloss": "you",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཡིད་ལ",
+          "form": "ཡིད་ལ",
+          "status": "known",
+          "lemma": "ctc:ཡིད་",
+          "headword": "ཡིད",
+          "gloss": "mind",
+          "grammar": "la-case"
+        },
+        {
+          "text": "ཅི",
+          "form": "ཅི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "སེམས",
+          "form": "སེམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "present"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "དུས་ན",
+          "form": "དུས་ན",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "locative"
+        },
+        {
+          "text": "རྒྱལ་པོ",
+          "form": "རྒྱལ་པོ",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཤིང་རྟ",
+          "form": "ཤིང་རྟ",
+          "status": "gloss",
+          "lemma": "ctc:ཤིང་རྟ་",
+          "headword": "ཤིང་རྟ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཆེན་པོ",
+          "form": "ཆེན་པོ",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སུ",
+          "form": "སུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "ཡིན",
+          "form": "ཡིན",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is"
+        },
+        {
+          "text": "སྙམ",
+          "form": "སྙམ",
+          "status": "known",
+          "lemma": "ctc:སྙམ་",
+          "headword": "སྙམ",
+          "gloss": "think (that)",
+          "grammar": "past"
+        },
+        {
+          "text": "དུ",
+          "form": "དུ",
+          "status": "known",
+          "lemma": "ctc:དུ་√cv",
+          "headword": "དུ",
+          "gloss": "so as to"
+        },
+        {
+          "text": "སེམས",
+          "form": "སེམས",
+          "status": "known",
+          "lemma": "ctc:སེམས་",
+          "headword": "སེམས",
+          "gloss": "think",
+          "grammar": "present"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when"
+        }
+      ],
+      "tokens": 19,
+      "known": 18,
+      "glossed": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:202a:T62605",
+      "phase": 2,
+      "unit": 2,
+      "position": 4,
+      "segments": [
+        "mdzangs_blun:202a:T62605",
+        "mdzangs_blun:202a:T62617"
+      ],
+      "citation": "mdzangs_blun:202a:T62605–202a",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཟླ་བ",
+          "form": "ཟླ་བ",
+          "status": "known",
+          "lemma": "ctc:ཟླ་བ་",
+          "headword": "ཟླ་བ",
+          "gloss": "moon",
+          "grammar": "absolutive",
+          "new": true
+        },
+        {
+          "text": "ཆེན་པོ་ལ",
+          "form": "ཆེན་པོ་ལ",
+          "status": "known",
+          "lemma": "ctc:ཆེན་པོ་",
+          "headword": "ཆེན་པོ",
+          "gloss": "great",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "སྨྲས་སོ",
+          "form": "སྨྲས་སོ",
+          "status": "known",
+          "lemma": "ctc:སྨྲ་",
+          "headword": "སྨྲ",
+          "gloss": "say",
+          "grammar": "past indicative"
+        },
+        {
+          "text": "བྲམ་ཟེ",
+          "form": "བྲམ་ཟེ",
+          "status": "known",
+          "lemma": "ctc:བྲམ་ཟེ་",
+          "headword": "བྲམ་ཟེ",
+          "gloss": "brahmin",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཞིག",
+          "form": "ཞིག",
+          "status": "known",
+          "lemma": "ctc:ཅིག་√d",
+          "headword": "ཅིག",
+          "gloss": "a, one",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡུལ",
+          "form": "ཡུལ",
+          "status": "known",
+          "lemma": "ctc:ཡུལ་",
+          "headword": "ཡུལ",
+          "gloss": "land",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "གཞན་ནས",
+          "form": "གཞན་ནས",
+          "status": "known",
+          "lemma": "ctc:གཞན་√d",
+          "headword": "གཞན",
+          "gloss": "other",
+          "grammar": "elative"
+        },
+        {
+          "text": "འོང",
+          "form": "འོང",
+          "status": "known",
+          "lemma": "ctc:འོང་",
+          "headword": "འོང",
+          "gloss": "come",
+          "grammar": "present"
+        },
+        {
+          "text": "སྟེ",
+          "form": "སྟེ",
+          "status": "known",
+          "lemma": "ctc:ཏེ་√cv",
+          "headword": "ཏེ",
+          "gloss": "and (then)"
+        }
+      ],
+      "tokens": 12,
+      "known": 12,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:270a:T121544",
+      "phase": 2,
+      "unit": 2,
+      "position": 5,
+      "segments": [
+        "mdzangs_blun:270a:T121544",
+        "mdzangs_blun:270a:T121564"
+      ],
+      "citation": "mdzangs_blun:270a:T121544–270a",
+      "url": "",
+      "pieces": [
+        {
+          "text": "ཀུན་དགའ་བོ",
+          "form": "ཀུན་དགའ་བོ",
+          "status": "name",
+          "lemma": "ctc:ཀུན་དགའ་བོ་",
+          "headword": "ཀུན་དགའ་བོ",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "ཚེ",
+          "form": "ཚེ",
+          "status": "known",
+          "lemma": "ctc:ཚེ་",
+          "headword": "ཚེ",
+          "gloss": "time, when",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེའི",
+          "form": "དེའི",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "genitive"
+        },
+        {
+          "text": "དུས་ན",
+          "form": "དུས་ན",
+          "status": "known",
+          "lemma": "ctc:དུས་",
+          "headword": "དུས",
+          "gloss": "time",
+          "grammar": "locative"
+        },
+        {
+          "text": "ཁྱིམ་བདག་གི",
+          "form": "ཁྱིམ་བདག་གི",
+          "status": "known",
+          "lemma": "ctc:ཁྱིམ་བདག་",
+          "headword": "ཁྱིམ་བདག",
+          "gloss": "householder",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ",
+          "form": "བུ",
+          "status": "known",
+          "lemma": "ctc:བུ་",
+          "headword": "བུ",
+          "gloss": "son",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "བ་ཤི་ཙིར",
+          "form": "བ་ཤི་ཙིར",
+          "status": "name",
+          "lemma": "ctc:བ་ཤི་ཙིར་",
+          "headword": "བ་ཤི་ཙིར",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན་ནོ",
+          "form": "ཡིན་ནོ",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "grammar": "indicative"
+        },
+        {
+          "text": "རྒྱལ་པོའི",
+          "form": "རྒྱལ་པོའི",
+          "status": "known",
+          "lemma": "ctc:རྒྱལ་པོ་",
+          "headword": "རྒྱལ་པོ",
+          "gloss": "king",
+          "grammar": "genitive"
+        },
+        {
+          "text": "བུ་མོ",
+          "form": "བུ་མོ",
+          "status": "known",
+          "lemma": "ctc:བུ་མོ་",
+          "headword": "བུ་མོ",
+          "gloss": "daughter",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ནི",
+          "form": "ནི",
+          "status": "known",
+          "lemma": "ctc:ནི་√cl",
+          "headword": "ནི",
+          "gloss": "as for"
+        },
+        {
+          "text": "བུ་མོ",
+          "form": "བུ་མོ",
+          "status": "known",
+          "lemma": "ctc:བུ་མོ་",
+          "headword": "བུ་མོ",
+          "gloss": "daughter",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིན་ནོ",
+          "form": "ཡིན་ནོ",
+          "status": "known",
+          "lemma": "ctc:ཡིན་",
+          "headword": "ཡིན",
+          "gloss": "is",
+          "grammar": "indicative"
+        }
+      ],
+      "tokens": 16,
+      "known": 16,
+      "glossed": 0,
+      "occurrences": 1
+    },
+    {
+      "id": "xct-mdzangs-blun-r2-s2-mdzangs_blun:226b:T84144",
+      "phase": 2,
+      "unit": 2,
+      "position": 6,
+      "segments": [
+        "mdzangs_blun:226b:T84144",
+        "mdzangs_blun:226b:T84156"
+      ],
+      "citation": "mdzangs_blun:226b:T84144–226b",
+      "url": "",
+      "pieces": [
+        {
+          "text": "མི",
+          "form": "མི",
+          "status": "known",
+          "lemma": "ctc:མི་√neg",
+          "headword": "མི",
+          "gloss": "not"
+        },
+        {
+          "text": "དག་ལ",
+          "form": "དག་ལ",
+          "status": "known",
+          "lemma": "ctc:དག་√d",
+          "headword": "དག",
+          "gloss": "(plural)",
+          "grammar": "la-case"
+        },
+        {
+          "text": "འདི",
+          "form": "འདི",
+          "status": "known",
+          "lemma": "ctc:འདི་√d",
+          "headword": "འདི",
+          "gloss": "this",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "སྐད",
+          "form": "སྐད",
+          "status": "known",
+          "lemma": "ctc:སྐད་",
+          "headword": "སྐད",
+          "gloss": "speech",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅེས",
+          "form": "ཅེས",
+          "status": "known",
+          "lemma": "ctc:ཅེས་√cl",
+          "headword": "ཅེས",
+          "gloss": "thus (quoting)"
+        },
+        {
+          "text": "དྲིས་སོ",
+          "form": "དྲིས་སོ",
+          "status": "known",
+          "lemma": "ctc:འདྲི་",
+          "headword": "འདྲི",
+          "gloss": "ask",
+          "grammar": "past indicative"
+        },
+        {
+          "text": "འཇིག་རྟེན་ན",
+          "form": "འཇིག་རྟེན་ན",
+          "status": "known",
+          "lemma": "ctc:འཇིག་རྟེན་",
+          "headword": "འཇིག་རྟེན",
+          "gloss": "world",
+          "grammar": "locative"
+        },
+        {
+          "text": "ལས",
+          "form": "ལས",
+          "status": "gloss",
+          "lemma": "ctc:ལས་",
+          "headword": "ལས",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཅི",
+          "form": "ཅི",
+          "status": "known",
+          "lemma": "ctc:ཅི་√p",
+          "headword": "ཅི",
+          "gloss": "what",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བྱས",
+          "form": "བྱས",
+          "status": "known",
+          "lemma": "ctc:བྱེད་",
+          "headword": "བྱེད",
+          "gloss": "do",
+          "grammar": "past"
+        },
+        {
+          "text": "ན",
+          "form": "ན",
+          "status": "known",
+          "lemma": "ctc:ན་√cv",
+          "headword": "ན",
+          "gloss": "if, when"
+        },
+        {
+          "text": "རིན་པོ་ཆེ",
+          "form": "རིན་པོ་ཆེ",
+          "status": "known",
+          "lemma": "ctc:རིན་པོ་ཆེ་",
+          "headword": "རིན་པོ་ཆེ",
+          "gloss": "jewel",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "ཡིད",
+          "form": "ཡིད",
+          "status": "known",
+          "lemma": "ctc:ཡིད་",
+          "headword": "ཡིད",
+          "gloss": "mind",
+          "grammar": "absolutive"
+        },
+        {
+          "text": "བཞིན་དུ",
+          "form": "བཞིན་དུ",
+          "status": "known",
+          "lemma": "ctc:བཞིན་",
+          "headword": "བཞིན",
+          "gloss": "like",
+          "grammar": "terminative"
+        },
+        {
+          "text": "རྙེད",
+          "form": "རྙེད",
+          "status": "known",
+          "lemma": "ctc:རྙེད་",
+          "headword": "རྙེད",
+          "gloss": "find"
+        },
+        {
+          "text": "དེ",
+          "form": "དེ",
+          "status": "known",
+          "lemma": "ctc:དེ་√d",
+          "headword": "དེ",
+          "gloss": "that",
+          "grammar": "absolutive"
+        }
+      ],
+      "tokens": 16,
+      "known": 15,
+      "glossed": 1,
+      "occurrences": 2
+    }
+  ],
+  "coverage": [
+    {
+      "phase": 1,
+      "unit": 1,
+      "lemmas_known": 13,
+      "token_share": 0.11210807668490692,
+      "readable_segments": 0,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 2,
+      "lemmas_known": 25,
+      "token_share": 0.20987248669893466,
+      "readable_segments": 3,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 3,
+      "lemmas_known": 38,
+      "token_share": 0.263026197727761,
+      "readable_segments": 16,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 4,
+      "lemmas_known": 51,
+      "token_share": 0.32377510141667404,
+      "readable_segments": 54,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 5,
+      "lemmas_known": 63,
+      "token_share": 0.4008391360942259,
+      "readable_segments": 86,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 6,
+      "lemmas_known": 75,
+      "token_share": 0.4370711117289489,
+      "readable_segments": 138,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 7,
+      "lemmas_known": 83,
+      "token_share": 0.4726206574075244,
+      "readable_segments": 182,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 8,
+      "lemmas_known": 95,
+      "token_share": 0.4978832033767645,
+      "readable_segments": 240,
+      "segments": 9725
+    },
+    {
+      "phase": 1,
+      "unit": 9,
+      "lemmas_known": 107,
+      "token_share": 0.5261914089651076,
+      "readable_segments": 309,
+      "segments": 9725
+    },
+    {
+      "phase": 2,
+      "unit": 1,
+      "lemmas_known": 137,
+      "token_share": 0.5679586497996941,
+      "readable_segments": 396,
+      "segments": 9725
+    },
+    {
+      "phase": 2,
+      "unit": 2,
+      "lemmas_known": 148,
+      "token_share": 0.5748082245447308,
+      "readable_segments": 415,
+      "segments": 9725
+    }
+  ],
+  "stages": [
+    {
+      "number": 1,
+      "title": "Linking clauses",
+      "explain": "Stories string clauses together with linking particles instead of finishing each sentence: {ཏེ} (also {སྟེ}, {དེ}) \"and then\", {ནས} \"having done, then\", {ཅིང} (also {ཞིང}, {ཤིང}) \"and, while\". The verb before them is not finished with {-ོ}; read on to the next clause. {ཞེས} closes a quotation: \"…,\" he said.\n",
+      "follows": null,
+      "words": [
+        {
+          "count": 253.0,
+          "gloss": "(agentive: by)",
+          "headword": "གྱིས",
+          "lemma": "ctc:གྱིས་√cv",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 326.0,
+          "gloss": "or",
+          "headword": "འམ",
+          "lemma": "ctc:འམ་√cv",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 219.0,
+          "gloss": "many",
+          "headword": "མང་པོ",
+          "lemma": "ctc:མང་པོ་",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 222.0,
+          "gloss": "all",
+          "headword": "ཀུན",
+          "lemma": "ctc:ཀུན་√d",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 210.0,
+          "gloss": "two",
+          "headword": "གཉིས",
+          "lemma": "ctc:གཉིས་",
+          "pos": "adjective",
+          "reading": true
+        },
+        {
+          "count": 189.0,
+          "gloss": "(statement ending)",
+          "headword": "འོ",
+          "lemma": "ctc:འོ་√cv",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 162.0,
+          "gloss": "which",
+          "headword": "གང",
+          "lemma": "ctc:གང་√p",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 151.0,
+          "gloss": "other",
+          "headword": "གཞན",
+          "lemma": "ctc:གཞན་√d",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 166.0,
+          "gloss": "only",
+          "headword": "ཙམ",
+          "lemma": "ctc:ཙམ་√d",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 152.0,
+          "gloss": "we",
+          "headword": "བདག་ཅག",
+          "lemma": "ctc:བདག་ཅག་√p",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 1.0,
+          "gloss": "mouth",
+          "headword": "ཁ",
+          "lemma": "ctc:ཁ་√p",
+          "pos": "pronoun",
+          "reading": true
+        },
+        {
+          "count": 70.0,
+          "gloss": "find",
+          "headword": "རྙེད",
+          "lemma": "ctc:རྙེད་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 104.0,
+          "gloss": "dwell",
+          "headword": "བཞུགས",
+          "lemma": "ctc:བཞུགས་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 87.0,
+          "gloss": "worship",
+          "headword": "མཆོད",
+          "lemma": "ctc:མཆོད་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 87.0,
+          "gloss": "lead",
+          "headword": "འདྲེན",
+          "lemma": "ctc:འདྲེན་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 67.0,
+          "gloss": "suffering",
+          "headword": "སྡུག་བསྔལ",
+          "lemma": "ctc:སྡུག་བསྔལ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 75.0,
+          "gloss": "hold",
+          "headword": "འཛིན",
+          "lemma": "ctc:འཛིན་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 66.0,
+          "gloss": "virtue",
+          "headword": "ཡོན་ཏན",
+          "lemma": "ctc:ཡོན་ཏན་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 56.0,
+          "gloss": "aspiration",
+          "headword": "སྨོན་ལམ",
+          "lemma": "ctc:སྨོན་ལམ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 62.0,
+          "gloss": "heart",
+          "headword": "ཐུགས",
+          "lemma": "ctc:ཐུགས་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 62.0,
+          "gloss": "wealth",
+          "headword": "ལོངས་སྤྱོད",
+          "lemma": "ctc:ལོངས་སྤྱོད་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 54.0,
+          "gloss": "mountain",
+          "headword": "རི",
+          "lemma": "ctc:རི་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 39.0,
+          "gloss": "(genitive: of)",
+          "headword": "གྱི",
+          "lemma": "ctc:གྱི་√cv",
+          "pos": "particle",
+          "reading": true
+        },
+        {
+          "count": 52.0,
+          "gloss": "sky",
+          "headword": "ནམ་མཁའ",
+          "lemma": "ctc:ནམ་མཁའ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 51.0,
+          "gloss": "beg for",
+          "headword": "སློང",
+          "lemma": "ctc:སློང་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 65.0,
+          "gloss": "sage",
+          "headword": "དྲང་སྲོང",
+          "lemma": "ctc:དྲང་སྲོང་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 59.0,
+          "gloss": "food",
+          "headword": "ཁ་ཟས",
+          "lemma": "ctc:ཁ་ཟས་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 54.0,
+          "gloss": "city",
+          "headword": "གྲོང་ཁྱེར",
+          "lemma": "ctc:གྲོང་ཁྱེར་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 53.0,
+          "gloss": "merchant",
+          "headword": "ཚོང་པ",
+          "lemma": "ctc:ཚོང་པ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 56.0,
+          "gloss": "arhat",
+          "headword": "དགྲ་བཅོམ་པ",
+          "lemma": "ctc:དགྲ་བཅོམ་པ་",
+          "pos": "noun",
+          "reading": true
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Longer passages",
+      "explain": "Passages now join two units of the text. Find each clause's verb first (it stands last in its clause), then its doer (with the agentive) and the rest.\n",
+      "follows": null,
+      "words": [
+        {
+          "count": 51.0,
+          "gloss": "moon",
+          "headword": "ཟླ་བ",
+          "lemma": "ctc:ཟླ་བ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 64.0,
+          "gloss": "elephant",
+          "headword": "གླང་པོ་ཆེ",
+          "lemma": "ctc:གླང་པོ་ཆེ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 49.0,
+          "gloss": "answer",
+          "headword": "ལན",
+          "lemma": "ctc:ལན་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 48.0,
+          "gloss": "teacher",
+          "headword": "སློབ་དཔོན",
+          "lemma": "ctc:སློབ་དཔོན་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 57.0,
+          "gloss": "head",
+          "headword": "མགོ",
+          "lemma": "ctc:མགོ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 55.0,
+          "gloss": "story",
+          "headword": "གཏམ",
+          "lemma": "ctc:གཏམ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 45.0,
+          "gloss": "call",
+          "headword": "འབོད",
+          "lemma": "ctc:འབོད་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 49.0,
+          "gloss": "road",
+          "headword": "ལམ",
+          "lemma": "ctc:ལམ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 49.0,
+          "gloss": "carry",
+          "headword": "འཁྱེར",
+          "lemma": "ctc:འཁྱེར་",
+          "pos": "verb",
+          "reading": true
+        },
+        {
+          "count": 57.0,
+          "gloss": "snake",
+          "headword": "སྦྲུལ",
+          "lemma": "ctc:སྦྲུལ་",
+          "pos": "noun",
+          "reading": true
+        },
+        {
+          "count": 47.0,
+          "gloss": "woman",
+          "headword": "བུད་མེད",
+          "lemma": "ctc:བུད་མེད་",
+          "pos": "noun",
+          "reading": true
+        }
+      ]
+    }
+  ]
+}

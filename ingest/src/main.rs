@@ -87,6 +87,21 @@ enum Cmd {
         #[arg(long)]
         out: PathBuf,
     },
+    /// Build lesson items for a Classical Tibetan curriculum from a CoNLL-U file of the
+    /// Classical Tibetan Corpus (SOAS; lemmatised and tagged by hand). Glosses come from the
+    /// curriculum's reviewed `[glosses]` table.
+    Tibetan {
+        #[arg(long)]
+        curriculum: PathBuf,
+        /// e.g. data/tibetan/ctc/conllu/mdzangs_blun.conllu
+        #[arg(long)]
+        conllu: PathBuf,
+        /// Text id used in segment ids (the corpus's own: `mdzangs_blun`)
+        #[arg(long)]
+        text_id: String,
+        #[arg(long)]
+        out: PathBuf,
+    },
     /// Profile a graded reader's grammar chapter by chapter (order only), to set the
     /// phase-two reading stages. `--text` has the reader's lines with `## <chapter>` markers.
     PaliProfile {
@@ -192,6 +207,42 @@ fn main() -> Result<()> {
             let sources = vec![corpus.info(), lex.info.clone()];
             build(&c, &corpus, &ChineseOrthography, &mut lex.morphology, Vec::new(), sources, "CC-BY-NC-SA-4.0", &out)
         }
+        Cmd::Tibetan { curriculum, conllu, text_id, out } => {
+            use sangiti_ingest::lang::tibetan::{ctc_info, TibetanCorpus, TibetanLexicon, TibetanOrthography};
+            let c = Curriculum::load(&curriculum)?;
+            if c.language != "xct" {
+                bail!("curriculum language is {}, this command builds Classical Tibetan", c.language);
+            }
+            let repo = conllu.ancestors().find(|p| p.join(".git").exists()).unwrap_or(std::path::Path::new("."));
+            let corpus = TibetanCorpus::load(&conllu, &text_id, ctc_info(repo, &text_id))?;
+            eprintln!(
+                "{} segments, {} words; particle spellings predicted by the rules: {} of {} ({:.1}%)",
+                corpus.segments().len(),
+                corpus.words.len(),
+                corpus.predicted,
+                corpus.folded,
+                100.0 * corpus.predicted as f64 / corpus.folded.max(1) as f64
+            );
+            let mut miss: Vec<_> = corpus.mispredicted.iter().collect();
+            miss.sort_by(|a, b| b.1.cmp(a.1));
+            for (k, n) in miss.iter().take(15) {
+                eprintln!("  not predicted: {k} ({n}×)");
+            }
+            let mut lex = TibetanLexicon::from_words(&corpus.words)?;
+            let untagged = std::mem::take(&mut lex.token_forms);
+            let sources = vec![corpus.info(), lex.info.clone()];
+            build(&c, &corpus, &TibetanOrthography, &mut lex.morphology, untagged, sources, "CC-BY-4.0", &out)?;
+            // The Wylie reading aid for every syllable the course shows (seed-sql merges it
+            // into the language's `input.romanise`).
+            let mut all = String::new();
+            for f in ["items.jsonl", "lessons.json", "readings.json"] {
+                all.push_str(&std::fs::read_to_string(out.join(f)).unwrap_or_default());
+            }
+            let table = sangiti_ingest::lang::tibetan::romanise_table(&all);
+            std::fs::write(out.join("romanise.json"), serde_json::to_string_pretty(&table)? + "\n")?;
+            eprintln!("romanise.json: {} syllables", table.len());
+            Ok(())
+        }
         Cmd::PaliProfile { text, dpd, min } => {
             let orth = PaliOrthography;
             let raw = std::fs::read_to_string(&text)?;
@@ -270,8 +321,13 @@ fn build(
     // so generated forms can be re-analysed against the whole lexicon.
     // Reviewed gloss overrides from the curriculum file, by citation form.
     for l in morphology.lemmas.iter_mut() {
-        if let Some(g) = c.glosses.get(&l.citation) {
+        // A key may be a headword, for homographs a citation can't tell apart (Tibetan
+        // `མི་√neg` "not" and `མི་` "man").
+        if let Some(g) = c.glosses.get(&l.headword).or_else(|| c.glosses.get(&l.citation)) {
             l.glosses = vec![g.clone()];
+        }
+        if let Some(m) = c.meta.get(&l.headword).or_else(|| c.meta.get(&l.citation)) {
+            l.meta.extend(m.clone());
         }
     }
     let mut vocab_set = vocabulary(corpus, orth);

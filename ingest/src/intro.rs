@@ -12,10 +12,11 @@ use serde_json::{json, Value};
 /// Grammar order for feature values, so tables read the way grammars print them.
 const ORDER: &[&str] = &[
     "nom", "voc", "acc", "ins", "instr", "dat", "abl", "gen", "loc",
+    "agn", "ter", "all", "ela", "com",
     "1st", "2nd", "3rd",
     "sg", "du", "pl",
     "masc", "fem", "neut", "common",
-    "pres", "pr", "impf", "fut", "aor", "perf", "plup", "futp", "imp", "opt",
+    "pres", "pr", "impf", "past", "fut", "aor", "perf", "plup", "futp", "imp", "opt",
     "abs", "inf", "ger", "prp", "pp", "ptp", "nt",
     "act", "mid", "midpass", "pass", "dep",
 ];

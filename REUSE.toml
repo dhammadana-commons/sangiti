@@ -18,5 +18,11 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "Bahussuta contributors; CBETA Chinese Electronic Tripiṭaka Collection"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
+[[annotations]]
+path = "ingest/items/tibetan/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Bahussuta contributors; Classical Tibetan Corpus (Garrett, Hill, Rode, Solmsdorf, Wangyal, SOAS)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
 # Code licence (AGPL-3.0-only or MIT) is undecided. Add an annotation for
 # all code and the matching text in LICENSES/ before the repo goes public.

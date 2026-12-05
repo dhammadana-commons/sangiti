@@ -1,5 +1,5 @@
 ﻿lesson,pos,headword,lemma id,class,gloss,frequency in target text,segments
-1,noun,brāhmaṇa 1,dpd:49033,a masc,Brahman,12.5,42
+1,noun,brāhmaṇa 1,dpd:49033,a masc,Brahman,12.5,43
 1,noun,dhamma 1.01,dpd:34626,a masc,teaching; thing,2.0,30
 1,noun,loka 1,dpd:55972,a masc,world,6.5,25
 1,noun,pāpa 2,dpd:45577,a masc,evil,3.8,20
@@ -101,7 +101,7 @@
 9,noun,nibbāna 1,dpd:37569,a nt,extinguishing,3.1,8
 9,noun,dukkha 4,dpd:32878,a nt,suffering,2.9,15
 9,verb,chindati 1,dpd:27646,ati pr,cut off,2.0,11
-9,verb,pajahati,dpd:39683,ati pr,give up,8.7,8
+9,verb,pajahati,dpd:39683,ati pr,give up,8.7,9
 9,verb,phusati 1,dpd:47762,ati pr,touch,1.0,4
 9,verb,sevati 1,dpd:65032,ati pr,associate,1.0,3
 9,verb,bhuñjati 1,dpd:50083,ati pr,eat,1.3,3
@@ -114,7 +114,7 @@
 10,noun,mūla 1,dpd:53089,a nt,root,0.7,4
 10,verb,titikkhati,dpd:30573,ati pr,endure,3.8,4
 10,verb,vindati 1.1,dpd:68276,ati pr,find,3.1,4
-10,verb,paribbajati 1,dpd:43737,ati pr,wander around,1.7,3
+10,verb,paribbajati 1,dpd:43737,ati pr,wander around,1.7,4
 10,verb,maññati 1,dpd:50807,ati pr,think,1.0,4
 10,verb,papatati 1,dpd:42404,ati pr,fall,1.5,15
 10,particle,iti,dpd:13466,,thus,0.7,5
@@ -179,7 +179,7 @@
 15,verb,dammati,dpd:31978,ati pr,tame,3.0,6
 15,particle,pure 1,dpd:47110,,before,0.8,3
 15,particle,kudācanaṃ,dpd:22320,,at some time,2.0,2
-16,noun,yodha 1.1,dpd:54290,a masc,soldier,3.0,5
+16,noun,yodha 1.1,dpd:54290,a masc,soldier,3.0,6
 16,noun,bhava 2,dpd:49519,a masc,being,0.6,4
 16,noun,nava 1.2,dpd:35887,a masc,newcomer,2.3,1
 16,noun,saraṇa 1.1,dpd:61001,a nt,shelter,0.6,4
@@ -203,7 +203,7 @@
 17,verb,harati 1,dpd:71010,ati pr,carry,0.5,3
 17,particle,huraṃ 1,dpd:71388,,there,1.0,2
 17,particle,kiṃ 2,dpd:21957,,how?,0.1,2
-18,noun,taṇhā 1,dpd:29346,ā fem,craving,2.5,10
+18,noun,taṇhā 1,dpd:29346,ā fem,craving,2.5,11
 18,noun,pajā 1,dpd:39694,ā fem,offspring,3.3,10
 18,noun,paññā 1,dpd:39994,ā fem,wisdom,7.5,11
 18,noun,vācā 1,dpd:66692,ā fem,speech,4.0,8
@@ -359,7 +359,7 @@
 31,noun,makkha 1,dpd:50459,a masc,depreciating,1.0,2
 31,noun,sagga 1.2,dpd:56555,a masc,heaven,1.0,3
 31,noun,saṅkappa 1,dpd:56595,a masc,intention,1.0,2
-31,verb,brūti,dpd:49091,brūti pr,say,17.5,33
+31,verb,brūti,dpd:49091,brūti pr,say,17.5,34
 31,verb,pāpuṇāti 3,dpd:89610,āti pr,reach,0.5,2
 31,verb,parakkamati 2,dpd:42875,ati pr,try,0.6,2
 31,verb,rajjati 1.1,dpd:54451,ati pr,find pleasure,0.4,6

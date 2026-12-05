@@ -1,0 +1,5666 @@
+[
+  {
+    "explain": "Pāli shows who does what by changing the **ending** of a word, not by word order.\n\n- A noun that is the **subject** (the one doing the action) takes the *nominative* ending. For the commonest nouns, the ones ending in **-a** like *purisa* \"man\", that is **-o** in the singular and **-ā** in the plural: *puriso* \"the man\", *purisā* \"the men\".\n- The verb agrees with its subject. In the present tense the third person ends in **-ti** for one person and **-nti** for more than one: *gacchati* \"he goes\", *gacchanti* \"they go\".\n\nPāli has no word for \"the\" or \"a\": *puriso gacchati* is \"the man goes\" or \"a man goes\". The verb usually comes last.\n",
+    "number": 1,
+    "tables": [
+      {
+        "cells": [
+          [
+            "thero",
+            "therā / therāse"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "elder",
+        "headword": "thera",
+        "lemma": "dpd:31611",
+        "row_feature": "case",
+        "rows": [
+          "nom"
+        ],
+        "title": "a-stem masculine nouns"
+      },
+      {
+        "cells": [
+          [
+            "passati",
+            "passanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "see",
+        "headword": "passati",
+        "lemma": "dpd:44738",
+        "row_feature": "person",
+        "rows": [
+          "3rd"
+        ],
+        "title": "present tense, third person"
+      }
+    ],
+    "topic": "a-stem masculine nouns, nominative singular and plural; present tense, third person",
+    "words": [
+      {
+        "count": 99.0,
+        "gloss": "elder",
+        "headword": "thera",
+        "lemma": "dpd:31611",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "teaching; thing",
+        "headword": "dhamma",
+        "lemma": "dpd:34626",
+        "pos": "noun"
+      },
+      {
+        "count": 10.0,
+        "gloss": "world",
+        "headword": "loka",
+        "lemma": "dpd:55972",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "deity",
+        "headword": "deva",
+        "lemma": "dpd:34018",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "good; welfare",
+        "headword": "attha",
+        "lemma": "dpd:2597",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "see",
+        "headword": "passati",
+        "lemma": "dpd:44738",
+        "pos": "verb"
+      },
+      {
+        "count": 14.0,
+        "gloss": "stand",
+        "headword": "tiṭṭhati",
+        "lemma": "dpd:30486",
+        "pos": "verb"
+      },
+      {
+        "count": 27.0,
+        "gloss": "live",
+        "headword": "viharati",
+        "lemma": "dpd:69661",
+        "pos": "verb"
+      },
+      {
+        "count": 27.0,
+        "gloss": "become",
+        "headword": "bhavati",
+        "lemma": "dpd:49534",
+        "pos": "verb"
+      },
+      {
+        "count": 51.0,
+        "gloss": "know",
+        "headword": "bujjhati",
+        "lemma": "dpd:48500",
+        "pos": "verb"
+      },
+      {
+        "count": 105.0,
+        "gloss": "and",
+        "headword": "ca",
+        "lemma": "dpd:25662",
+        "pos": "particle"
+      },
+      {
+        "count": 23.0,
+        "gloss": "no",
+        "headword": "na",
+        "lemma": "dpd:35345",
+        "pos": "particle"
+      },
+      {
+        "count": 17.0,
+        "gloss": "summary",
+        "headword": "tassuddānaṃ",
+        "lemma": "dpd:30192",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 238.0,
+        "gloss": "whoever",
+        "headword": "ya",
+        "lemma": "dpd:53444",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 15.0,
+        "gloss": "suffering",
+        "headword": "dukkha",
+        "lemma": "dpd:32878",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 10.0,
+        "gloss": "suffer",
+        "headword": "nigacchati",
+        "lemma": "dpd:36842",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "seeking the far shore",
+        "headword": "pāragavesī",
+        "lemma": "dpd:45732",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The **object** of a verb, the thing acted on, takes the *accusative* ending. For -a nouns it is **-aṃ** in the singular and **-e** in the plural: *puriso dhammaṃ suṇāti* \"the man hears the teaching\".\n\nThe accusative also marks where someone is going: *gāmaṃ gacchati* \"he goes to the village\". Because the endings carry the meaning, *dhammaṃ puriso suṇāti* means the same thing; the usual order is subject, object, verb.\n",
+    "number": 2,
+    "tables": [
+      {
+        "cells": [
+          [
+            "buddho",
+            "buddhā / buddhāse"
+          ],
+          [
+            "buddhaṃ",
+            "buddhe"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "Buddha",
+        "headword": "buddha",
+        "lemma": "dpd:48511",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, accusative singular and plural (direct object, goal of motion)",
+    "words": [
+      {
+        "count": 25.0,
+        "gloss": "Buddha",
+        "headword": "buddha",
+        "lemma": "dpd:48511",
+        "pos": "noun"
+      },
+      {
+        "count": 11.0,
+        "gloss": "sensual pleasure",
+        "headword": "kāma",
+        "lemma": "dpd:20959",
+        "pos": "noun"
+      },
+      {
+        "count": 10.0,
+        "gloss": "people",
+        "headword": "jana",
+        "lemma": "dpd:27858",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "caravan",
+        "headword": "sattha",
+        "lemma": "dpd:57863",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "elephant",
+        "headword": "nāga",
+        "lemma": "dpd:36028",
+        "pos": "noun"
+      },
+      {
+        "count": 16.0,
+        "gloss": "go",
+        "headword": "gacchati",
+        "lemma": "dpd:24043",
+        "pos": "verb"
+      },
+      {
+        "count": 28.0,
+        "gloss": "walk",
+        "headword": "carati",
+        "lemma": "dpd:26276",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "eat",
+        "headword": "bhuñjati",
+        "lemma": "dpd:50083",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "get",
+        "headword": "labhati",
+        "lemma": "dpd:55630",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "speak",
+        "headword": "bhāsati",
+        "lemma": "dpd:49753",
+        "pos": "verb"
+      },
+      {
+        "count": 22.0,
+        "gloss": "like",
+        "headword": "yathā",
+        "lemma": "dpd:53575",
+        "pos": "particle"
+      },
+      {
+        "count": 32.0,
+        "gloss": "indeed",
+        "headword": "hi",
+        "lemma": "dpd:71212",
+        "pos": "particle"
+      },
+      {
+        "count": 0.0,
+        "gloss": "then",
+        "headword": "no",
+        "lemma": "dpd:38885",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "arranged in eight ways",
+        "headword": "aṭṭhapadakata",
+        "lemma": "dpd:1776",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "hennaed",
+        "headword": "alattakakata",
+        "lemma": "dpd:9146",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 18.0,
+        "gloss": "death",
+        "headword": "maraṇa",
+        "lemma": "dpd:51445",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 8.0,
+        "gloss": "do not wish",
+        "headword": "nābhinandati",
+        "lemma": "dpd:36403",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *instrumental* case says **by means of what** or **with whom** something is done. For -a nouns it ends in **-ena** in the singular and **-ehi** in the plural: *hatthena* \"with the hand\".\n\nTo say \"together with\" a person, Pāli puts *saddhiṃ* after the instrumental: *bhikkhūhi saddhiṃ* \"together with the monks\".\n",
+    "number": 3,
+    "tables": [
+      {
+        "cells": [
+          [
+            "maggo",
+            "maggā / maggāse"
+          ],
+          [
+            "maggaṃ",
+            "magge"
+          ],
+          [
+            "maggā / maggena",
+            "maggebhi / maggehi"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "road",
+        "headword": "magga",
+        "lemma": "dpd:50495",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, instrumental singular and plural (means; accompaniment with saddhiṃ)",
+    "words": [
+      {
+        "count": 3.0,
+        "gloss": "road",
+        "headword": "magga",
+        "lemma": "dpd:50495",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "Brahman",
+        "headword": "brāhmaṇa",
+        "lemma": "dpd:49033",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "time",
+        "headword": "kāla",
+        "lemma": "dpd:21392",
+        "pos": "noun"
+      },
+      {
+        "count": 10.0,
+        "gloss": "ascetic",
+        "headword": "samaṇa",
+        "lemma": "dpd:59177",
+        "pos": "noun"
+      },
+      {
+        "count": 17.0,
+        "gloss": "man",
+        "headword": "nara",
+        "lemma": "dpd:35842",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "exist",
+        "headword": "vijjati",
+        "lemma": "dpd:67615",
+        "pos": "verb"
+      },
+      {
+        "count": 36.0,
+        "gloss": "enjoy",
+        "headword": "ramati",
+        "lemma": "dpd:54668",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "meditate",
+        "headword": "jhāyati",
+        "lemma": "dpd:28812",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "think",
+        "headword": "maññati",
+        "lemma": "dpd:50807",
+        "pos": "verb"
+      },
+      {
+        "count": 19.0,
+        "gloss": "find",
+        "headword": "vindati",
+        "lemma": "dpd:68276",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "thus",
+        "headword": "evaṃ",
+        "lemma": "dpd:18134",
+        "pos": "particle"
+      },
+      {
+        "count": 12.0,
+        "gloss": "or",
+        "headword": "vā",
+        "lemma": "dpd:66665",
+        "pos": "particle"
+      },
+      {
+        "count": 17.0,
+        "gloss": "seer",
+        "headword": "isi",
+        "lemma": "dpd:13855",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "pleasure",
+        "headword": "nandī",
+        "lemma": "dpd:35670",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 11.0,
+        "gloss": "conduit to existence",
+        "headword": "bhavanetti",
+        "lemma": "dpd:49547",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "massiveness",
+        "headword": "samūhatā",
+        "lemma": "dpd:60143",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "move about",
+        "headword": "paricarati",
+        "lemma": "dpd:43322",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *ablative* answers **from where?** and sometimes **because of what?**. For -a nouns the singular ends in **-ā**, **-asmā** or **-amhā** (all three occur; verse also uses **-to**: *piyato jāyatī soko* \"from what is dear, grief is born\"), and the plural in **-ehi**, the same ending as the instrumental plural.\n\n*gāmā nikkhamati* \"he leaves (from) the village\". Because *-ehi* is shared with the instrumental, the verb and context tell you which case a plural like *gāmehi* is.\n",
+    "number": 4,
+    "tables": [
+      {
+        "cells": [
+          [
+            "putto",
+            "puttā / puttāse"
+          ],
+          [
+            "puttaṃ",
+            "putte"
+          ],
+          [
+            "puttā / puttena",
+            "puttebhi / puttehi"
+          ],
+          [
+            "puttato / puttamhā / puttasmā / puttā",
+            "puttato / puttebhi / puttehi"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "son",
+        "headword": "putta",
+        "lemma": "dpd:46624",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "abl"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, ablative singular and plural (motion away, cause)",
+    "words": [
+      {
+        "count": 17.0,
+        "gloss": "son",
+        "headword": "putta",
+        "lemma": "dpd:46624",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "fool",
+        "headword": "bāla",
+        "lemma": "dpd:48275",
+        "pos": "noun"
+      },
+      {
+        "count": 13.0,
+        "gloss": "disciple",
+        "headword": "sāvaka",
+        "lemma": "dpd:62632",
+        "pos": "noun"
+      },
+      {
+        "count": 13.0,
+        "gloss": "Māra; death",
+        "headword": "māra",
+        "lemma": "dpd:52373",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "human being",
+        "headword": "manussa",
+        "lemma": "dpd:51177",
+        "pos": "noun"
+      },
+      {
+        "count": 20.0,
+        "gloss": "increase",
+        "headword": "vaḍḍhati",
+        "lemma": "dpd:65832",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "touch",
+        "headword": "phusati",
+        "lemma": "dpd:47762",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "appear",
+        "headword": "uppajjati",
+        "lemma": "dpd:16535",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "find pleasure",
+        "headword": "rajjati",
+        "lemma": "dpd:54451",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "give up",
+        "headword": "jahati",
+        "lemma": "dpd:28132",
+        "pos": "verb"
+      },
+      {
+        "count": 31.0,
+        "gloss": "when?",
+        "headword": "kadā",
+        "lemma": "dpd:19926",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "do not",
+        "headword": "mā",
+        "lemma": "dpd:52131",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "of great fame",
+        "headword": "mahāyasa",
+        "lemma": "dpd:51898",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 19.0,
+        "gloss": "three",
+        "headword": "ti",
+        "lemma": "dpd:30430",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 9.0,
+        "gloss": "of great supernormal power",
+        "headword": "mahiddhika",
+        "lemma": "dpd:52054",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "ten",
+        "headword": "dasa",
+        "lemma": "dpd:32001",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "after that",
+        "headword": "tatopari",
+        "lemma": "dpd:75842",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *dative* marks **to whom** or **for whom** something is done, and also **for what purpose**. For -a nouns the singular ends in **-āya** or **-assa**, the plural in **-ānaṃ**.\n\n*-assa* and *-ānaṃ* are also the genitive endings (next lesson), so a word like *purisassa* can be \"to the man\" or \"of the man\". The purpose dative in **-āya** also occurs: *appo saggāya gacchati* \"few go to heaven\" (literally \"for heaven\").\n",
+    "number": 5,
+    "tables": [
+      {
+        "cells": [
+          [
+            "moho",
+            "mohā / mohāse"
+          ],
+          [
+            "mohaṃ",
+            "mohe"
+          ],
+          [
+            "mohā / mohena",
+            "mohebhi / mohehi"
+          ],
+          [
+            "mohato / mohamhā / mohasmā / mohā",
+            "mohato / mohebhi / mohehi"
+          ],
+          [
+            "mohassa / mohāya",
+            "mohānaṃ"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "illusion",
+        "headword": "moha",
+        "lemma": "dpd:53383",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "abl",
+          "dat"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, dative singular and plural (recipient, purpose)",
+    "words": [
+      {
+        "count": 6.0,
+        "gloss": "illusion",
+        "headword": "moha",
+        "lemma": "dpd:53383",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "body",
+        "headword": "kāya",
+        "lemma": "dpd:21131",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "taste",
+        "headword": "rasa",
+        "lemma": "dpd:54685",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "stream",
+        "headword": "sota",
+        "lemma": "dpd:65197",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "taint",
+        "headword": "āsava",
+        "lemma": "dpd:12811",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "get less",
+        "headword": "khīyati",
+        "lemma": "dpd:23773",
+        "pos": "verb"
+      },
+      {
+        "count": 15.0,
+        "gloss": "sorrow",
+        "headword": "socati",
+        "lemma": "dpd:65126",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "associate",
+        "headword": "sevati",
+        "lemma": "dpd:65032",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "rain",
+        "headword": "vassati",
+        "lemma": "dpd:66541",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "protect",
+        "headword": "rakkhati",
+        "lemma": "dpd:54351",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "there",
+        "headword": "tattha",
+        "lemma": "dpd:29586",
+        "pos": "particle"
+      },
+      {
+        "count": 28.0,
+        "gloss": "now",
+        "headword": "dāni",
+        "lemma": "dpd:32290",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "that's enough !",
+        "headword": "alaṃ",
+        "lemma": "dpd:9203",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "hair",
+        "headword": "kesa",
+        "lemma": "dpd:77224",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "with eyeliner",
+        "headword": "añjanamakkhita",
+        "lemma": "dpd:1468",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "rein",
+        "headword": "netta",
+        "lemma": "dpd:38749",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "smeared with powder",
+        "headword": "cuṇṇakamakkhita",
+        "lemma": "dpd:26884",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *genitive* links one noun to another, like English **of** or **'s**. For -a nouns it ends in **-assa** in the singular and **-ānaṃ** in the plural: *buddhassa sāvako* \"the Buddha's disciple\", *bhikkhūnaṃ* \"of the monks\".\n\nThe genitive normally comes **before** the noun it belongs to. The endings are the same as the dative's; when a noun in *-assa* sits right before another noun, read it as a genitive first.\n",
+    "number": 6,
+    "tables": [
+      {
+        "cells": [
+          [
+            "saddo",
+            "saddā / saddāse"
+          ],
+          [
+            "saddaṃ",
+            "sadde"
+          ],
+          [
+            "saddā / saddena",
+            "saddebhi / saddehi"
+          ],
+          [
+            "saddato / saddamhā / saddasmā / saddā",
+            "saddato / saddebhi / saddehi"
+          ],
+          [
+            "saddassa / saddāya",
+            "saddānaṃ"
+          ],
+          [
+            "saddassa",
+            "saddāna / saddānaṃ"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "sound",
+        "headword": "sadda",
+        "lemma": "dpd:57972",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "abl",
+          "dat",
+          "gen"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, genitive singular and plural (possession, relation)",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "sound",
+        "headword": "sadda",
+        "lemma": "dpd:57972",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "dwelling",
+        "headword": "vihāra",
+        "lemma": "dpd:69685",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "intention",
+        "headword": "saṅkappa",
+        "lemma": "dpd:56595",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "foot",
+        "headword": "pāda",
+        "lemma": "dpd:45486",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "friend",
+        "headword": "mitta",
+        "lemma": "dpd:52657",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "honour",
+        "headword": "vandati",
+        "lemma": "dpd:66243",
+        "pos": "verb"
+      },
+      {
+        "count": 12.0,
+        "gloss": "live",
+        "headword": "vasati",
+        "lemma": "dpd:66449",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "join",
+        "headword": "yuñjati",
+        "lemma": "dpd:54106",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "live",
+        "headword": "jīvati",
+        "lemma": "dpd:28580",
+        "pos": "verb"
+      },
+      {
+        "count": 10.0,
+        "gloss": "suffer",
+        "headword": "nigacchati",
+        "lemma": "dpd:36842",
+        "pos": "verb"
+      },
+      {
+        "count": 24.0,
+        "gloss": "when",
+        "headword": "yadā",
+        "lemma": "dpd:53738",
+        "pos": "particle"
+      },
+      {
+        "count": 8.0,
+        "gloss": "surely?",
+        "headword": "nu",
+        "lemma": "dpd:38664",
+        "pos": "particle"
+      },
+      {
+        "count": 0.0,
+        "gloss": "opening",
+        "headword": "mukha",
+        "lemma": "dpd:81207",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "newcomer",
+        "headword": "nava",
+        "lemma": "dpd:35887",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "eye ointment",
+        "headword": "añjana",
+        "lemma": "dpd:1466",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dpd:26563",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "decorate",
+        "headword": "alaṅkaroti",
+        "lemma": "dpd:9134",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *locative* says **where** or **when**: \"in\", \"on\", \"at\", \"among\". For -a nouns the singular ends in **-e**, **-asmiṃ** or **-amhi**, the plural in **-esu**.\n\n*vihāre viharati* \"he lives in the dwelling\"; *samaye* \"at the time\"; *loke* \"in the world\". Verse often uses the locative for the place of practice: *vane* \"in the forest\", *pabbate* \"on the mountain\". Note that singular *-e* looks like the accusative plural; the verb usually settles it.\n",
+    "number": 7,
+    "tables": [
+      {
+        "cells": [
+          [
+            "nipāto",
+            "nipātā / nipātāse"
+          ],
+          [
+            "nipātaṃ",
+            "nipāte"
+          ],
+          [
+            "nipātā / nipātena",
+            "nipātebhi / nipātehi"
+          ],
+          [
+            "nipātato / nipātamhā / nipātasmā / nipātā",
+            "nipātato / nipātebhi / nipātehi"
+          ],
+          [
+            "nipātassa / nipātāya",
+            "nipātānaṃ"
+          ],
+          [
+            "nipātassa",
+            "nipātāna / nipātānaṃ"
+          ],
+          [
+            "nipātamhi / nipātasmiṃ / nipāte",
+            "nipātesu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "fall",
+        "headword": "nipāta",
+        "lemma": "dpd:37387",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "abl",
+          "dat",
+          "gen",
+          "loc"
+        ],
+        "title": "a-stem masculine nouns"
+      }
+    ],
+    "topic": "a-stem masculine nouns, locative singular and plural (place, time, topic)",
+    "words": [
+      {
+        "count": 3.0,
+        "gloss": "fall",
+        "headword": "nipāta",
+        "lemma": "dpd:37387",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "formation",
+        "headword": "saṅkhāra",
+        "lemma": "dpd:56768",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "mass",
+        "headword": "khandha",
+        "lemma": "dpd:23437",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "village",
+        "headword": "gāma",
+        "lemma": "dpd:24742",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "gain",
+        "headword": "lābha",
+        "lemma": "dpd:55722",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "come into being",
+        "headword": "jāyati",
+        "lemma": "dpd:28352",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "cross",
+        "headword": "tarati",
+        "lemma": "dpd:30087",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "worship",
+        "headword": "namassati",
+        "lemma": "dpd:35782",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "roar",
+        "headword": "nadati",
+        "lemma": "dpd:35556",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "wish",
+        "headword": "icchati",
+        "lemma": "dpd:13354",
+        "pos": "verb"
+      },
+      {
+        "count": 10.0,
+        "gloss": "if",
+        "headword": "ce",
+        "lemma": "dpd:27021",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "then",
+        "headword": "atha",
+        "lemma": "dpd:2794",
+        "pos": "particle"
+      },
+      {
+        "count": 9.0,
+        "gloss": "better",
+        "headword": "seyya",
+        "lemma": "dpd:64947",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "sage-hood",
+        "headword": "muni",
+        "lemma": "dpd:53023",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "of great understanding",
+        "headword": "mahāpañña",
+        "lemma": "dpd:51778",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 494.0,
+        "gloss": "that",
+        "headword": "ta",
+        "lemma": "dpd:29188",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "me; my",
+        "headword": "me",
+        "lemma": "dpd:53168",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *vocative* is the case of **address**. For -a masculines the singular is **-a** (or **-ā**), the plural **-ā**: the Buddha's constant *bhikkhave* \"monks!\" is an older plural form. In English a vocative has no article: \"Monks, …\".\n\n**Neuter** nouns in -a, like *citta* \"mind\" and *rūpa* \"form\", decline like the masculines except in three places: the nominative singular is **-aṃ** (not -o), and the nominative and accusative plural are **-āni** (or -ā). A neuter's nominative and accusative are always the same, so word order and the verb tell subject from object.\n",
+    "number": 8,
+    "tables": [
+      {
+        "cells": [
+          [
+            "sāsanaṃ",
+            "sāsanā / sāsanāni"
+          ],
+          [
+            "sāsanaṃ",
+            "sāsanāni / sāsane"
+          ],
+          [
+            "sāsanā / sāsanena",
+            "sāsanebhi / sāsanehi"
+          ],
+          [
+            "sāsanato / sāsanamhā / sāsanasmā / sāsanā",
+            "sāsanebhi / sāsanehi"
+          ],
+          [
+            "sāsanassa / sāsanāya",
+            "sāsanānaṃ"
+          ],
+          [
+            "sāsanassa",
+            "sāsanāna / sāsanānaṃ"
+          ],
+          [
+            "sāsanamhi / sāsanasmiṃ / sāsane",
+            "sāsanesu"
+          ],
+          [
+            "sāsana / sāsanaṃ / sāsanā",
+            "sāsanā / sāsanāni"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "teaching",
+        "headword": "sāsana",
+        "lemma": "dpd:62608",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "abl",
+          "dat",
+          "gen",
+          "loc",
+          "voc"
+        ],
+        "title": "a-stem neuter nouns"
+      }
+    ],
+    "topic": "vocative; a-stem neuter nouns",
+    "words": [
+      {
+        "count": 17.0,
+        "gloss": "teaching",
+        "headword": "sāsana",
+        "lemma": "dpd:62608",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "mind",
+        "headword": "citta",
+        "lemma": "dpd:26555",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "ethical conduct",
+        "headword": "sīla",
+        "lemma": "dpd:63146",
+        "pos": "noun"
+      },
+      {
+        "count": 15.0,
+        "gloss": "suffering",
+        "headword": "dukkha",
+        "lemma": "dpd:32878",
+        "pos": "noun"
+      },
+      {
+        "count": 24.0,
+        "gloss": "fortified town",
+        "headword": "pura",
+        "lemma": "dpd:46945",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "deed",
+        "headword": "kamma",
+        "lemma": "dpd:20240",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "learn",
+        "headword": "sikkhati",
+        "lemma": "dpd:62711",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "sit",
+        "headword": "nisīdati",
+        "lemma": "dpd:38204",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "ask",
+        "headword": "pucchati",
+        "lemma": "dpd:46484",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "remember",
+        "headword": "sarati",
+        "lemma": "dpd:61019",
+        "pos": "verb"
+      },
+      {
+        "count": 18.0,
+        "gloss": "then",
+        "headword": "tadā",
+        "lemma": "dpd:29806",
+        "pos": "particle"
+      },
+      {
+        "count": 5.0,
+        "gloss": "thus",
+        "headword": "iti",
+        "lemma": "dpd:13466",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "taking a siesta",
+        "headword": "divā",
+        "lemma": "dpd:32697",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 16.0,
+        "gloss": "be released",
+        "headword": "vimuccati",
+        "lemma": "dpd:68698",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 13.0,
+        "gloss": "night",
+        "headword": "ratti",
+        "lemma": "dpd:54569",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "behind",
+        "headword": "paccha",
+        "lemma": "dpd:39593",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 8.0,
+        "gloss": "happiness",
+        "headword": "sukha",
+        "lemma": "dpd:89694",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *absolutive* (also called gerund) describes an action finished **before** the main verb, by the same person: *gāmaṃ gantvā bhikkhuṃ passati* \"having gone to the village, he sees the monk\". It never changes its ending.\n\nIt is made with **-tvā** or **-itvā** on the root (*gantvā*, *passitvā*), or **-ya** after a prefix (*upasaṅkamma* \"having approached\", *ādāya* \"having taken\"). Each absolutive takes its own object in the accusative. Verse packs a whole step of a life into one: *pabbajitvā* \"having gone forth\", *sutvā dhammaṃ* \"having heard the teaching\". Verse also has older forms in **-tvāna**.\n",
+    "number": 9,
+    "tables": [
+      {
+        "cells": [
+          [
+            "pabbajitvā / pabbajitvāna"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "ordain as a monastic",
+        "headword": "pabbajati",
+        "lemma": "dpd:42469",
+        "row_feature": "form",
+        "rows": [
+          "abs"
+        ],
+        "title": "absolutive and present"
+      }
+    ],
+    "topic": "absolutive (gerund): -tvā, -itvā, -ya",
+    "words": [
+      {
+        "count": 10.0,
+        "gloss": "extinguishing",
+        "headword": "nibbāna",
+        "lemma": "dpd:37569",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "death",
+        "headword": "maraṇa",
+        "lemma": "dpd:51445",
+        "pos": "noun"
+      },
+      {
+        "count": 9.0,
+        "gloss": "life",
+        "headword": "jīvita",
+        "lemma": "dpd:28594",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "matter",
+        "headword": "rūpa",
+        "lemma": "dpd:55151",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "wood",
+        "headword": "vana",
+        "lemma": "dpd:66180",
+        "pos": "noun"
+      },
+      {
+        "count": 31.0,
+        "gloss": "ordain as a monastic",
+        "headword": "pabbajati",
+        "lemma": "dpd:42469",
+        "pos": "verb"
+      },
+      {
+        "count": 20.0,
+        "gloss": "give up",
+        "headword": "pajahati",
+        "lemma": "dpd:39683",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "cut off",
+        "headword": "chindati",
+        "lemma": "dpd:27646",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "come",
+        "headword": "āgacchati",
+        "lemma": "dpd:11143",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "cultivate",
+        "headword": "bhāvayati",
+        "lemma": "dpd:49820",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "here",
+        "headword": "idha",
+        "lemma": "dpd:13686",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "wherever",
+        "headword": "yattha",
+        "lemma": "dpd:53542",
+        "pos": "particle"
+      },
+      {
+        "count": 4.0,
+        "gloss": "love",
+        "headword": "kāmayati",
+        "lemma": "dpd:21030",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "than if",
+        "headword": "yañce",
+        "lemma": "dpd:53494",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "illegal",
+        "headword": "adhammika",
+        "lemma": "dpd:3080",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "loss",
+        "headword": "alābha",
+        "lemma": "dpd:9226",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 37.0,
+        "gloss": "this",
+        "headword": "eta",
+        "lemma": "dpd:17847",
+        "pos": "pronoun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *infinitive* ends in **-tuṃ** or **-ituṃ** and never changes: *gantuṃ* \"to go\", *passituṃ* \"to see\". It says **what for** (purpose) after verbs of motion, and **what** after verbs of wishing or being able: *bhagavantaṃ dassanāya* and *bhagavantaṃ passituṃ upasaṅkamati* both mean \"he approaches to see the Blessed One\"; *gantuṃ icchati* \"he wants to go\".\n\nLike the absolutive, the infinitive takes its own accusative object, placed before it.\n",
+    "number": 10,
+    "tables": [
+      {
+        "cells": [
+          [
+            ""
+          ],
+          [
+            "vipassitvā"
+          ]
+        ],
+        "col_feature": "-",
+        "cols": [
+          ""
+        ],
+        "gloss": "see deeply",
+        "headword": "vipassati",
+        "lemma": "dpd:68376",
+        "row_feature": "form",
+        "rows": [
+          "inf",
+          "abs"
+        ],
+        "title": "infinitive and absolutive"
+      }
+    ],
+    "topic": "infinitive: -tuṃ, -ituṃ (purpose, with verbs of wishing and being able)",
+    "words": [
+      {
+        "count": 12.0,
+        "gloss": "wood",
+        "headword": "kānana",
+        "lemma": "dpd:20942",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "forest",
+        "headword": "arañña",
+        "lemma": "dpd:8844",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "step; path",
+        "headword": "pada",
+        "lemma": "dpd:42049",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "word",
+        "headword": "vacana",
+        "lemma": "dpd:65577",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "sense",
+        "headword": "indriya",
+        "lemma": "dpd:13742",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "see deeply",
+        "headword": "vipassati",
+        "lemma": "dpd:68376",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "become calm",
+        "headword": "upasammati",
+        "lemma": "dpd:16148",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "rejoice",
+        "headword": "modati",
+        "lemma": "dpd:53345",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "pull up",
+        "headword": "uddharati",
+        "lemma": "dpd:15209",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "shine",
+        "headword": "sobhati",
+        "lemma": "dpd:65332",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "always",
+        "headword": "sadā",
+        "lemma": "dpd:57946",
+        "pos": "particle"
+      },
+      {
+        "count": 5.0,
+        "gloss": "so",
+        "headword": "tathā",
+        "lemma": "dpd:29660",
+        "pos": "particle"
+      },
+      {
+        "count": 18.0,
+        "gloss": "whole",
+        "headword": "sabba",
+        "lemma": "dpd:58773",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 18.0,
+        "gloss": "wisdom",
+        "headword": "paññā",
+        "lemma": "dpd:39994",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "purity",
+        "headword": "visuddhi",
+        "lemma": "dpd:69305",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "give up",
+        "headword": "nibbindati",
+        "lemma": "dpd:37680",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 13.0,
+        "gloss": "impermanent",
+        "headword": "anicca",
+        "lemma": "dpd:4127",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *present participle* describes an action happening **at the same time** as the main verb: \"going\", \"while seeing\". It is an adjective, so it takes the case, number and gender of the noun it describes.\n\nIt is made with **-nta** (*gacchanta* \"going\") or **-māna** (*gacchamāna*). The -māna type declines exactly like an -a noun (*gacchamāno*, *gacchamānaṃ*…). The -nta type has a few forms of its own: nominative singular masculine **-aṃ** or **-anto** (*gacchaṃ*, *gacchanto*), plural **-antā**.\n\n*bhikkhu gāmaṃ gacchanto buddhaṃ passati* \"the monk, going to the village, sees the Buddha\".\n",
+    "number": 11,
+    "tables": [
+      {
+        "cells": [
+          [
+            "pavisanto / pavisaṃ / pavisamāno",
+            "pavisantā / pavisanto / pavisamānā / pavisamānāse"
+          ],
+          [
+            "pavisantaṃ / pavisamānaṃ",
+            "pavisante / pavisamāne"
+          ],
+          [
+            "pavisatā / pavisantena / pavisamānena",
+            "pavisantehi / pavisamānehi"
+          ],
+          [
+            "pavisato / pavisantassa / pavisamānassa",
+            "pavisataṃ / pavisantānaṃ / pavisamānāna / pavisamānānaṃ"
+          ],
+          [
+            "pavisantamhi / pavisantasmiṃ / pavisante / pavisamānamhi / pavisamānasmiṃ / pavisamāne",
+            "pavisantesu / pavisamānesu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "enter",
+        "headword": "pavisati",
+        "lemma": "dpd:44968",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "gen",
+          "loc"
+        ],
+        "title": "present participle, masculine"
+      }
+    ],
+    "topic": "present participle (-nta, -māna), masculine and neuter",
+    "words": [
+      {
+        "count": 9.0,
+        "gloss": "robe",
+        "headword": "cīvara",
+        "lemma": "dpd:26826",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "wealth",
+        "headword": "dhana",
+        "lemma": "dpd:34539",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "fear",
+        "headword": "bhaya",
+        "lemma": "dpd:49433",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "cloth",
+        "headword": "vattha",
+        "lemma": "dpd:66053",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "mark",
+        "headword": "nimitta",
+        "lemma": "dpd:37758",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "enter",
+        "headword": "pavisati",
+        "lemma": "dpd:44968",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "wish",
+        "headword": "patthayati",
+        "lemma": "dpd:41959",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "rain",
+        "headword": "pavassati",
+        "lemma": "dpd:44894",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "lie down",
+        "headword": "sayati",
+        "lemma": "dpd:60945",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "view",
+        "headword": "paccavekkhati",
+        "lemma": "dpd:39425",
+        "pos": "verb"
+      },
+      {
+        "count": 15.0,
+        "gloss": "like",
+        "headword": "viya",
+        "lemma": "dpd:68788",
+        "pos": "particle"
+      },
+      {
+        "count": 14.0,
+        "gloss": "thus",
+        "headword": "itthaṃ",
+        "lemma": "dpd:13550",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "painted",
+        "headword": "cittakata",
+        "lemma": "dpd:26567",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "fruit of the bhimb",
+        "headword": "bimba",
+        "lemma": "dpd:86948",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "which is impersonal",
+        "headword": "anatta",
+        "lemma": "dpd:3545",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "bear",
+        "headword": "sahati",
+        "lemma": "dpd:61386",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "rind",
+        "headword": "tacas",
+        "lemma": "dpd:75707",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "So far every verb has been third person. The full present tense adds endings for **I / we** and **you / you all**:\n\n- 1st person: **-āmi** \"I\", **-āma** \"we\" (*gacchāmi*, *gacchāma*)\n- 2nd person: **-asi** \"you\", **-atha** \"you all\" (*gacchasi*, *gacchatha*)\n- 3rd person: **-ati**, **-anti**, as before\n\nBecause the ending already says who acts, Pāli usually leaves out the pronoun: *passāmi* is simply \"I see\". Verse is often spoken in the first person, by someone looking back on their own practice, so you will meet *-āmi* and the first person past (lesson 17) often in the Theragāthā.\n",
+    "number": 12,
+    "tables": [
+      {
+        "cells": [
+          [
+            "nābhinandāmi",
+            "nābhinandāma"
+          ],
+          [
+            "nābhinandasi",
+            "nābhinandatha"
+          ],
+          [
+            "nābhinandati",
+            "nābhinandanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "do not take delight",
+        "headword": "nābhinandati",
+        "lemma": "dpd:36402",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense"
+      }
+    ],
+    "topic": "present tense, all persons",
+    "words": [
+      {
+        "count": 2.0,
+        "gloss": "strength",
+        "headword": "bala",
+        "lemma": "dpd:47973",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "newcomer",
+        "headword": "nava",
+        "lemma": "dpd:35887",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "noun",
+        "headword": "nāma",
+        "lemma": "dpd:36428",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "danger",
+        "headword": "ādīnava",
+        "lemma": "dpd:11627",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "body",
+        "headword": "samussaya",
+        "lemma": "dpd:60121",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "do not take delight",
+        "headword": "nābhinandati",
+        "lemma": "dpd:36402",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "urge",
+        "headword": "niyuñjati",
+        "lemma": "dpd:37912",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "say",
+        "headword": "vadati",
+        "lemma": "dpd:66122",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "release",
+        "headword": "muñcati",
+        "lemma": "dpd:52850",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "become clear",
+        "headword": "pasīdati",
+        "lemma": "dpd:44700",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "indeed",
+        "headword": "sudaṃ",
+        "lemma": "dpd:63877",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "before",
+        "headword": "pure",
+        "lemma": "dpd:47110",
+        "pos": "particle"
+      },
+      {
+        "count": 7.0,
+        "gloss": "know this",
+        "headword": "etamabhijānāti",
+        "lemma": "dpd:17882",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "having focused",
+        "headword": "aṭṭhiṃ",
+        "lemma": "dpd:1895",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 16.0,
+        "gloss": "self-aware",
+        "headword": "patissata",
+        "lemma": "dpd:41829",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 9.0,
+        "gloss": "clearly aware",
+        "headword": "sampajāna",
+        "lemma": "dpd:60224",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "anticipate",
+        "headword": "paṭikaṅkhati",
+        "lemma": "dpd:40179",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Not every verb has the **-ati** pattern. Three other common classes take the same personal endings on a different vowel:\n\n- **-eti**: *deseti* \"teaches\", *desemi*, *desesi*, *deseti*, *desema*, *desetha*, *desenti*\n- **-oti**: *karoti* \"does\", *suṇoti* \"hears\" → *karomi*, *karosi*, *karoti*, *karoma*, *karotha*, *karonti*\n- **-āti**: *jānāti* \"knows\" → *jānāmi*, *jānāsi*, *jānāti*, *jānāma*, *jānātha*, *jānanti*\n\nThe vowel before the ending identifies the class; the endings themselves (-mi, -si, -ti, -ma, -tha, -nti) are the ones you already know.\n",
+    "number": 13,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhāvemi",
+            "bhāvema"
+          ],
+          [
+            "bhāvesi",
+            "bhāvetha"
+          ],
+          [
+            "bhāveti",
+            "bhāventi"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "cultivate",
+        "headword": "bhāveti",
+        "lemma": "dpd:49849",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense, -eti verbs"
+      },
+      {
+        "cells": [
+          [
+            "suṇāmi",
+            "suṇāma"
+          ],
+          [
+            "suṇasi / suṇāsi",
+            "suṇātha"
+          ],
+          [
+            "suṇāti",
+            "suṇanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "hear",
+        "headword": "suṇāti",
+        "lemma": "dpd:63756",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "present tense, -āti verbs"
+      }
+    ],
+    "topic": "present tense of other verb classes (-eti, -oti, -āti)",
+    "words": [
+      {
+        "count": 4.0,
+        "gloss": "desire",
+        "headword": "rāga",
+        "lemma": "dpd:54789",
+        "pos": "noun"
+      },
+      {
+        "count": 7.0,
+        "gloss": "religious duty",
+        "headword": "vata",
+        "lemma": "dpd:65968",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "mountain",
+        "headword": "pabbata",
+        "lemma": "dpd:42495",
+        "pos": "noun"
+      },
+      {
+        "count": 43.0,
+        "gloss": "do",
+        "headword": "karoti",
+        "lemma": "dpd:20558",
+        "pos": "verb"
+      },
+      {
+        "count": 22.0,
+        "gloss": "hear",
+        "headword": "suṇāti",
+        "lemma": "dpd:63756",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "know",
+        "headword": "jānāti",
+        "lemma": "dpd:28313",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "reach",
+        "headword": "pāpuṇāti",
+        "lemma": "dpd:89610",
+        "pos": "verb"
+      },
+      {
+        "count": 18.0,
+        "gloss": "cultivate",
+        "headword": "bhāveti",
+        "lemma": "dpd:49849",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "preach",
+        "headword": "deseti",
+        "lemma": "dpd:34001",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "feel",
+        "headword": "vedeti",
+        "lemma": "dpd:70328",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "indeed",
+        "headword": "kho",
+        "lemma": "dpd:23966",
+        "pos": "particle"
+      },
+      {
+        "count": 5.0,
+        "gloss": "moreover",
+        "headword": "pana",
+        "lemma": "dpd:42281",
+        "pos": "particle"
+      },
+      {
+        "count": 6.0,
+        "gloss": "not clinging",
+        "headword": "nājjhosa",
+        "lemma": "dpd:36125",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "mind free from desire",
+        "headword": "virattacitta",
+        "lemma": "dpd:68837",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "hired worker",
+        "headword": "bhataka",
+        "lemma": "dpd:49279",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "poisonless",
+        "headword": "nibbisa",
+        "lemma": "dpd:37691",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "having seen",
+        "headword": "disvā",
+        "lemma": "dpd:32674",
+        "pos": "other",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *future* inserts **-ss-** (usually **-iss-**) between the base and the present endings: *gacchissati* \"he will go\", *passissāmi* \"I will see\", *desessāmi* \"I will teach\" (with -eti verbs the -e- stays).\n\n| | singular | plural |\n|---|---|---|\n| 3rd | -issati | -issanti |\n| 2nd | -issasi | -issatha |\n| 1st | -issāmi | -issāma |\n\nA few common verbs have short futures: *hoti* → *hessati* / *bhavissati*, *karoti* → *karissati*. In verse, the future often states a resolve: *na punāgamissāmi* \"I will not come back\".\n",
+    "number": 14,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhavissāmi",
+            "bhavissāma"
+          ],
+          [
+            "bhavissasi",
+            "bhavissatha"
+          ],
+          [
+            "bhavissati",
+            "bhavissanti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "have",
+        "headword": "bhavatī",
+        "lemma": "dpd:82879",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "future tense"
+      }
+    ],
+    "topic": "future tense",
+    "words": [
+      {
+        "count": 6.0,
+        "gloss": "thief",
+        "headword": "cora",
+        "lemma": "dpd:27224",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "wind",
+        "headword": "māluta",
+        "lemma": "dpd:52479",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "Awakened One",
+        "headword": "sambuddha",
+        "lemma": "dpd:60590",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "sense contact",
+        "headword": "phassa",
+        "lemma": "dpd:47646",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "field",
+        "headword": "khetta",
+        "lemma": "dpd:23880",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "comprehend",
+        "headword": "vijānāti",
+        "lemma": "dpd:67580",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "give delight",
+        "headword": "rameti",
+        "lemma": "dpd:54679",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "have",
+        "headword": "bhavatī",
+        "lemma": "dpd:82879",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "associate",
+        "headword": "bhajati",
+        "lemma": "dpd:49178",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "throw down",
+        "headword": "nikkhipati",
+        "lemma": "dpd:36802",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "after death",
+        "headword": "pecca",
+        "lemma": "dpd:47270",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "everywhere",
+        "headword": "sabbattha",
+        "lemma": "dpd:58840",
+        "pos": "particle"
+      },
+      {
+        "count": 4.0,
+        "gloss": "saint",
+        "headword": "vītarāga",
+        "lemma": "dpd:69815",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "smell",
+        "headword": "ghāyati",
+        "lemma": "dpd:25613",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "preached by the perfectly awakened Buddha",
+        "headword": "sammāsambuddhadesita",
+        "lemma": "dpd:60848",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "at the forefront of the community of monks",
+        "headword": "bhikkhusaṅghapurakkhata",
+        "lemma": "dpd:49932",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "free from hatred",
+        "headword": "vītadosa",
+        "lemma": "dpd:69802",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *optative* expresses what **should**, **would** or **might** happen: advice, wishes and \"if\" clauses. Its sign is **-eyya** before the endings: *gaccheyya* \"he should / would go\", *passeyyāma* \"we might see\".\n\n| | singular | plural |\n|---|---|---|\n| 3rd | -eyya | -eyyuṃ |\n| 2nd | -eyyāsi | -eyyātha |\n| 1st | -eyyāmi | -eyyāma |\n\nVerse also uses short optatives: *kayirā* \"he should do\" (from *karoti*), *siyā* \"might be\" (from *atthi*). Advice to a practitioner is usually in the optative: *careyya* \"he should live\", *bhāveyya* \"he should develop\".\n",
+    "number": 15,
+    "tables": [
+      {
+        "cells": [
+          [
+            "musse / musseyyāmi",
+            "mussema / mussemu / musseyyāma"
+          ],
+          [
+            "musse / musseyyāsi",
+            "mussetha / musseyyātha"
+          ],
+          [
+            "musse / musseyya",
+            "musseyyu / musseyyuṃ"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "pass into oblivion",
+        "headword": "mussati",
+        "lemma": "dpd:53067",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "optative"
+      }
+    ],
+    "topic": "optative (potential): -eyya",
+    "words": [
+      {
+        "count": 2.0,
+        "gloss": "body",
+        "headword": "sarīra",
+        "lemma": "dpd:61086",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "throw",
+        "headword": "pāsa",
+        "lemma": "dpd:45868",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "arrow",
+        "headword": "salla",
+        "lemma": "dpd:61164",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "foe",
+        "headword": "diṭṭha",
+        "lemma": "dpd:32431",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "deer",
+        "headword": "miga",
+        "lemma": "dpd:52521",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "die one's last death",
+        "headword": "parinibbāti",
+        "lemma": "dpd:43577",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "apply",
+        "headword": "upeti",
+        "lemma": "dpd:77916",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "shun",
+        "headword": "parivajjeti",
+        "lemma": "dpd:44210",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "pass into oblivion",
+        "headword": "mussati",
+        "lemma": "dpd:53067",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "come out",
+        "headword": "nikkhamati",
+        "lemma": "dpd:36768",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "if",
+        "headword": "yadi",
+        "lemma": "dpd:53747",
+        "pos": "particle"
+      },
+      {
+        "count": 0.0,
+        "gloss": "just",
+        "headword": "api",
+        "lemma": "dpd:6657",
+        "pos": "particle"
+      },
+      {
+        "count": 12.0,
+        "gloss": "wise",
+        "headword": "paṇḍita",
+        "lemma": "dpd:41608",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 10.0,
+        "gloss": "know full well",
+        "headword": "parijānāti",
+        "lemma": "dpd:43389",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "not making",
+        "headword": "akaronta",
+        "lemma": "dpd:123",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "incorrect",
+        "headword": "adhamma",
+        "lemma": "dpd:72871",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "encounter",
+        "headword": "phussati",
+        "lemma": "dpd:47797",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *imperative* gives **commands, requests and blessings**. The second person is the one you meet most: singular **-a** or **-āhi** (*gaccha*, *gacchāhi* \"go!\"), plural **-atha** (*gacchatha* \"go, all of you!\"). The plural looks like the present 2nd plural; context tells them apart.\n\nThe third person **-atu / -antu** means \"let him / let them\": *sabbe sattā sukhitā hontu* \"may all beings be happy\". The first person plural **-āma** means \"let us\".\n\nIn verse the imperative is often addressed to oneself or to one's own mind: *bhāvehi* \"develop!\", *passa* \"see!\".\n",
+    "number": 16,
+    "tables": [
+      {
+        "cells": [
+          [
+            "ajjhosāmi",
+            "ajjhosāma"
+          ],
+          [
+            "ajjhosa / ajjhosāsi / ajjhosāhi",
+            "ajjhosatha"
+          ],
+          [
+            "ajjhosatu",
+            "ajjhosantu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "fixate",
+        "headword": "ajjhosati",
+        "lemma": "dpd:1431",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "imperative"
+      }
+    ],
+    "topic": "imperative",
+    "words": [
+      {
+        "count": 6.0,
+        "gloss": "sea",
+        "headword": "samudda",
+        "lemma": "dpd:60048",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "dear",
+        "headword": "piya",
+        "lemma": "dpd:46172",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "cloud",
+        "headword": "abbha",
+        "lemma": "dpd:7249",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "elephant",
+        "headword": "kuñjara",
+        "lemma": "dpd:22197",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "wandering on",
+        "headword": "saṃsāra",
+        "lemma": "dpd:61786",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "fixate",
+        "headword": "ajjhosati",
+        "lemma": "dpd:1431",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "conquer",
+        "headword": "jināti",
+        "lemma": "dpd:28483",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "follow a path",
+        "headword": "paṭipajjati",
+        "lemma": "dpd:40521",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "shake off",
+        "headword": "dhunāti",
+        "lemma": "dpd:35208",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "have doubt",
+        "headword": "kaṅkhati",
+        "lemma": "dpd:19217",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "more",
+        "headword": "bhiyyo",
+        "lemma": "dpd:50009",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "oh may!",
+        "headword": "aho",
+        "lemma": "dpd:245",
+        "pos": "particle"
+      },
+      {
+        "count": 79.0,
+        "gloss": "monk",
+        "headword": "bhikkhu",
+        "lemma": "dpd:49885",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 12.0,
+        "gloss": "such",
+        "headword": "tādisa",
+        "lemma": "dpd:30258",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "attacking a monk",
+        "headword": "bhikkhumāsajja",
+        "lemma": "dpd:49929",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "do not exist",
+        "headword": "natthi",
+        "lemma": "dpd:35541",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 11.0,
+        "gloss": "intelligent man",
+        "headword": "medhāvī",
+        "lemma": "dpd:53286",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Past events are told in the *aorist*, the simple past. Verses that look back on a life are full of them: *pabbajiṃ* \"I went forth\", *addasaṃ* \"I saw\", *ahosiṃ* \"I was\".\n\nMost verbs form it with an **a-** prefix (often dropped) and **-i** endings:\n\n| | singular | plural |\n|---|---|---|\n| 3rd | -i | -iṃsu |\n| 2nd | -i | -ittha |\n| 1st | -iṃ | -imha |\n\nSome common verbs have their own aorists: *gacchati* → *agamāsi* / *agamā*, *karoti* → *akāsi*, *hoti* → *ahosi*, *passati* → *addasa* / *addasā*. These are in the dictionary under the present-tense verb, and you learn them as part of it.\n",
+    "number": 17,
+    "tables": [
+      {
+        "cells": [
+          [
+            "odahiṃ",
+            "odahimha / odahimhā"
+          ],
+          [
+            "odahi / odaho",
+            "odahittha"
+          ],
+          [
+            "odahi / odahī",
+            "odahiṃsu / odahuṃ"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "apply",
+        "headword": "odahati",
+        "lemma": "dpd:18607",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "aorist"
+      }
+    ],
+    "topic": "past tense (aorist)",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "food",
+        "headword": "bhojana",
+        "lemma": "dpd:50381",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "thought",
+        "headword": "vitakka",
+        "lemma": "dpd:67819",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "fish",
+        "headword": "maccha",
+        "lemma": "dpd:50639",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "man",
+        "headword": "purisa",
+        "lemma": "dpd:47031",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "hair",
+        "headword": "kesa",
+        "lemma": "dpd:22853",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "grab hold",
+        "headword": "gaṇhāti",
+        "lemma": "dpd:24166",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "apply",
+        "headword": "odahati",
+        "lemma": "dpd:18607",
+        "pos": "verb"
+      },
+      {
+        "count": 9.0,
+        "gloss": "know",
+        "headword": "munāti",
+        "lemma": "dpd:53021",
+        "pos": "verb"
+      },
+      {
+        "count": 8.0,
+        "gloss": "win",
+        "headword": "jeti",
+        "lemma": "dpd:28688",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "give",
+        "headword": "dadāti",
+        "lemma": "dpd:31832",
+        "pos": "verb"
+      },
+      {
+        "count": 0.0,
+        "gloss": "how?",
+        "headword": "kathaṃ",
+        "lemma": "dpd:19830",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "again",
+        "headword": "puna",
+        "lemma": "dpd:46721",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "mat, cheek",
+        "headword": "kata",
+        "lemma": "dpd:19598",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 18.0,
+        "gloss": "attain",
+        "headword": "anupāpuṇāti",
+        "lemma": "dpd:4823",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "rough",
+        "headword": "lūkha",
+        "lemma": "dpd:55913",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 94.0,
+        "gloss": "you",
+        "headword": "tumha",
+        "lemma": "dpd:31017",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "not seeing",
+        "headword": "apassanta",
+        "lemma": "dpd:6529",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Feminine nouns in **-ā**, like *vedanā* \"feeling\", *saññā* \"perception\" and *taṇhā* \"craving\", have their own endings:\n\n| | singular | plural |\n|---|---|---|\n| nominative | -ā | -ā, -āyo |\n| accusative | -aṃ | -ā, -āyo |\n| instr., abl., dat., gen. | -āya | -āhi (instr., abl.), -ānaṃ (dat., gen.) |\n| locative | -āya, -āyaṃ | -āsu |\n| vocative | -e | -ā, -āyo |\n\nNote how one form, **-āya**, covers four cases in the singular: the verb and the sense decide which.\n",
+    "number": 18,
+    "tables": [
+      {
+        "cells": [
+          [
+            "gāthā",
+            "gāthā / gāthāyo"
+          ],
+          [
+            "gātha / gāthe",
+            "gāthā / gāthāyo / gāthe"
+          ],
+          [
+            "gāthaṃ",
+            "gāthā / gāthāyo"
+          ],
+          [
+            "gāthā / gāthāya",
+            "gāthābhi / gāthāhi"
+          ],
+          [
+            "gāthāya",
+            "gāthānaṃ"
+          ],
+          [
+            "gāthato / gāthāto / gāthāya",
+            "gāthābhi / gāthāhi"
+          ],
+          [
+            "gāthāya",
+            "gāthānaṃ"
+          ],
+          [
+            "gāthāya / gāthāyaṃ",
+            "gāthāsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "verse",
+        "headword": "gāthā",
+        "lemma": "dpd:24726",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "ā-stem feminine nouns"
+      }
+    ],
+    "topic": "ā-stem feminine nouns",
+    "words": [
+      {
+        "count": 12.0,
+        "gloss": "verse",
+        "headword": "gāthā",
+        "lemma": "dpd:24726",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "wisdom",
+        "headword": "paññā",
+        "lemma": "dpd:39994",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "felt experience",
+        "headword": "vedanā",
+        "lemma": "dpd:70238",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "speech",
+        "headword": "vācā",
+        "lemma": "dpd:66692",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "craving",
+        "headword": "taṇhā",
+        "lemma": "dpd:29346",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "care",
+        "headword": "anukampā",
+        "lemma": "dpd:4334",
+        "pos": "noun"
+      },
+      {
+        "count": 12.0,
+        "gloss": "obtain",
+        "headword": "pappoti",
+        "lemma": "dpd:42437",
+        "pos": "verb"
+      },
+      {
+        "count": 10.0,
+        "gloss": "know full well",
+        "headword": "parijānāti",
+        "lemma": "dpd:43389",
+        "pos": "verb"
+      },
+      {
+        "count": 7.0,
+        "gloss": "know this",
+        "headword": "etamabhijānāti",
+        "lemma": "dpd:17882",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "praise",
+        "headword": "pasaṃsati",
+        "lemma": "dpd:44631",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "externally",
+        "headword": "bahiddhā",
+        "lemma": "dpd:48085",
+        "pos": "particle"
+      },
+      {
+        "count": 5.0,
+        "gloss": "today",
+        "headword": "ajja",
+        "lemma": "dpd:1225",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "afflicted with illness caused by wind humour",
+        "headword": "vātarogābhinīta",
+        "lemma": "dpd:76174",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "entered the alms village",
+        "headword": "paviṭṭhagocara",
+        "lemma": "dpd:76505",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "abandoned the alms village",
+        "headword": "paviddhagocara",
+        "lemma": "dpd:76572",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 372.0,
+        "gloss": "I",
+        "headword": "ahaṃ",
+        "lemma": "dpd:10868",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "master",
+        "headword": "pāragū",
+        "lemma": "dpd:45737",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *past participle* ends in **-ta** (sometimes **-ita** or **-na**): *gata* \"gone\", *suta* \"heard\", *desita* \"taught\", *pahīna* \"abandoned\". Like any adjective it agrees with its noun in case, number and gender.\n\nWith a transitive verb it is **passive**: *dhammo bhagavatā desito* \"the teaching (was) taught by the Blessed One\", the doer in the instrumental. With a verb of motion it is active: *bhikkhu gato* \"the monk has gone\". Pāli often leaves out \"is / was\", so a past participle is frequently the main verb of a sentence, as in *evaṃ me sutaṃ* \"thus (was) heard by me\".\n",
+    "number": 19,
+    "tables": [
+      {
+        "cells": [
+          [
+            "paricārito / pariciṇṇo / paricarito",
+            "paricāritā / paricāritāse / pariciṇṇā / pariciṇṇāse / paricaritā / paricaritāse"
+          ],
+          [
+            "paricāritaṃ / pariciṇṇaṃ / paricaritaṃ",
+            "paricārite / pariciṇṇe / paricarite"
+          ],
+          [
+            "paricāritena / pariciṇṇena / paricaritena",
+            "paricāritebhi / paricāritehi / pariciṇṇebhi / pariciṇṇehi / paricaritebhi / paricaritehi"
+          ],
+          [
+            "paricāritassa / pariciṇṇassa / paricaritassa",
+            "paricāritānaṃ / pariciṇṇānaṃ / paricaritānaṃ"
+          ],
+          [
+            "paricāritamhi / paricāritasmiṃ / paricārite / pariciṇṇamhi / pariciṇṇasmiṃ / pariciṇṇe / paricaritamhi / paricaritasmiṃ / paricarite",
+            "paricāritesu / pariciṇṇesu / paricaritesu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "attend",
+        "headword": "paricarati",
+        "lemma": "dpd:43319",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "gen",
+          "loc"
+        ],
+        "title": "past participle, masculine"
+      }
+    ],
+    "topic": "past participle (-ta, -na)",
+    "words": [
+      {
+        "count": 7.0,
+        "gloss": "little hut",
+        "headword": "kuṭikā",
+        "lemma": "dpd:22207",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "wishing",
+        "headword": "abhijjhā",
+        "lemma": "dpd:7655",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "dis-enchantment",
+        "headword": "nibbidā",
+        "lemma": "dpd:37660",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "irritation",
+        "headword": "vihesā",
+        "lemma": "dpd:69760",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "offspring",
+        "headword": "pajā",
+        "lemma": "dpd:39694",
+        "pos": "noun"
+      },
+      {
+        "count": 18.0,
+        "gloss": "reach",
+        "headword": "anupāpuṇāti",
+        "lemma": "dpd:4822",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "attend",
+        "headword": "paricarati",
+        "lemma": "dpd:43319",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "compose",
+        "headword": "samādahati",
+        "lemma": "dpd:59574",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "repeal",
+        "headword": "samūhanati",
+        "lemma": "dpd:60145",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "cling",
+        "headword": "sajjati",
+        "lemma": "dpd:57210",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "everywhere",
+        "headword": "sabbadhi",
+        "lemma": "dpd:58875",
+        "pos": "particle"
+      },
+      {
+        "count": 4.0,
+        "gloss": "always",
+        "headword": "sabbadā",
+        "lemma": "dpd:58858",
+        "pos": "particle"
+      },
+      {
+        "count": 12.0,
+        "gloss": "excellence of the teaching",
+        "headword": "dhammasudhammatā",
+        "lemma": "dpd:34893",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "difficult",
+        "headword": "bhāra",
+        "lemma": "dpd:49724",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "serious",
+        "headword": "garuka",
+        "lemma": "dpd:89417",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 21.0,
+        "gloss": "appearing again",
+        "headword": "punabbhava",
+        "lemma": "dpd:46750",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 12.0,
+        "gloss": "from household life to homelessness",
+        "headword": "agārasmānagāriyaṃ",
+        "lemma": "dpd:88153",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Feminines in **-i** (*diṭṭhi* \"view\", *sati* \"mindfulness\", *jāti* \"birth\") and in **-ī** (*nadī* \"river\", *itthī* \"woman\") share most endings:\n\n| | singular | plural |\n|---|---|---|\n| nominative | -i / -ī | -iyo, -ī |\n| accusative | -iṃ | -iyo, -ī |\n| instr., abl., dat., gen., loc. | -iyā | -īhi, -īnaṃ, -īsu |\n\nAs with the -ā feminines, one singular form (**-iyā**) serves most oblique cases; the locative also has **-iyaṃ**.\n",
+    "number": 20,
+    "tables": [
+      {
+        "cells": [
+          [
+            "visuddhi",
+            "visuddhiyo / visuddhī"
+          ],
+          [
+            "visuddhi",
+            "visuddhiyo / visuddhī"
+          ],
+          [
+            "visuddhiṃ",
+            "visuddhiyo / visuddhī"
+          ],
+          [
+            "visuddhiyā",
+            "visuddhibhi / visuddhībhi / visuddhīhi"
+          ],
+          [
+            "visuddhiyā",
+            "visuddhīnaṃ"
+          ],
+          [
+            "visuddhito / visuddhiyā",
+            "visuddhibhi / visuddhībhi / visuddhīhi"
+          ],
+          [
+            "visuddhiyā",
+            "visuddhīnaṃ"
+          ],
+          [
+            "visuddhiyaṃ / visuddhiyā",
+            "visuddhisu / visuddhīsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "purity",
+        "headword": "visuddhi",
+        "lemma": "dpd:69305",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "i-stem feminine nouns"
+      },
+      {
+        "cells": [
+          [
+            "ratī",
+            "ratiyo / ratī"
+          ],
+          [
+            "rati / ratī",
+            "ratiyo / ratī"
+          ],
+          [
+            "ratiṃ",
+            "ratiyo / ratī"
+          ],
+          [
+            "ratiyā",
+            "ratibhi / ratībhi / ratīhi"
+          ],
+          [
+            "ratiyā",
+            "ratīnaṃ"
+          ],
+          [
+            "ratito / ratiyā / ratīto",
+            "ratibhi / ratībhi / ratīhi"
+          ],
+          [
+            "ratiyā",
+            "ratīnaṃ"
+          ],
+          [
+            "ratiyaṃ / ratiyā",
+            "ratisu / ratīsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "pleasure",
+        "headword": "ratī",
+        "lemma": "dpd:54535",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "ī-stem feminine nouns"
+      }
+    ],
+    "topic": "i- and ī-stem feminine nouns",
+    "words": [
+      {
+        "count": 5.0,
+        "gloss": "pleasure",
+        "headword": "ratī",
+        "lemma": "dpd:54535",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "purity",
+        "headword": "visuddhi",
+        "lemma": "dpd:69305",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "psychic power",
+        "headword": "iddhi",
+        "lemma": "dpd:13646",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "reaching",
+        "headword": "patti",
+        "lemma": "dpd:41920",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "spear",
+        "headword": "satti",
+        "lemma": "dpd:57835",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "woman",
+        "headword": "itthī",
+        "lemma": "dpd:13602",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "know",
+        "headword": "pajānāti",
+        "lemma": "dpd:39702",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "go",
+        "headword": "yāti",
+        "lemma": "dpd:53942",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "fall",
+        "headword": "papatati",
+        "lemma": "dpd:42404",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "hide",
+        "headword": "chādeti",
+        "lemma": "dpd:27588",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "truly",
+        "headword": "have",
+        "lemma": "dpd:71116",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "quickly",
+        "headword": "muhuṃ",
+        "lemma": "dpd:53080",
+        "pos": "particle"
+      },
+      {
+        "count": 9.0,
+        "gloss": "wearing away all bonds",
+        "headword": "sabbasaṃyojanakkhaya",
+        "lemma": "dpd:58970",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "and for the purpose",
+        "headword": "catthāya",
+        "lemma": "dpd:26146",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 8.0,
+        "gloss": "with a mind inflamed by lust",
+        "headword": "sārattacitta",
+        "lemma": "dpd:62463",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "mindfulness",
+        "headword": "sati",
+        "lemma": "dpd:57616",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 9.0,
+        "gloss": "mind",
+        "headword": "manas",
+        "lemma": "dpd:51099",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "A present participle describing a feminine noun takes feminine endings. The **-māna** type simply becomes **-mānā** and declines like *vedanā*. The **-nta** type becomes **-ntī** and declines like *nadī*: *gacchantī* \"(she) going\".\n\n*itthī nadiṃ gacchantī passati* \"the woman, going to the river, sees\". The rule from lesson 11 is unchanged: the participle copies its noun's case, number and gender.\n",
+    "number": 21,
+    "tables": [
+      {
+        "cells": [
+          [
+            "paccamānā",
+            "paccamānā / paccamānāyo"
+          ],
+          [
+            "paccamānaṃ",
+            "paccamānā / paccamānāyo"
+          ],
+          [
+            "paccamānāya",
+            "paccamānāhi"
+          ],
+          [
+            "paccamānāya",
+            "paccamānānaṃ"
+          ],
+          [
+            "paccamānāya / paccamānāyaṃ",
+            "paccamānāsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "suffer",
+        "headword": "paccati",
+        "lemma": "dpd:39313",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "gen",
+          "loc"
+        ],
+        "title": "present participle, feminine"
+      }
+    ],
+    "topic": "present participle, feminine",
+    "words": [
+      {
+        "count": 5.0,
+        "gloss": "wish",
+        "headword": "āsā",
+        "lemma": "dpd:12855",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "undertaking",
+        "headword": "upasampadā",
+        "lemma": "dpd:16129",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "direction",
+        "headword": "disā",
+        "lemma": "dpd:32650",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "knowledge",
+        "headword": "vijjā",
+        "lemma": "dpd:67624",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "net",
+        "headword": "vāgurā",
+        "lemma": "dpd:66678",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "suffer",
+        "headword": "paccati",
+        "lemma": "dpd:39313",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "dig",
+        "headword": "khaṇati",
+        "lemma": "dpd:23320",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "fall",
+        "headword": "patati",
+        "lemma": "dpd:41690",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "do not exist",
+        "headword": "nūpalabbhati",
+        "lemma": "dpd:76086",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "hold up",
+        "headword": "dhāreti",
+        "lemma": "dpd:35126",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "and then",
+        "headword": "atho",
+        "lemma": "dpd:2825",
+        "pos": "particle"
+      },
+      {
+        "count": 0.0,
+        "gloss": "how?",
+        "headword": "kiṃ",
+        "lemma": "dpd:21957",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "infected",
+        "headword": "pūtika",
+        "lemma": "dpd:75171",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "birth and wandering on",
+        "headword": "jātisaṃsāra",
+        "lemma": "dpd:28281",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "become exhausted",
+        "headword": "vikkhīyati",
+        "lemma": "dpd:67291",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "split",
+        "headword": "padāleti",
+        "lemma": "dpd:42136",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "well recited",
+        "headword": "sugīta",
+        "lemma": "dpd:63638",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The *future passive participle* says what **should** or **must** be done: *kātabba* \"to be done\", *bhāvetabba* \"to be developed\", *karaṇīya* \"what should be done\". It ends in **-tabba** (often **-itabba**) or **-anīya** and agrees with its noun.\n\nThe doer goes in the instrumental: *dhammo bhikkhunā sotabbo* \"the teaching should be heard by the monk\". *Kataṃ karaṇīyaṃ* \"done is what had to be done\" is how many verses of awakening end.\n",
+    "number": 22,
+    "tables": [
+      {
+        "cells": [
+          [
+            "caṅkamitabbo",
+            "caṅkamitabbā"
+          ],
+          [
+            "caṅkamitabbaṃ",
+            "caṅkamitabbe"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "walk up and down",
+        "headword": "caṅkamati",
+        "lemma": "dpd:25784",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc"
+        ],
+        "title": "future passive participle, masculine"
+      }
+    ],
+    "topic": "future passive participle: -tabba, -anīya",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "sight",
+        "headword": "dassana",
+        "lemma": "dpd:32106",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "burden",
+        "headword": "bhāra",
+        "lemma": "dpd:49722",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "sense of urgency",
+        "headword": "saṃvega",
+        "lemma": "dpd:61972",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "pride",
+        "headword": "māna",
+        "lemma": "dpd:52256",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "defilement",
+        "headword": "kilesa",
+        "lemma": "dpd:21877",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "revere",
+        "headword": "pūjeti",
+        "lemma": "dpd:47176",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "walk up and down",
+        "headword": "caṅkamati",
+        "lemma": "dpd:25784",
+        "pos": "verb"
+      },
+      {
+        "count": 6.0,
+        "gloss": "understand clearly, knows perfectly",
+        "headword": "sambujjhati",
+        "lemma": "dpd:60586",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "appear",
+        "headword": "pātubhavati",
+        "lemma": "dpd:45453",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "question",
+        "headword": "anuyuñjati",
+        "lemma": "dpd:5084",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "until then",
+        "headword": "tāva",
+        "lemma": "dpd:30371",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "ever",
+        "headword": "jātu",
+        "lemma": "dpd:28291",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "calm",
+        "headword": "nivāta",
+        "lemma": "dpd:79568",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "completely calm",
+        "headword": "susamāhita",
+        "lemma": "dpd:64447",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "wary",
+        "headword": "appamatta",
+        "lemma": "dpd:74969",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 0.0,
+        "gloss": "appeared",
+        "headword": "udapajjatha",
+        "lemma": "dpd:14950",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "attention",
+        "headword": "manasīkāra",
+        "lemma": "dpd:76085",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "A *causative* verb means **to make or let someone do** something. It is formed with **-e-** / **-aya-** or **-āpe-** / **-āpaya-**, often with a strengthened root vowel: *bhavati* \"becomes\" → *bhāveti* \"develops\" (makes become); *pacati* \"cooks\" → *pāceti* / *pācāpeti* \"has cooked\".\n\nCausatives conjugate like **-eti** verbs (lesson 13). Several common verbs are causatives used as ordinary verbs: *bhāveti* \"develops\" (*sukkaṃ bhāvetha paṇḍito* \"the wise one should develop the bright\"), and *damayati* \"tames\": *attānaṃ damayanti paṇḍitā* \"the wise tame themselves\".\n",
+    "number": 23,
+    "tables": [
+      {
+        "cells": [
+          [
+            "pabhāsemi",
+            "pabhāsema"
+          ],
+          [
+            "pabhāsesi",
+            "pabhāsetha"
+          ],
+          [
+            "pabhāseti",
+            "pabhāsenti"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "illuminate",
+        "headword": "pabhāseti",
+        "lemma": "dpd:42602",
+        "row_feature": "person",
+        "rows": [
+          "1st",
+          "2nd",
+          "3rd"
+        ],
+        "title": "causative (present)"
+      }
+    ],
+    "topic": "causative verbs",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "aversion",
+        "headword": "dosa",
+        "lemma": "dpd:34211",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "truth",
+        "headword": "sacca",
+        "lemma": "dpd:57122",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "question",
+        "headword": "pañha",
+        "lemma": "dpd:40130",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "top",
+        "headword": "matthaka",
+        "lemma": "dpd:50985",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "illuminate",
+        "headword": "pabhāseti",
+        "lemma": "dpd:42602",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "form",
+        "headword": "kappeti",
+        "lemma": "dpd:20149",
+        "pos": "verb"
+      },
+      {
+        "count": 0.0,
+        "gloss": "calm down",
+        "headword": "sameti",
+        "lemma": "dpd:60162",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "wield",
+        "headword": "vatteti",
+        "lemma": "dpd:66046",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "help to reach",
+        "headword": "pāpeti",
+        "lemma": "dpd:45676",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "make tame",
+        "headword": "dameti",
+        "lemma": "dpd:31968",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "there",
+        "headword": "tahiṃ",
+        "lemma": "dpd:30208",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "surely?",
+        "headword": "nanu",
+        "lemma": "dpd:35594",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "it set in",
+        "headword": "samatiṭṭhatha",
+        "lemma": "dpd:59272",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 6.0,
+        "gloss": "properly",
+        "headword": "yoniso",
+        "lemma": "dpd:54318",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "disappear",
+        "headword": "veti",
+        "lemma": "dpd:70221",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 61.0,
+        "gloss": "this",
+        "headword": "ima",
+        "lemma": "dpd:13779",
+        "pos": "pronoun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "higher",
+        "headword": "para",
+        "lemma": "dpd:42860",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Feminines in **-u**, like *dhātu* \"element\" and *rajju* \"rope\", follow the pattern of the -i feminines with **u** in place of **i**:\n\n| | singular | plural |\n|---|---|---|\n| nominative, accusative | -u, -uṃ (acc.) | -uyo, -ū |\n| instr., abl., dat., gen., loc. | -uyā | -ūhi, -ūnaṃ, -ūsu |\n\n*dhātu* \"element\" is a common example.\n",
+    "number": 24,
+    "tables": [
+      {
+        "cells": [
+          [
+            "rajju",
+            "rajjuyo / rajjū"
+          ],
+          [
+            "rajju",
+            "rajjuyo / rajjū"
+          ],
+          [
+            "rajjuṃ",
+            "rajjuyo / rajjū"
+          ],
+          [
+            "rajjuyā",
+            "rajjūhi"
+          ],
+          [
+            "rajjuyā",
+            "rajjūnaṃ"
+          ],
+          [
+            "rajjuto / rajjuyā",
+            "rajjūhi"
+          ],
+          [
+            "rajjuyā",
+            "rajjūnaṃ"
+          ],
+          [
+            "rajjuyaṃ / rajjuyā",
+            "rajjusu / rajjūsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "rope",
+        "headword": "rajju",
+        "lemma": "dpd:54471",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "u-stem feminine nouns"
+      }
+    ],
+    "topic": "u-stem feminine nouns",
+    "words": [
+      {
+        "count": 1.0,
+        "gloss": "rope",
+        "headword": "rajju",
+        "lemma": "dpd:54471",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "state",
+        "headword": "dhātu",
+        "lemma": "dpd:35037",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "rose-apple tree",
+        "headword": "jambu",
+        "lemma": "dpd:27967",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "lead",
+        "headword": "neti",
+        "lemma": "dpd:38743",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "sink down",
+        "headword": "sīdati",
+        "lemma": "dpd:63124",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "sleep",
+        "headword": "supati",
+        "lemma": "dpd:64067",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "cry",
+        "headword": "kandati",
+        "lemma": "dpd:19989",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "in one thousand ways",
+        "headword": "sahassadhā",
+        "lemma": "dpd:61438",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "below",
+        "headword": "adho",
+        "lemma": "dpd:3414",
+        "pos": "particle"
+      },
+      {
+        "count": 5.0,
+        "gloss": "be settled",
+        "headword": "sammati",
+        "lemma": "dpd:60720",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "did not trigger",
+        "headword": "nāsadi",
+        "lemma": "dpd:78114",
+        "pos": "other",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "taking refuge",
+        "headword": "saraṇagamana",
+        "lemma": "dpd:61003",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "five aggregates",
+        "headword": "pañcakkhandha",
+        "lemma": "dpd:39770",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "cut off at the root",
+        "headword": "chinnamūlaka",
+        "lemma": "dpd:27692",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Masculines in **-i**, like *aggi* \"fire\" and *muni* \"sage\", have these endings:\n\n| | singular | plural |\n|---|---|---|\n| nominative | -i | -ī, -ayo |\n| accusative | -iṃ | -ī, -ayo |\n| instrumental | -inā | -īhi |\n| ablative | -inā, -ismā, -imhā | -īhi |\n| dative, genitive | -ino, -issa | -īnaṃ |\n| locative | -ismiṃ, -imhi | -īsu |\n\nCompare *-a* nouns: the shapes are similar, with **i** or **ī** before the ending and **-inā** for the instrumental.\n",
+    "number": 25,
+    "tables": [
+      {
+        "cells": [
+          [
+            "isi",
+            "isayo / isī"
+          ],
+          [
+            "isi / ise",
+            "isayo / isī"
+          ],
+          [
+            "isiṃ",
+            "isayo / isī"
+          ],
+          [
+            "isinā",
+            "isibhi / isībhi / isīhi"
+          ],
+          [
+            "isino / isissa",
+            "isinaṃ / isīnaṃ"
+          ],
+          [
+            "isito / isinā / isimhā / isismā",
+            "isibhi / isībhi / isīhi"
+          ],
+          [
+            "isino / isissa",
+            "isinaṃ / isīnaṃ"
+          ],
+          [
+            "isimhi / isismiṃ",
+            "isisu / isīsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "seer",
+        "headword": "isi",
+        "lemma": "dpd:13855",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "i-stem masculine nouns"
+      }
+    ],
+    "topic": "i-stem masculine nouns",
+    "words": [
+      {
+        "count": 17.0,
+        "gloss": "seer",
+        "headword": "isi",
+        "lemma": "dpd:13855",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "perfect peace of mind",
+        "headword": "samādhi",
+        "lemma": "dpd:59623",
+        "pos": "noun"
+      },
+      {
+        "count": 6.0,
+        "gloss": "hand",
+        "headword": "pāṇi",
+        "lemma": "dpd:45383",
+        "pos": "noun"
+      },
+      {
+        "count": 5.0,
+        "gloss": "family",
+        "headword": "ñāti",
+        "lemma": "dpd:28910",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "attachment",
+        "headword": "upadhi",
+        "lemma": "dpd:15683",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "aspiration",
+        "headword": "paṇidhi",
+        "lemma": "dpd:41556",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "love",
+        "headword": "kāmayati",
+        "lemma": "dpd:21030",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "tame",
+        "headword": "damayati",
+        "lemma": "dpd:31959",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "show",
+        "headword": "dassayati",
+        "lemma": "dpd:32134",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "make straight",
+        "headword": "namayati",
+        "lemma": "dpd:35779",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "I hope",
+        "headword": "kacci",
+        "lemma": "dpd:19264",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "here",
+        "headword": "ettha",
+        "lemma": "dpd:17945",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "wearing away of suffering",
+        "headword": "dukkhakkhaya",
+        "lemma": "dpd:32881",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 11.0,
+        "gloss": "wearing away of the effluents",
+        "headword": "āsavakkhaya",
+        "lemma": "dpd:12815",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "surpass",
+        "headword": "samatikkamati",
+        "lemma": "dpd:59265",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "to him I",
+        "headword": "tassāhaṃ",
+        "lemma": "dpd:30186",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "voiced",
+        "headword": "ghosa",
+        "lemma": "dpd:25647",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Masculines in **-ī** are mostly **agent or possessor nouns**: *hatthī* \"elephant\" (one with a trunk), *pakkhī* \"bird\", *sukhī* \"a happy one\". They decline like the -i masculines except in the nominative and accusative singular: *hatthī*, *hatthiṃ*.\n\nMany -ī words are adjectives used as nouns, so watch for them describing another noun: *bhikkhu jhāyī* \"a monk who meditates\".\n",
+    "number": 26,
+    "tables": [
+      {
+        "cells": [
+          [
+            "medhāvī",
+            "medhāvino / medhāvī"
+          ],
+          [
+            "medhāvi / medhāvī",
+            "medhāvino / medhāvī"
+          ],
+          [
+            "medhāvinaṃ / medhāviṃ",
+            "medhāvino / medhāvī"
+          ],
+          [
+            "medhāvinā",
+            "medhāvibhi / medhāvīhi"
+          ],
+          [
+            "medhāvino / medhāvissa",
+            "medhāvinaṃ / medhāvīnaṃ"
+          ],
+          [
+            "medhāvinā / medhāvimhā",
+            "medhāvibhi / medhāvīhi"
+          ],
+          [
+            "medhāvino / medhāvissa",
+            "medhāvinaṃ / medhāvīnaṃ"
+          ],
+          [
+            "medhāvini / medhāvimhi / medhāvismiṃ",
+            "medhāvisu / medhāvīsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "intelligent man",
+        "headword": "medhāvī",
+        "lemma": "dpd:53286",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "ī-stem masculine nouns"
+      }
+    ],
+    "topic": "ī-stem masculine nouns",
+    "words": [
+      {
+        "count": 11.0,
+        "gloss": "intelligent man",
+        "headword": "medhāvī",
+        "lemma": "dpd:53286",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "meditator",
+        "headword": "jhāyī",
+        "lemma": "dpd:28829",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "householder",
+        "headword": "gihī",
+        "lemma": "dpd:25037",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "meditator",
+        "headword": "yogī",
+        "lemma": "dpd:54240",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "hater",
+        "headword": "viddesī",
+        "lemma": "dpd:76661",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "who professes a doctrine",
+        "headword": "vādī",
+        "lemma": "dpd:66810",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "flow",
+        "headword": "sandati",
+        "lemma": "dpd:58360",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "penetrate",
+        "headword": "samativijjhati",
+        "lemma": "dpd:59282",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "associate closely",
+        "headword": "payirupāsati",
+        "lemma": "dpd:42802",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "ask",
+        "headword": "yācati",
+        "lemma": "dpd:53912",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "indeed",
+        "headword": "ve",
+        "lemma": "dpd:70149",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "well",
+        "headword": "sādhu",
+        "lemma": "dpd:62221",
+        "pos": "particle"
+      },
+      {
+        "count": 8.0,
+        "gloss": "inner",
+        "headword": "ajjhatta",
+        "lemma": "dpd:1259",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "be carried away",
+        "headword": "vuyhati",
+        "lemma": "dpd:70106",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "blessing",
+        "headword": "āsī",
+        "lemma": "dpd:12897",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "bring into, arranges, supplies",
+        "headword": "paṭipādeti",
+        "lemma": "dpd:40589",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "to reach the supreme goal",
+        "headword": "uttamatthassa",
+        "lemma": "dpd:14640",
+        "pos": "particle",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Masculines in **-u** include *bhikkhu* \"monk\", one of the commonest words in the Pāli canon, and *hetu* \"cause\". Their endings parallel the -i masculines:\n\n| | singular | plural |\n|---|---|---|\n| nominative | -u | -ū, -avo |\n| accusative | -uṃ | -ū, -avo |\n| instrumental, ablative | -unā | -ūhi |\n| dative, genitive | -uno, -ussa | -ūnaṃ |\n| locative | -usmiṃ, -umhi | -ūsu |\n| vocative | -u | -ū, -ave |\n\nSo *bhikkhave* is the vocative plural of *bhikkhu*. Masculines in **-ū** (*viññū* \"a wise one\", *sabbaññū* \"the all-knowing one\") follow the same pattern.\n",
+    "number": 27,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhikkhu",
+            "bhikkhavo / bhikkhū"
+          ],
+          [
+            "bhikkhu",
+            "bhikkhave / bhikkhavo / bhikkhū"
+          ],
+          [
+            "bhikkhunaṃ / bhikkhuṃ",
+            "bhikkhavo / bhikkhū"
+          ],
+          [
+            "bhikkhunā",
+            "bhikkhubhi / bhikkhuhi / bhikkhūhi"
+          ],
+          [
+            "bhikkhuno / bhikkhussa",
+            "bhikkhunaṃ / bhikkhūnaṃ"
+          ],
+          [
+            "bhikkhuto / bhikkhunā / bhikkhumhā / bhikkhusmā",
+            "bhikkhubhi / bhikkhūhi"
+          ],
+          [
+            "bhikkhuno / bhikkhussa",
+            "bhikkhunaṃ / bhikkhūnaṃ"
+          ],
+          [
+            "bhikkhumhi / bhikkhusmiṃ",
+            "bhikkhusu / bhikkhūsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "monk",
+        "headword": "bhikkhu",
+        "lemma": "dpd:49885",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "u- and ū-stem masculine nouns"
+      }
+    ],
+    "topic": "u- and ū-stem masculine nouns",
+    "words": [
+      {
+        "count": 79.0,
+        "gloss": "monk",
+        "headword": "bhikkhu",
+        "lemma": "dpd:49885",
+        "pos": "noun"
+      },
+      {
+        "count": 8.0,
+        "gloss": "death",
+        "headword": "maccu",
+        "lemma": "dpd:50621",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "wise person",
+        "headword": "viññū",
+        "lemma": "dpd:67801",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "weather",
+        "headword": "utu",
+        "lemma": "dpd:14597",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "wise man",
+        "headword": "vidū",
+        "lemma": "dpd:67984",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "relative",
+        "headword": "bandhu",
+        "lemma": "dpd:47948",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "dwindle",
+        "headword": "parihāyati",
+        "lemma": "dpd:44360",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "dissolve",
+        "headword": "nirujjhati",
+        "lemma": "dpd:38062",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "lose interest",
+        "headword": "nibbindati",
+        "lemma": "dpd:37679",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "criticiz",
+        "headword": "garahati",
+        "lemma": "dpd:24491",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "sir",
+        "headword": "āvuso",
+        "lemma": "dpd:13147",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "now",
+        "headword": "idāni",
+        "lemma": "dpd:13634",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "take",
+        "headword": "ādadāti",
+        "lemma": "dpd:11499",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "useless",
+        "headword": "mogha",
+        "lemma": "dpd:53318",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "pure",
+        "headword": "viraja",
+        "lemma": "dpd:68817",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "extremely happily",
+        "headword": "susukhaṃ",
+        "lemma": "dpd:64505",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "evenness",
+        "headword": "samatha",
+        "lemma": "dpd:59298",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Nouns for **doers** and **family members** have two stems, one in **-u** and one in **-ar**: *satthu* / *satthar* \"teacher\", *pitu* / *pitar* \"father\", *mātu* / *mātar* \"mother\".\n\nThe nominative singular ends in **-ā**: *satthā* \"the teacher\", *pitā*, *mātā*. The other cases use the -ar stem (*satthāraṃ* acc.) or the -u stem (*satthu*, *satthuno* gen.). Verses about leaving home name the whole family this way: *mātā pitā ca bhātaro* \"mother, father and brothers\".\n",
+    "number": 28,
+    "tables": [
+      {
+        "cells": [
+          [
+            "chettā",
+            "chettāro"
+          ],
+          [
+            "chetta / chettā / chette",
+            "chettāro"
+          ],
+          [
+            "chettaraṃ / chettāraṃ",
+            "chettāre / chettāro"
+          ],
+          [
+            "chettārā / chettunā",
+            "chettārehi / chettubhi"
+          ],
+          [
+            "chettu / chettuno / chettussa",
+            "chettānaṃ / chettārānaṃ / chettūnaṃ"
+          ],
+          [
+            "chettārā",
+            "chettārehi / chettubhi"
+          ],
+          [
+            "chettu / chettuno / chettussa",
+            "chettānaṃ / chettārānaṃ / chettūnaṃ"
+          ],
+          [
+            "chettari",
+            "chettāresu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "who cuts, cutter",
+        "headword": "chettar",
+        "lemma": "dpd:27729",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "agent and kinship nouns in -ar (-u)"
+      }
+    ],
+    "topic": "agent and kinship nouns in -ar (-u)",
+    "words": [
+      {
+        "count": 7.0,
+        "gloss": "mother",
+        "headword": "mātar",
+        "lemma": "dpd:52175",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "father",
+        "headword": "pitar",
+        "lemma": "dpd:46096",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "brother",
+        "headword": "bhātar",
+        "lemma": "dpd:49695",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "who cuts, cutter",
+        "headword": "chettar",
+        "lemma": "dpd:27729",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "sleeper",
+        "headword": "niddāyitar",
+        "lemma": "dpd:37233",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "striker",
+        "headword": "hantar",
+        "lemma": "dpd:70984",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "plough",
+        "headword": "kasati",
+        "lemma": "dpd:20728",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "lie",
+        "headword": "seti",
+        "lemma": "dpd:64876",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "seem",
+        "headword": "dissati",
+        "lemma": "dpd:32669",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "neglect",
+        "headword": "riñcati",
+        "lemma": "dpd:55028",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "somewhere",
+        "headword": "kuhiñci",
+        "lemma": "dpd:22732",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "however",
+        "headword": "tu",
+        "lemma": "dpd:30945",
+        "pos": "particle"
+      },
+      {
+        "count": 32.0,
+        "gloss": "be",
+        "headword": "hoti",
+        "lemma": "dpd:71485",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 23.0,
+        "gloss": "be prepared",
+        "headword": "niṭṭhāti",
+        "lemma": "dpd:37104",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 11.0,
+        "gloss": "that, I",
+        "headword": "sohaṃ",
+        "lemma": "dpd:65435",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "element of awakening",
+        "headword": "bojjhaṅga",
+        "lemma": "dpd:76178",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "not meditatively composed",
+        "headword": "asamāhita",
+        "lemma": "dpd:9537",
+        "pos": "adjective",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Neuters in **-i** (*aṭṭhi* \"bone\", *akkhi* \"eye\") and in **-u** (*cakkhu* \"eye\", *āyu* \"life span\") decline like the masculines of the same vowel, except in the nominative and accusative: singular **-i / -u** (or **-iṃ / -uṃ**), plural **-īni / -ūni**.\n\n*cakkhu* \"eye\" is one of the six senses: *cakkhunā saṃvaro sādhu* \"restraint of the eye is good\" (instrumental *cakkhunā*).\n",
+    "number": 29,
+    "tables": [
+      {
+        "cells": [
+          [
+            "vāri / vāriṃ",
+            "vārī / vārīni"
+          ],
+          [
+            "vāri",
+            "vārī / vārīni"
+          ],
+          [
+            "vāriṃ",
+            "vārī / vārīni"
+          ],
+          [
+            "vārinā",
+            "vāribhi / vārīhi"
+          ],
+          [
+            "vārino / vārissa",
+            "vārīnaṃ"
+          ],
+          [
+            "vārito / vārinā / vārimhā / vārismā",
+            "vāribhi / vārīhi"
+          ],
+          [
+            "vārino / vārissa",
+            "vārīnaṃ"
+          ],
+          [
+            "vārini / vārimhi / vārismiṃ",
+            "vārisu / vārīsu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "water",
+        "headword": "vāri",
+        "lemma": "dpd:66921",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "voc",
+          "acc",
+          "instr",
+          "dat",
+          "abl",
+          "gen",
+          "loc"
+        ],
+        "title": "i- and u-stem neuter nouns"
+      }
+    ],
+    "topic": "i- and u-stem neuter nouns",
+    "words": [
+      {
+        "count": 2.0,
+        "gloss": "eye",
+        "headword": "cakkhu",
+        "lemma": "dpd:25717",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "wood",
+        "headword": "dāru",
+        "lemma": "dpd:32333",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "water",
+        "headword": "vāri",
+        "lemma": "dpd:66921",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "clean thing",
+        "headword": "suci",
+        "lemma": "dpd:63666",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "harrow",
+        "headword": "mati",
+        "lemma": "dpd:80886",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "life",
+        "headword": "āyu",
+        "lemma": "dpd:12279",
+        "pos": "noun"
+      },
+      {
+        "count": 3.0,
+        "gloss": "go",
+        "headword": "vajati",
+        "lemma": "dpd:65689",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "grow",
+        "headword": "virūhati",
+        "lemma": "dpd:68949",
+        "pos": "verb"
+      },
+      {
+        "count": 3.0,
+        "gloss": "hate",
+        "headword": "dussati",
+        "lemma": "dpd:33809",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "travel around",
+        "headword": "anupariyeti",
+        "lemma": "dpd:4720",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "respectfully",
+        "headword": "sakkaccaṃ",
+        "lemma": "dpd:56393",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "one day",
+        "headword": "ekadā",
+        "lemma": "dpd:17493",
+        "pos": "particle"
+      },
+      {
+        "count": 7.0,
+        "gloss": "well learned monk",
+        "headword": "bahussuta",
+        "lemma": "dpd:48209",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "who knows the Dhamma by heart",
+        "headword": "dhammadhara",
+        "lemma": "dpd:34749",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "great seeker",
+        "headword": "mahesī",
+        "lemma": "dpd:52095",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "treasurer",
+        "headword": "kosārakkha",
+        "lemma": "dpd:23196",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "age",
+        "headword": "jāti",
+        "lemma": "dpd:28211",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "An adjective agrees with its noun in **case, number and gender**, taking the endings of a noun of that gender: *kusalo dhammo*, *kusalā vedanā*, *kusalaṃ cittaṃ* \"a wholesome state / feeling / mind\". Most adjectives end in -a and use the -a masculine and neuter and the -ā feminine endings you already know.\n\nAdjectives in **-vantu / -mantu** mean \"having, possessing\": *sīlavantu* \"virtuous\" (having virtue), *satimantu* \"mindful\". Their masculine nominative singular is **-vā / -mā** (*sīlavā*, *satimā*), the plural **-vanto / -manto**; the feminine is **-vatī / -matī**, declined like *nadī*.\n",
+    "number": 30,
+    "tables": [
+      {
+        "cells": [
+          [
+            "bhagavanto / bhagavā",
+            "bhagavantā / bhagavanto / bhagavā"
+          ],
+          [
+            "bhagavantaṃ",
+            "bhagavante"
+          ],
+          [
+            "bhagavatā / bhagavantena",
+            "bhagavantehi"
+          ],
+          [
+            "bhagavato / bhagavantassa",
+            "bhagavataṃ / bhagavantānaṃ"
+          ],
+          [
+            "bhagavati / bhagavantamhi / bhagavantasmiṃ / bhagavante",
+            "bhagavantesu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "fortunate",
+        "headword": "bhagavant",
+        "lemma": "dpd:49140",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "gen",
+          "loc"
+        ],
+        "title": "adjectives in -vantu"
+      }
+    ],
+    "topic": "adjectives; adjectives in -vantu and -mantu",
+    "words": [
+      {
+        "count": 10.0,
+        "gloss": "fortunate",
+        "headword": "bhagavant",
+        "lemma": "dpd:49140",
+        "pos": "adjective"
+      },
+      {
+        "count": 2.0,
+        "gloss": "wise",
+        "headword": "paññavant",
+        "lemma": "dpd:39992",
+        "pos": "adjective"
+      },
+      {
+        "count": 2.0,
+        "gloss": "mindful",
+        "headword": "satimant",
+        "lemma": "dpd:57641",
+        "pos": "adjective"
+      },
+      {
+        "count": 2.0,
+        "gloss": "interested",
+        "headword": "apekkhavant",
+        "lemma": "dpd:6731",
+        "pos": "adjective"
+      },
+      {
+        "count": 8.0,
+        "gloss": "happiness",
+        "headword": "sukha",
+        "lemma": "dpd:63455",
+        "pos": "adjective"
+      },
+      {
+        "count": 22.0,
+        "gloss": "diligent",
+        "headword": "sātatika",
+        "lemma": "dpd:62145",
+        "pos": "adjective"
+      },
+      {
+        "count": 12.0,
+        "gloss": "wise",
+        "headword": "paṇḍita",
+        "lemma": "dpd:41607",
+        "pos": "adjective"
+      },
+      {
+        "count": 10.0,
+        "gloss": "suitable",
+        "headword": "patirūpa",
+        "lemma": "dpd:41814",
+        "pos": "adjective"
+      },
+      {
+        "count": 4.0,
+        "gloss": "respect",
+        "headword": "gārava",
+        "lemma": "dpd:24836",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "hired worker",
+        "headword": "bhataka",
+        "lemma": "dpd:49279",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "nearby",
+        "headword": "nissāya",
+        "lemma": "dpd:38329",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "indeed",
+        "headword": "nūna",
+        "lemma": "dpd:38687",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "as it truly is",
+        "headword": "yathābhūtaṃ",
+        "lemma": "dpd:53661",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 4.0,
+        "gloss": "fellow monk",
+        "headword": "sabrahmacārī",
+        "lemma": "dpd:59068",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 5.0,
+        "gloss": "one's own teaching",
+        "headword": "saddhamma",
+        "lemma": "dpd:75634",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 1.0,
+        "gloss": "fertile",
+        "headword": "bīja",
+        "lemma": "dpd:48464",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "begged scraps in the bowl",
+        "headword": "uñchāpattāgata",
+        "lemma": "dpd:76006",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "Pāli usually drops \"I\" and \"you\", but uses the pronouns for **emphasis** and in every case other than the subject.\n\n| | I / we | you / you all |\n|---|---|---|\n| nominative | *ahaṃ* / *mayaṃ*, *amhe* | *tvaṃ*, *tuvaṃ* / *tumhe* |\n| accusative | *maṃ*, *mamaṃ* / *amhe*, *amhākaṃ* | *taṃ*, *tvaṃ* / *tumhe*, *tumhākaṃ* |\n| instrumental | *mayā* / *amhehi* | *tayā* / *tumhehi* |\n| dative, genitive | *mama*, *mayhaṃ* / *amhākaṃ* | *tava*, *tuyhaṃ* / *tumhākaṃ* |\n\nThe short forms **me** (by / to / of me) and **te** (by / to / of you) never start a sentence: *evaṃ **me** sutaṃ* \"thus was heard by me\".\n",
+    "number": 31,
+    "tables": [
+      {
+        "cells": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "I",
+        "headword": "ahaṃ",
+        "lemma": "dpd:10868",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "dat",
+          "gen"
+        ],
+        "title": "first person pronoun"
+      },
+      {
+        "cells": [
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "you",
+        "headword": "tumha",
+        "lemma": "dpd:31017",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "dat",
+          "gen"
+        ],
+        "title": "second person pronoun"
+      }
+    ],
+    "topic": "personal pronouns",
+    "words": [
+      {
+        "count": 372.0,
+        "gloss": "I",
+        "headword": "ahaṃ",
+        "lemma": "dpd:10868",
+        "pos": "pronoun"
+      },
+      {
+        "count": 94.0,
+        "gloss": "you",
+        "headword": "tumha",
+        "lemma": "dpd:31017",
+        "pos": "pronoun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "chief",
+        "headword": "seṭṭha",
+        "lemma": "dpd:64820",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "body",
+        "headword": "deha",
+        "lemma": "dpd:34170",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "arm",
+        "headword": "bāhā",
+        "lemma": "dpd:48317",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "fodder",
+        "headword": "nivāpa",
+        "lemma": "dpd:80356",
+        "pos": "noun"
+      },
+      {
+        "count": 2.0,
+        "gloss": "do not know",
+        "headword": "nābhijānāti",
+        "lemma": "dpd:36396",
+        "pos": "verb"
+      },
+      {
+        "count": 5.0,
+        "gloss": "anticipate",
+        "headword": "paṭikaṅkhati",
+        "lemma": "dpd:40179",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "rise",
+        "headword": "unnamati",
+        "lemma": "dpd:15293",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "remain still",
+        "headword": "santiṭṭhati",
+        "lemma": "dpd:58273",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "once",
+        "headword": "sakiṃ",
+        "lemma": "dpd:56358",
+        "pos": "particle"
+      },
+      {
+        "count": 1.0,
+        "gloss": "there",
+        "headword": "huraṃ",
+        "lemma": "dpd:71388",
+        "pos": "particle"
+      },
+      {
+        "count": 2.0,
+        "gloss": "hawk",
+        "headword": "sena",
+        "lemma": "dpd:64900",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "ascetic who lives at the foot of a tree",
+        "headword": "rukkhamūlika",
+        "lemma": "dpd:55066",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "reed hut",
+        "headword": "naḷāgāra",
+        "lemma": "dpd:36014",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "faulty",
+        "headword": "dosasaṃhita",
+        "lemma": "dpd:74411",
+        "pos": "adjective",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "unawakened being",
+        "headword": "anariya",
+        "lemma": "dpd:3816",
+        "pos": "noun",
+        "reading": true
+      }
+    ]
+  },
+  {
+    "explain": "The demonstratives **ta-** \"that, the, he/she/it\" and **ima-** \"this\" have three genders and decline like adjectives with some forms of their own:\n\n- **so** (masc.), **sā** (fem.), **taṃ** (neut.) \"that\"; plural **te**, **tā**, **tāni**\n- **ayaṃ** (masc. and fem.), **idaṃ** (neut.) \"this\"; plural **ime**, **imā**, **imāni**\n\nPlaced before a noun they work like English \"that\" or \"this\": *so bhikkhu* \"that monk\". On their own they are the third person pronouns: *so gacchati* \"he goes\". Verse also uses short forms: *naṃ* for *taṃ* \"him, it\", *tato* \"from that, then\".\n\nRelative pronouns (*yo*, *yā*, *yaṃ* \"who, which\") and the relative–correlative sentence (*yo… so…*) are met in the reading passages of phase two.\n",
+    "number": 32,
+    "tables": [
+      {
+        "cells": [
+          [
+            "esa / eso",
+            "ete / ene / ese"
+          ],
+          [
+            "etaṃ / enaṃ",
+            "ete / ene / ese"
+          ],
+          [
+            "etena / enena",
+            "etehi / enehi"
+          ],
+          [
+            "etassa / enassa",
+            "etesaṃ / etesānaṃ / enesaṃ / enesānaṃ"
+          ],
+          [
+            "etamhi / etasmiṃ / enamhi / enasmiṃ",
+            "etesu / enesu"
+          ]
+        ],
+        "col_feature": "number",
+        "cols": [
+          "sg",
+          "pl"
+        ],
+        "gloss": "this",
+        "headword": "eta",
+        "lemma": "dpd:17847",
+        "row_feature": "case",
+        "rows": [
+          "nom",
+          "acc",
+          "instr",
+          "gen",
+          "loc"
+        ],
+        "title": "demonstrative ta- (that)"
+      }
+    ],
+    "topic": "demonstrative pronouns (so / sā / taṃ, ayaṃ / idaṃ)",
+    "words": [
+      {
+        "count": 37.0,
+        "gloss": "this",
+        "headword": "eta",
+        "lemma": "dpd:17847",
+        "pos": "pronoun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "meditation attainment",
+        "headword": "vimokkha",
+        "lemma": "dpd:77027",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "stilling",
+        "headword": "samatha",
+        "lemma": "dpd:59296",
+        "pos": "noun"
+      },
+      {
+        "count": 0.0,
+        "gloss": "place",
+        "headword": "ṭhāna",
+        "lemma": "dpd:29032",
+        "pos": "noun"
+      },
+      {
+        "count": 4.0,
+        "gloss": "creeper",
+        "headword": "latā",
+        "lemma": "dpd:55577",
+        "pos": "noun"
+      },
+      {
+        "count": 1.0,
+        "gloss": "incline",
+        "headword": "adhimuccati",
+        "lemma": "dpd:3296",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "go out",
+        "headword": "nibbāti",
+        "lemma": "dpd:37567",
+        "pos": "verb"
+      },
+      {
+        "count": 4.0,
+        "gloss": "renounce",
+        "headword": "abhinikkhamati",
+        "lemma": "dpd:7806",
+        "pos": "verb"
+      },
+      {
+        "count": 2.0,
+        "gloss": "abuse",
+        "headword": "omasati",
+        "lemma": "dpd:18810",
+        "pos": "verb"
+      },
+      {
+        "count": 1.0,
+        "gloss": "differently",
+        "headword": "aññathā",
+        "lemma": "dpd:1546",
+        "pos": "particle"
+      },
+      {
+        "count": 0.0,
+        "gloss": "sometimes",
+        "headword": "kadāci",
+        "lemma": "dpd:19929",
+        "pos": "particle"
+      },
+      {
+        "count": 3.0,
+        "gloss": "be hurt",
+        "headword": "haññati",
+        "lemma": "dpd:70769",
+        "pos": "verb",
+        "reading": true
+      },
+      {
+        "count": 7.0,
+        "gloss": "best of men",
+        "headword": "purisuttama",
+        "lemma": "dpd:47108",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "far away",
+        "headword": "ārakā",
+        "lemma": "dpd:12340",
+        "pos": "particle",
+        "reading": true
+      },
+      {
+        "count": 3.0,
+        "gloss": "king of the Dhamma",
+        "headword": "dhammarāja",
+        "lemma": "dpd:34846",
+        "pos": "noun",
+        "reading": true
+      },
+      {
+        "count": 2.0,
+        "gloss": "be possible, is apprehendable",
+        "headword": "upalabbhati",
+        "lemma": "dpd:16041",
+        "pos": "verb",
+        "reading": true
+      }
+    ]
+  }
+]

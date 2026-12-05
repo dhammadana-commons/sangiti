@@ -24,18 +24,10 @@ jobs:
       fail-fast: false
       matrix:
         course:
-          - desilva-dn:dn
-          - desilva-sn:sn
-          - desilva-an:an
-          - desilva-ud:ud
-          - desilva-iti:iti
-          - desilva-vinaya:vinaya
-          - bridge-mn-dn:dn
-          - bridge-mn-sn:sn
-          - bridge-mn-an:an
-          - bridge-mn-ud:ud
-          - bridge-mn-iti:iti
-          - bridge-mn-vinaya:vinaya
+          - desilva-ud:kn/ud
+          - desilva-iti:kn/iti
+          - bridge-mn-ud:kn/ud
+          - bridge-mn-iti:kn/iti
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable

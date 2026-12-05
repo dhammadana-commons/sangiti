@@ -1,0 +1,31 @@
+# Bridge from the Majjhima course to the Vinaya Piṭaka (monastic law: Suttavibhaṅga, Khandhaka,
+# Parivāra and both Pātimokkhas).
+#
+# Same lesson sequence as the Majjhima course (grammar order after Lily de Silva, Pali
+# Primer; order only, nothing copied); vocabulary, example sentences and reading extracts
+# come from the Vinaya's own lemma frequencies. Everything not set here is inherited.
+
+extends = "pali-desilva-mn.toml"
+id = "pli-bridge-mn-vinaya"
+title = "Vinaya Piṭaka, after the Majjhima course"
+target_text = "suttacentral:vinaya"
+text_name = "the Vinaya"
+
+# Senses the Vinaya uses (DPD's first sense is another, or cut short). Added to MN's.
+[glosses]
+khiyyati = "complain"
+vatthu = "case; basis"
+"niṭṭhāti" = "be finished"
+"āpajjati" = "commit"
+samatha = "settlement"
+
+[reading]
+url = "https://suttacentral.net/{text}/en/brahmali#{segment}"
+
+[bridge]
+prior = "pli-desilva-mn"
+prior_title = "Pāli for the Majjhima Nikāya"
+prior_items = "../items/pali/desilva-mn"
+units = 8
+new_words = 15
+passages = 6

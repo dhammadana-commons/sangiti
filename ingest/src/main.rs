@@ -360,6 +360,11 @@ fn build(
             stats.unknown.len()
         );
         std::fs::create_dir_all(out)?;
+        // Unknown forms, commonest first: what to fix before a course for this text.
+        let mut unk: Vec<(&String, &u32)> = stats.unknown.iter().collect();
+        unk.sort_by(|a, b| b.1.cmp(a.1).then(a.0.cmp(b.0)));
+        let csv: String = std::iter::once("form,count\n".to_string()).chain(unk.iter().map(|(f, n)| format!("{f},{n}\n"))).collect();
+        std::fs::write(out.join("unknown_tokens.csv"), csv)?;
         if let Some(r) = sangiti_ingest::reading::build(c, corpus, orth, morph, &stats, &vocab) {
             std::fs::write(out.join("readings.json"), serde_json::to_string_pretty(&r)? + "\n")?;
             for cv in &r.coverage {
